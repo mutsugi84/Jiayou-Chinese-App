@@ -1,5 +1,11 @@
 # Việc chủ dự án cần làm theo cổng
 
+## G0 SDLC · duyệt thiết kế
+
+1. Chạy `node scripts/serve.mjs` và mở http://127.0.0.1:4173/sdlc/. Nếu cổng bận, đặt `$env:JIAYOU_PREVIEW_PORT='4174'` rồi chạy lại với cổng mới.
+2. Dùng hai danh sách Palette và Giao diện, thử bốn luồng. Chọn **A Ngọc bích**, **B Chàm đậm** hoặc **C Hổ phách** và ghi luồng muốn sửa. Điều khiển chỉ đổi bản xem trước, Ctrl+C dừng server.
+3. Cho biết giờ/tuần, tình trạng có người duyệt học liệu và mục đích sử dụng hosting. Các quyết định này nằm ở [OPEN_QUESTIONS](OPEN_QUESTIONS.md). Trong lúc chờ, tiếp tục xác minh nguồn và chuẩn bị task nền G1.
+
 | Khi | Việc cần quyết hoặc cung cấp | Công việc có thể tiếp tục |
 |---|---|---|
 | Push đầu | Chốt danh sách file công khai và tài khoản có quyền push; mặc định master prompt được giữ local. Kiểm nhánh main trên GitHub sau push. | Prototype, test, chuẩn và ledger. |

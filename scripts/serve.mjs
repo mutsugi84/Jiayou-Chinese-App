@@ -7,6 +7,11 @@ const assets = new Map([
   ["/styles.css", ["styles.css", "text/css"]],
   ["/app.js", ["app.js", "text/javascript"]],
   ["/content.js", ["content.js", "text/javascript"]],
+  ["/sdlc", ["sdlc/index.html", "text/html"]],
+  ["/sdlc/", ["sdlc/index.html", "text/html"]],
+  ["/sdlc/design.css", ["sdlc/design.css", "text/css"]],
+  ["/sdlc/design.js", ["sdlc/design.js", "text/javascript"]],
+  ["/sdlc/palettes.css", ["../packages/ui/tokens/palettes.css", "text/css"]],
 ]);
 
 const port = Number(process.env.JIAYOU_PREVIEW_PORT ?? 4173);

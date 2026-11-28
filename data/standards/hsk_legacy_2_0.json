@@ -1,0 +1,18 @@
+{
+  "standard_id": "hsk_legacy_2_0",
+  "version": "2.0",
+  "source_url": "https://www.chinesetest.cn/HSK",
+  "source_kind": "primary",
+  "publisher": "CTI",
+  "documentVersion": null,
+  "published_at": null,
+  "effective_at": null,
+  "pilot_dates": [],
+  "rollout_at": null,
+  "verified_at": null,
+  "pageOrTable": null,
+  "checksum": null,
+  "rightsStatus": "reference_only",
+  "supersedes": null,
+  "status": "needs_verification"
+}

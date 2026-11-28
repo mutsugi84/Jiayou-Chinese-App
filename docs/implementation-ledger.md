@@ -1,5 +1,7 @@
 # Implementation ledger
 
+Lịch sử G0/G1 theo checkpoint cũ. Trạng thái và yêu cầu hiện hành nằm tại [ledger SDLC](ledger.md).
+
 Môi trường G0 là Windows local. Chủ thực thi là Codex. Học liệu G0 ở trạng thái draft.
 
 | Task | Yêu cầu | Kỹ thuật | Học liệu | Tiêu chí và bằng chứng |

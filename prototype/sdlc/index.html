@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi" data-palette="jade" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jiayou Chinese · Duyệt thiết kế</title>
+  <link rel="stylesheet" href="/sdlc/palettes.css">
+  <link rel="stylesheet" href="/sdlc/design.css">
+  <script defer src="/sdlc/design.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung</a>
+  <header><strong>Jiayou Chinese <span lang="zh-Hans">加油</span></strong><span>Prototype thiết kế · Dữ liệu nháp</span></header>
+  <main id="main">
+    <h1>Duyệt thiết kế Jiayou</h1>
+    <div class="controls">
+      <label>Palette
+        <select id="palette"><option value="jade">A · Ngọc bích</option><option value="indigo">B · Chàm đậm</option><option value="amber">C · Hổ phách</option></select>
+      </label>
+      <label>Giao diện
+        <select id="theme"><option value="light">Sáng</option><option value="dark">Tối</option></select>
+      </label>
+    </div>
+    <nav class="flows" aria-label="Luồng prototype">
+      <button type="button" data-flow="lesson">Hôm nay và bài học</button>
+      <button type="button" data-flow="lookup">Tra từ trong bài</button>
+      <button type="button" data-flow="exam">Chuẩn bị thi</button>
+      <button type="button" data-flow="rewrite">Chia sẻ bản sửa</button>
+    </nav>
+    <section class="panel" id="flow" aria-labelledby="step-title"></section>
+  </main>
+</body>
+</html>

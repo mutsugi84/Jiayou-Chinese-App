@@ -1,0 +1,18 @@
+{
+  "standard_id": "hskk",
+  "version": "pending",
+  "source_url": "https://www.chinesetest.cn/HSKK?lang=en",
+  "source_kind": "primary",
+  "publisher": "CTI",
+  "documentVersion": null,
+  "published_at": null,
+  "effective_at": null,
+  "pilot_dates": [],
+  "rollout_at": null,
+  "verified_at": null,
+  "pageOrTable": null,
+  "checksum": null,
+  "rightsStatus": "reference_only",
+  "supersedes": null,
+  "status": "needs_verification"
+}
