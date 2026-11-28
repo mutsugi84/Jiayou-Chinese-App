@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jiayou Chinese · Gọi món</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung</a>
+  <header class="top">
+    <a class="brand" href="#hom-nay"><span lang="zh-Hans">加油</span> Jiayou Chinese</a>
+    <a href="#hom-nay">Hôm nay</a>
+  </header>
+  <main id="main" tabindex="-1">
+    <p class="status">Prototype nội bộ · Học liệu nháp</p>
+    <section id="hom-nay" aria-labelledby="today-title">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">Nhập môn</p>
+          <h1 id="today-title" tabindex="-1">Hôm nay học gì?</h1>
+          <p>Tập gọi một món và nói đúng số lượng bằng tiếng Trung.</p>
+          <button type="button" id="start">Học thử bài Gọi món</button>
+        </div>
+        <div class="sample">
+          <p lang="zh-Hans">请给我一碗面。</p>
+          <p>Cho tôi một bát mì.</p>
+        </div>
+      </div>
+    </section>
+    <section id="bai-hoc" aria-labelledby="lesson-title" hidden>
+      <h1 id="lesson-title" tabindex="-1">Gọi món</h1>
+      <div class="card">
+        <h2>Câu mẫu</h2>
+        <p class="hanzi" lang="zh-Hans" id="sample-hanzi"></p>
+        <details><summary>Pinyin</summary><p id="sample-pinyin" lang="zh-Latn-pinyin"></p></details>
+        <details><summary>Nghĩa tiếng Việt</summary><p id="sample-meaning"></p></details>
+      </div>
+      <form class="card" id="exercise">
+        <fieldset>
+          <legend id="question"></legend>
+          <div id="choices"></div>
+        </fieldset>
+        <button type="submit">Xem phản hồi</button>
+      </form>
+    </section>
+    <section id="phan-hoi" aria-labelledby="feedback-title" hidden>
+      <h1 id="feedback-title" tabindex="-1">Phản hồi</h1>
+      <div class="card">
+        <h2 id="result"></h2>
+        <p id="explanation"></p>
+        <p class="hanzi" lang="zh-Hans" id="correct-answer"></p>
+        <p id="correct-pinyin" lang="zh-Latn-pinyin"></p>
+        <button type="button" id="retry">Học lại</button>
+        <a class="home-link" href="#hom-nay">Về Hôm nay</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
