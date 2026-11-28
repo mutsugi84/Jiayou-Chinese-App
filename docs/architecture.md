@@ -1,9 +1,11 @@
 # Kiến trúc
 
-G0 chạy static HTML/CSS/JS và phục vụ qua Node loopback. Học liệu được tách khỏi logic hiển thị. Prototype giữ câu trả lời trong phiên và dùng hash cho điều hướng. G1 thay bằng modular monolith theo [ADR-001](adr/001-baseline.md).
+G0 chạy static HTML/CSS/JS qua Node loopback. G1 dùng Next.js App Router, Supabase local và IndexedDB theo [ADR-001](adr/001-baseline.md).
 
-Luồng G1/G2 dự kiến: route → module domain → lớp lưu local hoặc API có quyền. Event học có ID ổn định, gắn revision, lưu cùng outbox theo transaction. Máy chủ dedupe trước ack và reconcile. Guest và user có namespace local riêng. Retry, restore và xung đột phải có bài test trước khi chạy staging.
+G1 ghi mỗi lượt học và trạng thái chờ gửi thành một bản ghi IndexedDB theo khóa `[scope, event.id]`. Guest dùng namespace riêng. Khi có tài khoản, người học có thể chọn nhập các lượt guest. API xác thực session, đối chiếu scope, kiểm schema, rồi lưu qua RLS theo khóa `(user_id, event_id)`. Client chỉ đánh dấu đã gửi sau ack. Cơ chế thử lại chạy khi mở app, có mạng lại, cửa sổ được focus hoặc bấm Đồng bộ. Hướng đồng bộ G1 đi từ thiết bị lên máy chủ.
+
+Service worker lưu Hôm nay và asset build công khai. API, tài khoản và liên kết xác thực luôn dùng mạng. Khi khởi động offline mà chưa xác minh được session, app chỉ mở phạm vi guest. Next.js chạy ở loopback. Supabase dùng API 55321, DB 55322 và Mailpit 55324.
 
 ## Hợp đồng đầu tiên
 
-Fixture có ID ổn định, revision, outcome, cờ nháp, metadata nguồn/quyền và tham chiếu đáp án. Outcome có điều kiện, can-do và tín hiệu quan sát. G1 xác thực schema tại biên. G2 thêm audio hash, pack manifest, attempt/checkpoint và event IDs. Gửi đề xuất migration/test khi thay hợp đồng chung.
+G1 dùng pack ID, revision và schema version. API kiểm định dạng event ID, choice ID, revision và thời gian trước khi ghi. G2 thêm audio hash, pack manifest tải về, attempt checkpoint và kiểm reconcile khi nhiều thiết bị sửa dữ liệu. Gửi đề xuất migration/test khi thay hợp đồng chung.

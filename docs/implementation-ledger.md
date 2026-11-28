@@ -14,10 +14,20 @@ Môi trường G0 là Windows local. Chủ thực thi là Codex. Học liệu G0
 
 Người mới muốn gọi đúng món và số lượng → LES, outcome JIAYOU-INTRO-ORDER-01 → Hôm nay mở Bài học rồi Phản hồi → fixture jiayou-intro-order rev 1 → một bát mì làm mẫu, hai cốc trà làm tình huống mới → smoke fixture và luồng trình duyệt ghi tại evidence. Kết quả chỉ đo nhận diện lựa chọn trong demo.
 
-## Hàng đợi G1
+## G1
 
-| Task | Owner dự kiến | Phạm vi và phụ thuộc | Acceptance |
+| Task | Owner | Phạm vi | Kỹ thuật |
 |---|---|---|---|
-| G1-01 | Codex | Spike Node/pnpm/Next; cần truy cập registry. Ghim runtime/lockfile, app shell và CI. | Install frozen, lint, typecheck, build và routes chạy. |
-| G1-02 | Codex | Supabase local; cần Docker API. Migrations, auth và RLS. | Register/reset inbox dev, test guest và account A/B. |
-| G1-03 | Codex | Local storage, PWA shell, outbox và hợp đồng event; dựa vào shell và schema G1. | Lưu và replay retry không nhân bản, tách namespace guest/user, có trạng thái đồng bộ. |
+| G1-01 | Codex | Node 22, pnpm 12, Next 16, app shell, CSS tokens và CI. | verified_local · frozen install, lint, typecheck, build và luồng bài. |
+| G1-02 | Codex | Supabase local riêng; migrations, email, quyền guest/authenticated. | verified_local · Mailpit xác thực/reset, guest và A/B RLS. |
+| G1-03 | Codex | IndexedDB, manifest, service worker, pack revision và outbox. | verified_local · cold offline, reload, nhập lượt khách, reconnect và replay chống trùng. |
+
+[Bằng chứng G1](evidence/g1.md). Học liệu vẫn là draft. CI trên GitHub và staging nằm ngoài lần kiểm local.
+
+## Hàng đợi G2
+
+| Task | Phạm vi | Acceptance |
+|---|---|---|
+| G2-01 | Onboarding, scheduler và Hôm nay | Chọn mục tiêu và 10 phút, vào bài hợp điều kiện, mở lại đúng điểm dừng. |
+| G2-02 | Unit Gọi món và hợp đồng pack tải về | Nghe có cue, tra theo ngữ cảnh, luyện nói/viết/chữ, nhiệm vụ mới và phản hồi. Manifest/version/hash xác minh trước khi kích hoạt. |
+| G2-03 | Kiểm luồng người học và thiết bị | Guest → offline cold start → AI-off → account/sync. Kiểm touch/bàn phím và nội dung nháp hoặc đã review đúng revision. |
