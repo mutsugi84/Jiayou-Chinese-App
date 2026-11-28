@@ -185,21 +185,9 @@ importers:
 
   .:
     dependencies:
-      '@supabase/ssr':
-        specifier: 0.12.7
-        version: 0.12.7(@supabase/supabase-js@2.119.2)
-      '@supabase/supabase-js':
-        specifier: 2.119.2
-        version: 2.119.2
-      next:
-        specifier: 16.4.6
-        version: 16.4.6(@babel/core@7.29.13(supports-color@7.2.0))(@types/node@22.19.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      react:
-        specifier: 19.3.1
-        version: 19.3.1
-      react-dom:
-        specifier: 19.3.1
-        version: 19.3.1(react@19.3.1)
+      '@jiayou/core':
+        specifier: workspace:*
+        version: link:packages/core
     devDependencies:
       '@types/node':
         specifier: 22.19.0
@@ -219,6 +207,58 @@ importers:
       typescript:
         specifier: 5.9.3
         version: 5.9.3
+
+  apps/web:
+    dependencies:
+      '@jiayou/content-schema':
+        specifier: workspace:*
+        version: link:../../packages/content-schema
+      '@jiayou/core':
+        specifier: workspace:*
+        version: link:../../packages/core
+      '@jiayou/lang-zh':
+        specifier: workspace:*
+        version: link:../../packages/lang-zh
+      '@jiayou/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      '@supabase/ssr':
+        specifier: 0.12.7
+        version: 0.12.7(@supabase/supabase-js@2.119.2)
+      '@supabase/supabase-js':
+        specifier: 2.119.2
+        version: 2.119.2
+      next:
+        specifier: 16.4.6
+        version: 16.4.6(@babel/core@7.29.13(supports-color@7.2.0))(@types/node@22.19.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react:
+        specifier: 19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: 19.3.1
+        version: 19.3.1(react@19.3.1)
+
+  packages/ai-router: {}
+
+  packages/content-schema:
+    dependencies:
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/core: {}
+
+  packages/lang-zh:
+    dependencies:
+      '@jiayou/content-schema':
+        specifier: workspace:*
+        version: link:../content-schema
+
+  packages/ui:
+    dependencies:
+      react:
+        specifier: 19.3.1
+        version: 19.3.1
 
 packages:
 

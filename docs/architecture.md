@@ -8,4 +8,6 @@ Service worker lưu Hôm nay và asset build công khai. API, tài khoản và l
 
 ## Hợp đồng đầu tiên
 
-G1 dùng pack ID, revision và schema version. API kiểm định dạng event ID, choice ID, revision và thời gian trước khi ghi. G2 thêm audio hash, pack manifest tải về, attempt checkpoint và kiểm reconcile khi nhiều thiết bị sửa dữ liệu. Gửi đề xuất migration/test khi thay hợp đồng chung.
+G2 dùng pack ID, revision và schema version. API giữ nguyên revision 1 hoặc 2 khi đồng bộ lượt cũ/mới. IndexedDB v2 thêm hồ sơ theo scope, gồm mục tiêu, kế hoạch, checkpoint và lịch ôn. Nộp bài ghi lượt học (ID của checkpoint) và xóa checkpoint của lượt đó trong cùng giao dịch. Câu viết, mục tiêu và lịch ôn lưu trên thiết bị; chỉ sự kiện nộp bài được gửi lên Supabase.
+
+Shell lưu nội dung text và asset ứng dụng. Gói Gọi món bổ sung WAV dùng cache riêng theo revision, kiểm byte và SHA-256 trước khi lưu và khi đọc. Audio offline được phát từ Blob URL đã kiểm, còn cache tài khoản và API vẫn đi qua mạng như G1. Nếu shell chưa sẵn sàng hoặc audio bị thu hồi, UI báo trạng thái, có transcript và tải lại. Đồng bộ hai chiều và giải quyết nháp xung đột nhiều thiết bị thuộc cổng sau.

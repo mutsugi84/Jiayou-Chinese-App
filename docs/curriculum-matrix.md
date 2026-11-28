@@ -15,4 +15,6 @@ Mỗi hàng là mục tiêu nội bộ chờ mapping chính thức. Mốc 1–9 
 | 8 | Tổng hợp nguồn khác quan điểm | Nghe, đọc, viết, dịch, nói | Dẫn nguồn và giữ sắc thái | Chờ nguồn |
 | 9 | Bảo vệ lập luận học thuật | Nghe, đọc, viết, dịch, nói | Trình bày tổng hợp và lý giải lựa chọn dịch | Chờ nguồn |
 
-**JIAYOU-INTRO-ORDER-01** · Tình huống gọi món, có ba phương án. Can-do là nhận ra cụm yêu cầu đúng món và đúng số lượng. Dạy với một bát mì, đo bằng yêu cầu hai cốc trà. Rubric nháp: chọn đúng cả món và số lượng đạt, sai một thành phần cần ôn đúng thành phần đó. G2 bổ sung tự nói/viết, audio đã duyệt, ôn dài hạn, test phiên bản và script; cần reviewer Việt và người biên tập tiếng Trung trước công bố.
+**JIAYOU-INTRO-ORDER-01** · Tình huống gọi món, có ba phương án. Can-do là nhận ra cụm yêu cầu đúng món và đúng số lượng. Dạy với một bát mì, đo bằng yêu cầu hai cốc trà. Rubric nháp: chọn đúng cả món và số lượng đạt, sai một thành phần cần ôn đúng thành phần đó. Trước công bố, cần reviewer Việt và người biên tập tiếng Trung duyệt audio, lời thoại và nét chữ đúng revision.
+
+G2 rev 2 có một unit nội bộ với nghe chi tiết, tra và ôn ba cụm, tập chữ 杯, nói theo tình huống, viết đổi món và câu chuyển giao. WAV giọng tổng hợp và hình nét tay đều ở trạng thái nháp. Số unit duyệt và phát hành vẫn bằng 0.

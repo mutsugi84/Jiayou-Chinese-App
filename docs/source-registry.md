@@ -11,5 +11,6 @@
 | hsk_legacy_2_0 / hskk_legacy | CTI · legacy | [CTI](https://www.chinesetest.cn/HSK) | Chờ tài liệu lưu trữ đúng version và format. |
 | tocfl_pending | SC-TOP · band/version chờ chốt | [Catalog](https://tocfl.edu.tw/tocfl/index.php/test) | Xác nhận có danh mục kỹ năng và thi thích ứng. Chờ blueprint theo band/format. |
 | jiayou_g0 | Jiayou · Gọi món rev 1 | [Fixture](../prototype/content.js) | Ví dụ nguyên bản dùng nội bộ, chưa review. Không có asset ngoài. |
+| jiayou_g2 | Jiayou · Gọi món rev 2 | [Hội thoại và manifest WAV](../content/zh/goi-mon-r2.json) | Câu thoại gốc, WAV tổng hợp bằng eSpeak NG Mandarin (`cmn`) qua Emscripten 0.3.5. Bản chạy chỉ chứa WAV đầu ra. Học liệu và giọng chưa được người có chuyên môn duyệt, lưu local. |
 
 Khi nhập nguồn bổ sung publisher, documentVersion, publishedAt, syllabusEffectiveAt, pilotDates, rolloutAt, verifiedAt, region/format, pageOrTable, checksum, rightsStatus và supersedes. Tách mục từ, nghĩa, biến thể, mới/tích lũy, nhận diện/viết tay và ngữ pháp trước khi tính mẫu số.

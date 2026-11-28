@@ -1,14 +1,6 @@
 :root {
-  color-scheme: light dark;
-  --paper: #faf6ed;
-  --surface: #fffdf8;
-  --ink: #202a27;
-  --muted: #465953;
-  --primary: #07584a;
-  --on-primary: #fff;
-  --accent: #ffd9a0;
-  --line: #71827a;
-  --focus: #9a3c10;
+  --paper: var(--background);
+  --line: var(--control-border);
   --gap: 1rem;
   --section-gap: 1.5rem;
   --radius: 1rem;
@@ -17,35 +9,22 @@
   --reading: 44rem;
   font-family: "Be Vietnam Pro", system-ui, "Microsoft YaHei", sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #18221e;
-    --surface: #222f29;
-    --ink: #fff7e6;
-    --muted: #cad9d1;
-    --primary: #83dac3;
-    --on-primary: #122a22;
-    --accent: #624928;
-    --line: #a2b2a9;
-    --focus: #ffba85;
-  }
-}
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.6; }
 a { color: var(--primary); }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
 .skip { position: absolute; left: var(--gap); top: -8rem; }
 .skip:focus { top: var(--gap); background: var(--surface); padding: var(--gap); }
-.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--gap); padding: var(--gap) max(var(--gap), calc((100% - var(--wide))/2)); border-bottom: 1px solid var(--line); }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--gap); padding: var(--gap) max(var(--gap), calc((100% - var(--wide))/2)); border-bottom: 1px solid var(--border); background: var(--surface); }
 .top a, .home-link { display: inline-flex; align-items: center; min-height: var(--tap); }
 .brand { font-weight: 700; gap: .75rem; text-decoration: none; }
 .brand span { background: var(--primary); color: var(--on-primary); padding: .35rem .65rem; border-radius: .5rem; }
 main { max-width: calc(var(--wide) + 2rem); margin: auto; padding: var(--section-gap) var(--gap) 3rem; }
 .status, .eyebrow { color: var(--muted); font-size: .875rem; }
 .status { margin: 0 0 var(--gap); }
-.hero, .card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: clamp(1rem, 5vw, 3rem); }
+.hero, .card { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); padding: clamp(1rem, 5vw, 3rem); }
 .hero { display: grid; gap: var(--section-gap); align-items: center; }
-.sample { background: var(--accent); padding: var(--section-gap); border-radius: var(--radius); }
+.sample { border: 1px solid var(--border); background: var(--accent); padding: var(--section-gap); border-radius: var(--radius); }
 .sample p { margin: 0; overflow-wrap: anywhere; }
 .sample p:first-child, .hanzi { font-size: clamp(1.25rem, 4vw, 2rem); }
 h1 { font-size: clamp(1.875rem, 6vw, 3rem); line-height: 1.2; margin: 0 0 var(--gap); }

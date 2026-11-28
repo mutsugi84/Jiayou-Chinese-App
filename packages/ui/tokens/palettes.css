@@ -1,6 +1,6 @@
 :root, [data-palette="jade"] {
-  --primary: #07584a; --background: #faf6ed; --surface: #fffdf8; --ink: #202a27;
-  --accent: #ffe1ad; --focus: #83431d; --on-primary: #ffffff;
+  color-scheme: light; --primary: #157044; --background: #f4faf6; --surface: #ffffff; --ink: #162c20;
+  --accent: #e7f6ec; --focus: #146642; --on-primary: #ffffff; --muted: #466356; --border: #ccdfd2; --control-border: #6e8979;
 }
 [data-palette="indigo"] {
   --primary: #354187; --background: #f5f4fb; --surface: #fffdff; --ink: #26253c;

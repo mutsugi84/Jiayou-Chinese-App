@@ -1,0 +1,1 @@
+{"name":"@jiayou/lang-zh","private":true,"type":"module","exports":{"./lesson":"./src/lesson.ts"},"dependencies":{"@jiayou/content-schema":"workspace:*"}}

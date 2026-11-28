@@ -1,0 +1,160 @@
+{
+  "pack": {
+    "id": "jiayou-intro-order",
+    "revision": 2,
+    "schemaVersion": 1,
+    "status": "draft",
+    "sample": {
+      "hanzi": "请给我一碗面。",
+      "pinyin": "Qǐng gěi wǒ yì wǎn miàn.",
+      "meaning": "Cho tôi một bát mì."
+    },
+    "prompt": "Bạn muốn gọi hai cốc trà. Bạn sẽ nói câu nào?",
+    "choices": [
+      {
+        "id": "one-tea",
+        "text": "请给我一杯茶。",
+        "feedback": "一杯 là một cốc. Hãy dùng 两杯 để gọi hai cốc."
+      },
+      {
+        "id": "two-teas",
+        "text": "请给我两杯茶。",
+        "feedback": "两杯 là hai cốc, còn 茶 là trà. Bạn đã chọn đúng món và số lượng."
+      },
+      {
+        "id": "two-noodles",
+        "text": "请给我两碗面。",
+        "feedback": "两碗面 là hai bát mì. Dùng 两杯茶 để gọi hai cốc trà."
+      }
+    ],
+    "answerId": "two-teas",
+    "answerPinyin": "Qǐng gěi wǒ liǎng bēi chá."
+  },
+  "dialogue": [
+    {
+      "speaker": "Nhân viên",
+      "hanzi": "您想吃什么？",
+      "pinyin": "Nín xiǎng chī shénme?",
+      "meaning": "Quý khách muốn ăn gì?"
+    },
+    {
+      "speaker": "Khách",
+      "hanzi": "请给我一碗面和一杯茶。",
+      "pinyin": "Qǐng gěi wǒ yì wǎn miàn hé yì bēi chá.",
+      "meaning": "Cho tôi một bát mì và một cốc trà."
+    },
+    {
+      "speaker": "Khách",
+      "hanzi": "一共多少钱？",
+      "pinyin": "Yígòng duōshao qián?",
+      "meaning": "Tổng cộng bao nhiêu tiền?"
+    },
+    {
+      "speaker": "Nhân viên",
+      "hanzi": "一共十八块。",
+      "pinyin": "Yígòng shíbā kuài.",
+      "meaning": "Tổng cộng mười tám tệ."
+    }
+  ],
+  "terms": [
+    {
+      "id": "bowl",
+      "hanzi": "一碗面",
+      "pinyin": "yì wǎn miàn",
+      "meaning": "Một bát mì",
+      "use": "碗 dùng để đếm món đựng trong bát.",
+      "cue": 1
+    },
+    {
+      "id": "cup",
+      "hanzi": "一杯茶",
+      "pinyin": "yì bēi chá",
+      "meaning": "Một cốc trà",
+      "use": "杯 dùng để đếm đồ uống theo cốc.",
+      "cue": 1
+    },
+    {
+      "id": "price",
+      "hanzi": "多少钱",
+      "pinyin": "duōshao qián",
+      "meaning": "Bao nhiêu tiền?",
+      "use": "Đặt sau 一共 để hỏi tổng giá.",
+      "cue": 2
+    }
+  ],
+  "cupStrokes": [
+    [
+      0.18,
+      0.26,
+      0.51,
+      0.26
+    ],
+    [
+      0.35,
+      0.13,
+      0.35,
+      0.88
+    ],
+    [
+      0.35,
+      0.34,
+      0.16,
+      0.66
+    ],
+    [
+      0.36,
+      0.42,
+      0.51,
+      0.58
+    ],
+    [
+      0.55,
+      0.27,
+      0.88,
+      0.27
+    ],
+    [
+      0.7,
+      0.31,
+      0.51,
+      0.62
+    ],
+    [
+      0.71,
+      0.36,
+      0.71,
+      0.86
+    ],
+    [
+      0.75,
+      0.44,
+      0.91,
+      0.62
+    ]
+  ],
+  "audioManifest": {
+    "path": "/packs/goi-mon-r2.wav",
+    "packRevision": 2,
+    "cacheName": "jiayou-goi-mon-r2",
+    "bytes": 733042,
+    "sha256": "8c4852895be689cb30cb4e3022a5cfc85ac2618e4d06d30d2f19605fb5679fa2",
+    "cues": [
+      {
+        "start": 0,
+        "end": 3.015827664399093
+      },
+      {
+        "start": 3.415827664399093,
+        "end": 9.170249433106576
+      },
+      {
+        "start": 9.570249433106577,
+        "end": 12.685215419501134
+      },
+      {
+        "start": 13.085215419501134,
+        "end": 16.22126984126984
+      }
+    ]
+  }
+}

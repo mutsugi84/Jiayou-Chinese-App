@@ -1,0 +1,1 @@
+{"name":"@jiayou/content-schema","private":true,"type":"module","exports":{"./study":"./src/study.ts","./env":"./src/env.ts"},"dependencies":{"zod":"4.6.7"}}

@@ -1,0 +1,1 @@
+{"name":"@jiayou/ui","private":true,"type":"module","exports":{"./button":"./src/button.tsx","./tokens":"./tokens/palettes.css"},"peerDependencies":{"react":"19.3.1"}}

@@ -2,7 +2,7 @@
 
 | ID | Cổng | Chủ dự án quyết | Việc vẫn làm được |
 |---|---|---|---|
-| OQ-01 | G0 | Palette A Ngọc bích, B Chàm đậm hay C Hổ phách; duyệt bốn luồng prototype | So contrast và kiểm luồng hai viewport |
+| OQ-01 | G0 | Đã chốt xanh lá và trắng, mặc định sáng. Chủ dự án đã duyệt bốn luồng prototype. | Áp dụng token chung và giữ bằng chứng kiểm thử |
 | OQ-02 | G0 | Có khoảng bao nhiêu giờ/tuần dành cho dự án? | Lập thứ tự theo cổng |
 | OQ-03 | G0 | Có reviewer tiếng Trung/khảo thí chưa, tình nguyện hay dự kiến trả công? | Giữ demo nháp và chuẩn bị phiếu review |
 | OQ-04 | G0/G1 | Dự định phi thương mại hay có quyên góp/thương mại? | Giữ local, lập tiêu chí spike hosting |
