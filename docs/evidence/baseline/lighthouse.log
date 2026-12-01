@@ -1,0 +1,92 @@
+
+> jiayou-chinese@0.1.0 lighthouse:ci
+> node scripts/lighthouse-ci.mjs
+
+Lighthouse output: C:\Users\LENOVO\Desktop\Jiayou Chinese\.jiayou-preview\ai2-p1-027-lighthouse-ci\.lighthouseci\p1-027-3H9blb
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 80ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.2s
+  Running TypeScript ...
+  Finished TypeScript in 4.5s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/15) ...
+  Generating static pages using 7 workers (3/15)
+  Generating static pages using 7 workers (7/15)
+  Generating static pages using 7 workers (11/15)
+✓ Generating static pages using 7 workers (15/15) in 1931ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/phase1/import
+├ ƒ /api/study
+├ ƒ /auth/callback
+├ ƒ /auth/confirm
+├ ƒ /dev/ui
+├ ○ /lesson
+├ ○ /lookup
+├ ○ /manifest.webmanifest
+├ ○ /offline
+├ ○ /progress
+├ ○ /review
+├ ƒ /tai-khoan
+└ ○ /today
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3107
+- Network:       http://127.0.0.1:3107
+✓ Ready in 866ms
+✓ Running next.config.ts took 128ms
+✅  .lighthouseci/ directory writable
+✅  Configuration file found
+✅  Chrome installation found
+⚠️   GitHub token not set
+Healthcheck passed!
+
+Running Lighthouse 3 time(s) on http://127.0.0.1:3107/
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:3107/lesson
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:3107/review
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:3107/lookup
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:3107/progress
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:3107/tai-khoan
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:3107/offline
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Done running Lighthouse!
+
+Checking assertions against 7 URL(s), 21 total run(s)
+
+All results processed!
+
+Dumping 21 reports to disk at C:\Users\LENOVO\Desktop\Jiayou Chinese\.jiayou-preview\ai2-p1-027-lighthouse-ci\.lighthouseci\p1-027-3H9blb\.lighthouseci\reports...
+Done writing reports to disk.
+
+Done running autorun.
+Synthetic interaction latency: <=16ms / 200ms (1 observed interactions; not field INP).
+Exit: 0

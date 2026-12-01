@@ -35,7 +35,8 @@ test("revision 1 events remain valid after upgrading to revision 2", () => {
 });
 
 test("offline WAV matches version, checksum and cue positions", async () => {
-  const wav = await readFile(new URL("../apps/web/public" + audioManifest.path, import.meta.url));
+  await assert.rejects(readFile(new URL("../apps/web/public" + audioManifest.path, import.meta.url)), { code: "ENOENT" });
+  const wav = await readFile(new URL("../legacy/g2" + audioManifest.path, import.meta.url));
   assert.equal(audioManifest.packRevision, pack.revision);
   assert.equal(wav.length, audioManifest.bytes);
   assert.equal(createHash("sha256").update(wav).digest("hex"), audioManifest.sha256);

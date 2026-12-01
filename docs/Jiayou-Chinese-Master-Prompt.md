@@ -61,7 +61,7 @@ Phiên soạn file này **không truy cập được web** (công cụ tìm ki�
 
 - Người học **làm được điều gì mới** sau 7/30/90 ngày: đọc được bao nhiêu chữ không pinyin, nghe hiểu câu dài bao nhiêu, nói được tình huống nào. Lấy từ bài kiểm tra do hệ thống chấm xác định được, hiển thị kèm nhãn nguồn.
 - **Thời gian tới "khoảnh khắc ồ" đầu tiên** (hiểu và đọc được câu đầu tiên bằng chữ Hán): mục tiêu ≤ 90 giây từ lúc mở app lần đầu, không cần tài khoản.
-- **Tỉ lệ quay lại D7/D30** và * (ghi nhận bằng analyt**tỉ lệ hoàn thành một phiên ôn tập*ics ẩn danh, mục 10.7).
+- **Tỉ lệ quay lại D7/D30** và **tỉ lệ hoàn thành một phiên ôn tập** (ghi nhận bằng analytics ẩn danh, mục 10.7).
 - **Độ chính xác của nội dung:** số lỗi nội dung người dùng báo / 1.000 lượt học; thời gian sửa.
 
 **Không đo (hoặc không phô trương):**

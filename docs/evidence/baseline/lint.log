@@ -1,0 +1,5 @@
+
+> jiayou-chinese@0.1.0 lint
+> eslint apps/web/src apps/web/public/sw.js packages
+
+Exit: 0

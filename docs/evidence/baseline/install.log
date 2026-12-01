@@ -1,0 +1,7 @@
+Scope: all 7 workspace projects
+Error: ERR_PNPM_STORE_DIR_OPEN_OPERATION_LOCK
+
+  × installing dependencies
+  ╰─▶ Failed to open the store operation lock at "C:\\Users\\LENOVO\\AppData\\Local\\pnpm-store-operation-locks\\all-stores.lock": Access is denied. (os error 5)
+
+Exit: 1

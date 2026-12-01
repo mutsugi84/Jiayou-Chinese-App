@@ -1,7 +1,9 @@
 # Jiayou Chinese
 
-Đặc tả chính là [Jiayou-Chinese-Master-Prompt.md](docs/Jiayou-Chinese-Master-Prompt.md) bản 3.0 ngày 30/11/2026. Khi bắt đầu, đọc mục 0 và phần liên quan, rồi [handoff](docs/handoff.md), nhật ký quyết định và thẻ việc trong [tasks](docs/tasks/).
+Đặc tả chính là [Jiayou-Chinese-Master-Prompt.md](Jiayou-Chinese-Master-Prompt.md) bản 3.0 ngày 30/11/2026 tại gốc. Bản [trong docs](docs/Jiayou-Chinese-Master-Prompt.md) được đồng bộ từ bản gốc. Đọc mục 0 và phần liên quan, rồi [handoff](docs/handoff.md), [decision log](docs/decision-log.md) và thẻ việc trong [tasks](docs/tasks/). Áp dụng làn A–F theo §13.1 và Definition of Done theo §13.8. Dùng [PROJECT_MAP](docs/PROJECT_MAP.md), [rules](docs/rules/), [ledger](docs/ledger.md) và [OPEN_QUESTIONS](docs/OPEN_QUESTIONS.md) để tra cứu hiện trạng, bằng chứng và các điểm cần duyệt.
 
 Node 22, pnpm, Next.js/TypeScript strict, Supabase local; xem [README](README.md). Chạy `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd test`, `npm.cmd run build` ở workspace. Dùng `main` ← `dev` ← `feat/<task-id>-<tên>`; mỗi task có allowed paths, Conventional Commit và handoff. Lưu bằng chứng theo môi trường. Nội dung nháp, giả lập và thiết bị thật phải ghi đúng nhãn.
 
 Giữ thay đổi người dùng và migration cũ. Chỉ thao tác trong Jiayou. Không ghi secret, không đọc repo cũ, không bật billing, không ghi số liệu chuẩn chưa xác minh vào runtime. Nội dung công khai cần xác minh nguồn/quyền và review người thật.
+
+Jiayou dùng tài khoản và repo GitHub mới của chủ dự án, project Supabase mới và project Vercel mới dành riêng cho Jiayou. Xác minh đúng tài khoản và đích trước push, migration hoặc deploy. Chỉ dùng dữ liệu, cấu hình và thông tin xác thực của Jiayou. G1 local chạy với Supabase Docker riêng của Jiayou.
