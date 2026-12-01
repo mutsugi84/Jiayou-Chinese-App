@@ -1,3 +1,6 @@
+import { StudyToday } from "./study-today";
+import { FirstLook } from "./first-look";
+import { catalog } from "../phase1/catalog";
 import Link from "next/link";
 import copy from "@/i18n/vi.json";
 import { HomeGreeting } from "./home-greeting";
@@ -11,11 +14,27 @@ export async function Home() {
     ? (await client.from("profiles").select("display_name,address_style").eq("user_id", user.id).maybeSingle()).data
     : null;
 
+  if (!user) {
+    const demo = catalog.lessons.find(({ id }) => id === "greet")!.questions.find(({ prompt }) => prompt === "你好 nghĩa là gì?")!;
+    return <section className="guest-home" aria-labelledby="home-title">
+      <div className="guest-copy">
+        <h1 id="home-title">Học tiếng Trung từ chữ đầu tiên.</h1>
+        <p>Thử một câu HSK 1 ngay.</p>
+      </div>
+      <FirstLook prompt={demo.prompt} options={demo.choices.map(({ text }) => text)} answer={demo.choices.find(({ id }) => id === demo.answerId)!.text}/>
+      <div className="guest-actions">
+        <Link prefetch={false} className="primary-cta" href="/lesson" aria-label="Học thử 1 phút">Học thử 1 phút</Link>
+        <Link prefetch={false} href="/tai-khoan">Đăng nhập</Link>
+      </div>
+      <p className="home-source">Miễn phí, không paywall · Nội dung Thử nghiệm</p>
+    </section>;
+  }
   return (
     <section className="home" aria-labelledby="home-title">
       <p className="eyebrow">{text.eyebrow}</p>
       <HomeGreeting headingId="home-title" displayName={profile?.display_name} addressStyle={profile?.address_style} />
       <p>{text.description}</p>
+      <StudyToday />
       <nav className="home-actions" aria-label={text.eyebrow}>
         <Link prefetch={false} className="home-action home-action-primary" href="/lesson">
           <strong>{text.continueLabel}</strong>

@@ -11,18 +11,24 @@ function isTextScale(value: number): value is TextScale {
 }
 
 export function Preferences() {
-  const [theme, setTheme] = useState<Theme>("light");
+  const [theme, setTheme] = useState<Theme>("dark");
   const [scale, setScale] = useState<TextScale>(100);
+  const [reduced, setReduced] = useState(false);
+  const [sound, setSound] = useState(false);
   const [status, setStatus] = useState("");
 
   useEffect(() => {
     let active = true;
     queueMicrotask(() => {
       if (!active) return;
-      let nextTheme: Theme = "light";
+      let nextTheme: Theme = "dark";
       let nextScale: TextScale = 100;
       let invalidPreference = false;
       try {
+        const reducedMotion = localStorage.getItem("jiayou-reduce-motion") === "1";
+        document.documentElement.dataset.reduceMotion = String(reducedMotion);
+        setReduced(reducedMotion);
+        setSound(localStorage.getItem("jiayou-sound") === "1");
         const savedTheme = localStorage.getItem("jiayou-theme");
         const savedScale = localStorage.getItem("jiayou-text-scale");
         if (savedTheme === "light" || savedTheme === "dark") nextTheme = savedTheme;
@@ -45,7 +51,7 @@ export function Preferences() {
     return () => { active = false; };
   }, []);
 
-  function persist(key: "jiayou-theme" | "jiayou-text-scale", value: string) {
+  function persist(key: "jiayou-theme" | "jiayou-text-scale" | "jiayou-reduce-motion" | "jiayou-sound", value: string) {
     try {
       localStorage.setItem(key, value);
       setStatus("");
@@ -95,6 +101,17 @@ export function Preferences() {
             <option value={150}>{copy.preferences.scale150}</option>
           </select>
         </label>
+        <label className="inline-option"><input type="checkbox" checked={reduced} onChange={(event) => {
+          const value = event.currentTarget.checked;
+          setReduced(value);
+          document.documentElement.dataset.reduceMotion = String(value);
+          persist("jiayou-reduce-motion", value ? "1" : "0");
+        }}/>Giảm chuyển động</label>
+        <label className="inline-option"><input type="checkbox" checked={sound} onChange={(event) => {
+          const value = event.currentTarget.checked;
+          setSound(value);
+          persist("jiayou-sound", value ? "1" : "0");
+        }}/>Âm thanh</label>
         {status && <p role="status">{status}</p>}
       </div>
     </details>

@@ -1,4 +1,5 @@
 "use client";
+import { Toast } from "@jiayou/ui/experience";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -27,7 +28,7 @@ export function CatalogReport({ lessonId, cardId }: { lessonId: string; cardId: 
       <label>{labels.reportDescription}<textarea name="description" maxLength={500} /></label>
       <button type="submit" disabled={state === "pending" || state === "done"}>{labels.reportSend}</button>
     </form>
-    {state === "done" && <p role="status">{labels.reportSent}</p>}
+    {state === "done" && <Toast>{labels.reportSent}</Toast>}
     {state === "error" && <p role="alert">{labels.reportError}</p>}
     {state === "auth" && <Link prefetch={false} href="/tai-khoan">{labels.reportLogin}</Link>}
   </details>;

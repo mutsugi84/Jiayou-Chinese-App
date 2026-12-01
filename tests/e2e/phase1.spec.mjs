@@ -30,7 +30,7 @@ test.beforeEach(async ({ page }) => {
 
 async function startFirstLesson(page, act = run) {
   await page.goto("/", { waitUntil: "networkidle" });
-  await act(() => page.locator('nav.home-actions a[href="/lesson"]').click());
+  await act(() => page.locator('main a[href="/lesson"]').click());
   await expect(page).toHaveURL(/\/lesson$/);
   await expect(page.getByText("Thử nghiệm", { exact: true }).first()).toBeVisible();
   await act(() => page.getByRole("button", { name: "Bắt đầu", exact: true }).click());
@@ -123,7 +123,7 @@ test("03 guest resumes the saved question and reads measured progress", async ({
   await answer(page, first.questions[0], response.act);
   response.finish();
   await page.goto("/");
-  await page.locator('nav.home-actions a[href="/lesson"]').click();
+  await page.locator('main a[href="/lesson"]').click();
   await expect(page.getByRole("heading", { name: first.questions[1].prompt, exact: true })).toBeVisible();
   for (const question of first.questions.slice(1)) await answer(page, question);
   await page.goto("/progress");
@@ -139,7 +139,7 @@ test("04 opens review from Home and schedules real catalog words", async ({ page
   await finishFirstLesson(page);
   await page.goto("/", { waitUntil: "networkidle" });
   const review = budget("open-review", 1);
-  await review.act(() => page.locator('nav.home-actions a[href="/review"]').click());
+  await review.act(() => page.locator('.nav-shell a[href="/review"]').click());
   await expect(page.getByRole("button", { name: "Xem nghĩa", exact: true })).toBeVisible();
   review.finish();
   for (const word of ["人", "我"]) {

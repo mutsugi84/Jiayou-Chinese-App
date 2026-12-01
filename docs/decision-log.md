@@ -22,3 +22,7 @@ Nhánh `feat/p1-g1` đã chuyển vào checkout chính. Thay đổi chưa commit
 | 01/12/2026 | Tách tài liệu HSK chưa rõ quyền khỏi public và đóng băng WAV G2 ở legacy | G1 chỉ phục vụ phạm vi Phase 1. Giữ nội dung nguồn để xem xét quyền và giữ kiểm thử checksum cho fixture G2. |
 
 Các quyết định đã được chủ dự án phê duyệt vẫn được tra từ nhật ký checkout chính. Các hàng trên ghi quyết định triển khai của nhánh này.
+
+## Phase 1.5 · 01/12/2026
+
+Chủ dự án chọn [Đèn lồng](design/directions/03.html) trong phiên. §11.1 điểm 2 chuyển sang bản sắc tươi vui, năng động, giỏi giang theo palette Đèn lồng. §11.2 dùng bảng màu mới. D10 chuyển sang linh vật gốc Tiểu Long. §11.1 điểm 1 giữ một hành động chính và cho phép minh họa bổ trợ. §5.4 thêm chuyển động ngắn và phản hồi của linh vật, có phương án tĩnh. Dữ liệu học và chính sách RLS tiếp tục dùng nguồn Phase 1.

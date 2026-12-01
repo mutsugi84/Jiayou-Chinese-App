@@ -1,56 +1,63 @@
 :root,
-[data-palette="jade"] {
-  --bg: #F7FAF8;
+[data-theme="light"] {
+  --bg: #FFF9F2;
   --surface: #FFFFFF;
-  --ink-900: #12211C;
-  --ink-600: #4A5A54;
-  --ink-500: #5B6B65;
-  --jade-50: #E6F5EF;
-  --jade-600: #0E8A6B;
-  --jade-700: #0B6B53;
-  --jade-800: #084E3C;
-  --gold-500: #E0A526;
-  --gold-600: #9A6B00;
-  --danger: #B42318;
-  --info: #1D5FB8;
-  --border: #C5D3CC;
-  --border-strong: #6B7D76;
+  --surface-2: #F7E8EE;
+  --ink: #29182E;
+  --muted: #65485F;
+  --primary: #A1332B;
+  --on-primary: #FFFFFF;
+  --brand-violet: #623392;
+  --gold: #FFE1A0;
+  --success: #08654E;
+  --info: #1A5988;
+  --danger: #9D2A48;
+  --border-strong: #82627C;
+  --border: #E6D2DE;
+  --focus: #6636A0;
   --tone-1: #1D5FB8;
   --tone-2: #0B6B53;
   --tone-3: #6D3A9C;
   --tone-4: #B42318;
   --tone-neutral: #5B6B65;
-  --background: var(--bg);
-  --primary: var(--jade-700);
-  --ink: var(--ink-900);
-  --accent: var(--jade-50);
-  --focus: var(--jade-800);
-  --on-primary: var(--surface);
-  --muted: var(--ink-600);
-  --control-border: var(--border-strong);
   color-scheme: light;
 }
 
 [data-theme="dark"] {
-  --bg: #0E1613;
-  --surface: #16211C;
-  --ink-100: #E6F0EC;
-  --ink-400: #9DB0A8;
-  --jade-300: #5FD3B0;
-  --danger: #FF8A80;
-  --info: #6DB3FF;
-  --border: #2A3A33;
-  --border-strong: #6B7D76;
-  --tone-1: #6DB3FF;
-  --tone-2: #5FD3B0;
-  --tone-3: #C4A0E8;
-  --tone-4: #FF8A80;
-  --tone-neutral: #9DB0A8;
-  --primary: var(--jade-300);
-  --ink: var(--ink-100);
-  --accent: var(--surface);
-  --focus: var(--jade-300);
-  --on-primary: var(--bg);
-  --muted: var(--ink-400);
+  --bg: #28162D;
+  --surface: #352039;
+  --surface-2: #472743;
+  --ink: #FFF2EC;
+  --muted: #DEC5D6;
+  --primary: #FFCC74;
+  --on-primary: #28162D;
+  --brand-violet: #CEAAFF;
+  --gold: #FFCC74;
+  --success: #62E0B4;
+  --info: #91DEFF;
+  --danger: #FFA5B2;
+  --border-strong: #AA82A1;
+  --border: #694660;
+  --focus: #FFD99B;
+  --tone-1: #87C3FF;
+  --tone-2: #74E2BD;
+  --tone-3: #D9ACFF;
+  --tone-4: #FFAAA2;
+  --tone-neutral: #DEC5D6;
   color-scheme: dark;
+}
+
+:root {
+  --background: var(--bg);
+  --accent: var(--surface-2);
+  --control-border: var(--border-strong);
+  --dragon: #EF6944;
+  --dragon-belly: #FFD78A;
+  --dragon-shadow: #B84335;
+  --dragon-mouth: #3D1E32;
+  --soft-shadow: 0 .8rem 2rem rgb(27 12 28 / 18%);
+  --depth: 4px;
+  --fast: 120ms;
+  --base: 180ms;
+  --ease-out: cubic-bezier(.2,.8,.3,1);
 }

@@ -1,5 +1,5 @@
 import { answerInteraction, beginPractice, startLesson, type LessonSession } from "@jiayou/core/lesson-engine";
-import { createReviewCard, reviewCard, type SrsRating } from "@jiayou/core/srs";
+import type { createReviewCard, SrsRating } from "@jiayou/core/srs";
 import type { StudyEvent } from "@jiayou/content-schema/study";
 import { changePhase1, readPhase1 } from "@/platform/study-store";
 import { catalogEvent, decodeCatalogEvent, type CatalogLesson } from "./catalog";
@@ -11,14 +11,18 @@ type CatalogProgress = {
   completed: string[];
   cards: Record<string, Card>;
   reviews: number;
+  xp: number;
+  credited: Record<string, string[]>;
+  days: number[];
 };
 type EventLog = { events: StudyEvent[]; acknowledged: string[] };
 const empty: EventLog = { events: [], acknowledged: [] };
 const storageKey = (scope: string) => "phase1-catalog-events:1:" + scope;
 const claimKey = "phase1-catalog-events:1:guest-claim";
 
-function replay(events: readonly StudyEvent[]): CatalogProgress {
-  const state: CatalogProgress = { sessions: {}, completed: [], cards: {}, reviews: 0 };
+async function replay(events: readonly StudyEvent[]): Promise<CatalogProgress> {
+  const state: CatalogProgress = { sessions: {}, completed: [], cards: {}, reviews: 0, xp: 0, credited: {}, days: [] };
+  const activity = new Set<number>();
   const sorted = [...events].sort((a, b) => a.occurredAt.localeCompare(b.occurredAt) || a.id.localeCompare(b.id));
   for (const event of sorted) {
     const action = decodeCatalogEvent(event);
@@ -39,10 +43,17 @@ function replay(events: readonly StudyEvent[]): CatalogProgress {
       if (!result.ok) continue;
       state.active = lesson.id;
       state.sessions[lesson.id] = result.value;
+      activity.add(studyDay(now));
+      const credited = state.credited[lesson.id] ??= [];
+      if (action.choice === action.question.answerId && !credited.includes(action.question.id)) {
+        credited.push(action.question.id);
+        state.xp += 10;
+      }
       if (result.value.status === "completed" && !state.completed.includes(lesson.id)) {
         state.completed.push(lesson.id);
         for (const id of lesson.introduces) {
           if (state.cards[id]) continue;
+          const { createReviewCard } = await import("@jiayou/core/srs");
           const card = createReviewCard(now);
           if (card.ok) state.cards[id] = card.value;
         }
@@ -50,13 +61,34 @@ function replay(events: readonly StudyEvent[]): CatalogProgress {
     } else {
       const current = state.cards[action.wordId];
       if (!current || current.due > now) continue;
+      const { reviewCard } = await import("@jiayou/core/srs");
       const result = reviewCard(current, action.rating, now);
       if (!result.ok) continue;
       state.cards[action.wordId] = result.value.card;
       state.reviews++;
+      activity.add(studyDay(now));
     }
   }
+  state.days = [...activity].sort((a, b) => b - a);
   return state;
+}
+
+function studyDay(date: Date) {
+  return Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86_400_000;
+}
+
+function streakFor(days: number[], today: number) {
+  let previous = today;
+  let streak = 0;
+  let restUsed = false;
+  for (const day of days) {
+    const gap = previous - day;
+    if (gap > 2 || (gap === 2 && restUsed)) break;
+    if (gap === 2) restUsed = true;
+    streak++;
+    previous = day;
+  }
+  return streak;
 }
 
 async function readLog(scope: string) {
@@ -134,9 +166,9 @@ async function discoverScope() {
 export async function readCatalogProgress(scope?: string) {
   const current = scope ?? await discoverScope();
   const { events } = await readLog(current);
-  const progress = replay(events);
+  const progress = await replay(events);
   const now = Date.now();
-  return { ...progress, scope: current, dueIds: Object.keys(progress.cards).filter((id) => progress.cards[id].due.getTime() <= now) };
+  return { ...progress, scope: current, streak: streakFor(progress.days, studyDay(new Date(now))), dueIds: Object.keys(progress.cards).filter((id) => progress.cards[id].due.getTime() <= now) };
 }
 
 export async function saveCatalogAction(scope: string, lesson: CatalogLesson, action: string) {

@@ -36,7 +36,7 @@ export default async function Account({ searchParams }: {
         {!client ? <p>{text.localMessage}</p> :
           user && !isPassword ? (
             <>
-              <p>{user.email}</p>
+              <p>{user.email}</p><nav className="account-actions" aria-label="Hồ sơ"><Link prefetch={false} href="/progress">Tiến bộ</Link><Link prefetch={false} href="/cai-dat">Cài đặt</Link></nav>
               <form id="profile" action={accountAction}>
                 <label>{text.nameQuestion}<input name="displayName" autoComplete="nickname" maxLength={24} defaultValue={profile?.display_name ?? ""} required /></label>
                 <p>{text.nameHint}</p>

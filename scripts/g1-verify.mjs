@@ -42,7 +42,9 @@ for (const [name, args] of steps) {
   const filename = "g1-verify-" + name.replaceAll(":", "-") + ".log";
   const safeOutput = output
     .replace(/([?&](?:token_hash|token|code|access_token|refresh_token)=)[^&\s]+/g, "$1[redacted]")
-    .replace(/sb_secret_[A-Za-z0-9_-]+/g, "[redacted]");
+    .replace(/sb_secret_[A-Za-z0-9_-]+/g, "[redacted]")
+    .replace(/\x1b\[[0-9;]*m/g, "")
+    .replace(/[\t ]+$/gm, "");
   await writeFile(new URL(filename, out), safeOutput + `\nExit: ${code}\n`);
   results.set(name, code === 0 ? "PASS" : "FAIL");
   console.log(`${name}: ${results.get(name)} (docs/evidence/final/${filename})`);

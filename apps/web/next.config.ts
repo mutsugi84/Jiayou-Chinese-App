@@ -16,6 +16,7 @@ const csp = [
 ].join("; ");
 
 const config: NextConfig = {
+  devIndicators: false,
   distDir: process.env.NODE_ENV === "development" && process.env.JIAYOU_G1_E2E === "1"
     ? ".jiayou-preview/g1-e2e"
     : process.env.NODE_ENV === "development" && process.env.JIAYOU_TEST_MAGIC_LINK === "1"

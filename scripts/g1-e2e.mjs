@@ -11,7 +11,7 @@ if (!publishable || !admin || local.status !== 0) {
   process.exit(1);
 }
 const cli = fileURLToPath(new URL("../node_modules/@playwright/test/cli.js", import.meta.url));
-const suite = process.argv.includes("--axe") ? ["surface.spec.mjs", "--grep", "axe (light|dark)"]
+const suite = process.argv.includes("--axe") ? ["surface.spec.mjs", "--grep", "axe (light|dark|motion)"]
   : process.argv.includes("--visual") ? ["surface.spec.mjs", "--grep", "visual (light|dark)"]
     : process.argv.includes("--security") ? ["surface.spec.mjs", "--grep", "security settings"]
     : ["phase1.spec.mjs"];

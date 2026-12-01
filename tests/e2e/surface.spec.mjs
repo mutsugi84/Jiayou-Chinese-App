@@ -31,6 +31,29 @@ test("security settings and private routes enforce the local boundary", async ({
   expect((await page.request.get("/api/account/export")).status()).toBe(401);
 });
 
+test("axe motion and 360px guest experience", async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/", { waitUntil: "networkidle" });
+  const demo = page.locator(".first-look");
+  const action = page.getByRole("link", { name: "Học thử 1 phút", exact: true });
+  for (const element of [page.getByRole("heading", { name: "Học tiếng Trung từ chữ đầu tiên." }), demo, action]) {
+    await expect(element).toBeInViewport({ ratio: 1 });
+  }
+  await expect(page.locator("main .primary-cta")).toHaveCount(1);
+  expect(await demo.locator(".mascot-arm").evaluate((part) => getComputedStyle(part).animationName)).toBe("none");
+  await demo.getByRole("button", { name: "xin chào", exact: false }).click();
+  await expect(demo.locator(".demo-feedback")).toContainText("Đúng rồi");
+  expect(await page.evaluate(() => localStorage.getItem("jiayou-sound"))).toBeNull();
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/cai-dat");
+  await page.locator("main summary").click();
+  await page.locator("main").getByLabel("Giảm chuyển động").check();
+  await page.goto("/", { waitUntil: "networkidle" });
+  await expect(page.locator("html")).toHaveAttribute("data-reduce-motion", "true");
+  expect(await demo.locator(".hanzi-block").evaluate((element) => getComputedStyle(element).animationName)).toBe("none");
+});
+
 for (const theme of ["light", "dark"]) {
   test(`axe ${theme} on all active learner routes`, async ({ page }) => {
     test.setTimeout(120_000);
@@ -61,14 +84,20 @@ for (const theme of ["light", "dark"]) {
       await page.addInitScript((mode) => localStorage.setItem("jiayou-theme", mode), theme);
       await page.goto("/lesson");
       await page.getByRole("button", { name: "Bắt đầu", exact: true }).click();
-      for (const item of catalog.lessons[0].questions) {
+      for (const [index, item] of catalog.lessons[0].questions.entries()) {
         await expect(page.getByRole("heading", { name: item.prompt, exact: true })).toBeVisible();
+        if (index === 0) await page.screenshot({ path: `${screenshots}/question-${width}-${theme}.png`, animations: "disabled" });
         await page.getByRole("button", { name: item.choices.find(({ id }) => id === item.answerId).text, exact: true }).click();
+        if (index === 0) {
+          await expect(page.locator(".feedback-sheet")).toBeVisible();
+          await page.screenshot({ path: `${screenshots}/feedback-${width}-${theme}.png`, animations: "disabled" });
+        }
         await page.getByRole("button", { name: "Tiếp", exact: true }).click();
       }
       await expect(page.getByText("Đã hoàn thành bài.", { exact: true })).toBeVisible();
+      await page.screenshot({ path: `${screenshots}/celebration-${width}-${theme}.png`, animations: "disabled" });
       for (const [label, path] of Object.entries(pages)) {
-        await page.goto(path, { waitUntil: "networkidle" });
+        await page.goto(label === "lesson" ? "/lesson?map=1" : path, { waitUntil: "networkidle" });
         await expect(page.locator("html")).toHaveAttribute("data-theme", theme);
         if (label === "review") await expect(page.getByRole("button", { name: "Xem nghĩa", exact: true })).toBeVisible();
         if (label === "progress") await expect(page.locator("dd").first()).toHaveText("1");
