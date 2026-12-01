@@ -1,4 +1,11 @@
 {
+  "navigation": {
+    "skip": "Đến nội dung",
+    "main": "Điều hướng chính",
+    "today": "Hôm nay",
+    "progress": "Tiến độ",
+    "account": "Tài khoản"
+  },
   "home": {
     "eyebrow": "Hôm nay",
     "heading": "Học tiếp một bước.",
@@ -26,5 +33,10 @@
     "description": "Chưa có từ điển CC-CEDICT và Hán-Việt trong baseline được duyệt. Chưa thể hiển thị nghĩa hoặc phiên âm mà không đoán dữ liệu.",
     "close": "Về trang chủ",
     "sourceLabel": "Nguồn dữ liệu: từ điển chưa được cung cấp"
+  },
+  "progress": {
+    "heading": "Tiến bộ",
+    "description": "Chưa có dữ liệu Phase 1 đã xác minh để tính hoặc hiển thị tiến độ. Khi có dữ liệu, mỗi chỉ số sẽ ghi rõ nguồn và phạm vi.",
+    "sourceLabel": "Nguồn dữ liệu: chưa có sự kiện Phase 1 đã xác minh"
   }
 }

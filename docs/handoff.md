@@ -75,6 +75,12 @@
 - Không tự thiết kế schema/RLS hoặc ghi báo cáo vào endpoint khác. Bằng chứng kiểm kê: [p1-015-schema-inventory.log](./evidence/p1-015-schema-inventory.log).
 - Cần chủ dự án/chủ schema chốt contract và có content card hợp lệ trước khi triển khai.
 
+## AI2 · P1-016
+
+- **DONE (trang tiến độ):** thêm `/progress` và liên kết điều hướng; trang hiển thị nhãn nguồn và thông báo chưa có dữ liệu Phase 1 đã xác minh, không đưa số liệu mẫu hoặc chưa kiểm chứng vào giao diện.
+- Đưa nhãn điều hướng hiện có vào JSON tiếng Việt để tránh thêm chuỗi UI hard-code.
+- Lint, typecheck, test (28/28) và build pass. Bằng chứng: [p1-016-lint.log](./evidence/p1-016-lint.log), [p1-016-typecheck.log](./evidence/p1-016-typecheck.log), [p1-016-workspace-tests.log](./evidence/p1-016-workspace-tests.log), [p1-016-build.log](./evidence/p1-016-build.log).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.
