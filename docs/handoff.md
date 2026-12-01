@@ -109,7 +109,7 @@
 ## AI2 · P1-021
 
 - **DONE (app shell ngoại tuyến):** đăng ký service worker ở app shell production; cache `/`, `/today`, `/offline` và các asset Next.js được các trang này tham chiếu. Navigation online không được ghi cache; khi mất mạng route không có sẵn trả trang `/offline`, không cache bài học hay học liệu.
-- Trang ngoại tuyến có nút thử lại và đường về trang chính. Nếu không chuẩn bị được shell cache, app hiện lỗi kèm nút thử lại.
+- Trang ngoại tuyến có nút thử lại và đường về trang chính. Copy trang không khẳng định trạng thái mạng hiện tại nếu người dùng mở trực tiếp URL `/offline`. Nếu không chuẩn bị được shell cache, app hiện lỗi kèm nút thử lại.
 - Production browser check: route lesson không có trong cache; khi offline hiển thị fallback; retry offline vẫn giữ fallback; sau reconnect retry tải route lesson thật. Bằng chứng: [p1-021-browser-check.md](./evidence/p1-021-browser-check.md).
 - Lint, typecheck, test (31/31) và build pass. Bằng chứng: [p1-021-lint.log](./evidence/p1-021-lint.log), [p1-021-typecheck.log](./evidence/p1-021-typecheck.log), [p1-021-tests.log](./evidence/p1-021-tests.log), [p1-021-build.log](./evidence/p1-021-build.log).
 

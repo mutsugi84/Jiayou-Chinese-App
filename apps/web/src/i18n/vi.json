@@ -117,7 +117,8 @@
     "retry": "Thử lại",
     "offlineMessage": "Trình duyệt báo đang ngoại tuyến. Nội dung trực tuyến có thể chưa dùng được.",
     "offlineRetry": "Thử kết nối lại",
-    "offlinePageHeading": "Bạn đang ngoại tuyến",
+    "offlinePageHeading": "Trang ngoại tuyến",
+    "offlinePageDescription": "Nếu không có mạng, một số nội dung chưa thể mở. Hãy thử lại hoặc về trang chính.",
     "offlineHome": "Về trang chính",
     "offlineCacheFailed": "Chưa lưu được trang dùng khi ngoại tuyến. Hãy kết nối mạng rồi thử lại."
   }
