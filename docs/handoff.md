@@ -69,9 +69,16 @@
 - Đã thêm route `/lookup` empty-state ghi rõ nguồn từ điển chưa được cung cấp. Chưa thể triển khai tap-to-lookup hoặc hiển thị attribution CC BY-SA khi dữ liệu/giấy phép tương ứng chưa có.
 - Lint, typecheck, test (28/28) và build pass. Bằng chứng: [p1-014-lint.log](./evidence/p1-014-lint.log), [p1-014-typecheck.log](./evidence/p1-014-typecheck.log), [p1-014-workspace-tests.log](./evidence/p1-014-workspace-tests.log), [p1-014-build.log](./evidence/p1-014-build.log).
 
+## AI2 · P1-015
+
+- **BLOCKED:** baseline chỉ có migration `study_events`, không có bảng `reports` hoặc API báo cáo. Chưa có contract trường dữ liệu, retention, access policy hay thẻ Phase 1 đã xác minh để gắn nút.
+- Không tự thiết kế schema/RLS hoặc ghi báo cáo vào endpoint khác. Bằng chứng kiểm kê: [p1-015-schema-inventory.log](./evidence/p1-015-schema-inventory.log).
+- Cần chủ dự án/chủ schema chốt contract và có content card hợp lệ trước khi triển khai.
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.
 - **P1-012:** nội dung bài học phụ thuộc P1-003/P1-004; route empty-state đã thêm, nhưng engine/UI và lưu điểm dừng chưa thể kiểm chứng với dữ liệu thật.
 - **P1-013:** chưa có thẻ từ học liệu đã xác minh hoặc lịch ôn của người học để nối vào SRS; route empty-state đã thêm, không tạo thẻ/lịch ôn giả.
 - **P1-014:** dictionary CC-CEDICT/Hán-Việt không có trên baseline; tra cứu đầy đủ và attribution cần nguồn được xác minh.
+- **P1-015:** thiếu reports schema/API contract và card học hợp lệ; chưa tạo migration hoặc route ghi dữ liệu.

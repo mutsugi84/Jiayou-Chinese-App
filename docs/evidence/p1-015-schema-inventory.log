@@ -1,0 +1,5 @@
+$ git ls-files supabase/migrations apps/web/src/app/api
+apps/web/src/app/api/study/route.ts
+supabase/migrations/20261128155132_study_events.sql
+$ rg -n reports supabase/migrations apps/web/src
+No matches found
