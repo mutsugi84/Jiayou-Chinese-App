@@ -134,6 +134,12 @@
 - Kiểm bàn phím qua skip link, focus vào main, thứ tự tab navigation, mở Preferences và focus select: pass. Reflow viewport 640/320px không tràn ngang; chưa xác minh trực tiếp browser zoom slider 200%/400% trong tích hợp browser. Bằng chứng: [p1-025-browser-check.md](./evidence/p1-025-browser-check.md).
 - Lint, typecheck, test (31/31) và build pass. Bằng chứng: [p1-025-lint.log](./evidence/p1-025-lint.log), [p1-025-typecheck.log](./evidence/p1-025-typecheck.log), [p1-025-tests.log](./evidence/p1-025-tests.log), [p1-025-build.log](./evidence/p1-025-build.log).
 
+## AI2 · P1-026
+
+- **DONE:** chụp 42 ảnh cho 7 route đang hoạt động (`/`, `/lesson`, `/review`, `/lookup`, `/progress`, `/tai-khoan`, `/offline`), viewport 360/768/1280px và theme sáng/tối.
+- Runner ẩn scrollbar của trình duyệt khi chụp để kích thước PNG khớp chính xác viewport; runner kiểm tra kích thước file ngay sau mỗi ảnh. Kiểm chứng độc lập đủ 42 file PNG, đúng chiều rộng yêu cầu. Bằng chứng ảnh: [p1-026/](./evidence/p1-026/); log: [p1-026-capture.log](./evidence/p1-026-capture.log); script: [p1-026-visual.mjs](../tests/p1-026-visual.mjs).
+- Lint, typecheck, test và build pass; log: [p1-026-lint.log](./evidence/p1-026-lint.log), [p1-026-typecheck.log](./evidence/p1-026-typecheck.log), [p1-026-tests.log](./evidence/p1-026-tests.log), [p1-026-build.log](./evidence/p1-026-build.log).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.
