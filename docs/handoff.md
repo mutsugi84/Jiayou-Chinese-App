@@ -16,3 +16,12 @@
 - Test: `node --experimental-strip-types --test --experimental-test-coverage tests/lesson-engine.test.mjs` — 6/6 pass, coverage engine 100% dòng / 96.36% nhánh. Log: [p1-007-lesson-engine-tests.log](./evidence/p1-007-lesson-engine-tests.log).
 - TypeScript strict và ESLint cho file engine pass; ESLint báo cảnh báo cấu hình React không có package React trong worktree, không phải lỗi file engine.
 - Không chạm UI, Auth, migration, RLS hoặc các thay đổi chưa commit của AI1.
+
+## AI2 · P1-008
+
+- **DONE:** bọc `ts-fsrs` bằng `createReviewCard` và `reviewCard` thuần tại `packages/core/src/srs.ts`; kết quả có kiểu, từ chối ngày/thẻ/đánh giá sai và không sửa thẻ đầu vào.
+- Đã thêm ADR trước khi cài dependency: [ADR-001-ts-fsrs.md](./adr/ADR-001-ts-fsrs.md). Chọn `ts-fsrs@5.2.0` vì bản này hỗ trợ Node >=18; bản 6.0.1 yêu cầu Node >=24, không phù hợp Node 22.15.0 của dự án.
+- FSRS tắt fuzz để lịch có thể tái lập với cùng thẻ, đánh giá và thời điểm. Không tự triển khai công thức SRS.
+- Test: 4/4 pass, engine 100% dòng / 100% nhánh. Log: [p1-008-srs-tests.log](./evidence/p1-008-srs-tests.log). Full suite: [p1-008-workspace-tests.log](./evidence/p1-008-workspace-tests.log), 18/18 pass.
+- Kiểm tra workspace trên worktree: `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd test` đều pass (18/18 test).
+- Không sửa Auth, migration hoặc RLS.

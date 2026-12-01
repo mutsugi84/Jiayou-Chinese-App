@@ -1,0 +1,131 @@
+
+> jiayou-chinese@0.1.0 test
+> node --experimental-strip-types --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: preview serves the three screens and their assets
+ok 1 - preview serves the three screens and their assets
+  ---
+  duration_ms: 379.8653
+  type: 'test'
+  ...
+# Subtest: draft fixture links a unique answer and distinct teaching sample
+ok 2 - draft fixture links a unique answer and distinct teaching sample
+  ---
+  duration_ms: 4.8361
+  type: 'test'
+  ...
+# (node:18912) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:18912) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/ai2-p1-008-srs/apps/web/src/modules/study/session.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\.jiayou-preview\\ai2-p1-008-srs\\apps\\web\\package.json.
+# Subtest: ten-minute plan and vocabulary review use deterministic rules
+ok 3 - ten-minute plan and vocabulary review use deterministic rules
+  ---
+  duration_ms: 3.8359
+  type: 'test'
+  ...
+# Subtest: writing feedback accepts common variants and checks order of old and new dishes
+ok 4 - writing feedback accepts common variants and checks order of old and new dishes
+  ---
+  duration_ms: 1.0219
+  type: 'test'
+  ...
+# Subtest: revision 1 events remain valid after upgrading to revision 2
+ok 5 - revision 1 events remain valid after upgrading to revision 2
+  ---
+  duration_ms: 6.8502
+  type: 'test'
+  ...
+# Subtest: offline WAV matches version, checksum and cue positions
+ok 6 - offline WAV matches version, checksum and cue positions
+  ---
+  duration_ms: 13.5084
+  type: 'test'
+  ...
+# (node:17840) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: lesson starts at intro and copies ordered interactions
+ok 7 - lesson starts at intro and copies ordered interactions
+  ---
+  duration_ms: 3.0002
+  type: 'test'
+  ...
+# Subtest: lesson validates identifiers, interaction count, uniqueness and stage order
+ok 8 - lesson validates identifiers, interaction count, uniqueness and stage order
+  ---
+  duration_ms: 1.4285
+  type: 'test'
+  ...
+# Subtest: correct answers move through recognition, recall, use and summary
+ok 9 - correct answers move through recognition, recall, use and summary
+  ---
+  duration_ms: 1.5025
+  type: 'test'
+  ...
+# Subtest: wrong cards return at consolidation and stop after two retries
+ok 10 - wrong cards return at consolidation and stop after two retries
+  ---
+  duration_ms: 0.6061
+  type: 'test'
+  ...
+# Subtest: missed items cycle behind the other consolidation items
+ok 11 - missed items cycle behind the other consolidation items
+  ---
+  duration_ms: 0.6715
+  type: 'test'
+  ...
+# Subtest: invalid transitions return typed errors
+ok 12 - invalid transitions return typed errors
+  ---
+  duration_ms: 0.5083
+  type: 'test'
+  ...
+# Subtest: three SDLC palettes pass contrast in light and dark
+ok 13 - three SDLC palettes pass contrast in light and dark
+  ---
+  duration_ms: 10.7175
+  type: 'test'
+  ...
+# Subtest: SDLC prototype has four flows and loads design assets
+ok 14 - SDLC prototype has four flows and loads design assets
+  ---
+  duration_ms: 434.0509
+  type: 'test'
+  ...
+# (node:19164) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: new cards are created at the supplied time
+ok 15 - new cards are created at the supplied time
+  ---
+  duration_ms: 3.4939
+  type: 'test'
+  ...
+# Subtest: FSRS schedules all four review ratings without mutating the input card
+ok 16 - FSRS schedules all four review ratings without mutating the input card
+  ---
+  duration_ms: 4.5492
+  type: 'test'
+  ...
+# Subtest: fixed inputs produce the same schedule
+ok 17 - fixed inputs produce the same schedule
+  ---
+  duration_ms: 0.6991
+  type: 'test'
+  ...
+# Subtest: invalid dates, cards and ratings return explicit errors
+ok 18 - invalid dates, cards and ratings return explicit errors
+  ---
+  duration_ms: 0.8454
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 770.2262
