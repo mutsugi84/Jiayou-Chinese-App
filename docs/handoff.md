@@ -25,3 +25,12 @@
 - Test: 4/4 pass, engine 100% dòng / 100% nhánh. Log: [p1-008-srs-tests.log](./evidence/p1-008-srs-tests.log). Full suite: [p1-008-workspace-tests.log](./evidence/p1-008-workspace-tests.log), 18/18 pass.
 - Kiểm tra workspace trên worktree: `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd test` đều pass (18/18 test).
 - Không sửa Auth, migration hoặc RLS.
+
+## AI2 · P1-009
+
+- **DONE:** thêm `createSeededRng` ở `packages/core/src/seeded-rng.ts`, seed uint32 hợp lệ và hai đầu ra xác định (`nextUint32`, `next` trong [0, 1)).
+- Cùng seed tạo cùng chuỗi; seed không hợp lệ trả lỗi tường minh. Đây là PRNG không dùng cho bảo mật.
+- Đã rà `apps/`, `packages/`, `tests/`: không có lệnh gọi `Math.random` để thay thế.
+- Test mục tiêu: 3/3 pass, coverage nguồn 100% dòng / 100% nhánh. Log: [p1-009-seeded-rng-tests.log](./evidence/p1-009-seeded-rng-tests.log).
+- Kiểm tra workspace: `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd test` đều pass; full suite 21/21. Log test: [p1-009-workspace-tests.log](./evidence/p1-009-workspace-tests.log).
+- Không chạm UI, Auth, migration hay RLS.

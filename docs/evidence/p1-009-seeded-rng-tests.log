@@ -1,0 +1,44 @@
+TAP version 13
+# (node:12300) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the same seed creates identical integer and fractional streams
+ok 1 - the same seed creates identical integer and fractional streams
+  ---
+  duration_ms: 5.1263
+  type: 'test'
+  ...
+# Subtest: outputs stay inside unsigned 32-bit and [0, 1) ranges
+ok 2 - outputs stay inside unsigned 32-bit and [0, 1) ranges
+  ---
+  duration_ms: 0.9061
+  type: 'test'
+  ...
+# Subtest: invalid seeds return an explicit error
+ok 3 - invalid seeds return an explicit error
+  ---
+  duration_ms: 0.4498
+  type: 'test'
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 413.8374
+# start of coverage report
+# -----------------------------------------------------------------------
+# file                   | line % | branch % | funcs % | uncovered lines
+# -----------------------------------------------------------------------
+# packages               |        |          |         | 
+#  core                  |        |          |         | 
+#   src                  |        |          |         | 
+#    seeded-rng.ts       | 100.00 |   100.00 |  100.00 | 
+# tests                  |        |          |         | 
+#  seeded-rng.test.mjs   | 100.00 |    91.67 |  100.00 | 
+# -----------------------------------------------------------------------
+# all files              | 100.00 |    95.00 |  100.00 | 
+# -----------------------------------------------------------------------
+# end of coverage report
