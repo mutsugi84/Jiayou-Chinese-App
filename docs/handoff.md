@@ -63,8 +63,15 @@
 - Đã thêm route `/review` với empty state và đường về trang chủ để CTA không dẫn tới 404. Nút chấm SRS một chạm chưa thể kiểm chứng nếu không có thẻ thật.
 - Lint, typecheck, test (28/28) và build pass. Bằng chứng: [p1-013-lint.log](./evidence/p1-013-lint.log), [p1-013-typecheck.log](./evidence/p1-013-typecheck.log), [p1-013-workspace-tests.log](./evidence/p1-013-workspace-tests.log), [p1-013-build.log](./evidence/p1-013-build.log).
 
+## AI2 · P1-014
+
+- **BLOCKED (tra cứu đầy đủ):** P1-002 CC-CEDICT/Hán-Việt không có trong baseline đã duyệt; không sao chép từ worktree AI1 hoặc tự tạo kết quả tra cứu.
+- Đã thêm route `/lookup` empty-state ghi rõ nguồn từ điển chưa được cung cấp. Chưa thể triển khai tap-to-lookup hoặc hiển thị attribution CC BY-SA khi dữ liệu/giấy phép tương ứng chưa có.
+- Lint, typecheck, test (28/28) và build pass. Bằng chứng: [p1-014-lint.log](./evidence/p1-014-lint.log), [p1-014-typecheck.log](./evidence/p1-014-typecheck.log), [p1-014-workspace-tests.log](./evidence/p1-014-workspace-tests.log), [p1-014-build.log](./evidence/p1-014-build.log).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.
 - **P1-012:** nội dung bài học phụ thuộc P1-003/P1-004; route empty-state đã thêm, nhưng engine/UI và lưu điểm dừng chưa thể kiểm chứng với dữ liệu thật.
 - **P1-013:** chưa có thẻ từ học liệu đã xác minh hoặc lịch ôn của người học để nối vào SRS; route empty-state đã thêm, không tạo thẻ/lịch ôn giả.
+- **P1-014:** dictionary CC-CEDICT/Hán-Việt không có trên baseline; tra cứu đầy đủ và attribution cần nguồn được xác minh.

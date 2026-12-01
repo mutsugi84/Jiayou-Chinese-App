@@ -1,0 +1,195 @@
+
+> jiayou-chinese@0.1.0 test
+> node --experimental-strip-types --test tests/*.test.mjs
+
+TAP version 13
+# (node:19220) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: resumes the most recently active lesson before reviews or new lessons
+ok 1 - resumes the most recently active lesson before reviews or new lessons
+  ---
+  duration_ms: 42.0489
+  type: 'test'
+  ...
+# Subtest: uses a stable identifier tie-break for equally recent lessons
+ok 2 - uses a stable identifier tie-break for equally recent lessons
+  ---
+  duration_ms: 0.6029
+  type: 'test'
+  ...
+# Subtest: reviews the earliest due item before starting the next lesson
+ok 3 - reviews the earliest due item before starting the next lesson
+  ---
+  duration_ms: 0.4329
+  type: 'test'
+  ...
+# Subtest: starts available lessons by sequence and stable identifier
+ok 4 - starts available lessons by sequence and stable identifier
+  ---
+  duration_ms: 0.4155
+  type: 'test'
+  ...
+# Subtest: returns an explicit empty action when there is no available work
+ok 5 - returns an explicit empty action when there is no available work
+  ---
+  duration_ms: 0.6945
+  type: 'test'
+  ...
+# Subtest: rejects invalid input and candidate fields with typed errors
+ok 6 - rejects invalid input and candidate fields with typed errors
+  ---
+  duration_ms: 0.604
+  type: 'test'
+  ...
+# Subtest: rejects duplicate identifiers within an activity list
+ok 7 - rejects duplicate identifiers within an activity list
+  ---
+  duration_ms: 0.7069
+  type: 'test'
+  ...
+# Subtest: preview serves the three screens and their assets
+ok 8 - preview serves the three screens and their assets
+  ---
+  duration_ms: 1400.3295
+  type: 'test'
+  ...
+# Subtest: draft fixture links a unique answer and distinct teaching sample
+ok 9 - draft fixture links a unique answer and distinct teaching sample
+  ---
+  duration_ms: 5.0025
+  type: 'test'
+  ...
+# (node:13976) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:13976) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/ai2-p1-014-lookup-screen/apps/web/src/modules/study/session.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\.jiayou-preview\\ai2-p1-014-lookup-screen\\apps\\web\\package.json.
+# Subtest: ten-minute plan and vocabulary review use deterministic rules
+ok 10 - ten-minute plan and vocabulary review use deterministic rules
+  ---
+  duration_ms: 3.904
+  type: 'test'
+  ...
+# Subtest: writing feedback accepts common variants and checks order of old and new dishes
+ok 11 - writing feedback accepts common variants and checks order of old and new dishes
+  ---
+  duration_ms: 1.7193
+  type: 'test'
+  ...
+# Subtest: revision 1 events remain valid after upgrading to revision 2
+ok 12 - revision 1 events remain valid after upgrading to revision 2
+  ---
+  duration_ms: 21.4912
+  type: 'test'
+  ...
+# Subtest: offline WAV matches version, checksum and cue positions
+ok 13 - offline WAV matches version, checksum and cue positions
+  ---
+  duration_ms: 52.9637
+  type: 'test'
+  ...
+# (node:30876) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: lesson starts at intro and copies ordered interactions
+ok 14 - lesson starts at intro and copies ordered interactions
+  ---
+  duration_ms: 2.9484
+  type: 'test'
+  ...
+# Subtest: lesson validates identifiers, interaction count, uniqueness and stage order
+ok 15 - lesson validates identifiers, interaction count, uniqueness and stage order
+  ---
+  duration_ms: 0.904
+  type: 'test'
+  ...
+# Subtest: correct answers move through recognition, recall, use and summary
+ok 16 - correct answers move through recognition, recall, use and summary
+  ---
+  duration_ms: 1.5221
+  type: 'test'
+  ...
+# Subtest: wrong cards return at consolidation and stop after two retries
+ok 17 - wrong cards return at consolidation and stop after two retries
+  ---
+  duration_ms: 0.7944
+  type: 'test'
+  ...
+# Subtest: missed items cycle behind the other consolidation items
+ok 18 - missed items cycle behind the other consolidation items
+  ---
+  duration_ms: 0.6966
+  type: 'test'
+  ...
+# Subtest: invalid transitions return typed errors
+ok 19 - invalid transitions return typed errors
+  ---
+  duration_ms: 0.4071
+  type: 'test'
+  ...
+# Subtest: three SDLC palettes pass contrast in light and dark
+ok 20 - three SDLC palettes pass contrast in light and dark
+  ---
+  duration_ms: 74.6692
+  type: 'test'
+  ...
+# Subtest: SDLC prototype has four flows and loads design assets
+ok 21 - SDLC prototype has four flows and loads design assets
+  ---
+  duration_ms: 1252.7206
+  type: 'test'
+  ...
+# (node:33520) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the same seed creates identical integer and fractional streams
+ok 22 - the same seed creates identical integer and fractional streams
+  ---
+  duration_ms: 5.3817
+  type: 'test'
+  ...
+# Subtest: outputs stay inside unsigned 32-bit and [0, 1) ranges
+ok 23 - outputs stay inside unsigned 32-bit and [0, 1) ranges
+  ---
+  duration_ms: 0.7588
+  type: 'test'
+  ...
+# Subtest: invalid seeds return an explicit error
+ok 24 - invalid seeds return an explicit error
+  ---
+  duration_ms: 0.6816
+  type: 'test'
+  ...
+# (node:19524) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: new cards are created at the supplied time
+ok 25 - new cards are created at the supplied time
+  ---
+  duration_ms: 3.8534
+  type: 'test'
+  ...
+# Subtest: FSRS schedules all four review ratings without mutating the input card
+ok 26 - FSRS schedules all four review ratings without mutating the input card
+  ---
+  duration_ms: 18.7594
+  type: 'test'
+  ...
+# Subtest: fixed inputs produce the same schedule
+ok 27 - fixed inputs produce the same schedule
+  ---
+  duration_ms: 0.6908
+  type: 'test'
+  ...
+# Subtest: invalid dates, cards and ratings return explicit errors
+ok 28 - invalid dates, cards and ratings return explicit errors
+  ---
+  duration_ms: 0.5161
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2489.0505

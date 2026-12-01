@@ -20,5 +20,11 @@
     "description": "Lịch ôn sẽ xuất hiện khi có học liệu đã xác minh và lượt học được lưu. Không có thẻ hoặc lịch ôn mẫu nào được tạo.",
     "close": "Về trang chủ",
     "sourceLabel": "Nguồn ôn tập: chưa có dữ liệu thẻ"
+  },
+  "lookup": {
+    "heading": "Tra từ",
+    "description": "Chưa có từ điển CC-CEDICT và Hán-Việt trong baseline được duyệt. Chưa thể hiển thị nghĩa hoặc phiên âm mà không đoán dữ liệu.",
+    "close": "Về trang chủ",
+    "sourceLabel": "Nguồn dữ liệu: từ điển chưa được cung cấp"
   }
 }
