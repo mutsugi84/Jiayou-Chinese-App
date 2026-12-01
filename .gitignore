@@ -8,4 +8,5 @@ test-results/
 playwright-report/
 .lighthouseci/
 .jiayou-preview/
+/legacy/rights-pending/
 Jiayou-Chinese-Master-Prompt-SDLC.md
