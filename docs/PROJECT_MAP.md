@@ -1,14 +1,28 @@
 # Bản đồ dự án
 
-**Trạng thái** · Chủ dự án đã duyệt palette và bốn luồng G0. Nền Auth/PWA và bài Gọi món chạy trên workspace SDLC. Xem [ledger](ledger.md) và [quyết định đang chờ](OPEN_QUESTIONS.md).
+Nguồn sự thật: [Master Prompt Final](../Jiayou-Chinese-Master-Prompt.md). Đọc nhanh: [CONTEXT](CONTEXT.md).
 
-| Khu vực | Hiện có | Đích SDLC |
+| Khu vực | Ở đâu | Ghi chú |
 |---|---|---|
-| App, màn học, tài khoản | `apps/web`, `/today`, `/tai-khoan`, `/dev/ui` | Kiểm thiết bị thật và Auth staging theo cổng |
-| Lõi, ngôn ngữ, UI | `packages/core`, `lang-zh`, `content-schema`, `ui`, `content/zh` | `ai-router` dành cho G5; dùng fixture ngôn ngữ kiểm lõi |
-| Tài khoản, tiến độ, offline | `supabase/`, `apps/web/src/platform/`, `apps/web/public/sw.js` | Giữ lịch sử migration và event revision cũ |
-| Chuẩn, giáo trình | [Registry](02-requirements/standards-registry.md), [ma trận 0–9](curriculum-matrix.md) | `data/standards` và `content/zh` có version |
-| Thiết kế | [Design Gate](03-design/design-system.md) | Bốn luồng, palette/chốt bởi chủ dự án |
-| Kiểm chứng | [G0](evidence/g0.md), [G1](evidence/g1.md), [chuyển SDLC](evidence/sdlc-transition.md) | Dev rồi staging → phát hành đã duyệt |
+| App, màn học, tài khoản | `apps/web` | Next.js App Router; chuỗi UI ở `src/i18n/vi.json` |
+| Lõi học (SRS, lesson engine) | `packages/core` | Hàm thuần, có test |
+| Pinyin, thanh điệu | `packages/lang-zh` | |
+| Schema nội dung | `packages/content-schema` | Zod |
+| Giao diện, token, Tiểu Long | `packages/ui` | Token ở `tokens/*.css` |
+| Học liệu | `content/zh/phase1` | 14 bài, nhãn "Thử nghiệm" |
+| Chuẩn năng lực | `data/standards`, [source-registry](source-registry.md), [ma trận](curriculum-matrix.md) | Mọi số liệu HSK còn `needs_verification` |
+| CSDL, RLS | `supabase/migrations` | Supabase local riêng của Jiayou |
+| Test | `tests/` | Unit + Playwright (`tests/e2e`) |
+| G2 cũ đóng băng | `legacy/`, `apps/web/src/modules/study` | Không gắn route Phase 1; `legacy/rights-pending/` bị Git bỏ qua |
 
-Guest → kế hoạch → bài → phản hồi → ôn. Thiết bị ghi IndexedDB trước → outbox → API → Postgres/RLS khi có mạng. AI là nhánh tùy chọn, phần học lõi có phương án nội bộ.
+| Cần tra | Tài liệu |
+|---|---|
+| Đang ở cổng nào, làm gì tiếp | [ledger](ledger.md), [handoff](handoff.md) |
+| Quyết định đã chốt | [decision-log](decision-log.md) |
+| Điểm đang chờ chủ dự án | [OPEN_QUESTIONS](OPEN_QUESTIONS.md), [owner-actions](owner-actions.md), [FINAL-HUMAN-TODO](../FINAL-HUMAN-TODO.md) |
+| Bằng chứng G1 | [G1-STATE](G1-STATE.md), [evidence/final](evidence/final/) |
+| Quy tắc | [rules](rules/), [design](design/README.md) |
+| Nghiên cứu đối thủ | [competitors](research/competitors.md) |
+| Rủi ro | [risk-register](risk-register.md) |
+
+Luồng dữ liệu (chỉ online): khách học trong trình duyệt → đăng nhập magic link → sự kiện học gửi theo lô, idempotent → Postgres/RLS. AI là nhánh tùy chọn; phần học lõi không gọi AI.

@@ -17,3 +17,7 @@ Workspace duy nhất: `C:/Users/LENOVO/Desktop/Jiayou Chinese`, nhánh `feat/p1-
 Lượt xác nhận 01/12/2026 chạy 15 bước và thoát 0. Lighthouse CI qua 21 lượt trên 7 route production local. JS lớn nhất 169.514 byte, LCP lớn nhất làm tròn 2.431 ms. INP là số đo tương tác tổng hợp trên Edge. Axe kiểm tra reflow ở viewport 640px, dùng để mô phỏng vùng hiển thị ở 200%. CI từ xa và thiết bị vật lý chưa được xác nhận.
 
 Tiếp theo: chủ dự án tự kiểm 30 phút và dùng 7 ngày theo [FINAL-HUMAN-TODO](../FINAL-HUMAN-TODO.md). Duyệt 14 bài là tùy chọn theo quyết định hiện tại. Google tắt, âm thanh có cờ chưa có và học liệu có nhãn Thử nghiệm. Xem [decision log](decision-log.md).
+
+## P1.5 · B-01 (01/12/2026)
+
+Hôm nay có ô tra từ (`/lookup?q=`), nút "Ôn nhanh", lưới cấp thật (Pinyin, HSK 1) với trạng thái hoạt động "Có · Thử nghiệm"/"Chưa có", và trang công khai `/nguon`. Thêm e2e `09` và route `/nguon` vào axe/ảnh. `pnpm g1:verify` chạy lại 15/15 bước PASS, tiêu chí A–K PASS ([log](evidence/final/)). Chưa xác nhận: thử 5 giây với người thật, CI từ xa, thiết bị thật.

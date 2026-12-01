@@ -1,40 +1,33 @@
-# Jiayou Chinese
+# Jiayou Chinese 加油
 
-PWA học tiếng Trung phổ thông miễn phí cho người Việt, từ Nhập môn tới HSK 9. G2 có buổi học **Gọi món** 10 phút với học liệu nháp.
+Web + PWA học tiếng Trung miễn phí cho người Việt, từ Nhập môn tới HSK 9. **Chỉ học khi có mạng**; AI là phần thêm, tắt AI vẫn học được. Hiện là bản **Thử nghiệm** (Phase 1 + 1.5): 14 bài Pinyin và HSK 1, ôn tập FSRS, tra từ, báo lỗi nội dung, đăng nhập bằng magic link.
+
+Đặc tả duy nhất: [Master Prompt](Jiayou-Chinese-Master-Prompt.md). Đọc nhanh: [CONTEXT](docs/CONTEXT.md). Việc kế tiếp: [ledger](docs/ledger.md).
 
 ## Chạy trên Windows
 
-Dùng Node 22 và PowerShell. Docker Desktop cần chạy khi thử tài khoản.
+Cần Node 22, PowerShell và Docker Desktop (cho Supabase local riêng của Jiayou).
 
 ```powershell
 npm.cmd exec --yes --package=pnpm@12.23.0 -c 'pnpm install --frozen-lockfile'
 npm.cmd exec --yes --package=supabase@3.4.0 -c 'supabase start'
 ```
 
-Lấy Project URL và Publishable key từ Supabase local, sao chép `.env.example` thành `.env.local` và điền hai giá trị. Mở Mailpit tại http://127.0.0.1:55324 để xác thực email và đặt lại mật khẩu. Có thể chạy giao diện ở chế độ guest khi chưa điền cấu hình Supabase.
+Lấy Project URL và Publishable key từ Supabase local, sao chép `.env.example` thành `.env.local` và điền hai giá trị. Mở Mailpit tại http://127.0.0.1:55324 để nhận email xác thực. Không điền cấu hình thì chạy được ở chế độ khách.
 
 ```powershell
-npm.cmd run dev
+npm.cmd run dev        # http://127.0.0.1:3000
 ```
 
-Mở http://127.0.0.1:3000/today. Chọn mục tiêu, lưu kế hoạch 10 phút rồi học thử. Dùng build production local để thử service worker. Next.js nằm ở `apps/web`; các lệnh ở trên vẫn chạy từ thư mục gốc.
+## Kiểm tra
 
 ```powershell
-npm.cmd run lint
-npm.cmd run typecheck
-npm.cmd test
-npm.cmd run build
-npm.cmd run start
+npm.cmd run lint ; npm.cmd run typecheck ; npm.cmd test ; npm.cmd run build
+npm.cmd exec --yes --package=pnpm@12.23.0 -c 'pnpm g1:verify'   # cổng đầy đủ: E2E, AI tắt, axe, ảnh, Lighthouse, RLS
 ```
 
-Để thử offline, bấm **Tải gói Gọi món** ở trang Hôm nay và chờ thông báo gói sẵn sàng. Ngắt mạng rồi tải lại trang. Nếu đang học, app khôi phục bước đã lưu. Khi mở mới từ Hôm nay, chọn **Tiếp tục học**.
+Dừng Supabase: `npm.cmd exec --yes --package=supabase@3.4.0 -c 'supabase stop'`.
 
-Sau khi app và Supabase chạy, có thể chạy smoke qua Edge trên Windows. Kiểm thử tạo hai tài khoản giả lập và gửi email vào Mailpit local.
+## Quy tắc ngắn
 
-```powershell
-node --env-file=.env.local tests/g2-browser.mjs
-```
-
-Dừng app bằng Ctrl+C. Dừng stack Supabase của dự án bằng `npm.cmd exec --yes --package=supabase@3.4.0 -c 'supabase stop'`.
-
-Xem [ledger](docs/implementation-ledger.md), [phạm vi](docs/product.md), [bằng chứng G2](docs/evidence/g2.md) và [ảnh G0](docs/evidence/g0.md). Prototype gốc G0 vẫn có thể chạy bằng `node scripts/serve.mjs`.
+Không bí mật trong repo (`.env*` bị bỏ qua). Nội dung chưa có người thật duyệt phải ghi "Thử nghiệm". Không sao chép học liệu của app khác. Chi tiết: [AGENTS.md](AGENTS.md).
