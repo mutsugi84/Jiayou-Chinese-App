@@ -118,6 +118,11 @@
 - **BLOCKED (7 bảng):** baseline được duyệt chỉ có bảng `public.study_events`. Test tích hợp G2 có kiểm tra user B không đọc/sửa/thêm dòng của A trên bảng này; hiện không có 6 bảng còn lại để viết test.
 - Không tạo schema hoặc RLS policy chưa được duyệt. Inventory và bằng chứng hiện có: [p1-022-rls-inventory.md](./evidence/p1-022-rls-inventory.md).
 
+## AI2 · P1-023
+
+- **BLOCKED:** baseline không có feature-flag registry hoặc danh sách tính năng/rollout được duyệt. Các route lesson/review/lookup của Phase 1 chỉ là empty state; G2 study UI không được mount. Không tạo cờ cấu hình chết hoặc ẩn route đang giải thích trạng thái thiếu nội dung.
+- Audit và điều kiện unblock: [p1-023-flag-audit.md](./evidence/p1-023-flag-audit.md).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.
@@ -128,3 +133,4 @@
 - **P1-019:** đã có fallback loading/error/offline dùng chung, nhưng chưa thể xác nhận success state cho lesson/review/lookup khi thiếu dữ liệu đã xác minh.
 - **P1-020:** chưa có Phase 1 event producer/contract; merge hiện có chỉ thuộc G2 và chưa tự động. Cần contract đã duyệt và quy tắc merge/ownership trước khi nối.
 - **P1-022:** chỉ có một bảng trong baseline; cần owner cung cấp đủ bảy bảng cùng contract thao tác/role để kiểm thử đúng RLS.
+- **P1-023:** cần danh sách tính năng chưa hoàn tất và rollout policy để gắn flag mặc định tắt ở đúng điểm hiển thị.
