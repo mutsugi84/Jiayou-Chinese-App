@@ -6,7 +6,7 @@ insert into public.feature_flags (flag_id) values ('phase1-rls-fixture');
 set local role authenticated;
 select set_config('request.jwt.claim.sub', 'e964143c-a52c-449e-a181-74cdd28f745a', true);
 
-insert into public.profiles (user_id, display_name) values (auth.uid(), 'Fixture A');
+update public.profiles set display_name = 'Fixture A' where user_id = auth.uid();
 insert into public.progress (user_id, pack_id, pack_revision) values (auth.uid(), 'fixture', 1);
 insert into public.review_cards (
   user_id, card_id, pack_id, pack_revision, due, stability, difficulty, elapsed_days, scheduled_days

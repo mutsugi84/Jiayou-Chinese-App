@@ -1,14 +1,20 @@
 import Link from "next/link";
 import copy from "@/i18n/vi.json";
 import { HomeGreeting } from "./home-greeting";
+import { supabaseServer } from "@/platform/supabase";
 
-export function Home() {
+export async function Home() {
   const text = copy.home;
+  const client = await supabaseServer();
+  const user = client && (await client.auth.getUser()).data.user;
+  const profile = client && user
+    ? (await client.from("profiles").select("display_name").eq("user_id", user.id).maybeSingle()).data
+    : null;
 
   return (
     <section className="home" aria-labelledby="home-title">
       <p className="eyebrow">{text.eyebrow}</p>
-      <HomeGreeting headingId="home-title" />
+      <HomeGreeting headingId="home-title" displayName={profile?.display_name} />
       <p>{text.description}</p>
       <nav className="home-actions" aria-label={text.eyebrow}>
         <Link className="home-action home-action-primary" href="/lesson">

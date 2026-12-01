@@ -2,6 +2,7 @@
 
 import { redirect } from "next/navigation";
 import { appOrigin, supabaseServer } from "@/platform/supabase";
+import { learnerProfileSchema } from "@jiayou/content-schema/study";
 
 export async function accountAction(form: FormData) {
   const client = await supabaseServer();
@@ -10,6 +11,19 @@ export async function accountAction(form: FormData) {
   const password = String(form.get("password") ?? "");
 
   switch (form.get("intent")) {
+    case "profile": {
+      const { data: { user } } = await client.auth.getUser();
+      if (!user) redirect("/tai-khoan?status=unavailable");
+      const parsed = learnerProfileSchema.safeParse({
+        display_name: form.get("displayName"),
+        goal: form.get("goal") || null,
+        level: form.get("level"),
+        minutes_per_session: Number(form.get("minutes")),
+      });
+      if (!parsed.success) redirect("/tai-khoan?status=invalid_name");
+      const { error } = await client.from("profiles").update(parsed.data).eq("user_id", user.id).select("user_id").single();
+      redirect(error ? "/tai-khoan?status=profile_failed" : "/");
+    }
     case "magic": {
       if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) redirect("/tai-khoan?status=magic_failed");
       const { error } = await client.auth.signInWithOtp({

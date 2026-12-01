@@ -141,6 +141,40 @@ try {
       await call("Page.navigate", { url: origin + "/progress" });
       await until(() => evaluate("Array.from(document.querySelectorAll('main dd')).map(e => e.textContent).join(',') === '1,1'"), "saved progress");
       console.log("Phase 1 draft: reload checkpoint, FSRS rating, and persisted progress passed");
+
+      if (process.env.JIAYOU_TEST_MAGIC_LINK === "1") {
+        assert.equal(origin, "http://127.0.0.1:3000");
+        const mailbox = "jiayou-phase1-" + Date.now();
+        const email = mailbox + "@example.test";
+        await call("Page.navigate", { url: origin + "/tai-khoan" });
+        await until(() => evaluate(`(() => {
+          const email = document.querySelector('input[name="email"]');
+          if (!email) return false;
+          email.value = ${JSON.stringify(email)};
+          return true;
+        })()`), "email form");
+        await clickButton("Gửi liên kết đăng nhập");
+        const mailBase = "http://127.0.0.1:55324/api/v1";
+        const message = await until(async () => {
+          const result = await fetch(mailBase + "/messages");
+          if (!result.ok) return false;
+          const { messages } = await result.json();
+          return messages.find(({ To }) => To.some(({ Address }) => Address === email));
+        }, "Jiayou local magic-link email");
+        const detail = await fetch(mailBase + "/message/" + encodeURIComponent(message.ID)).then((response) => response.json());
+        const link = (detail.HTML || detail.Text).match(/http:\/\/127\.0\.0\.1:(?:3000|55321)\/[^"\s<>\\]+/)?.[0]
+          ?.replaceAll("&amp;", "&");
+        assert.ok(link, "Local email did not contain a Jiayou link.");
+        await call("Page.navigate", { url: link });
+        await until(() => evaluate("Boolean(document.querySelector('input[name=\"displayName\"]'))"), "authenticated Jiayou account");
+        await clickButton(draft.importButton);
+        await until(() => evaluate(`document.querySelector("main").textContent.includes(${JSON.stringify(draft.importStatus.done)})`), "saved guest milestone");
+        console.log("Phase 1 local: guest lesson, delivered magic link, authenticated account and saved milestone passed");
+        await evaluate("document.querySelector('input[name=\"displayName\"]').value = 'Mutsugi'");
+        await clickButton("Lưu tên gọi");
+        await until(() => evaluate("location.pathname === '/' && document.querySelector('#home-title')?.textContent.includes('Mutsugi')"), "saved name in greeting");
+        console.log("Phase 1 local: onboarding name persisted and appeared in home greeting");
+      }
     }
 
     const routes = ["/", "/today", "/lesson", "/review", "/lookup", "/progress", "/tai-khoan", "/offline"];

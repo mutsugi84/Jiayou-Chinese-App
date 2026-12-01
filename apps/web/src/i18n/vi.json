@@ -25,6 +25,7 @@
     "writeError": "Không lưu được tùy chọn. Thay đổi sẽ mất khi tải lại trang."
   },
   "home": {
+    "namedGreeting": "Chào {name}! Jiayou! 加油!",
     "eyebrow": "Hôm nay",
     "greetings": {
       "morning": "Chào buổi sáng, mình học tiếp một bước nhé.",
@@ -75,6 +76,8 @@
     "status": {
       "check_mail": "Nếu địa chỉ email đủ điều kiện, bạn sẽ nhận được hướng dẫn. Hãy kiểm tra hộp thư.",
       "magic_failed": "Chưa thể gửi liên kết. Hãy kiểm tra địa chỉ email và thử lại.",
+      "invalid_name": "Kiểm tra các lựa chọn và nhập tên từ 1 đến 24 ký tự, dùng chữ, số, dấu cách hoặc dấu gạch.",
+      "profile_failed": "Chưa lưu được tên. Cậu có thể thử lại.",
       "google_failed": "Chưa thể mở đăng nhập Google. Cậu có thể thử lại hoặc dùng email.",
       "login_failed": "Không đăng nhập được. Kiểm tra email, mật khẩu và xác thực email.",
       "password": "Hãy dùng mật khẩu từ 8 đến 72 ký tự.",
@@ -86,6 +89,14 @@
     },
     "localMessage": "Bạn có thể học thử ngay. Tài khoản mở khi Supabase local sẵn sàng.",
     "magicLink": "Gửi liên kết đăng nhập",
+    "nameQuestion": "Tớ nên gọi cậu là gì nhỉ?",
+    "saveName": "Lưu tên gọi",
+    "goalLabel": "Cậu học để làm gì?",
+    "levelLabel": "Cậu đang học ở mức nào?",
+    "minutesLabel": "Số phút học mỗi ngày",
+    "skipProfileField": "Chọn sau",
+    "goals": {"communication":"Giao tiếp","exam":"Thi HSK","travel":"Du lịch","work":"Công việc","heritage":"Kết nối gia đình","curious":"Tìm hiểu"},
+    "levels": {"zero":"Mới bắt đầu","basic":"Biết vài từ","elementary":"Sơ cấp","intermediate":"Trung cấp","advanced":"Nâng cao"},
     "google": "Đăng nhập bằng Google",
     "passwordLogin": "Dùng mật khẩu",
     "syncMessage": "Nếu vừa học khi mất mạng, hãy đồng bộ ở màn Hôm nay trước khi đăng xuất.",

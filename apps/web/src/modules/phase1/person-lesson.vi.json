@@ -8,6 +8,12 @@
   "reviewPrompt": "Thử nhớ nghĩa của 人 trước khi xem đáp án.",
   "reveal": "Xem nghĩa",
   "lookupLabel": "Tra chữ",
+  "importButton": "Lưu mốc học thử vào tài khoản",
+  "importStatus": {
+    "empty": "Trình duyệt này chưa có mốc học thử để lưu.",
+    "done": "Tài khoản đã có mốc học thử. Mốc đã có trên máy chủ được giữ lại.",
+    "error": "Chưa thể lưu mốc học thử. Cậu có thể thử lại."
+  },
   "meaning": "rén · người · nhân",
   "reviewEmpty": "Chưa có thẻ đến hạn. Thẻ xuất hiện sau khi hoàn thành bài.",
   "again": "Học lại",

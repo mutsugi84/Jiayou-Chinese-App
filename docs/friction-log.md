@@ -1,5 +1,11 @@
 # Nhật ký số thao tác Phase 1
 
+### Bổ sung ngày 01/12/2026 · Edge, fixture nội bộ
+
+- Vào bài đầu theo chuỗi Trang chủ → Học → Bắt đầu → chọn đáp án. Có ba lần kích hoạt trước hoặc tại đáp án đầu tiên. Chưa đo thời gian của người học thật.
+- Tra chữ 人 trong bài bằng một lần kích hoạt bảng tra. Đăng nhập email bằng nhập email, gửi liên kết và mở link trong Mailpit. Sau xác thực có một thao tác riêng để nhập mốc học khách.
+- Tên, mục tiêu, trình độ và thời lượng nằm trên một màn tài khoản. Ca kiểm chứng đã nhập tên và lưu. Đây là bản dev, dùng học liệu nháp và tài khoản fixture.
+
 01/12/2026 · Edge headless trên Windows · production build local chạy tại `127.0.0.1:3101` · thao tác mô phỏng. Ngân sách từ Master Prompt v3.0 §4.2. [Log trình duyệt](evidence/p1-028-friction-browser.log).
 
 | Luồng | Ngân sách | Kết quả đo | Trạng thái |

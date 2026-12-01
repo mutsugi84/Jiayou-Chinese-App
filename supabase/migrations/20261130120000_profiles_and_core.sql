@@ -1,19 +1,17 @@
 -- Migration: profiles table with RLS
 -- Created for Phase 1: user profiles, address_style, goals, progress
 
-create table public.profiles (
-  user_id uuid not null primary key references auth.users(id) on delete cascade,
-  display_name text not null check (length(display_name) between 1 and 24),
-  address_style text not null default 'to_cau' check (address_style in ('to_cau', 'minh_ban', 'em_anh_chi', 'toi_ban', 'tu_nhien')),
-  goal text check (goal in ('communication', 'exam', 'travel', 'work', 'heritage', 'curious')),
-  level text check (level in ('zero', 'basic', 'elementary', 'intermediate', 'advanced')),
-  minutes_per_session integer not null default 10 check (minutes_per_session in (5, 10, 15, 20)),
-  timezone text not null default 'Asia/Ho_Chi_Minh',
-  is_child boolean not null default false,
-  guardian_consent boolean,
-  created_at timestamptz not null default now(),
-  updated_at timestamptz not null default now()
-);
+-- Auth creates the profile before the learner has chosen a name.
+alter table public.profiles
+  add column display_name text check (length(display_name) between 1 and 24),
+  add column address_style text not null default 'to_cau' check (address_style in ('to_cau', 'minh_ban', 'em_anh_chi', 'toi_ban', 'tu_nhien')),
+  add column goal text check (goal in ('communication', 'exam', 'travel', 'work', 'heritage', 'curious')),
+  add column level text check (level in ('zero', 'basic', 'elementary', 'intermediate', 'advanced')),
+  add column minutes_per_session integer not null default 10 check (minutes_per_session in (5, 10, 15, 20)),
+  add column timezone text not null default 'Asia/Ho_Chi_Minh',
+  add column is_child boolean not null default false,
+  add column guardian_consent boolean,
+  add column updated_at timestamptz not null default now();
 
 -- Progress tracking: user progress per content pack
 create table public.progress (
@@ -122,16 +120,8 @@ revoke all on public.consents from anon, authenticated;
 
 -- Profiles policies
 grant select on public.profiles to authenticated;
-grant insert (user_id, display_name, address_style, goal, level, minutes_per_session, timezone)
-  on public.profiles to authenticated;
 grant update (display_name, address_style, goal, level, minutes_per_session, timezone)
   on public.profiles to authenticated;
-
-create policy "Read own profile" on public.profiles
-  for select to authenticated using ((select auth.uid()) = user_id);
-
-create policy "Insert own profile" on public.profiles
-  for insert to authenticated with check ((select auth.uid()) = user_id);
 
 create policy "Update own profile" on public.profiles
   for update to authenticated using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);

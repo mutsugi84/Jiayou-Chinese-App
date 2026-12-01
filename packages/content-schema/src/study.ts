@@ -15,3 +15,17 @@ export const studyBatchSchema = z.object({
 });
 
 export type StudyEvent = z.infer<typeof studyEventSchema>;
+
+export const phase1ImportSchema = z.object({
+  scope: z.uuid(),
+  step: z.number().int().min(0).max(8),
+  completed: z.boolean(),
+}).strict();
+
+export const learnerProfileSchema = z.object({
+  display_name: z.string().transform((value) => value.trim().normalize("NFC"))
+    .pipe(z.string().regex(/^[\p{L}\p{M}\p{N} -]{1,24}$/u)),
+  goal: z.enum(["communication", "exam", "travel", "work", "heritage", "curious"]).nullable(),
+  level: z.enum(["zero", "basic", "elementary", "intermediate", "advanced"]),
+  minutes_per_session: z.number().int().refine((value) => [5, 10, 15, 20].includes(value)),
+});

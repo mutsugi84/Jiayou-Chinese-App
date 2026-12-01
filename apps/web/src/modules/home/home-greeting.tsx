@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import copy from "@/i18n/vi.json";
 import { chooseGreetingVariant } from "./greeting";
 
-export function HomeGreeting({ headingId }: { headingId: string }) {
+export function HomeGreeting({ headingId, displayName }: { headingId: string; displayName?: string | null }) {
   const [greeting, setGreeting] = useState(copy.home.greetings.day);
   const [status, setStatus] = useState("");
 
@@ -27,7 +27,7 @@ export function HomeGreeting({ headingId }: { headingId: string }) {
 
   return (
     <div>
-      <h1 id={headingId}>{greeting}</h1>
+      <h1 id={headingId}>{displayName ? copy.home.namedGreeting.replace("{name}", () => displayName) : greeting}</h1>
       {status && <p role="status">{status}</p>}
     </div>
   );
