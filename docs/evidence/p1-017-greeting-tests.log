@@ -1,0 +1,49 @@
+TAP version 13
+# (node:18176) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:18176) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/ai2-p1-017-greeting-variants/apps/web/src/modules/home/greeting.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\.jiayou-preview\\ai2-p1-017-greeting-variants\\apps\\web\\package.json.
+# Subtest: chooses morning, daytime and evening greetings by local hour
+ok 1 - chooses morning, daytime and evening greetings by local hour
+  ---
+  duration_ms: 2.5198
+  type: 'test'
+  ...
+# Subtest: a returning visit takes priority over the time of day
+ok 2 - a returning visit takes priority over the time of day
+  ---
+  duration_ms: 0.3653
+  type: 'test'
+  ...
+# Subtest: rejects invalid hours and return flags
+ok 3 - rejects invalid hours and return flags
+  ---
+  duration_ms: 1.2626
+  type: 'test'
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 305.7875
+# start of coverage report
+# -----------------------------------------------------------------------
+# file                   | line % | branch % | funcs % | uncovered lines
+# -----------------------------------------------------------------------
+# apps                   |        |          |         | 
+#  web                   |        |          |         | 
+#   src                  |        |          |         | 
+#    modules             |        |          |         | 
+#     home               |        |          |         | 
+#      greeting.ts       | 100.00 |   100.00 |  100.00 | 
+# tests                  |        |          |         | 
+#  greeting.test.mjs     | 100.00 |   100.00 |  100.00 | 
+# -----------------------------------------------------------------------
+# all files              | 100.00 |   100.00 |  100.00 | 
+# -----------------------------------------------------------------------
+# end of coverage report

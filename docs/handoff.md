@@ -81,6 +81,12 @@
 - Đưa nhãn điều hướng hiện có vào JSON tiếng Việt để tránh thêm chuỗi UI hard-code.
 - Lint, typecheck, test (28/28) và build pass. Bằng chứng: [p1-016-lint.log](./evidence/p1-016-lint.log), [p1-016-typecheck.log](./evidence/p1-016-typecheck.log), [p1-016-workspace-tests.log](./evidence/p1-016-workspace-tests.log), [p1-016-build.log](./evidence/p1-016-build.log).
 
+## AI2 · P1-017
+
+- **DONE:** lời chào sáng/ngày/tối/quay lại được chọn bằng giờ máy người dùng; nội dung lấy từ JSON tiếng Việt. Trạng thái quay lại chỉ dùng sessionStorage cho phiên hiện tại, không lưu tiến độ học.
+- Nếu trình duyệt chặn sessionStorage, giao diện hiển thị thông báo thay vì âm thầm coi là người dùng mới.
+- Test logic: 3/3 pass, coverage 100% dòng/nhánh; workspace lint/typecheck/test (31/31) và build pass. Bằng chứng: [p1-017-greeting-tests.log](./evidence/p1-017-greeting-tests.log), [p1-017-lint.log](./evidence/p1-017-lint.log), [p1-017-typecheck.log](./evidence/p1-017-typecheck.log), [p1-017-workspace-tests.log](./evidence/p1-017-workspace-tests.log), [p1-017-build.log](./evidence/p1-017-build.log).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.

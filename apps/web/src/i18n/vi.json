@@ -8,7 +8,13 @@
   },
   "home": {
     "eyebrow": "Hôm nay",
-    "heading": "Học tiếp một bước.",
+    "greetings": {
+      "morning": "Chào buổi sáng, mình học tiếp một bước nhé.",
+      "day": "Học tiếp một bước.",
+      "evening": "Buổi tối rồi, mình học một bước nhẹ nhàng nhé.",
+      "returning": "Mừng bạn quay lại. Mình tiếp tục từ đây nhé.",
+      "storageError": "Không lưu được trạng thái lời chào cho phiên này."
+    },
     "description": "Tiếp tục bài đang học hoặc mở một lượt ôn tập, mỗi việc chỉ cần một lần chạm.",
     "continueLabel": "Tiếp tục học",
     "continueDescription": "Mở bài học và tiếp tục từ điểm đang dở.",

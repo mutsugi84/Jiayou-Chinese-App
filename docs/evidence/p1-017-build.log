@@ -1,0 +1,37 @@
+
+> jiayou-chinese@0.1.0 build
+> node scripts/web.mjs build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 87ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 7.1s
+  Running TypeScript ...
+  Finished TypeScript in 6.6s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/12) ...
+  Generating static pages using 7 workers (3/12) 
+  Generating static pages using 7 workers (6/12) 
+  Generating static pages using 7 workers (9/12) 
+✓ Generating static pages using 7 workers (12/12) in 860ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/study
+├ ƒ /auth/confirm
+├ ƒ /dev/ui
+├ ○ /lesson
+├ ○ /lookup
+├ ○ /manifest.webmanifest
+├ ○ /progress
+├ ○ /review
+├ ƒ /tai-khoan
+└ ○ /today
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

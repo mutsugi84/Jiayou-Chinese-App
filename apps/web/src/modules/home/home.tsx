@@ -1,5 +1,6 @@
 import Link from "next/link";
 import copy from "@/i18n/vi.json";
+import { HomeGreeting } from "./home-greeting";
 
 export function Home() {
   const text = copy.home;
@@ -7,7 +8,7 @@ export function Home() {
   return (
     <section className="home" aria-labelledby="home-title">
       <p className="eyebrow">{text.eyebrow}</p>
-      <h1 id="home-title">{text.heading}</h1>
+      <HomeGreeting headingId="home-title" />
       <p>{text.description}</p>
       <nav className="home-actions" aria-label={text.eyebrow}>
         <Link className="home-action home-action-primary" href="/lesson">
