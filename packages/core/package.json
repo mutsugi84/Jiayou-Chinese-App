@@ -1,1 +1,1 @@
-{"name":"@jiayou/core","private":true,"type":"module","exports":{".":"./src/plan.ts","./lesson-engine":"./src/lesson-engine.ts","./srs":"./src/srs.ts","./seeded-rng":"./src/seeded-rng.ts"},"dependencies":{"ts-fsrs":"5.2.0"}}
+{"name":"@jiayou/core","private":true,"type":"module","exports":{".":"./src/plan.ts","./lesson-engine":"./src/lesson-engine.ts","./srs":"./src/srs.ts","./seeded-rng":"./src/seeded-rng.ts","./continue-selector":"./src/continue-selector.ts"},"dependencies":{"ts-fsrs":"5.2.0"}}

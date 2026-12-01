@@ -34,3 +34,11 @@
 - Test mục tiêu: 3/3 pass, coverage nguồn 100% dòng / 100% nhánh. Log: [p1-009-seeded-rng-tests.log](./evidence/p1-009-seeded-rng-tests.log).
 - Kiểm tra workspace: `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd test` đều pass; full suite 21/21. Log test: [p1-009-workspace-tests.log](./evidence/p1-009-workspace-tests.log).
 - Không chạm UI, Auth, migration hay RLS.
+
+## AI2 · P1-010
+
+- **DONE:** thêm `selectContinueActivity` thuần tại `packages/core/src/continue-selector.ts` và export `@jiayou/core/continue-selector`.
+- Quy tắc xác định: tiếp tục bài đang học gần nhất; nếu không có thì ôn thẻ đến hạn sớm nhất; sau đó bắt đầu bài khả dụng theo thứ tự. Nguồn không được suy đoán: nhãn `sourceLabel` bắt buộc từ bản ghi nguồn và được giữ nguyên trong kết quả; đầu vào lỗi hoặc ID trùng trả lỗi có kiểu.
+- Test mục tiêu và coverage log: [p1-010-continue-selector-tests.log](./evidence/p1-010-continue-selector-tests.log).
+- Kiểm tra workspace: `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd test` đều pass; full suite 28/28. Log: [p1-010-workspace-tests.log](./evidence/p1-010-workspace-tests.log).
+- Không chạm UI, Auth, migration hay RLS.

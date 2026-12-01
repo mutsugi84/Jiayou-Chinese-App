@@ -1,0 +1,68 @@
+TAP version 13
+# (node:13296) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: resumes the most recently active lesson before reviews or new lessons
+ok 1 - resumes the most recently active lesson before reviews or new lessons
+  ---
+  duration_ms: 5.1696
+  type: 'test'
+  ...
+# Subtest: uses a stable identifier tie-break for equally recent lessons
+ok 2 - uses a stable identifier tie-break for equally recent lessons
+  ---
+  duration_ms: 0.5051
+  type: 'test'
+  ...
+# Subtest: reviews the earliest due item before starting the next lesson
+ok 3 - reviews the earliest due item before starting the next lesson
+  ---
+  duration_ms: 0.4958
+  type: 'test'
+  ...
+# Subtest: starts available lessons by sequence and stable identifier
+ok 4 - starts available lessons by sequence and stable identifier
+  ---
+  duration_ms: 0.4165
+  type: 'test'
+  ...
+# Subtest: returns an explicit empty action when there is no available work
+ok 5 - returns an explicit empty action when there is no available work
+  ---
+  duration_ms: 0.3582
+  type: 'test'
+  ...
+# Subtest: rejects invalid input and candidate fields with typed errors
+ok 6 - rejects invalid input and candidate fields with typed errors
+  ---
+  duration_ms: 0.5946
+  type: 'test'
+  ...
+# Subtest: rejects duplicate identifiers within an activity list
+ok 7 - rejects duplicate identifiers within an activity list
+  ---
+  duration_ms: 0.3805
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 424.2711
+# start of coverage report
+# ------------------------------------------------------------------------------
+# file                          | line % | branch % | funcs % | uncovered lines
+# ------------------------------------------------------------------------------
+# packages                      |        |          |         | 
+#  core                         |        |          |         | 
+#   src                         |        |          |         | 
+#    continue-selector.ts       | 100.00 |    95.83 |  100.00 | 
+# tests                         |        |          |         | 
+#  continue-selector.test.mjs   | 100.00 |   100.00 |  100.00 | 
+# ------------------------------------------------------------------------------
+# all files                     | 100.00 |    96.49 |  100.00 | 
+# ------------------------------------------------------------------------------
+# end of coverage report
