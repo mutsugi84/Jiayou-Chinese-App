@@ -12,9 +12,11 @@
     "start": "node scripts/web.mjs start --hostname 127.0.0.1",
     "lint": "eslint apps/web/src apps/web/public/sw.js packages",
     "typecheck": "tsc -p apps/web/tsconfig.json --noEmit",
-    "test": "node --experimental-strip-types --test tests/*.test.mjs"
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "lighthouse:ci": "node scripts/lighthouse-ci.mjs"
   },
   "devDependencies": {
+    "@lhci/cli": "0.14.0",
     "@types/node": "22.19.0",
     "@types/react": "19.2.2",
     "@types/react-dom": "19.2.2",

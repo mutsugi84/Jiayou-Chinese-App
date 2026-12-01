@@ -17,3 +17,14 @@ Các trạng thái local bên dưới nói về phạm vi test ghi ở cột b�
 | FR-SPK-AI-01 | 2–5 / G5 | Must | Nghe–nói | packages/ai-router, Speaking Gym | todo | Benchmark STT/hội thoại/coach; ép từng lớp lỗi; tắt mọi AI | [Thiết kế AI](03-design/ai-design.md) | thiết kế | Chưa benchmark, chưa có provider live |
 
 [TASK-0001](tasks/TASK-0001.md) · [Các checkpoint cũ](implementation-ledger.md).
+
+## Tiếp quản Phase 1 theo Master Prompt v3.0
+
+| Task | Trạng thái | Bằng chứng | Phần còn thiếu |
+|---|---|---|---|
+| P1-003–005, P1-012 | Nháp nội bộ | [Phiếu duyệt](reviews/p1-curriculum-draft.md), [Edge dev](evidence/p1-012-draft-browser.log) | Gói hoàn chỉnh, âm thanh, duyệt học liệu, ghép luồng chính và lưu tiến độ |
+| P1-022 | Qua kiểm thử schema tạm | [Supabase Jiayou local](evidence/p1-022-rls-local.log) | Áp và xác minh lịch sử migration chính thức, kiểm thử qua API local |
+| P1-027 | Qua trên bản production local | [Lighthouse 21 lượt](evidence/p1-027-lighthouse-isolated.log) | Đo lại sau khi bài/ôn/tra có dữ liệu và chạy trên cấu hình phát hành |
+| P1-028 | Đo một phần | [Friction log](friction-log.md) | Đo hành trình hoàn chỉnh khi có dữ liệu |
+| P1-029 | Chờ chủ dự án dùng thử | [Nhật ký 7 ngày](dogfood-log.md) | Bằng chứng của chủ dự án |
+| P1-030 | Đã lập báo cáo, G1 mở | [Ma trận cổng G1](evidence/p1-030-g1.md) | Các hành trình và bằng chứng còn thiếu trong báo cáo |

@@ -1,0 +1,24 @@
+{
+  "status": "Bản nháp nội bộ · Chờ duyệt nội dung và âm thanh",
+  "title": "Chữ 人",
+  "intro": "人 đọc là rén và nghĩa là người. Tiếng nhân trong nhân loại giúp cậu nhớ chữ này.",
+  "start": "Bắt đầu",
+  "next": "Tiếp",
+  "restart": "Học lại",
+  "exit": "Về trang chủ",
+  "correct": "Đúng rồi!",
+  "retry": "Câu này sẽ quay lại để cậu thử thêm.",
+  "summary": "Cậu đã ôn chữ 人, âm rén và nghĩa người.",
+  "culture": "Khi gặp chữ 人, cậu có thể nhớ tiếng nhân trong nhân loại. Khi đọc tiếng Trung, thử đọc rén.",
+  "error": "Phần này đang gặp trục trặc. Cậu có thể bắt đầu lại.",
+  "questions": [
+    { "id": "meaning", "stage": "recognition", "prompt": "Chữ 人 nghĩa là gì?", "choices": ["người", "nước", "tay"], "answer": 0 },
+    { "id": "pinyin", "stage": "recognition", "prompt": "Dòng nào là pinyin của 人?", "choices": ["rěn", "rèn", "rén"], "answer": 2 },
+    { "id": "hanviet", "stage": "recognition", "prompt": "Dòng nào là âm Hán–Việt của 人?", "choices": ["thủy", "nhân", "thủ"], "answer": 1 },
+    { "id": "character", "stage": "recall", "prompt": "Ghép rén với chữ vừa học.", "choices": ["入", "人", "八"], "answer": 1, "lang": "zh-Hans" },
+    { "id": "word", "stage": "recall", "prompt": "Trong “nhân loại”, tiếng nào giúp nhớ chữ 人?", "choices": ["nhân", "loại"], "answer": 0 },
+    { "id": "tone", "stage": "recall", "prompt": "Chọn cách ghi có dấu thanh đúng cho 人.", "choices": ["ren", "rēn", "rén"], "answer": 2 },
+    { "id": "caption", "stage": "use", "prompt": "Chọn chú thích tiếng Việt cho thẻ 人 · rén.", "choices": ["chữ", "người", "tiếng"], "answer": 1 },
+    { "id": "card", "stage": "use", "prompt": "Chọn thẻ đúng để ôn lại 人.", "choices": ["人 · rěn · người", "人 · rén · tay", "人 · rén · người"], "answer": 2 }
+  ]
+}

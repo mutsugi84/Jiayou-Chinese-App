@@ -12,6 +12,8 @@ Worktree AI2 được tạo trên baseline `fb3741e`. Các bản nháp P1-001/P1
 
 ## Checklist duyệt thủ công
 
+[Bản nháp 14 chủ đề và phiếu duyệt bài Pinyin 1](reviews/p1-curriculum-draft.md) đã sẵn sàng để góp ý về phạm vi và thứ tự. Chỉ đánh dấu duyệt từng gói khi đã có bản hoàn chỉnh kèm nguồn, quyền và âm thanh.
+
 - Đọc to câu tiếng Trung và kiểm tra độ tự nhiên.
 - Đối chiếu pinyin, dấu thanh, nghĩa tiếng Việt và Hán–Việt.
 - Xác nhận câu hỏi chỉ có một đáp án đúng; phương án nhiễu hợp lý, không đánh đố.

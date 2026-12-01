@@ -1,0 +1,95 @@
+
+> jiayou-chinese@0.1.0 lighthouse:ci
+> node scripts/lighthouse-ci.mjs
+
+Lighthouse output: C:\Users\LENOVO\Desktop\Jiayou Chinese\.jiayou-preview\ai2-p1-027-lighthouse-ci\.lighthouseci\p1-027-Vdmene
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 896ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 11.7s
+  Running TypeScript ...
+  Finished TypeScript in 4.9s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/13) ...
+  Generating static pages using 7 workers (3/13) 
+  Generating static pages using 7 workers (6/13) 
+  Generating static pages using 7 workers (9/13) 
+✓ Generating static pages using 7 workers (13/13) in 1464ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/study
+├ ƒ /auth/confirm
+├ ƒ /dev/ui
+├ ○ /lesson
+├ ○ /lookup
+├ ○ /manifest.webmanifest
+├ ○ /offline
+├ ○ /progress
+├ ○ /review
+├ ƒ /tai-khoan
+└ ○ /today
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3102
+- Network:       http://127.0.0.1:3102
+✓ Ready in 1095ms
+✓ Running next.config.ts took 110ms
+✅  .lighthouseci/ directory writable
+✅  Configuration file found
+✅  Chrome installation found
+⚠️   GitHub token not set
+Healthcheck passed!
+
+Running Lighthouse 3 time(s) on http://127.0.0.1:3102/
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:3102/lesson
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:3102/review
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:3102/lookup
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:3102/progress
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:3102/tai-khoan
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:3102/offline
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Done running Lighthouse!
+
+npm.cmd : Checking assertions against 7 URL(s), 21 total run(s)
+At line:2 char:37
++ ... ORT='3102'; npm.cmd run lighthouse:ci *> docs/evidence/p1-027-lightho ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Checking assert...21 total run(s):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+All results processed!
+
+Dumping 21 reports to disk at C:\Users\LENOVO\Desktop\Jiayou Chinese\.jiayou-preview\ai2-p1-027-lighthouse-ci\.lighthouseci\p1-027-Vdmene\.lighthouseci\reports...
+Done writing reports to disk.
+
+Done running autorun.
+Synthetic interaction latency: <=16ms / 200ms (2 observed interactions; not field INP).

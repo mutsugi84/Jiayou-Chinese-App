@@ -6,5 +6,6 @@ next-env.d.ts
 !.env.example
 test-results/
 playwright-report/
+.lighthouseci/
 .jiayou-preview/
 Jiayou-Chinese-Master-Prompt-SDLC.md

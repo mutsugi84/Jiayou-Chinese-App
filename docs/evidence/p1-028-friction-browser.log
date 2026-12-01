@@ -1,0 +1,18 @@
+friction: / -> /lesson, 1 activation to route; heading: Chưa có bài học được duyệt
+friction: / -> /review, 1 activation to route; heading: Chưa có thẻ đến hạn
+light /: 0 serious/moderate axe violations
+light /today: 0 serious/moderate axe violations
+light /lesson: 0 serious/moderate axe violations
+light /review: 0 serious/moderate axe violations
+light /lookup: 0 serious/moderate axe violations
+light /progress: 0 serious/moderate axe violations
+light /tai-khoan: 0 serious/moderate axe violations
+light /offline: 0 serious/moderate axe violations
+dark /: 0 serious/moderate axe violations
+dark /today: 0 serious/moderate axe violations
+dark /lesson: 0 serious/moderate axe violations
+dark /review: 0 serious/moderate axe violations
+dark /lookup: 0 serious/moderate axe violations
+dark /progress: 0 serious/moderate axe violations
+dark /tai-khoan: 0 serious/moderate axe violations
+dark /offline: 0 serious/moderate axe violations

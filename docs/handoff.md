@@ -153,3 +153,11 @@
 - **P1-023:** cần danh sách tính năng chưa hoàn tất và rollout policy để gắn flag mặc định tắt ở đúng điểm hiển thị.
 - **P1-024:** cần 8 journey chuẩn mục 12.4 và định nghĩa AI-off; sau đó đánh giá/ghi ADR cho Playwright theo project rule.
 - **P1-025:** cần direct browser zoom 200%/400% verification; reflow viewport hiện tại chỉ là mô phỏng tương đương.
+
+# Tiếp quản Phase 1 · 01/12/2026
+
+- Đọc Master Prompt v3.0 đã sao chép từ checkout chính. G1 còn mở, xem [báo cáo P1-030](evidence/p1-030-g1.md).
+- P1-003–005/012: [lộ trình nháp](reviews/p1-curriculum-draft.md), phiếu duyệt bài chữ 人 và route chỉ dùng trong `next dev` tại `/dev/p1-lesson`. [Edge dev](evidence/p1-012-draft-browser.log) đã đi qua tám câu, làm lại một câu sai và thấy tóm tắt. Học liệu đầy đủ, âm thanh, lưu tiến độ và review thật vẫn chờ.
+- P1-022: [test RLS bảy bảng](evidence/p1-022-rls-local.log) qua trong schema tạm trên container Jiayou, rollback toàn bộ fixture. Cần xác minh bản triển khai ở schema `public`.
+- P1-027: [Lighthouse local](evidence/p1-027-lighthouse-isolated.log) qua 21 lượt trên 7 route. Phép đo tương tác tổng hợp đạt ≤16 ms. Lần chạy cổng 3100 trước đó gặp xung đột port nên chỉ dùng lần chạy cổng 3102 làm bằng chứng.
+- P1-028: [friction log](friction-log.md) đã ghi hai thao tác điều hướng browser và các luồng chưa đo được. P1-029 có [nhật ký bảy ngày](dogfood-log.md) để chủ dự án điền khi có bản tích hợp.

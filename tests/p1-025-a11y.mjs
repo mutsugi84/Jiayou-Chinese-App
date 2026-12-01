@@ -72,6 +72,59 @@ try {
     await until(() => evaluate("document.readyState === 'complete'"), "home route");
     await evaluate("localStorage.setItem('jiayou-theme', 'light')");
 
+    if (process.env.JIAYOU_CHECK_FRICTION === "1") {
+      for (const route of ["/lesson", "/review"]) {
+        await call("Page.navigate", { url: origin + "/" });
+        await until(() => evaluate("location.pathname === '/' && document.readyState === 'complete'"), "home route");
+        const clicked = await evaluate(`(() => {
+          const link = document.querySelector(${JSON.stringify(`nav.home-actions a[href="${route}"]`)});
+          if (!link) return false;
+          link.click();
+          return true;
+        })()`);
+        assert.ok(clicked, "Home action missing: " + route);
+        await until(
+          () => evaluate(`location.pathname === ${JSON.stringify(route)} && Boolean(document.querySelector('h1'))`),
+          "home action navigation to " + route,
+        );
+        const heading = await evaluate("document.querySelector('h1').textContent.trim()");
+        console.log(`friction: / -> ${route}, 1 activation to route; heading: ${heading}`);
+      }
+    }
+
+    if (process.env.JIAYOU_CHECK_DRAFT_LESSON === "1") {
+      const draft = JSON.parse(await readFile(
+        new URL("../apps/web/src/modules/phase1/person-lesson.vi.json", import.meta.url), "utf8",
+      ));
+      await call("Page.navigate", { url: origin + "/dev/p1-lesson" });
+      await until(() => evaluate("Boolean(document.getElementById('p1-person-title'))"), "draft lesson");
+      async function clickButton(label) {
+        assert.ok(await until(() => evaluate(`(() => {
+          const button = [...document.querySelectorAll("main button")].find(
+            (element) => !element.disabled && element.textContent.trim() === ${JSON.stringify(label)}
+          );
+          if (!button) return false;
+          button.click();
+          return true;
+        })()`), "button " + label));
+      }
+      await until(() => evaluate(`(() => {
+        if (document.querySelector("main h2")) return true;
+        const start = [...document.querySelectorAll("main button")]
+          .find((element) => element.textContent.trim() === ${JSON.stringify(draft.start)});
+        start?.click();
+        return false;
+      })()`), "draft hydration and start");
+      for (const [index, question] of [...draft.questions, draft.questions[0]].entries()) {
+        await until(() => evaluate(`document.querySelector("main h2")?.textContent === ${JSON.stringify(question.prompt)}`), question.id);
+        const choice = index === 0 ? 1 : question.answer;
+        await clickButton(question.choices[choice]);
+        await clickButton(draft.next);
+      }
+      await until(() => evaluate(`document.querySelector("main").textContent.includes(${JSON.stringify(draft.summary)})`), "draft summary");
+      console.log("draft lesson: all 8 questions, retry of one missed answer, and summary passed");
+    }
+
     const routes = ["/", "/today", "/lesson", "/review", "/lookup", "/progress", "/tai-khoan", "/offline"];
     const failures = [];
 
