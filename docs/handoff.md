@@ -57,7 +57,14 @@
 - Tiến độ tác vụ UI đầy đủ (Lesson Engine, nút đóng giữ điểm dừng) vẫn phụ thuộc nội dung đã xác minh; cần tiếp tục xử lý sau khi có dữ liệu.
 - Lint, typecheck, test (28/28) và build pass. Bằng chứng: [p1-012-lint.log](./evidence/p1-012-lint.log), [p1-012-typecheck.log](./evidence/p1-012-typecheck.log), [p1-012-workspace-tests.log](./evidence/p1-012-workspace-tests.log), [p1-012-build.log](./evidence/p1-012-build.log).
 
+## AI2 · P1-013
+
+- **BLOCKED (SRS UI đầy đủ):** chưa có học liệu Phase 1 đã xác minh hoặc lịch ôn người học; không tạo thẻ giả, không gán lịch ôn giả.
+- Đã thêm route `/review` với empty state và đường về trang chủ để CTA không dẫn tới 404. Nút chấm SRS một chạm chưa thể kiểm chứng nếu không có thẻ thật.
+- Lint, typecheck, test (28/28) và build pass. Bằng chứng: [p1-013-lint.log](./evidence/p1-013-lint.log), [p1-013-typecheck.log](./evidence/p1-013-typecheck.log), [p1-013-workspace-tests.log](./evidence/p1-013-workspace-tests.log), [p1-013-build.log](./evidence/p1-013-build.log).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.
 - **P1-012:** nội dung bài học phụ thuộc P1-003/P1-004; route empty-state đã thêm, nhưng engine/UI và lưu điểm dừng chưa thể kiểm chứng với dữ liệu thật.
+- **P1-013:** chưa có thẻ từ học liệu đã xác minh hoặc lịch ôn của người học để nối vào SRS; route empty-state đã thêm, không tạo thẻ/lịch ôn giả.

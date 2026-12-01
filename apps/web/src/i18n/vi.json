@@ -14,5 +14,11 @@
     "description": "Bài học sẽ xuất hiện sau khi nội dung Phase 1 được xác minh. Tiến độ hiện có không bị thay đổi.",
     "close": "Đóng",
     "sourceLabel": "Nội dung bài học: chưa có nguồn được duyệt"
+  },
+  "review": {
+    "heading": "Chưa có thẻ đến hạn",
+    "description": "Lịch ôn sẽ xuất hiện khi có học liệu đã xác minh và lượt học được lưu. Không có thẻ hoặc lịch ôn mẫu nào được tạo.",
+    "close": "Về trang chủ",
+    "sourceLabel": "Nguồn ôn tập: chưa có dữ liệu thẻ"
   }
 }
