@@ -156,6 +156,10 @@
 
 # Tiếp quản Phase 1 · 01/12/2026
 
+- [Kiểm kê repo](repo-inventory.md) và log baseline mới có trong nhánh G1. Hai bản Master Prompt đã được đồng bộ từ gốc và sửa câu analytics §1.3.
+- 49 tệp HSK chưa rõ quyền được lưu ở `legacy/rights-pending/` ngoài public của checkout chính. WAV G2 dời vào legacy trên nhánh G1. Kiểm checksum và [HTTP production local](evidence/final/public-boundary.log) xác nhận ranh giới.
+- Nhánh G1 dùng token jade sáng/tối v3.0. Prototype vẫn giữ palette lịch sử. CI có bước đọc token thực qua `pnpm contrast`. Suite RLS bổ sung kiểm `study_events` và xác nhận cả tám bảng `public` bật RLS.
+
 - Nhánh `feat/p1-g1`: xem [audit A–L](g1-audit.md) và [kế hoạch](g1-plan.md). Form hồ sơ có năm cách xưng hô và Bỏ qua. Lời chào Tớ – Cậu khớp văn bản mẫu §5.2. Bằng chứng riêng theo phạm vi trong audit.
 - RLS đã qua trên schema `public` sau migration tương thích. Ca Edge trước đó có magic link và mốc hoàn thành nháp được xác minh trực tiếp trong PostgreSQL. [Báo cáo hiện trạng](evidence/p1-030-g1.md)
 

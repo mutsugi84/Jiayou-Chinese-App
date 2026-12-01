@@ -5,7 +5,7 @@ import { HomeLink } from "@/ui/home-link";
 import { OfflineNotice } from "@/ui/offline-notice";
 import { Preferences } from "@/ui/preferences";
 import copy from "@/i18n/vi.json";
-import "@jiayou/ui/tokens";
+import "@jiayou/ui/phase1-tokens";
 import "./styles.css";
 
 export const metadata: Metadata = {

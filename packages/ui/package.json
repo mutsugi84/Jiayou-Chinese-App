@@ -1,1 +1,1 @@
-{"name":"@jiayou/ui","private":true,"type":"module","exports":{"./button":"./src/button.tsx","./tokens":"./tokens/palettes.css"},"peerDependencies":{"react":"19.3.1"}}
+{"name":"@jiayou/ui","private":true,"type":"module","exports":{"./button":"./src/button.tsx","./tokens":"./tokens/palettes.css","./phase1-tokens":"./tokens/phase1.css"},"peerDependencies":{"react":"19.3.1"}}

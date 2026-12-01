@@ -1,0 +1,4 @@
+GET /: 200; nosniff, no-referrer, DENY and CSP frame-ancestors present
+GET /packs/goi-mon-r2.wav: 404
+GET /dev/p1-lesson: 404
+GET /data_hsk_2025/New-HSK-3.0-Word-List-and-Grammar.pdf: 404

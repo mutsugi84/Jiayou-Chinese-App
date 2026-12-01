@@ -1,3 +1,10 @@
+do $$
+begin
+  if exists (select from pg_tables where schemaname = 'public' and not rowsecurity) then
+    raise exception 'A table in public has RLS disabled';
+  end if;
+end $$;
+
 insert into auth.users (id, email) values
   ('e964143c-a52c-449e-a181-74cdd28f745a', 'phase1-user-a@example.invalid'),
   ('2bb18475-7962-4722-9fc4-827477482947', 'phase1-user-b@example.invalid');
@@ -18,6 +25,8 @@ insert into public.reports (user_id, pack_id, pack_revision, issue_type, descrip
   values (auth.uid(), 'fixture', 1, 'typo', 'Fixture');
 insert into public.consents (user_id, consent_type, version)
   values (auth.uid(), 'analytics', 'phase1-fixture');
+insert into public.study_events (user_id, event_id, pack_id, pack_revision, schema_version, choice_id, occurred_at)
+  values (auth.uid(), 'eaa835fc-5855-4423-a377-bbefa84a115a', 'fixture', 1, 1, 'answer', now());
 
 do $$
 declare
@@ -28,12 +37,12 @@ declare
   write_column text;
   cross_user_insert text;
 begin
-  foreach relation in array array['profiles', 'progress', 'review_cards', 'review_logs', 'reports', 'consents'] loop
+  foreach relation in array array['profiles', 'progress', 'review_cards', 'review_logs', 'reports', 'consents', 'study_events'] loop
     write_column := case when relation = 'profiles' then 'display_name' else 'user_id' end;
     perform set_config('request.jwt.claim.sub', owner_id::text, true);
     execute format('select count(*) from public.%I where user_id = $1', relation) into matches using owner_id;
     if matches <> 1 then raise exception '%: owner must see fixture', relation; end if;
-    if relation not in ('review_logs', 'reports') then
+    if relation not in ('review_logs', 'reports', 'study_events') then
       execute format('update public.%I set %I = %I where user_id = $1', relation, write_column, write_column)
         using owner_id;
       get diagnostics matches = row_count;
@@ -50,7 +59,7 @@ begin
       get diagnostics matches = row_count;
       if matches <> 0 then raise exception '%: cross-user update allowed', relation; end if;
     exception when insufficient_privilege then
-      if relation not in ('review_logs', 'reports') then raise; end if;
+      if relation not in ('review_logs', 'reports', 'study_events') then raise; end if;
     end;
   end loop;
 
@@ -60,7 +69,8 @@ begin
     'insert into public.review_cards (user_id, card_id, pack_id, pack_revision, due, stability, difficulty, elapsed_days, scheduled_days) values ($1, ''foreign'', ''fixture'', 1, now(), 1, 1, 0, 0)',
     'insert into public.review_logs (user_id, card_id, pack_id, pack_revision, rating, state_before, state_after) values ($1, ''foreign'', ''fixture'', 1, 3, 0, 1)',
     'insert into public.reports (user_id, pack_id, pack_revision, issue_type, description) values ($1, ''foreign'', 1, ''typo'', ''Fixture'')',
-    'insert into public.consents (user_id, consent_type, version) values ($1, ''analytics'', ''foreign'')'
+    'insert into public.consents (user_id, consent_type, version) values ($1, ''analytics'', ''foreign'')',
+    'insert into public.study_events (user_id, event_id, pack_id, pack_revision, schema_version, choice_id, occurred_at) values ($1, ''21e8a0a2-57e3-467b-866a-9348c19bc6aa'', ''foreign'', 1, 1, ''answer'', now())'
   ] loop
     begin
       execute cross_user_insert using owner_id;
@@ -103,7 +113,7 @@ declare
   relation text;
 begin
   foreach relation in array array[
-    'profiles', 'progress', 'review_cards', 'review_logs', 'reports', 'feature_flags', 'consents'
+    'profiles', 'progress', 'review_cards', 'review_logs', 'reports', 'feature_flags', 'consents', 'study_events'
   ] loop
     begin
       execute format('select 1 from public.%I limit 1', relation);

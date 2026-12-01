@@ -1,0 +1,31 @@
+
+> jiayou-chinese@0.1.0 contrast
+> node --experimental-strip-types tools/check-contrast.ts
+
+(node:32264) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+light ink-900/bg: 15.86 (min 4.5)
+light ink-600/bg: 6.94 (min 4.5)
+light ink-500/surface: 5.62 (min 4.5)
+light jade-700/surface: 6.48 (min 4.5)
+light jade-800/surface: 9.70 (min 4.5)
+light gold-600/surface: 4.69 (min 4.5)
+light jade-600/surface: 4.32 (min 3)
+light ink-900/gold-500: 7.60 (min 4.5)
+light danger/surface: 6.57 (min 4.5)
+light info/surface: 6.21 (min 4.5)
+light border-strong/bg: 4.15 (min 3)
+dark ink-100/bg: 15.79 (min 4.5)
+dark ink-400/bg: 8.06 (min 4.5)
+dark jade-300/bg: 10.00 (min 4.5)
+dark danger/bg: 8.05 (min 4.5)
+dark border-strong/bg: 4.22 (min 3)
+light tone-1/surface: 6.21 (min 4.5)
+light tone-2/surface: 6.48 (min 4.5)
+light tone-3/surface: 7.68 (min 4.5)
+light tone-4/surface: 6.57 (min 4.5)
+light tone-neutral/surface: 5.62 (min 4.5)
+(node:32264) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/ai2-p1-027-lighthouse-ci/tools/check-contrast.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to C:\Users\LENOVO\Desktop\Jiayou Chinese\.jiayou-preview\ai2-p1-027-lighthouse-ci\package.json.
+Exit: 0

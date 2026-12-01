@@ -13,6 +13,7 @@
     "lint": "eslint apps/web/src apps/web/public/sw.js packages",
     "typecheck": "tsc -p apps/web/tsconfig.json --noEmit",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "contrast": "node --experimental-strip-types tools/check-contrast.ts",
     "lighthouse:ci": "node scripts/lighthouse-ci.mjs"
   },
   "devDependencies": {
