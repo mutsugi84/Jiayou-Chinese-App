@@ -113,6 +113,11 @@
 - Production browser check: route lesson không có trong cache; khi offline hiển thị fallback; retry offline vẫn giữ fallback; sau reconnect retry tải route lesson thật. Bằng chứng: [p1-021-browser-check.md](./evidence/p1-021-browser-check.md).
 - Lint, typecheck, test (31/31) và build pass. Bằng chứng: [p1-021-lint.log](./evidence/p1-021-lint.log), [p1-021-typecheck.log](./evidence/p1-021-typecheck.log), [p1-021-tests.log](./evidence/p1-021-tests.log), [p1-021-build.log](./evidence/p1-021-build.log).
 
+## AI2 · P1-022
+
+- **BLOCKED (7 bảng):** baseline được duyệt chỉ có bảng `public.study_events`. Test tích hợp G2 có kiểm tra user B không đọc/sửa/thêm dòng của A trên bảng này; hiện không có 6 bảng còn lại để viết test.
+- Không tạo schema hoặc RLS policy chưa được duyệt. Inventory và bằng chứng hiện có: [p1-022-rls-inventory.md](./evidence/p1-022-rls-inventory.md).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.
@@ -122,3 +127,4 @@
 - **P1-015:** thiếu reports schema/API contract và card học hợp lệ; chưa tạo migration hoặc route ghi dữ liệu.
 - **P1-019:** đã có fallback loading/error/offline dùng chung, nhưng chưa thể xác nhận success state cho lesson/review/lookup khi thiếu dữ liệu đã xác minh.
 - **P1-020:** chưa có Phase 1 event producer/contract; merge hiện có chỉ thuộc G2 và chưa tự động. Cần contract đã duyệt và quy tắc merge/ownership trước khi nối.
+- **P1-022:** chỉ có một bảng trong baseline; cần owner cung cấp đủ bảy bảng cùng contract thao tác/role để kiểm thử đúng RLS.
