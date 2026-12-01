@@ -116,6 +116,9 @@
     "errorDescription": "Đã xảy ra lỗi khi mở trang. Bạn có thể thử lại.",
     "retry": "Thử lại",
     "offlineMessage": "Trình duyệt báo đang ngoại tuyến. Nội dung trực tuyến có thể chưa dùng được.",
-    "offlineRetry": "Thử kết nối lại"
+    "offlineRetry": "Thử kết nối lại",
+    "offlinePageHeading": "Bạn đang ngoại tuyến",
+    "offlineHome": "Về trang chính",
+    "offlineCacheFailed": "Chưa lưu được trang dùng khi ngoại tuyến. Hãy kết nối mạng rồi thử lại."
   }
 }

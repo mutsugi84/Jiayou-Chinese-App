@@ -106,6 +106,13 @@
 - Đã kiểm tra API `study_events` có upsert theo user/event ID và migration RLS, nhưng chỉ luồng G2 hiện có dữ liệu/producer. Không nối importer G2 vào app Phase 1, không tự đặt event contract/merge policy hoặc sửa Auth/IndexedDB/migration/RLS.
 - Bằng chứng phạm vi và điều kiện unblock: [p1-020-blocker.md](./evidence/p1-020-blocker.md).
 
+## AI2 · P1-021
+
+- **DONE (app shell ngoại tuyến):** đăng ký service worker ở app shell production; cache `/`, `/today`, `/offline` và các asset Next.js được các trang này tham chiếu. Navigation online không được ghi cache; khi mất mạng route không có sẵn trả trang `/offline`, không cache bài học hay học liệu.
+- Trang ngoại tuyến có nút thử lại và đường về trang chính. Nếu không chuẩn bị được shell cache, app hiện lỗi kèm nút thử lại.
+- Production browser check: route lesson không có trong cache; khi offline hiển thị fallback; retry offline vẫn giữ fallback; sau reconnect retry tải route lesson thật. Bằng chứng: [p1-021-browser-check.md](./evidence/p1-021-browser-check.md).
+- Lint, typecheck, test (31/31) và build pass. Bằng chứng: [p1-021-lint.log](./evidence/p1-021-lint.log), [p1-021-typecheck.log](./evidence/p1-021-typecheck.log), [p1-021-tests.log](./evidence/p1-021-tests.log), [p1-021-build.log](./evidence/p1-021-build.log).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.

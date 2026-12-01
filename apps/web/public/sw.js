@@ -1,6 +1,6 @@
 const SHELL_CACHE = "jiayou-shell-v1";
 const STATIC_PATH = "/_next/static/";
-const SHELL_ROUTES = ["/", "/today"];
+const SHELL_ROUTES = ["/", "/today", "/offline"];
 
 self.addEventListener("install", () => self.skipWaiting());
 
@@ -43,9 +43,11 @@ self.addEventListener("fetch", (event) => {
   const { request } = event;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin || request.method !== "GET") return;
-  if (request.mode === "navigate" && SHELL_ROUTES.includes(url.pathname)) {
+  if (request.mode === "navigate") {
     event.respondWith(fetch(request).catch(async () => (
-      await caches.match(url.pathname, { cacheName: SHELL_CACHE }) ?? Response.error()
+      await caches.match(url.pathname, { cacheName: SHELL_CACHE })
+        ?? await caches.match("/offline", { cacheName: SHELL_CACHE })
+        ?? Response.error()
     )));
   } else if (url.pathname.startsWith(STATIC_PATH)) {
     event.respondWith((async () => (
