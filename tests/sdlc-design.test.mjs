@@ -28,6 +28,8 @@ test("three SDLC palettes pass contrast in light and dark", async () => {
     }
     assert.ok(contrast(palette.primary, palette["on-primary"]) >= 4.5);
   }
+  const darkTheme = css.match(/\[data-theme="dark"\]\s*\{([^}]+)\}/)?.[1];
+  assert.match(darkTheme ?? "", /--muted:\s*var\(--ink\)/);
 });
 
 test("SDLC prototype has four flows and loads design assets", { timeout: 6000 }, async (t) => {

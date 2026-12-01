@@ -13,7 +13,7 @@
 [data-theme="dark"] {
   color-scheme: dark;
   --primary: #8ee6cd; --background: #171e1b; --surface: #242f2b; --ink: #f5f6ee;
-  --accent: #324d43; --focus: #ffd295; --on-primary: #102520;
+  --accent: #324d43; --focus: #ffd295; --on-primary: #102520; --muted: var(--ink);
 }
 [data-palette="indigo"][data-theme="dark"] {
   --primary: #bdcaff; --background: #171924; --surface: #24273a; --ink: #f8f4ff;

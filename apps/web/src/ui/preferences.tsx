@@ -1,0 +1,102 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import copy from "@/i18n/vi.json";
+
+type Theme = "light" | "dark";
+type TextScale = 100 | 125 | 150;
+
+function isTextScale(value: number): value is TextScale {
+  return value === 100 || value === 125 || value === 150;
+}
+
+export function Preferences() {
+  const [theme, setTheme] = useState<Theme>("light");
+  const [scale, setScale] = useState<TextScale>(100);
+  const [status, setStatus] = useState("");
+
+  useEffect(() => {
+    let active = true;
+    queueMicrotask(() => {
+      if (!active) return;
+      let nextTheme: Theme = "light";
+      let nextScale: TextScale = 100;
+      let invalidPreference = false;
+      try {
+        const savedTheme = localStorage.getItem("jiayou-theme");
+        const savedScale = localStorage.getItem("jiayou-text-scale");
+        if (savedTheme === "light" || savedTheme === "dark") nextTheme = savedTheme;
+        else if (savedTheme !== null) invalidPreference = true;
+        if (savedScale !== null) {
+          const parsedScale = Number(savedScale);
+          if (isTextScale(parsedScale)) nextScale = parsedScale;
+          else invalidPreference = true;
+        }
+      } catch {
+        invalidPreference = true;
+      }
+
+      document.documentElement.dataset.theme = nextTheme;
+      document.documentElement.dataset.textScale = String(nextScale);
+      setTheme(nextTheme);
+      setScale(nextScale);
+      if (invalidPreference) setStatus(copy.preferences.readError);
+    });
+    return () => { active = false; };
+  }, []);
+
+  function persist(key: "jiayou-theme" | "jiayou-text-scale", value: string) {
+    try {
+      localStorage.setItem(key, value);
+      setStatus("");
+    } catch {
+      setStatus(copy.preferences.writeError);
+    }
+  }
+
+  function changeTheme(value: string) {
+    if (value !== "light" && value !== "dark") {
+      setStatus(copy.preferences.readError);
+      return;
+    }
+    const nextTheme: Theme = value;
+    setTheme(nextTheme);
+    document.documentElement.dataset.theme = nextTheme;
+    persist("jiayou-theme", nextTheme);
+  }
+
+  function changeScale(value: string) {
+    const parsedScale = Number(value);
+    if (!isTextScale(parsedScale)) {
+      setStatus(copy.preferences.readError);
+      return;
+    }
+    setScale(parsedScale);
+    document.documentElement.dataset.textScale = String(parsedScale);
+    persist("jiayou-text-scale", String(parsedScale));
+  }
+
+  return (
+    <details className="preferences">
+      <summary>{copy.preferences.summary}</summary>
+      <div className="preferences-content">
+        <label>
+          {copy.preferences.themeLabel}
+          <select value={theme} onChange={(event) => changeTheme(event.currentTarget.value)}>
+            <option value="light">{copy.preferences.light}</option>
+            <option value="dark">{copy.preferences.dark}</option>
+          </select>
+        </label>
+        <label>
+          {copy.preferences.scaleLabel}
+          <select value={scale} onChange={(event) => changeScale(event.currentTarget.value)}>
+            <option value={100}>{copy.preferences.scale100}</option>
+            <option value={125}>{copy.preferences.scale125}</option>
+            <option value={150}>{copy.preferences.scale150}</option>
+          </select>
+        </label>
+        {status && <p role="status">{status}</p>}
+      </div>
+    </details>
+  );
+}

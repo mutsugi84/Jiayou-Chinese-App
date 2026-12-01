@@ -2,18 +2,19 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { HomeLink } from "@/ui/home-link";
+import { Preferences } from "@/ui/preferences";
 import copy from "@/i18n/vi.json";
 import "@jiayou/ui/tokens";
 import "./styles.css";
 
 export const metadata: Metadata = {
-  title: "Jiayou Chinese",
-  description: "Học tiếng Trung qua những tình huống quen thuộc.",
+  title: copy.metadata.title,
+  description: copy.metadata.description,
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="vi">
+    <html lang={copy.locale} data-theme="light" data-text-scale="100">
       <body>
         <a className="skip" href="#main">{copy.navigation.skip}</a>
         <header className="top">
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <Link href="/progress">{copy.navigation.progress}</Link>
             <Link href="/tai-khoan">{copy.navigation.account}</Link>
           </nav>
+          <Preferences />
         </header>
         <main id="main" tabIndex={-1}>{children}</main>
       </body>

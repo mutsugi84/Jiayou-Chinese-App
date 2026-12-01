@@ -87,6 +87,13 @@
 - Nếu trình duyệt chặn sessionStorage, giao diện hiển thị thông báo thay vì âm thầm coi là người dùng mới.
 - Test logic: 3/3 pass, coverage 100% dòng/nhánh; workspace lint/typecheck/test (31/31) và build pass. Bằng chứng: [p1-017-greeting-tests.log](./evidence/p1-017-greeting-tests.log), [p1-017-lint.log](./evidence/p1-017-lint.log), [p1-017-typecheck.log](./evidence/p1-017-typecheck.log), [p1-017-workspace-tests.log](./evidence/p1-017-workspace-tests.log), [p1-017-build.log](./evidence/p1-017-build.log).
 
+## AI2 · P1-018
+
+- **DONE (các route Phase 1 đang hoạt động):** chuyển chuỗi UI của trang chủ, lesson/review/lookup/progress, tài khoản và UI catalog sang JSON tiếng Việt; metadata và manifest dùng cùng locale/copy. Các module học G2 cũ không được route Phase 1 sử dụng nên không sửa trong task này.
+- Thêm điều khiển theme sáng/tối và cỡ chữ 100/125/150%, lưu tùy chọn UI cục bộ; lỗi đọc/ghi được hiển thị. Dark theme dùng màu chữ muted từ token foreground để duy trì tương phản.
+- Browser production check: dark + 150% giữ qua reload, computed root font 24px; đặt lại light + 100% (16px). Log: [p1-018-browser-check.log](./evidence/p1-018-browser-check.log).
+- Lint/typecheck, test (31/31), contrast test và build pass. Bằng chứng: [p1-018-lint.log](./evidence/p1-018-lint.log), [p1-018-typecheck.log](./evidence/p1-018-typecheck.log), [p1-018-workspace-tests.log](./evidence/p1-018-workspace-tests.log), [p1-018-build.log](./evidence/p1-018-build.log).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.

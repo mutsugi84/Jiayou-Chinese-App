@@ -1,11 +1,12 @@
 import type { MetadataRoute } from "next";
+import copy from "@/i18n/vi.json";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "Jiayou Chinese",
-    short_name: "Jiayou",
-    lang: "vi",
+    name: copy.metadata.title,
+    short_name: copy.metadata.shortName,
+    lang: copy.locale,
     start_url: "/",
     scope: "/",
     display: "standalone",

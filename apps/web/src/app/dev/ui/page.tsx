@@ -1,21 +1,24 @@
 import { notFound } from "next/navigation";
 import { Button } from "@jiayou/ui/button";
+import copy from "@/i18n/vi.json";
 
 export const dynamic = "force-dynamic";
 
 export default function UiCatalog() {
   if (process.env.NODE_ENV === "production" && process.env.JIAYOU_ENABLE_UI_CATALOG !== "1") notFound();
   return <section className="account">
-    <h1>Thành phần giao diện</h1>
+    <h1>{copy.uiCatalog.title}</h1>
     <div className="card">
-      <h2>Nút và trường nhập</h2>
+      <h2>{copy.uiCatalog.controlsHeading}</h2>
       <div className="lesson-actions">
-        <Button>Nút chính</Button>
-        <Button className="secondary">Nút phụ</Button>
-        <Button disabled>Đang xử lý</Button>
+        <Button>{copy.uiCatalog.primaryButton}</Button>
+        <Button className="secondary">{copy.uiCatalog.secondaryButton}</Button>
+        <Button disabled>{copy.uiCatalog.busyButton}</Button>
       </div>
-      <label className="field">Câu mẫu<textarea lang="zh-Hans" defaultValue="请给我一碗面。" /></label>
-      <p className="sample"><span lang="zh-Hans">加油</span> · Trạng thái trong bài</p>
+      <label className="field">{copy.uiCatalog.sampleLabel}
+        <textarea lang="zh-Hans" defaultValue={copy.uiCatalog.sampleSentence} />
+      </label>
+      <p className="sample"><span lang="zh-Hans">加油</span> · {copy.uiCatalog.statusLabel}</p>
     </div>
   </section>;
 }
