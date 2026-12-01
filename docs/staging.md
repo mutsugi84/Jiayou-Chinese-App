@@ -29,7 +29,7 @@ Trước mỗi lệnh có ghi vào dịch vụ thật, kiểm tra dòng `Target:
 ## Lưu ý quan trọng
 
 - Địa chỉ `jiayou-chinese.vercel.app` **không phải của Jiayou** (người khác đang dùng). Địa chỉ thật là `jiayou-chinese-kappa.vercel.app`. Luôn lấy địa chỉ từ kết quả `vercel deploy` rồi mới đặt `JIAYOU_APP_ORIGIN` và `site_url`/`additional_redirect_urls` của Supabase; đặt sai thì link đăng nhập trong email chuyển người dùng sang trang lạ.
-- Vercel đang bật **Deployment Protection** (khách phải đăng nhập Vercel mới xem được). Muốn mở công khai cho người học thử: Project → Settings → Deployment Protection, hoặc nhờ agent tắt bằng API. Chưa tắt vì chưa có người duyệt mở ra ngoài.
+- **Công khai từ 01/12/2026:** chủ dự án đã duyệt mở; Deployment Protection đã tắt (`ssoProtection: null`), ai có link cũng vào được. Nội dung vẫn gắn nhãn "Thử nghiệm". Muốn khóa lại: Project → Settings → Deployment Protection.
 
 ## Giới hạn đã biết (gói Free)
 
