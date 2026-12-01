@@ -3,6 +3,7 @@ import { Button } from "@jiayou/ui/button";
 import { supabaseServer } from "@/platform/supabase";
 import copy from "@/i18n/vi.json";
 import { accountAction } from "./actions";
+import { getLocalAccountAdmin } from "@/platform/account-admin";
 
 function isAccountStatus(status: string): status is keyof typeof copy.account.status {
   return Object.hasOwn(copy.account.status, status);
@@ -36,16 +37,16 @@ export default async function Account({ searchParams }: {
           user && !isPassword ? (
             <>
               <p>{user.email}</p>
-              <form action={accountAction}>
+              <form id="profile" action={accountAction}>
                 <label>{text.nameQuestion}<input name="displayName" autoComplete="nickname" maxLength={24} defaultValue={profile?.display_name ?? ""} required /></label>
                 <p>{text.nameHint}</p>
                 <label>{text.addressStyleLabel}<select name="addressStyle" defaultValue={profile?.address_style ?? "to_cau"}>
                   {Object.entries(text.addressStyles).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
                 </select></label>
-                <label>{text.goalLabel}<select name="goal" defaultValue={profile?.goal ?? ""}>
+                <label htmlFor="profile-goal">{text.goalLabel}</label><select id="profile-goal" name="goal" defaultValue={profile?.goal ?? ""}>
                   <option value="">{text.skipProfileField}</option>
                   {Object.entries(text.goals).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
-                </select></label>
+                </select>
                 <label>{text.levelLabel}<select name="level" defaultValue={profile?.level ?? "zero"}>
                   {Object.entries(text.levels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
                 </select></label>
@@ -56,6 +57,14 @@ export default async function Account({ searchParams }: {
                 {!profile?.display_name && <Link href="/">{text.skipOnboarding}</Link>}
               </form>
               <p>{text.syncMessage}</p>
+              <a href="/api/account/export" download>{text.exportData}</a>
+              {getLocalAccountAdmin() && <details>
+                <summary>{text.deleteAccount}</summary>
+                <form action={accountAction}>
+                  <label><input type="checkbox" name="confirmDelete" required />{text.confirmDelete}</label>
+                  <Button type="submit" name="intent" value="delete-account">{text.deleteAccount}</Button>
+                </form>
+              </details>}
               {process.env.NODE_ENV === "development" && <DraftImport scope={user.id} />}
               <form action={accountAction}>
                 <Button type="submit" name="intent" value="logout">{text.submit.logout}</Button>
@@ -67,9 +76,9 @@ export default async function Account({ searchParams }: {
                 <label>{text.emailLabel}<input type="email" name="email" autoComplete="email" maxLength={254} required /></label>
                 <Button type="submit" name="intent" value="magic">{text.magicLink}</Button>
               </form>
-              <form action={accountAction}>
+              {process.env.JIAYOU_ENABLE_GOOGLE_OAUTH === "1" && <form action={accountAction}>
                 <Button type="submit" name="intent" value="google">{text.google}</Button>
-              </form>
+              </form>}
             </>
           ) : (
             <form action={accountAction}>

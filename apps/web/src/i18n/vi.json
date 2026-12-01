@@ -1,4 +1,31 @@
 {
+  "phase1": {
+    "experimental": "Thử nghiệm",
+    "settings": "Cài đặt",
+    "analyticsLabel": "Ghi thống kê học ẩn danh trên thiết bị này",
+    "analyticsHelp": "Mặc định tắt. Khi bật, trình duyệt ghi số bài, lượt ôn và báo lỗi theo ngày. Tắt sẽ xóa thống kê cục bộ.",
+    "privacy": {
+      "title": "Quyền riêng tư",
+      "notes": [
+        "Khi học với tư cách khách, ứng dụng giữ các lượt học trong trình duyệt này.",
+        "Khi đăng nhập bằng email, Jiayou lưu hồ sơ và đồng bộ các lượt học với tài khoản. Báo lỗi nội dung được liên kết với tài khoản để cậu có thể xuất hoặc xóa cùng dữ liệu tài khoản.",
+        "Thống kê tùy chọn chỉ ghi số lượt theo ngày trên thiết bị. Cậu có thể bật hoặc tắt trong Cài đặt.",
+        "Mở Tài khoản để xuất dữ liệu. Tùy chọn xóa dữ liệu máy chủ hiển thị khi hệ thống đã được cấu hình để xử lý yêu cầu xóa."
+      ]
+    },
+    "curriculum": "Lộ trình học",
+    "audioMissing": "Chưa có âm thanh",
+    "lookup": "Tra chữ",
+    "noMatches": "Chưa tìm thấy mục từ trong lộ trình.",
+    "completed": "Đã hoàn thành bài.",
+    "culture": "Một phút văn hóa",
+    "report": "Báo lỗi nội dung",
+    "reportDescription": "Chi tiết nếu muốn",
+    "reportSend": "Gửi báo lỗi",
+    "reportSent": "Đã gửi báo lỗi.",
+    "reportError": "Chưa gửi được báo lỗi. Cậu có thể thử lại.",
+    "reportLogin": "Đăng nhập để gửi báo lỗi"
+  },
   "locale": "vi",
   "metadata": {
     "title": "Jiayou Chinese",
@@ -55,7 +82,7 @@
     "sourceLabel": "Nội dung bài học: chưa có nguồn được duyệt"
   },
   "review": {
-    "heading": "Chưa có thẻ đến hạn",
+    "heading": "Ôn tập",
     "description": "Lịch ôn sẽ xuất hiện khi có học liệu đã xác minh và lượt học được lưu. Không có thẻ hoặc lịch ôn mẫu nào được tạo.",
     "close": "Về trang chủ",
     "sourceLabel": "Nguồn ôn tập: chưa có dữ liệu thẻ"
@@ -82,6 +109,9 @@
     "status": {
       "check_mail": "Nếu địa chỉ email đủ điều kiện, bạn sẽ nhận được hướng dẫn. Hãy kiểm tra hộp thư.",
       "magic_failed": "Chưa thể gửi liên kết. Hãy kiểm tra địa chỉ email và thử lại.",
+      "rate_limited": "Cậu đã thử nhiều lần. Hãy đợi một phút rồi thử lại.",
+      "delete_reauthenticate": "Hãy đăng nhập lại bằng liên kết email trước khi xóa tài khoản.",
+      "deleted": "Đã xóa tài khoản Jiayou.",
       "invalid_name": "Kiểm tra các lựa chọn và nhập tên từ 1 đến 24 ký tự, dùng chữ, số, dấu cách hoặc dấu gạch.",
       "profile_failed": "Chưa lưu được tên. Cậu có thể thử lại.",
       "google_failed": "Chưa thể mở đăng nhập Google. Cậu có thể thử lại hoặc dùng email.",
@@ -95,6 +125,9 @@
     },
     "localMessage": "Bạn có thể học thử ngay. Tài khoản mở khi Supabase local sẵn sàng.",
     "magicLink": "Gửi liên kết đăng nhập",
+    "exportData": "Xuất dữ liệu tài khoản",
+    "deleteAccount": "Xóa tài khoản",
+    "confirmDelete": "Tớ xác nhận xóa vĩnh viễn tài khoản và dữ liệu trên máy chủ.",
     "nameQuestion": "Tớ nên gọi cậu là gì nhỉ?",
     "nameHint": "Tên thật, biệt danh hay gì cũng được nhé.",
     "addressStyleLabel": "Cách xưng hô",

@@ -26,8 +26,8 @@ export async function Home() {
           <span>{text.reviewDescription}</span>
         </Link>
       </nav>
-      <p role="status">{text.emptyMessage}</p>
-      <p className="home-source">{text.sourceLabel}</p>
+      <Link href="/lookup">{copy.lookup.heading}</Link>
+      <p className="home-source">{copy.phase1.experimental}</p>
     </section>
   );
 }

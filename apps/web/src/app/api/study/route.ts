@@ -2,17 +2,35 @@ import { NextResponse } from "next/server";
 import { appOrigin, supabaseServer } from "@/platform/supabase";
 import { parseStudyEvent, type StudyEvent } from "@jiayou/lang-zh/lesson";
 import { studyBatchSchema } from "@jiayou/content-schema/study";
+import { decodeCatalogEvent } from "@/modules/phase1/catalog";
 
 function reply(data: object, status = 200) {
   return NextResponse.json(data, { status, headers: { "Cache-Control": "private, no-store" } });
 }
 
-export async function GET() {
+export async function GET(request: Request) {
   const client = await supabaseServer();
   if (!client) return reply({ scope: "guest" });
   const { data, error } = await client.auth.getUser();
   if (error && error.name !== "AuthSessionMissingError") return reply({}, 503);
   if (!data.user) return reply({ scope: "guest" });
+  if (new URL(request.url).searchParams.has("phase1")) {
+    const events: StudyEvent[] = [];
+    for (let offset = 0;; offset += 500) {
+      const result = await client.from("study_events")
+        .select("event_id,pack_id,pack_revision,schema_version,choice_id,occurred_at")
+        .eq("user_id", data.user.id).like("pack_id", "phase1-%")
+        .order("occurred_at").order("event_id").range(offset, offset + 499);
+      if (result.error) return reply({}, 503);
+      for (const row of result.data) {
+        events.push({
+          id: row.event_id, packId: row.pack_id, revision: row.pack_revision,
+          schemaVersion: row.schema_version, choiceId: row.choice_id, occurredAt: new Date(row.occurred_at).toISOString(),
+        });
+      }
+      if (result.data.length < 500) return reply({ scope: data.user.id, events });
+    }
+  }
   const { count, error: countError } = await client.from("study_events")
     .select("event_id", { count: "exact", head: true }).eq("user_id", data.user.id);
   return reply({ scope: data.user.id, syncedCount: countError ? null : count });
@@ -49,7 +67,7 @@ export async function POST(request: Request) {
   if (!batch.success) return reply({ error: "Dữ liệu lượt học không hợp lệ." }, 400);
   const events: StudyEvent[] = [];
   for (const input of batch.data.events) {
-    const event = parseStudyEvent(input);
+    const event = decodeCatalogEvent(input) ? input : parseStudyEvent(input);
     if (!event) return reply({}, 400);
     events.push(event);
   }

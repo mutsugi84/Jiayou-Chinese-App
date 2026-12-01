@@ -22,6 +22,12 @@ export const phase1ImportSchema = z.object({
   completed: z.boolean(),
 }).strict();
 
+export const phase1ReportSchema = z.object({
+  lessonId: z.string().max(100),
+  cardId: z.string().max(128),
+  description: z.string().trim().max(500),
+}).strict();
+
 export const learnerProfileSchema = z.object({
   address_style: z.enum(["to_cau", "minh_ban", "em_anh_chi", "toi_ban", "tu_nhien"]),
   display_name: z.string().transform((value) => value.trim().normalize("NFC"))

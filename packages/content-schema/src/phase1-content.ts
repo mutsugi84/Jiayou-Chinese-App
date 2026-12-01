@@ -52,12 +52,12 @@ export const phase1DictionarySchema = z.array(z.object({
   referencePage: z.number().int().positive().optional(),
 }).strict()).min(1);
 
-type Catalog = z.infer<typeof phase1CatalogSchema>;
+export type Phase1Catalog = z.infer<typeof phase1CatalogSchema>;
 type Dictionary = z.infer<typeof phase1DictionarySchema>;
 
 const canonical = (value: string) => value.normalize("NFC").toLowerCase().replace(/\s+/g, " ").trim();
 
-export function checkPhase1Catalog(catalog: Catalog, dictionary: Dictionary, allowDrafts = false): string[] {
+export function checkPhase1Catalog(catalog: Phase1Catalog, dictionary: Dictionary, allowDrafts = false): string[] {
   const issues: string[] = [];
   const checkDistinct = (label: string, values: readonly string[]) => {
     if (new Set(values).size !== values.length) issues.push(`${label}: duplicate value`);

@@ -3,6 +3,9 @@
 import { redirect } from "next/navigation";
 import { appOrigin, supabaseServer } from "@/platform/supabase";
 import { learnerProfileSchema } from "@jiayou/content-schema/study";
+import { getLocalAccountAdmin } from "@/platform/account-admin";
+import { takeRateLimit } from "@/platform/rate-limit";
+import { createHash } from "node:crypto";
 
 export async function accountAction(form: FormData) {
   const client = await supabaseServer();
@@ -11,6 +14,21 @@ export async function accountAction(form: FormData) {
   const password = String(form.get("password") ?? "");
 
   switch (form.get("intent")) {
+    case "delete-account": {
+      const admin = getLocalAccountAdmin();
+      const { data: { user } } = await client.auth.getUser();
+      if (!admin || !user || form.get("confirmDelete") !== "on") redirect("/tai-khoan?status=unavailable");
+      const signedIn = Date.parse(user.last_sign_in_at ?? "");
+      if (!Number.isFinite(signedIn) || Date.now() - signedIn > 10 * 60_000) {
+        redirect("/tai-khoan?status=delete_reauthenticate");
+      }
+      const { error: reportError } = await admin.from("reports").delete().eq("user_id", user.id);
+      if (reportError) redirect("/tai-khoan?status=unavailable");
+      const { error } = await admin.auth.admin.deleteUser(user.id, false);
+      if (error) redirect("/tai-khoan?status=unavailable");
+      await client.auth.signOut({ scope: "local" });
+      redirect("/tai-khoan?status=deleted");
+    }
     case "profile": {
       const { data: { user } } = await client.auth.getUser();
       if (!user) redirect("/tai-khoan?status=unavailable");
@@ -27,6 +45,9 @@ export async function accountAction(form: FormData) {
     }
     case "magic": {
       if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) redirect("/tai-khoan?status=magic_failed");
+      const fingerprint = createHash("sha256").update(email.toLowerCase()).digest("hex");
+      if (!takeRateLimit("magic:" + fingerprint, 3, 60_000) ||
+          !takeRateLimit("magic:total", 40, 60_000)) redirect("/tai-khoan?status=rate_limited");
       const { error } = await client.auth.signInWithOtp({
         email,
         options: { emailRedirectTo: new URL("/auth/callback", appOrigin()).href },
@@ -34,6 +55,7 @@ export async function accountAction(form: FormData) {
       redirect(error ? "/tai-khoan?status=magic_failed" : "/tai-khoan?status=check_mail");
     }
     case "google": {
+      if (process.env.JIAYOU_ENABLE_GOOGLE_OAUTH !== "1") redirect("/tai-khoan?status=unavailable");
       const { data, error } = await client.auth.signInWithOAuth({
         provider: "google",
         options: { redirectTo: new URL("/auth/callback", appOrigin()).href },
