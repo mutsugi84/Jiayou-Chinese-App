@@ -123,6 +123,11 @@
 - **BLOCKED:** baseline không có feature-flag registry hoặc danh sách tính năng/rollout được duyệt. Các route lesson/review/lookup của Phase 1 chỉ là empty state; G2 study UI không được mount. Không tạo cờ cấu hình chết hoặc ẩn route đang giải thích trạng thái thiếu nội dung.
 - Audit và điều kiện unblock: [p1-023-flag-audit.md](./evidence/p1-023-flag-audit.md).
 
+## AI2 · P1-024
+
+- **BLOCKED:** thiếu Master Prompt v3.0/mục 12.4 nên không biết chính xác 8 hành trình; app Phase 1 hiện không có luồng bài/ôn/tra tương tác. Baseline chưa khai báo Playwright; E2E hiện có kiểm G2 bằng Edge DevTools.
+- AI runtime không tồn tại trong route Phase 1 đang hoạt động, nên chưa có integration để giả lập tắt. Bằng chứng: [p1-024-e2e-blocker.md](./evidence/p1-024-e2e-blocker.md).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.
@@ -134,3 +139,4 @@
 - **P1-020:** chưa có Phase 1 event producer/contract; merge hiện có chỉ thuộc G2 và chưa tự động. Cần contract đã duyệt và quy tắc merge/ownership trước khi nối.
 - **P1-022:** chỉ có một bảng trong baseline; cần owner cung cấp đủ bảy bảng cùng contract thao tác/role để kiểm thử đúng RLS.
 - **P1-023:** cần danh sách tính năng chưa hoàn tất và rollout policy để gắn flag mặc định tắt ở đúng điểm hiển thị.
+- **P1-024:** cần 8 journey chuẩn mục 12.4 và định nghĩa AI-off; sau đó đánh giá/ghi ADR cho Playwright theo project rule.
