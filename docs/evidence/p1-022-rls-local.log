@@ -1,6 +1,0 @@
-              set_config
---------------------------------------
- e964143c-a52c-449e-a181-74cdd28f745a
-(1 row)
-
-PASS - seven tables; authenticated A/B and anon; isolated local schema and rows rolled back.

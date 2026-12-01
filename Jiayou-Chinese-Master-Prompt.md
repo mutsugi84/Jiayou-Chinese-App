@@ -1,1310 +1,609 @@
-# JIAYOU CHINESE (加油) — MASTER PROMPT
+# JIAYOU CHINESE (加油) — MASTER PROMPT FINAL
 
-> **Phiên bản:** 3.0 · **Ngày:** 30/11/2026 · **Ngôn ngữ:** tiếng Việt · **Thay thế:** `Jiayou-Chinese-Master-Prompt-SDLC.md` (v1.0) và `JIAYOU-UIUX-MASTER.md`. Hai file cũ chuyển vào `docs/_archive/`, không dùng làm nguồn sự thật nữa.
-> **Chủ dự án:** PhongNT (IRTECH VN), làm một mình, không có giáo viên thật, không có tester/UAT thật.
-> **Đọc file này như thế nào:** Phần 0 → 3 là "dự án này là gì và vì sao". Phần 4 → 9 là "sản phẩm trông và hoạt động ra sao". Phần 10 → 13 là "luật khi làm" (code, giao diện, test). Phần 14 → 16 là "làm theo thứ tự nào" và "chủ dự án kiểm tra bằng cách nào". Phụ lục là mẫu dùng lại.
+> **Phiên bản:** Final 2.0 · **Ngày:** 01/12/2026 · **Ngôn ngữ:** tiếng Việt (giữ tên kỹ thuật tiếng Anh) · **Thay thế:** Final 1.0 và Master Prompt v3.0.
+> **Vị trí gốc:** `C:\Users\LENOVO\Desktop\Jiayou-Chinese-Master-Prompt-Final.md`. Task **F-00** (mục 14.3) sao file này vào gốc repo `Desktop\Jiayou Chinese\` thay v3.0.
+> **Nguồn hợp nhất:** Master Prompt v3.0 · `mô tả tiếng trung.txt` (chuẩn HSK/GF, blueprint thi) · "tài liệu quan trọng" của chủ dự án (5 lời hứa, Omotenashi, chỉ online, người trẻ 15–30) · ảnh chụp Spage/Baolingo/HiHSK/Hanbeego · 4 video YouTube về phương pháp học (mục 2) · quyết định 01/12/2026 (Đèn lồng, Tiểu Long, chỉ online) · trạng thái repo thật (G1 code-complete).
+> **Chủ dự án:** PhongNT, làm một mình, chưa có giáo viên thật hay tester thật, dùng nhiều AI agent để vibecode.
 
----
-
-## 0. QUY ƯỚC DÙNG FILE (đọc trước khi làm bất cứ việc gì)
-
-### 0.1 Với AI agent
-
-1. File này là **nguồn sự thật duy nhất** về sản phẩm và quy tắc. Nếu code, tài liệu cũ hoặc trí nhớ của bạn mâu thuẫn với file này, **file này thắng**; ghi mâu thuẫn vào `docs/decision-log.md` rồi hỏi chủ dự án nếu nó làm đổi phạm vi.
-2. **Mỗi lần chỉ làm một task** theo Phụ lục B (task card). Không tự mở rộng phạm vi. Không "tiện tay" sửa thứ khác.
-3. **Không bịa.** Không bịa số liệu, nguồn, giấy phép, giáo viên, người dùng, điểm số, tính năng "AI" không có thật. Điều chưa biết ghi `needs_verification` và nói thẳng.
-4. **Xong = đạt Definition of Done** (mục 13.8), không phải "code chạy được trên máy tôi".
-5. Khi phải chọn giữa "nhanh" và "đúng với người học", chọn **đúng với người học**; khi phải chọn giữa "đẹp" và "dùng được", chọn **dùng được rồi làm cho đẹp**.
-6. Trả lời chủ dự án bằng tiếng Việt, ngắn, nói rõ: đã làm gì, bằng chứng (lệnh/ảnh chụp/kết quả test), còn thiếu gì, cần chủ dự án quyết gì.
-
-### 0.2 Với chủ dự án
-
-- Bạn không cần đọc hết file dài này. Đọc **Phần 1, 3, 14 và 15** là nắm được dự án. Phần 15 cho biết mỗi phase bạn cần kiểm tra gì trong 15–30 phút.
-- Mọi quyết định lớn nằm ở **bảng quyết định (mục 14.1)**. Muốn đổi hướng thì sửa ở đó, AI sẽ làm theo.
-
-### 0.3 Thứ bậc nguồn sự thật (khi mâu thuẫn, số nhỏ thắng)
-
-1. Quyết định bằng văn bản của chủ dự án (`docs/decision-log.md`).
-2. File này.
-3. ADR trong `docs/adr/`.
-4. Tài liệu chính thức của bên thứ ba (đề thi/chuẩn HSK do CTI công bố, tài liệu của Supabase, Next.js…). Chỉ tin khi đã mở nguồn gốc.
-5. Code hiện có. Code là **bằng chứng về hiện trạng**, không phải bằng chứng về điều đúng.
-6. Trí nhớ/kiến thức của AI. Thấp nhất, luôn phải gắn nhãn nếu dùng làm dữ kiện.
-
-### 0.4 Về nghiên cứu đối thủ trong file này
-
-Phiên soạn file này **không truy cập được web** (công cụ tìm kiếm bị chặn; trang `baolingo.app` hiển thị bằng JavaScript nên chỉ đọc được phần tiêu đề: "Streak, nhiệm vụ và tiến độ học tiếng Trung mỗi ngày", do PARROTO COMPANY LIMITED, có quảng cáo). Vì vậy mục 4 viết từ **kiến thức đã biết của một người dùng/nhà nghiên cứu sản phẩm**, mỗi nhận định đều ở mức "cần xác minh" cho tới khi nhiệm vụ **R-01 (Phase 0)** hoàn thành: agent dùng trình duyệt thật, đi qua từng app theo giao thức ở Phụ lục F, điền bảng, chủ dự án duyệt. **Không dùng dữ liệu/nội dung của đối thủ**, chỉ học cách họ thiết kế luồng, chức năng, giao diện.
+**Bản đồ file.** §0 luật dùng file · §1–3 tầm nhìn, sư phạm, lợi thế · §4 nghiên cứu đối thủ + chạy WaterCrawl · §5 Omotenashi · **§6 đặc tả từng chức năng (sâu)** · §7 nội dung & HSK · §8 AI · §9 kiến trúc · §10 luật code · §11 giao diện · §12 test · **§13 cách vibecode, tiết kiệm token, sửa lỗi** · §14 phase + cổng + prompt khởi động · §15 chủ dự án · Phụ lục.
 
 ---
 
-## 1. TẦM NHÌN & ĐỊNH NGHĨA "GIÁ TRỊ THẬT"
+## 0. LUẬT DÙNG FILE
 
-### 1.1 Một câu
-
-> **Jiayou là người bạn kiên nhẫn giúp người Việt học tiếng Trung từ số 0, miễn phí, nói thật về tiến bộ của bạn, và luôn học được kể cả khi AI hay mạng của chúng tôi trục trặc.**
-
-加油 (jiāyóu) nghĩa đen là "thêm dầu", nghĩa thật là "cố lên". Tên sản phẩm là lời hứa về thái độ: **luôn đứng cạnh người học, không phán xét**.
-
-### 1.2 Năm lời hứa (mọi tính năng phải phục vụ ít nhất một lời hứa, nếu không thì không làm)
-
-| #   | Lời hứa                  | Nghĩa là trong sản phẩm                                                                                                                                                               |
-| --- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| L1  | **Thật**                 | Không điểm số ngẫu nhiên, không "AI" giả, không cam kết "đạt HSK X sau Y ngày". Mọi con số có nguồn: _Đo được_ / _Tự đánh giá_ / _AI nhận xét_ / _Chưa đủ dữ liệu_.                   |
-| L2  | **Miễn phí thật**        | Không paywall, không "dùng thử 7 ngày", không giới hạn tim/năng lượng để ép trả tiền. Chi phí vận hành nằm trong ngân sách 0đ (mục 8.6).                                              |
-| L3  | **Luôn học được**        | AI là phần _thêm_, không phải xương sống. Lõi bài học, ôn tập, tra từ, luyện chữ chạy bằng quy tắc xác định (deterministic) và nội dung đã soạn sẵn.                                  |
-| L4  | **Hiểu người Việt**      | Tận dụng Hán–Việt, so sánh với tiếng Việt, cảnh báo lỗi mà người Việt hay mắc (ví dụ nhầm thanh, bỏ qua lượng từ, dùng trật tự từ kiểu Việt). Đây là lợi thế mà app quốc tế không có. |
-| L5  | **Tận tâm (omotenashi)** | Dự đoán nhu cầu trước khi người học nói ra; không có ngõ cụt; lỗi cũng được xin lỗi kèm đường ra; không bao giờ làm người học thấy mình dở.                                           |
-
-### 1.3 "Giá trị thật" được đo bằng gì (và không đo bằng gì)
-
-**Đo:**
-
-- Người học **làm được điều gì mới** sau 7/30/90 ngày: đọc được bao nhiêu chữ không pinyin, nghe hiểu câu dài bao nhiêu, nói được tình huống nào. Lấy từ bài kiểm tra do hệ thống chấm xác định được, hiển thị kèm nhãn nguồn.
-- **Thời gian tới "khoảnh khắc ồ" đầu tiên** (hiểu và đọc được câu đầu tiên bằng chữ Hán): mục tiêu ≤ 90 giây từ lúc mở app lần đầu, không cần tài khoản.
-- **Tỉ lệ quay lại D7/D30** và **tỉ lệ hoàn thành một phiên ôn tập** (ghi nhận bằng analytics ẩn danh, mục 10.7).
-- **Độ chính xác của nội dung:** số lỗi nội dung người dùng báo / 1.000 lượt học; thời gian sửa.
-
-**Không đo (hoặc không phô trương):**
-
-- Số "người dùng đã học", số "giờ học" nếu chưa có thật. Số liệu giả là cách nhanh nhất để mất lòng tin.
-- Streak như một cây roi. Streak chỉ là gương soi, không phải hình phạt (mục 5.5).
-- "Điểm HSK dự đoán" nếu không có bài thi mô phỏng được hiệu chuẩn bằng dữ liệu thật. Cho tới lúc đó chỉ gọi là **"Ước lượng thô, chưa hiệu chuẩn"** hoặc không hiển thị.
-
-### 1.4 Bảy điều dự án **không bao giờ** làm (anti-hype)
-
-1. Không hứa kết quả ("HSK 4 trong 90 ngày", "nói như người bản xứ").
-2. Không nói có giáo viên/chuyên gia duyệt nếu chưa có người thật duyệt. Dùng nhãn trạng thái nội dung ở mục 7.5.
-3. Không hiển thị điểm/độ chính xác phát âm nếu không đo được. Nếu chỉ có AI nhận xét, ghi rõ là nhận xét.
-4. Không dùng dark pattern: đếm ngược giả, "chỉ còn 3 suất", làm người học thấy tội lỗi khi nghỉ, nút từ chối giấu đi.
-5. Không bán/chia sẻ dữ liệu học tập; không đưa thông tin cá nhân vào prompt của AI.
-6. Không sao chép nội dung, hình ảnh, âm thanh của đối thủ hoặc sách có bản quyền.
-7. Không công bố tính năng chưa chạy được ("sắp có" cũng phải gắn feature flag và ghi rõ chưa có).
-
-### 1.5 Ba câu hỏi kiểm tra mọi tính năng mới
-
-1. Một người học thật, có 10 phút trên xe buýt, có **làm được điều gì hơn** nhờ tính năng này?
-2. Nó có **nói thật** về những gì nó biết và không biết không?
-3. Nếu AI/mạng/nhà cung cấp bên thứ ba hỏng, người học có **vẫn đi tiếp được** không?
+1. File này là **nguồn sự thật duy nhất**. Mâu thuẫn với code/tài liệu cũ/trí nhớ → file này thắng; ghi vào `docs/decision-log.md`; nếu đổi phạm vi thì hỏi chủ dự án.
+2. **Một phiên = một task** (Phụ lục A). Không tự mở rộng phạm vi, không "tiện tay" sửa chỗ khác.
+3. **Không bịa** số liệu, nguồn, giấy phép, giáo viên, người dùng, điểm, tính năng "AI". Chưa biết → `needs_verification`.
+4. **Xong = Definition of Done (13.9)** có bằng chứng, không phải "chạy trên máy tôi".
+5. Chọn _đúng với người học_ hơn _nhanh_; _dùng được_ rồi _đẹp_ — nhưng phải đạt cả hai mới gọi là xong.
+6. **Làm liên tục, không xin phép việc độc lập.** Chỉ dừng và hỏi khi: cần secret/khóa, bật billing, thao tác production, xóa dữ liệu, đổi phạm vi, cần người thật. Bị chặn → ghi blocker, làm tiếp phần không phụ thuộc.
+7. **Cố ý KHÔNG làm:** giả chữ ký/UAT/duyệt (nội dung chưa có người thật duyệt chỉ được `auto-checked`/`owner-reviewed`); dùng mock để báo pass cho thứ chạy thật (mock chỉ để test logic, có nhãn "mô phỏng"); bỏ bằng chứng (mỗi task phải có lệnh + kết quả + ảnh ngắn).
+8. **Thứ bậc nguồn (số nhỏ thắng):** (1) quyết định chủ dự án trong `decision-log` → (2) file này → (3) ADR → (4) tài liệu chính thức bên thứ ba đã mở nguồn → (5) code hiện có (bằng chứng hiện trạng, không phải điều đúng) → (6) trí nhớ AI.
 
 ---
 
-## 2. NGƯỜI HỌC & NHU CẦU THẬT
+## 1. TẦM NHÌN & GIÁ TRỊ THẬT
 
-Ưu tiên thiết kế: **người trẻ 15–30 tuổi** dùng điện thoại là chính. Các nhóm khác được phục vụ bằng _chế độ/lộ trình/giọng điệu_ chứ không làm sản phẩm khác.
+> **Jiayou là người bạn kiên nhẫn giúp người Việt học tiếng Trung từ số 0 đến HSK 9, miễn phí, nói thật về tiến bộ, lấy người học làm trung tâm tuyệt đối.**
 
-| Nhóm                                        | Họ cần gì (JTBD)                                            | Sản phẩm đáp ứng bằng                                                                                                                                           | Điều cấm với nhóm này                                |
-| ------------------------------------------- | ----------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
-| **Người trẻ / sinh viên (trọng tâm)**       | Học vui, nhanh thấy tiến bộ, chia sẻ được, thi HSK/điểm cao | Lộ trình HSK, phiên 5–10 phút, hiệu ứng chữ tượng hình, thử thách cuối tuần, thẻ chia sẻ                                                                        | Văn phong sách giáo khoa khô, bài quá dài            |
-| **Người đi làm**                            | Giao tiếp công việc, email, gặp đối tác, ít thời gian       | Lộ trình theo ngữ cảnh (văn phòng, đàm phán, nhà máy, xuất nhập khẩu), phiên 5 phút, nhắc nhẹ giờ họ chọn                                                       | Ép streak, thông báo dồn dập                         |
-| **Du học / thi chứng chỉ**                  | Nền tảng HSK 4–6+, viết luận, nghe giảng                    | Trung tâm thi (mục 6.8), từ vựng học thuật, ghi chú ngữ pháp                                                                                                    | Hứa điểm số                                          |
-| **Ưu tiên nói/giao tiếp**                   | Nói được ngay, không sợ mắc lỗi                             | **Speaking Gym** (mục 6.6), tình huống thực tế, phát âm thanh điệu                                                                                              | Chấm điểm nghiêm khắc, làm họ mất tự tin             |
-| **Trẻ em (có phụ huynh)**                   | Học qua chơi, an toàn                                       | **Chế độ Nhí:** màu sáng, chữ lớn, nhân vật, không quảng cáo, không chat, không thu thập thông tin cá nhân ngoài mức tối thiểu, cần phụ huynh đồng ý (mục 10.6) | Bảng xếp hạng công khai, tên thật, liên kết ra ngoài |
-| **Người lớn tuổi / học chậm**               | Chữ to, ít thao tác, không áp lực                           | Cỡ chữ 100–150%, tương phản cao, tốc độ nói chậm, không giới hạn thời gian                                                                                      | Hoạt ảnh nhanh, UI dày đặc                           |
-| **Gốc Hoa / biết nghe nhưng chưa biết đọc** | Nối âm đã biết với chữ                                      | Lộ trình "nghe được – đọc chưa", bài đọc theo cấp                                                                                                               | Dạy lại từ đầu                                       |
+加油 (jiāyóu): "thêm dầu" = "cố lên".
 
-**Nguyên tắc chọn chế độ:** lần đầu hỏi một câu duy nhất "Cậu muốn học vì…?" (4–5 lựa chọn, có "Chưa biết, cứ thử đã") và **không bao giờ chặn** nếu bỏ qua. Mọi lựa chọn đổi được trong Cài đặt.
+### 1.1 Năm lời hứa (mỗi tính năng phục vụ ≥ 1; không thì không làm)
+
+| #   | Lời hứa                   | Nghĩa trong sản phẩm                                                                                                                                      |
+| --- | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| L1  | **Thật**                  | Không điểm giả, "AI" giả, hứa "HSK X sau Y ngày". Mọi số có nhãn nguồn: _Đo được / Tự đánh giá / AI nhận xét / Chưa đủ dữ liệu_.                          |
+| L2  | **Miễn phí thật**         | Không paywall, tim/năng lượng, nút "PRO" nhử. Chi phí trong ngân sách 0đ (8.6).                                                                           |
+| L3  | **Chỉ online, luôn mượt** | Cần mạng để học; tối ưu nhanh, ổn định. Không offline-first, không tải khóa học về. AI là phần thêm: tắt AI vẫn học đủ lõi.                               |
+| L4  | **Hiểu người Việt**       | Hán–Việt, so sánh tiếng Việt, cảnh báo lỗi người Việt hay mắc, giải thích tiếng Việt tự nhiên.                                                            |
+| L5  | **Tận tâm (Omotenashi)**  | Đoán nhu cầu trước; không ngõ cụt; lỗi cũng xin lỗi kèm đường ra; phục vụ như người lính sẵn sàng vì nhiệm vụ — không bao giờ làm người học thấy mình dở. |
+
+_"Chỉ online" không cấm_ **tải file do người dùng tự tạo ra** (phiếu luyện viết PDF, xuất thẻ Anki của chính họ, xuất dữ liệu cá nhân): đó là tiện ích, không phải học offline.
+
+### 1.2 Đo gì / không đo gì
+
+**Đo (ẩn danh, tắt được):** làm được điều mới sau 7/30/90 ngày (bài kiểm hệ thống chấm xác định); thời gian tới "khoảnh khắc ồ" đầu (đọc được câu Hán đầu ≤ 90 s, không tài khoản); bắt đầu/hoàn thành bài đầu; D7/D30; hoàn thành phiên ôn; nhớ sau 7 ngày; thẻ tới hạn hoàn thành; lỗi nội dung/1.000 lượt; thời gian tìm đúng bài. Ghi mẫu, kỳ đo, nguồn, giới hạn; ngưỡng chốt sau baseline.
+**Không đo/phô trương:** "người đã học", "giờ học", "% đỗ" chưa có thật; streak như cây roi; "điểm HSK dự đoán" chưa hiệu chuẩn.
+
+### 1.3 Bảy điều không bao giờ làm
+
+Hứa kết quả · nói có chuyên gia duyệt khi chưa có · hiển thị điểm phát âm không đo được · dark pattern (đếm ngược giả, tội lỗi khi nghỉ, giấu nút từ chối) · bán/chia sẻ dữ liệu học, đưa thông tin cá nhân vào prompt AI · sao chép nội dung/hình/âm thanh của đối thủ hay sách có bản quyền · công bố tính năng chưa chạy.
+
+### 1.4 Ba câu hỏi & hai lăng kính
+
+**Ba câu:** (1) người học có 10 phút trên xe buýt làm được gì hơn? (2) nó có nói thật về cái biết/không biết? (3) AI/nhà cung cấp hỏng thì vẫn đi tiếp được?
+**🏔️ Đỉnh núi:** 0→HSK9 có đứt đoạn? mỗi kỹ năng có đường học + đo riêng? có tính năng thừa/trùng/mâu thuẫn? scale thành hệ sinh thái nhiều ngôn ngữ có chừa đường?
+**🍃 Từng chiếc lá:** bấm đúp nút ghi âm? mất mạng giữa bài? 不 biến điệu? `lüè`? mic bị từ chối trên iOS? chữ tràn thẻ? bàn phím ảo che nút nộp? — mỗi tính năng có: luồng chính · ≥ 5 ca biên · lỗi · mất mạng · AI-off · rỗng · tải · a11y · hiệu năng · test.
 
 ---
 
-## 3. LỢI THẾ CẠNH TRANH (MOAT) — NHỮNG GÌ JIAYOU LÀM KHÁC
+## 2. SƯ PHẠM: CÁC NGUYÊN LÝ HỌC (từ 4 video + chuẩn HSK) → ĐI THẲNG VÀO SẢN PHẨM
 
-Chỉ chọn **những thứ đối thủ lớn khó hoặc không muốn làm**. Không cạnh tranh về số lượng nội dung hay khoản đầu tư.
+> Nguồn: ghi chú 4 video YouTube chủ dự án cung cấp 01/12/2026 (ý kiến cá nhân của người làm video, **không phải bằng chứng khoa học**; không trích số như "HSK6 sau 1 năm 2 tháng", "1.000 từ/tháng", "98% đỗ" — đó là ước tính hoặc quảng cáo). Chỉ lấy _nguyên lý_, và mỗi nguyên lý phải được kiểm bằng số đo thật của Jiayou (1.2).
 
-| #   | Lợi thế                                          | Vì sao khó bị sao chép                               | Cách chứng minh bằng sản phẩm                                                                                                                                                   |
-| --- | ------------------------------------------------ | ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| M1  | **Cầu nối Hán–Việt**                             | Cần đội am hiểu tiếng Việt. App quốc tế hiếm làm.    | Mỗi chữ/từ có "Âm Hán Việt" và "họ hàng trong tiếng Việt" (學 → _học_, 國 → _quốc_). Cảnh báo "từ giả bạn" (false friends).                                                     |
-| M2  | **Chữ tượng hình sống động**                     | Cần dữ liệu nét/nguồn gốc chuẩn và thiết kế hoạt ảnh | Chữ 日 月 山 人… "biến hình" từ hình vẽ cổ thành chữ hiện đại; kể chuyện ngắn 1–2 câu. Mnemonics theo kiểu "radical → ý nghĩa" (học từ WaniKani nhưng viết lại cho tiếng Việt). |
-| M3  | **Nói thật về tiến bộ**                          | Đối thủ có động cơ khoe số liệu                      | Bảng "Bạn đã làm được gì" với nhãn nguồn dữ liệu; không điểm phát âm giả.                                                                                                       |
-| M4  | **Luôn học được dù AI hỏng**                     | Phải thiết kế từ đầu, không thể vá sau               | Hệ thống AI nhiều tầng (mục 8) và kiểm thử "tắt hết AI" bắt buộc ở mỗi phase.                                                                                                   |
-| M5  | **Omotenashi**                                   | Là văn hóa làm sản phẩm, không phải tính năng        | Bộ quy tắc ở mục 5, kiểm tra bằng checklist trước mỗi phát hành.                                                                                                                |
-| M6  | **Văn hóa gắn với ngôn ngữ**                     | Cần thời gian chọn lọc, viết tay                     | "Một phút văn hóa" sau mỗi bài: tục ngữ, lễ tết, cách xưng hô, kiêng kỵ; không rập khuôn, không du lịch hóa.                                                                    |
-| M7  | **Miễn phí không điều kiện + minh bạch chi phí** | Đối thủ cần doanh thu                                | Trang "Jiayou vận hành thế nào và tốn bao nhiêu" (mục 8.6), công khai nguồn học liệu và giấy phép.                                                                              |
-
-**Không phải lợi thế (đừng tự lừa mình):** số từ vựng nhiều, giao diện đẹp (cần nhưng ai cũng đẹp), "AI thông minh", gamification (ai cũng có). Chúng là _điều kiện cần_, không phải lý do để người học ở lại.
+| #   | Nguyên lý (đồng thuận giữa các video)                                                                                                                                       | Biến thành tính năng                                                                                                                                                                                                 |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| P1  | **Mục tiêu trước, lộ trình sau.** Mục tiêu quyết định phân bổ thời gian (giao tiếp → nghe+nói+phát âm; thi → nghe+đọc+viết, vẫn cần nói)                                    | Onboarding 1 câu mục tiêu; Planner chia thời gian theo kỹ năng (PLAN-03); mục tiêu nhỏ nối tiếp, đổi được                                                                                                            |
+| P2  | **Một giáo trình làm xương sống; HSK làm bản đồ** cho cả người học giao tiếp lẫn thi. Không tự vẽ lộ trình khi chưa có nền; AI ≠ giáo trình                                 | Lộ trình cố định theo HSK 3.0 (không do AI sinh); AI chỉ hỗ trợ bên ngoài. Khi nhập bộ sách (Giáo trình chuẩn HSK, Hán ngữ, Boya) chỉ **tham chiếu mapping bài↔outcome**, không chép nội dung sách                   |
+| P3  | **Phát âm/Pinyin đúng ngay từ đầu, cấm "âm bồi"**; hiểu _cơ chế tạo âm_ (vị trí lưỡi, bật hơi), không bắt chước máy móc; dành 1–4 tuần xây nền; thanh 1/4 người Việt dễ sai | PRN-01…: bài khẩu hình/vị trí lưỡi (hình minh họa gốc), tuyệt đối **không dạy "đọc bồi bằng tiếng Việt"** (chỉ dùng so sánh có cảnh báo khác biệt); sổ "âm tôi hay nhầm"; luyện đơn âm tiết→2→3→câu→đoạn; ghi âm A/B |
+| P4  | **Pinyin + chữ Hán song song ngay từ đầu**; học qua bộ thủ/cấu tạo (氵=nước), **không cần thuộc 214 bộ ngay**; ~30 bộ thông dụng trước                                      | HAN: mọi từ có chữ Hán ngay bài đầu; "họ hàng bộ thủ" khi gặp chữ mới; lộ trình 30 bộ đầu                                                                                                                            |
+| P5  | **Viết tay 10–15 phút/ngày + gõ máy** (thi trên máy tính)                                                                                                                   | HAN-04 viết tay có chấm nét; **HAN-06 luyện gõ Pinyin→Hán**; phiếu luyện viết **tải về PDF** (HAN-05); hai loại bằng chứng tách nhau                                                                                 |
+| P6  | **Học từ trong cụm/câu/hội thoại**, ôn cách quãng; ngữ cảnh giúp phân biệt từ đồng âm                                                                                       | VOC: thẻ luôn kèm câu ví dụ + collocation/chunk; ôn bằng FSRS; học qua hội thoại (LES)                                                                                                                               |
+| P7  | **Học đến đâu DÙNG đến đó, nói ngay từ HSK 1**; không "đợi biết nhiều rồi mới nói"; không đợi gần thi mới luyện nghe nói                                                    | Mỗi bài kết bằng _nhiệm vụ dùng_ (nói/viết 1–2 câu); chế độ Phản xạ/Shadowing từ bài 1; Planner luôn có phần output ≥ 30%                                                                                            |
+| P8  | **Không học lệch kỹ năng** (đọc giỏi, nghe-nói yếu)                                                                                                                         | Hồ sơ năng lực theo 4 kỹ năng, cảnh báo nhẹ nhàng khi lệch; Planner cân đối                                                                                                                                          |
+| P9  | **Vòng lặp: INPUT → OUTPUT → phát hiện lỗ hổng → tra → flashcard → REVIEW → dùng lại** (video 4)                                                                            | **"Vòng Jiayou"** là xương sống UX: nghe/đọc → nói/viết → "chỗ vướng" được **bắt tự động** (từ tra, câu sai, từ chưa nói được) → _một chạm_ vào thẻ → ôn → dùng lại trong bài/nhiệm vụ mới (VOC-07)                  |
+| P10 | **Immersion 20–30 phút/ngày** nội dung thật ("tắm ngôn ngữ"): hoạt hình/sitcom → thực tế → podcast/tài liệu/báo theo cấp                                                    | Khám phá: gợi ý nội dung theo cấp qua Resource Hub (nhúng/liên kết hợp pháp) + hoạt động nội bộ đi kèm; hẹn "20 phút tắm ngôn ngữ" trong Planner                                                                     |
+| P11 | **Shadowing** (nghe → bắt chước ngữ điệu, nhịp, nhấn) và **tự diễn đạt sau khi nghe/xem** (nói trước gương, ghi âm)                                                         | SPK: Shadowing + "Kể lại 3 câu" sau mỗi bài nghe/video; ghi âm riêng tư                                                                                                                                              |
+| P12 | **Buổi học tập trung mỗi ngày, microlearning 10–15 phút**, có lịch nói cố định (vd. 30 phút/tuần với người thật)                                                            | Phiên 5–15 phút; nhắc "lịch nói tuần" (tùy chọn) + gợi ý tìm bạn luyện (cộng đồng P6) — người thật tốt hơn AI cho giao tiếp thật; AI là đối tác khi chưa có người                                                    |
+| P13 | **Thi → làm đề đúng cấp sau khi xong giáo trình, cày đề**                                                                                                                   | Trung tâm thi (6.18): sau khi xong cấp → gợi ý đề đúng cấp; phân tích lỗi theo kỹ năng                                                                                                                               |
+| P14 | **Mở rộng từ vựng theo mục tiêu cá nhân** (IT, xưởng, XNK, phim ảnh) sau nền HSK                                                                                            | Gói chủ đề ngành (Phase 6); thẻ tự thêm; lọc theo chủ đề                                                                                                                                                             |
+| P15 | Đừng hoảng vì HSK 3.0; kiến thức HSK 2.0 không lãng phí                                                                                                                     | Hiển thị mapping 2.0↔3.0 _khi đã xác minh_; người học cũ bỏ qua mục đã biết                                                                                                                                          |
 
 ---
 
-## 4. BÀI HỌC TỪ ĐỐI THỦ & TỐI ƯU LUỒNG
+## 3. NGƯỜI HỌC & LỢI THẾ
 
-> Mọi dòng trong mục này ở trạng thái **needs_verification** cho đến khi R-01 hoàn tất (xem 0.4 và Phụ lục F). Mục đích: học **cách thiết kế**, không lấy **nội dung**.
+**Ưu tiên số 1: người trẻ 15–30 tuổi**, điện thoại là chính; người 40–50 vẫn dùng dễ. Các nhóm khác phục vụ bằng chế độ/lộ trình/giọng điệu: người đi làm (5 phút, ngữ cảnh công việc, không ép streak) · du học/thi (HSK 4–6+, viết, nghe giảng) · ưu tiên nói (không chấm nghiêm khắc) · lớn tuổi/học chậm (chữ 150%, tương phản cao) · gốc Hoa (nghe được, đọc chưa) · trẻ em (Phase 5, sau R-04).
+**Mục tiêu (1 câu, bỏ qua được, đổi được):** giao tiếp · thi chứng chỉ · du học · công việc · học đều/tìm hiểu · "Chưa biết, cứ thử".
+**5 ca nghiệm thu:** (1) người mới 10 phút/ngày, Android phổ thông; (2) sinh viên cận thi; (3) người đi làm cần email/họp; (4) người lớn tuổi phóng 150% chỉ dùng bàn phím; (5) người sợ nói sai.
 
-### 4.1 Bảng học hỏi (đã biết → rủi ro → Jiayou làm)
+| Lợi thế                                           | Chứng minh                                                           |
+| ------------------------------------------------- | -------------------------------------------------------------------- |
+| M1 Cầu nối Hán–Việt                               | mỗi chữ/từ có âm Hán Việt + "họ hàng" (學→học) + cảnh báo từ giả bạn |
+| M2 Chữ tượng hình sống động + mnemonic tiếng Việt | 人 日 月 山 "biến hình"; chuyện 1–2 câu; bản tĩnh                    |
+| M3 Nói thật về tiến bộ                            | "Bạn đã làm được gì" có nhãn nguồn; không số ảo                      |
+| M4 Luôn học được dù AI hỏng                       | AI nhiều tầng + kiểm thử AI-off mỗi phase                            |
+| M5 Omotenashi + Tiểu Long                         | quy tắc §5                                                           |
+| M6 Vòng Jiayou (P9)                               | một chạm từ "chỗ vướng" → thẻ → dùng lại                             |
+| M7 Miễn phí không điều kiện, minh bạch chi phí    | trang "Jiayou vận hành thế nào"                                      |
 
-| Nguồn                                                                            | Điểm đáng học                                                                                            | Điểm yếu/rủi ro cần tránh                                                                                     | Jiayou làm                                                                                                                       |
-| -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| **Duolingo**                                                                     | Bài ngắn, vòng lặp nhanh; phản hồi tức thì; streak, nhiệm vụ ngày/tuần, bảng xếp hạng; lộ trình đơn giản | Tim/năng lượng chặn học; lo âu streak; câu dịch đôi khi thiếu tự nhiên; luyện viết chữ Hán và thanh điệu mỏng | Giữ vòng lặp ngắn và nhiệm vụ nhẹ; **bỏ tim chặn**; streak có "ngày nghỉ được phép"; chữ Hán và thanh điệu là bài riêng đầu tiên |
-| **HelloChinese**                                                                 | Lộ trình bám HSK; nhận dạng giọng nói có gợi ý thanh điệu; luyện thứ tự nét; nhân vật dễ thương          | Giới hạn bản miễn phí; nội dung cao cấp ít                                                                    | Học cách phản hồi từng âm tiết; **chỉ báo "đo được" khi có đo thật** (mục 6.6)                                                   |
-| **Baolingo**                                                                     | (Chỉ biết từ tiêu đề trang) streak, nhiệm vụ, tiến độ cho người Việt học tiếng Trung; có quảng cáo       | Chưa xác minh                                                                                                 | R-01: đi qua toàn bộ luồng, ghi số bước; **không quảng cáo**, nhất là chế độ Nhí                                                 |
-| **PandaBoo**                                                                     | _(Không có đủ thông tin chắc chắn trong bộ nhớ)_                                                         | Chưa xác minh                                                                                                 | R-01 xác định đây là app gì, tính năng nào đáng học                                                                              |
-| **Pleco**                                                                        | Tra từ cực nhanh; nhập tay; OCR; thẻ ôn SRS; từ điển có ví dụ; dùng trong đời thực                       | Giao diện cũ; là công cụ tra, không phải khóa học; nhiều tiện ích trả phí                                     | Màn tra từ ≤ 2 chạm; "chạm vào chữ trong bài để tra"; đồng bộ từ đã tra vào thẻ ôn                                               |
-| **Hanzii** (và từ điển tiếng Việt khác)                                          | Giải nghĩa tiếng Việt, Hán–Việt, mẹo nhớ                                                                 | Chưa xác minh chất lượng nội dung                                                                             | Tích hợp Hán–Việt là lõi (M1); nguồn dữ liệu có giấy phép rõ                                                                     |
-| **Skritter**                                                                     | Luyện viết chữ có SRS và phản hồi nét                                                                    | Trả phí; hơi nặng                                                                                             | Luyện viết là phần của vòng ôn tập, **không** là mô-đun tách biệt khó vào                                                        |
-| **WaniKani / Bunpro / Mochi / Anki**                                             | Mnemonic theo bộ thủ; SRS; thẻ tự soạn                                                                   | WaniKani cứng nhắc, hơi khô; Anki khó cho người mới                                                           | Mnemonic tiếng Việt, SRS (ts-fsrs) ẩn sau giao diện đơn giản; **không bắt người mới hiểu SRS**                                   |
-| **Speak / ELSA**                                                                 | Luyện nói với AI, phản hồi phát âm                                                                       | Phụ thuộc AI trả phí; chấm điểm đôi khi mờ                                                                    | Chỉ hứa thứ đo được; AI nhận xét có nhãn; vẫn luyện được khi AI tắt (nghe–nhại–so đường cao độ)                                  |
-| **Du Chinese / The Chairman's Bao**                                              | Bài đọc phân cấp, bấm vào chữ tra ngay, có audio                                                         | Phần lớn trả phí                                                                                              | Bài đọc phân cấp tự soạn/có giấy phép; chạm là tra; chế độ nghe theo từng câu                                                    |
-| **Busuu / LingoDeer / Memrise**                                                  | Cộng đồng sửa bài; bài ngữ pháp rõ; video người bản xứ                                                   | Cần cộng đồng đủ lớn mới tốt                                                                                  | Để Phase 6; trước đó dùng "báo lỗi nội dung" thay cho sửa bài của cộng đồng                                                      |
-| **Ứng dụng Nhật/Anh (Kanji Study, Lingodeer Japanese, LingQ, Language Reactor)** | Hiệu ứng chữ tượng hình; đọc/nghe với phụ đề tương tác                                                   | —                                                                                                             | Phụ đề tương tác cho video/podcast (nhúng hợp pháp, mục 7.4)                                                                     |
+_Không phải lợi thế:_ số từ nhiều, giao diện đẹp (cần nhưng ai cũng đẹp), "AI thông minh", gamification.
 
-### 4.2 Nguyên lý tối ưu "số bước" (Friction Budget)
+---
 
-Mỗi luồng quan trọng có **ngân sách bước tối đa**. Một bước = một lần người dùng phải **quyết định hoặc thao tác có chủ ý** (cuộn xem không tính). Nếu luồng vượt ngân sách, phải bỏ bớt hoặc gộp bước; nếu bước nào **không ảnh hưởng** đến kết quả, bỏ nó.
+## 4. NGHIÊN CỨU ĐỐI THỦ
 
-| Luồng                                        | Ngân sách                                                                                        | Ghi chú tối ưu                                                               |
-| -------------------------------------------- | ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
-| Mở app lần đầu → hoàn thành câu hỏi đầu tiên | ≤ **3 bước**, ≤ 90 giây, **không cần tài khoản**                                                 | Khách (guest) học ngay; mời tạo tài khoản sau khi có thành quả đầu tiên      |
-| Onboarding                                   | ≤ **5 màn**: Tên gọi → Mục tiêu → Trình độ (có "bắt đầu từ số 0") → Thời gian mỗi ngày → Bắt đầu | Mọi màn có "Bỏ qua"; đặt mặc định thông minh                                 |
-| Bắt đầu một bài mới (đã đăng nhập)           | **1 chạm** từ màn Học                                                                            | Nút "Tiếp tục" luôn tới đúng chỗ dừng                                        |
-| Bắt đầu phiên ôn tập                         | **1 chạm**                                                                                       | Nút ôn nổi bật nhất trên Trang chủ khi có thẻ đến hạn                        |
-| Một câu hỏi (trả lời → phản hồi → tiếp)      | **2 chạm**                                                                                       | Tự động chuyển nếu đúng sau ≤ 1,2 s; sai thì giải thích ngắn rồi chạm "Tiếp" |
-| Tra từ                                       | ≤ **2 chạm**                                                                                     | Từ bất kỳ chữ nào đang hiển thị                                              |
-| Đăng ký/đăng nhập                            | ≤ **3 bước**                                                                                     | Email magic link hoặc Google; không bắt đặt mật khẩu mạnh phức tạp           |
-| Chuyển lộ trình/mục tiêu                     | ≤ **3 chạm**                                                                                     | Trong Cài đặt                                                                |
-| Báo lỗi nội dung                             | ≤ **2 chạm**                                                                                     | Nút cờ cố định trên mọi thẻ                                                  |
+### 4.1 Luật
 
-**Cách kiểm tra:** với mỗi luồng, quay màn hình, đếm số chạm, ghi vào `docs/friction-log.md`. Vượt ngân sách = lỗi thiết kế, xử lý như bug.
+**Chỉ học** cách thiết kế luồng, bố cục, số bước, cách tạo động lực. **Cấm** sao chép từ vựng, câu, audio, hình, kịch bản, văn bản, tên bộ thẻ; không đưa dữ liệu crawl của họ vào repo/DB/prompt. Con số trên trang đối thủ (học viên, thẻ, % đỗ) **không được trích làm dữ kiện**. Mỗi nhận định ghi nguồn: _ảnh chụp chủ dự án 01/12/2026_ / _tự dùng thử (thiết bị, ngày)_ / _trang hãng mô tả_; chưa tự dùng thử = `needs_verification`.
 
-### 4.3 Câu hỏi cần trả lời khi đi audit một tính năng của đối thủ (dùng trong R-01)
+### 4.2 Trạng thái nghiên cứu (nói thật)
 
-1. Mục tiêu thật của tính năng với người học là gì?
-2. Họ dùng bao nhiêu bước? Bước nào **thừa** (không đổi kết quả)? Bước nào **thiếu** (người dùng bối rối, không biết đang ở đâu, không biết làm gì tiếp)?
-3. Phản hồi có **nhanh, rõ, và nói thật** không?
-4. Khi thất bại (sai, mất mạng, hết quota) thì chuyện gì xảy ra?
-5. Có dark pattern không?
-6. Jiayou làm **ít hơn nhưng tốt hơn** được không?
+- ✅ 01/12/2026: **WaterCrawl đã chạy thật** (self-host Docker, bản clone `C:\Users\LENOVO\tools\watercrawl`, ngoài repo) và crawl cấu trúc trang công khai của **Baolingo** (render JS được), **Hanbeego**, **HiHSK**, **HelloChinese** (mỗi site 4 trang, sau khi đọc `robots.txt`). Chỉ trích cấu trúc; dữ liệu thô đã xóa. Kết quả → `docs/research/competitors.md`.
+- ✅ Spage: chỉ ảnh chụp + một lần đọc trang chủ; **không crawl** vì `robots.txt` ghi `ai-train=no`.
+- ✅ Ảnh chụp của chủ dự án (bảng 4.3).
+- ❌ Chưa **tự dùng thử trên thiết bị** (số bước thật = `needs_verification`); Duolingo, Pleco, Hanzii, Du Chinese, Skritter chưa xem; trang sau đăng nhập (bài học, ôn, nói) không crawl được. → task **F-02** còn mở một phần (4.5).
+
+### 4.3 Quan sát từ ảnh → pattern
+
+| Sản phẩm                                    | Quan sát                                                                                                                                                                                                                                                | Học                                                                                                                          | Tránh                                                                                                                       |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Spage (nền sáng)                            | thanh bên nhóm rõ; hero 1 câu hứa + "Học thử ngay" (5 phút, không tài khoản); thẻ mẫu hiện phản hồi chấm từng câu; từ vựng theo chủ đề dạng lưới thẻ biểu tượng                                                                                         | học thử trước đăng nhập; **cho xem phản hồi mẫu ngay trang đầu**; lưới chủ đề dễ quét                                        | số "người đã học" khó kiểm; điều hướng quá nhiều mục                                                                        |
+| Baolingo (nền tối)                          | thanh bên đủ kỹ năng; "Bộ thẻ của tôi" có trạng thái rỗng + CTA; bộ thẻ theo HSK 3.0 màu riêng từng cấp; chat nổi; nút PRO; banner tải app                                                                                                              | **màu nhận diện từng cấp**; rỗng có hành động; Nghe chép + Shadowing riêng                                                   | nhiều khối cạnh tranh; chat nổi; PRO nhử                                                                                    |
+| HiHSK (nền tối)                             | hero + thẻ từ mẫu 你好 có nút Nghe; lưới 12 mục; thẻ cấp chia 4 hoạt động (Từ vựng · Hội thoại · Đọc hiểu · Bài tập); video hướng dẫn                                                                                                                   | **thẻ cấp 4 hoạt động**; thẻ từ mẫu ở hero                                                                                   | "98% đỗ", "50.000+" vô căn cứ; 12 mục ngay đầu                                                                              |
+| Hanbeego (nền sáng)                         | dashboard streak, **ô tra từ ngay trang chủ**, bài đề xuất, thử thách ngày, xếp hạng, khối đối tác; **trang "Bản quyền nội dung"** công khai (mục Học liệu/Công nghệ/Hình minh họa/Phát âm/Báo lỗi); trang giá: "mở khóa HSK 2–9, AI Tutor" trả một lần | tra từ ở trang chủ; nhiệm vụ ngày nhỏ; **trang ghi công nguồn minh bạch** (khớp M7)                                          | trang quá dày; quảng cáo đối tác; lộ tên người xếp hạng; **khóa HSK 2–9 sau paywall** (điểm Jiayou miễn phí thật khác biệt) |
+| Baolingo — trang sau đăng nhập (WaterCrawl) | "Chào mừng trở lại" → Ôn tập nhanh → lịch **90 ngày gần nhất** → Mốc thưởng → Bảng xếp hạng; trang Nhiệm vụ hàng ngày; có Cửa hàng; trang giá Miễn phí/Premium                                                                                          | "Ôn tập nhanh" ngay trang chủ; lịch heatmap 90 ngày; nhiệm vụ ngày riêng                                                     | cửa hàng + Premium; xếp hạng + "Người vừa hoàn thành" (lộ người khác)                                                       |
+| HiHSK — trang con (WaterCrawl)              | trang **Bảng phát âm** (hướng dẫn tra cứu + ký hiệu 4 thanh); trang **Cây gia phả chữ Hán** (tách bộ nghĩa và gốc âm) + FAQ; trang **Đọc truyện thành ngữ** (bài dài + FAQ)                                                                             | **trang tham khảo phát âm riêng**; **"cây gia phả" bộ nghĩa/gốc âm** giúp nhớ chữ (khớp M2, P4); mỗi trang kết bằng FAQ ngắn | trang SEO nhồi chữ; bài dài không phân cấp                                                                                  |
+| HelloChinese (WaterCrawl)                   | trang chủ một cột + Privacy/Terms/Contact; điều khoản nêu gói trả phí                                                                                                                                                                                   | trang pháp lý ngắn, rõ mục                                                                                                   | không có học thử trên web                                                                                                   |
+
+### 4.4 Tám nguyên lý áp dụng
+
+1. Một lời hứa + một nút "Học thử" + một phản hồi mẫu thật. 2. Học thử không tài khoản; mời tài khoản _sau_ thành quả đầu. 3. Tra từ ở mọi nơi + ô tra ở Hôm nay; lưu thẻ ≤ 2 chạm. 4. "Hôm nay" = tiếp tục + ôn đến hạn + 1 gợi ý, ≤ 3 nhiệm vụ, có lý do ngắn. 5. Lưới cấp có màu riêng + thẻ 4 hoạt động + trạng thái thật (chưa có/thử nghiệm/đã duyệt). 6. Nghe chép và Shadowing tách luồng. 7. Rỗng luôn có hành động; không chat nổi/popup. 8. Tiến bộ có chứng cứ thay số ảo. 9. **Ôn tập nhanh 1 chạm ngay trang chủ** + lịch 90 ngày (không nhắc ngày bỏ lỡ). 10. **Trang "Nguồn & bản quyền học liệu"** công khai (nguồn, giấy phép, ai duyệt, cách báo lỗi) — Jiayou làm _đầy đủ hơn_ Hanbeego. 11. **Trang tham khảo phát âm** (bảng + 4 thanh) và **"cây gia phả" chữ Hán** (bộ nghĩa/gốc âm) làm lối vào học tự do. 12. **Điểm khác biệt có thể nói thẳng:** HSK 2–9 _không_ sau paywall; không cửa hàng, không Premium.
+
+### 4.5 Task F-02 — cách đã chạy WaterCrawl & lưu ý khi chạy lại
+
+**Đã làm 01/12/2026 (ghi để lặp lại):** Windows, Docker Desktop. Hai lỗi phải xử lý ở bản clone: (1) image `minio/minio` đã bị gỡ khỏi Docker Hub/quay.io → trong `docker/docker-compose.yml` đổi sang `bitnamilegacy/minio:2024.11.7` (volume `minio-data:/bitnami/minio/data`, bỏ `command`); (2) Git Windows đổi script sang CRLF làm nginx lỗi `set: illegal option` → `sed -i 's/\r$//'` các file `.sh/.conf/.template` rồi `docker compose restart nginx`. Tạo user + `TeamAPIKey` cục bộ bằng `manage.py shell`, gọi `POST /api/v1/core/crawl-requests/` (header `X-API-KEY`; `spider_options.max_depth/page_limit`, `page_options.wait_time/only_main_content/include_links`). Sau khi xong: xóa dữ liệu thô, `docker compose stop`. Key/mật khẩu chỉ là của bản thử cục bộ, không ghi vào tài liệu.
+
+**Runbook chuẩn (để lặp lại hoặc mở rộng):**
+WaterCrawl (`github.com/watercrawl/watercrawl`; Python/Django/Scrapy/Celery; self-host Docker; giấy phép "WaterCrawl License = MIT + vài hạn chế" → **đọc LICENSE trước khi dùng**, ghi vào `docs/licenses.md`).
+
+1. **Cách ly:** clone **ngoài** repo Jiayou (vd. `C:\Users\LENOVO\tools\watercrawl`), không thêm vào dependency của Jiayou, không đụng repo/tài khoản Compass/EnVi. Cần Docker Desktop đang chạy. Lệnh: `git clone https://github.com/watercrawl/watercrawl.git` → `cd watercrawl/docker` → `copy .env.example .env` → `docker compose up -d` → mở `http://localhost` (chạy `localhost` thì không cần sửa MinIO; nếu dùng domain/IP khác phải sửa `MINIO_EXTERNAL_ENDPOINT`, `MINIO_BROWSER_REDIRECT_URL`, `MINIO_SERVER_URL`). **Không** mở cổng ra ngoài Internet; đừng commit `.env`.
+2. **Phạm vi crawl:** chỉ trang công khai, độ sâu thấp (≤ 2), tốc độ chậm, **tôn trọng `robots.txt` và điều khoản**; trang SPA (Baolingo…) có thể cần render JS — nếu công cụ không lấy được thì dùng trình duyệt thật + ảnh chụp, **không vượt rào đăng nhập/tường phí**.
+3. **Chỉ lưu:** cấu trúc điều hướng (sitemap rút gọn), cây heading, danh sách thành phần trang (CTA, thẻ, khối), ảnh chụp bố cục, số bước của từng luồng. **Không lưu** từ vựng, câu, audio, bài, ảnh học liệu. Lưu vào `docs/research/<tên-app>.md` + `docs/research/shots/` (ảnh chụp chỉ để tham khảo nội bộ, không đưa vào bản phát hành).
+4. Mỗi app × mỗi luồng (học thử, bài đầu, tra từ, ôn, nói, thi, đăng ký): ghi _thiết bị, ngày, cách thu, số bước, bước thừa/thiếu, phản hồi nhanh-rõ-thật?, thất bại thì sao?, dark pattern?, Jiayou làm ít hơn nhưng tốt hơn thế nào_.
+5. Đầu ra: `docs/research/competitors.md` (bảng so sánh) + cập nhật `friction-log.md`. Xong khi mỗi app trong danh sách (Baolingo, Hanbeego, HiHSK, HelloChinese, Duolingo, Spage, Pleco, Hanzii, Du Chinese, Skritter) có ≥ 1 luồng được ghi nguồn thật. Nếu Docker/WaterCrawl không chạy được → ghi lý do và dùng trình duyệt + ảnh chụp.
 
 ---
 
 ## 5. THIẾT KẾ CẢM XÚC & TẬN TÂM (OMOTENASHI)
 
-### 5.1 Nguyên tắc
+**Nguyên tắc:** _Nhớ_ (về đúng chỗ dừng) · _Đoán_ (gợi ý việc kế, luôn có lối thoát) · _Khiêm nhường_ (lỗi là của hệ thống: một câu xin lỗi + đường đi tiếp) · _Không làm phiền_ (thông báo ít, đúng giờ chọn) · _Chăm chút nhỏ nhất_ (1px, đường cong chuyển động, một từ).
 
-Omotenashi là phục vụ bằng cách **đoán trước điều khách cần, không đợi khách yêu cầu, và không mong được đền đáp**. Trong sản phẩm số điều đó nghĩa là:
+**Màn tên gọi:** "Tớ nên gọi cậu là gì nhỉ?" — 1–24 ký tự Unicode, escape khi hiển thị, từ chối chuỗi chỉ ký tự điều khiển; xưng hô mặc định **Tớ–Cậu** (_Mình–Bạn, Em–Anh/Chị, Tôi–Bạn, Tự nhiên_); có Bỏ qua. Lời chào mẫu: **"Chào Mutsugi! Tớ chúc cậu thuận buồm xuôi gió. Good luck with your studies, Jiayou! 加油!"** (biến thể theo thời điểm, chọn xác định theo ngày, ở `content/copy/greetings.vi.json`).
 
-- **Nhớ:** quay lại là thấy đúng chỗ dừng, không phải tìm.
-- **Đoán:** gợi ý việc tiếp theo hợp lý nhất, nhưng **luôn cho lối thoát**.
-- **Khiêm nhường:** khi sai là lỗi của hệ thống, xin lỗi bằng một câu và đưa **đường đi tiếp**.
-- **Không làm phiền:** thông báo ít, đúng giờ người học chọn.
-- **Chăm chút nhỏ nhất:** khoảng cách 1px, đường cong chuyển động, một từ trong câu thông báo.
+**Giọng điệu:** ấm, trong sáng, câu ngắn. Khen cụ thể ("Cậu nhận ra thanh 3 đúng 4/5 lần"). Sai → "Gần đúng rồi! Thanh này nghe cao hơn một chút." Lỗi hệ thống → "Xin lỗi cậu, phần này đang trục trặc. Cậu có thể [ôn bài đã học] trong lúc tớ sửa." Mọi chuỗi trong i18n.
 
-### 5.2 Màn hỏi tên gọi (bắt buộc)
+**Khoảnh khắc đáng nhớ:** bài đầu chữ **人** biến hình (âm _rén_, Hán–Việt _nhân_) · "Một phút văn hóa" sau mỗi bài · mốc 100 chữ/500 từ chúc mừng khiêm tốn + tục ngữ · quay lại sau nghỉ "Mình ôn nhẹ 5 thẻ trước nhé?" (không nhắc ngày bỏ lỡ) · ngày lễ (ngày đã kiểm chứng).
 
-Sau đăng nhập (hoặc sau câu hỏi đầu tiên với khách), màn đầu tiên hỏi:
+**Streak:** số ngày có học, có ngày nghỉ được phép (1–2/tuần); mất streak lặng lẽ bắt đầu lại + "Chuỗi dài nhất"; ≤ 3 nhiệm vụ ngày, đều là học thật; thưởng cosmetic; không xếp hạng công khai mặc định. XP/streak mô tả thói quen, **không** là bằng chứng năng lực.
 
-> **"Tớ nên gọi cậu là gì nhỉ?"**
-> [ô nhập: tên/biệt danh] · gợi ý nhỏ: "Tên thật, biệt danh hay gì cũng được nhé."
+**Tiểu Long 小龙** (nhân vật gốc, rồng con son cam, bụng vàng, cầm cọ; SVG tự vẽ 01/12/2026, chưa qua họa sĩ): 8 trạng thái `idle, happy, cheer, think, oops, sleep, wave, focus`; API ở `packages/ui/mascot`. Xuất hiện ở khoảnh khắc có ý nghĩa; không che nội dung; có bản tĩnh khi giảm chuyển động; `oops` = ngộ nghĩnh, không chê bai; không giống nhân vật có bản quyền.
 
-Quy tắc:
-
-- Độ dài 1–24 ký tự, cho phép chữ cái Unicode (kể cả tiếng Việt, Hán, Nhật), số, khoảng trắng, dấu gạch. **Lọc/escape** khi hiển thị (chống XSS), từ chối chuỗi chỉ gồm ký tự điều khiển.
-- Cho chọn **cách xưng hô** (mặc định "Tớ – Cậu"): _Tớ–Cậu_, _Mình–Bạn_, _Em–Anh/Chị_ (hệ thống gọi người học là anh/chị/bạn), _Tôi–Bạn_ (trang trọng), _Tự nhiên_ (tránh đại từ). Lưu `address_style` trong hồ sơ.
-- Chế độ Nhí dùng "Mình – Bạn nhỏ" hoặc tên + "ơi".
-
-**Lời chào mẫu (Mutsugi):**
-
-> **"Chào Mutsugi! Tớ chúc cậu thuận buồm xuôi gió. Good luck with your studies, Jiayou! 加油!"**
-
-Lời chào có **biến thể theo thời điểm** (sáng/trưa/tối, quay lại sau nghỉ, đạt mốc), lưu trong `content/copy/greetings.vi.json` (xem Phụ lục D), chọn **xác định theo ngày** (không random hoàn toàn) để tránh lặp ngày này qua ngày khác mà vẫn kiểm thử được.
-
-### 5.3 Vi mô tả (microcopy) — giọng điệu
-
-- **Ấm, gần gũi, trong sáng**, không lên giọng dạy đời, không hoa mỹ quá mức. Một câu ngắn hơn hai câu.
-- **Khen cụ thể** ("Cậu đã nhận ra thanh 3 đúng 4/5 lần") thay vì khen chung ("Tuyệt vời!").
-- **Sai** → "Gần đúng rồi! Thanh này nghe cao hơn một chút." (không "Sai!", không biểu tượng đỏ chói).
-- **Lỗi hệ thống** → "Xin lỗi cậu, phần này đang trục trặc. Cậu có thể [ôn bài đã học] trong lúc tớ sửa."
-- **Mọi chuỗi chữ** nằm trong tệp i18n, không hard-code. Chế độ Nhí có bộ chuỗi riêng.
-
-### 5.4 Khoảnh khắc đáng nhớ (làm kỹ, ít mà sâu)
-
-| Khoảnh khắc               | Thiết kế                                                                                                                                                         |
-| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Bài học đầu tiên**      | Chữ **人** hiện từ nét vẽ người đứng, "biến hình" thành chữ, kèm âm _rén_ và Hán–Việt _nhân_. Một câu: "Người Trung Hoa cũng vẽ người như cậu vẽ người que vậy." |
-| **Chữ tượng hình**        | Hoạt ảnh biến hình có thể **tắt** (giảm chuyển động); luôn có phiên bản tĩnh.                                                                                    |
-| **Mỗi bài xong**          | "Một phút văn hóa" (1–3 câu + 1 ảnh/âm thanh), có nút "Bỏ qua" và nút báo lỗi.                                                                                   |
-| **Mốc 100 chữ/ 500 từ**   | Màn chúc mừng khiêm tốn, kèm câu tục ngữ liên quan; thẻ chia sẻ tạo bằng client, không có dữ liệu cá nhân ngoài tên gọi.                                         |
-| **Quay lại sau nghỉ dài** | "Chào mừng cậu quay lại. Mình ôn nhẹ 5 thẻ trước nhé?" — **không nhắc** số ngày bỏ lỡ.                                                                           |
-| **Ngày lễ**               | Tết Nguyên Đán, Trung Thu, Thanh minh… một lời chúc bằng tiếng Trung + giải nghĩa (đã kiểm chứng ngày tháng, không đoán).                                        |
-| **Lời chào cuối ngày**    | "Hôm nay thế là đủ rồi. Ngủ ngon nhé, hẹn gặp lại." (tắt được)                                                                                                   |
-
-### 5.5 Streak, nhiệm vụ, phần thưởng — nhẹ và không tội lỗi
-
-- Streak = **số ngày có học**, có **"ngày nghỉ được phép"** (mỗi tuần tự động 1–2 ngày, người học chỉnh được). Mất streak không hiện màn hình khóc lóc; chỉ lặng lẽ bắt đầu lại, kèm "Chuỗi dài nhất của cậu: N ngày".
-- Nhiệm vụ ngày: tối đa **3**, hoàn thành bằng việc học thật (không nhiệm vụ "mở app").
-- Phần thưởng cosmetic (huy hiệu, chủ đề màu), **không** liên quan tiền.
-- Không bảng xếp hạng công khai mặc định; nếu có, chỉ "bạn bè đã chọn" và tắt được.
-
-### 5.6 Chăm chút đến từng pixel (pixel-perfect)
-
-- Lưới **4px**, khoảng cách theo token (mục 11). Không giá trị tuỳ tiện.
-- **Zoom 400% + 200% + thu nhỏ 50%** khi duyệt; kiểm tra căn lề chữ Hán – pinyin – tiếng Việt cùng dòng.
-- Kiểm tra tiếng Việt có dấu chồng (ệ, ữ, ặ…) không bị cắt ở `line-height` thấp.
-- Chụp ảnh so sánh (visual regression) cho các trang chính ở 3 kích thước (mục 12.5). Sai lệch > 0,1% khi không có chủ ý = lỗi.
-- Mỗi trang phải có đủ trạng thái: **đang tải, rỗng, lỗi, thành công, mất mạng** (mục 11.7).
-
-### 5.7 Checklist omotenashi trước mỗi phát hành (bắt buộc)
-
-- [ ] Có "Tiếp tục" đúng chỗ dừng.
-- [ ] Không có ngõ cụt: mọi lỗi có ít nhất một hành động tiếp theo.
-- [ ] Không có từ ngữ làm người học thấy mình dở.
-- [ ] Không bắt đăng ký trước khi họ thấy giá trị.
-- [ ] Mọi hoạt ảnh có thể tắt; có phiên bản tĩnh.
-- [ ] Thông báo tuân thủ giờ yên tĩnh.
-- [ ] Có đường báo lỗi nội dung từ mọi thẻ.
+**Checklist omotenashi trước phát hành:** ☐ "Tiếp tục" đúng chỗ dừng ☐ không ngõ cụt ☐ không từ làm người học thấy dở ☐ không bắt đăng ký trước khi thấy giá trị ☐ hoạt ảnh tắt được ☐ thông báo tuân giờ yên tĩnh ☐ báo lỗi nội dung từ mọi thẻ.
 
 ---
 
-## 6. PHẠM VI SẢN PHẨM & CHỨC NĂNG
+## 6. ĐẶC TẢ CHỨC NĂNG (mỗi mục: Job → Lõi → Tối ưu → Biên/lỗi → AI-off → Đo → Test)
 
-### 6.1 Quyết định phạm vi hiện tại
+**Nguyên tắc chung:** làm _lõi_ trước (đủ dùng, đúng, có fallback) rồi _tối ưu_. Một lesson engine, một audio player, một lớp tra từ, một attempt model, một bộ UI dùng chung. Chữ hiển thị: Hán (to) → pinyin → Việt → Hán–Việt → ví dụ; bật/tắt từng lớp.
 
-- **Chỉ học trực tuyến.** Không có tải bài/khóa học về học ngoại tuyến. Cờ `offline_learning` luôn **tắt** và nằm trong danh sách "chưa làm" (mục 14.3). Lý do: giảm độ phức tạp đồng bộ, bản quyền nội dung, và vì AI/nội dung cần được cập nhật chính xác.
-- **Hành vi khi mất mạng** _không phải tính năng offline_, mà là **lòng tốt tối thiểu**:
-  1. Giữ câu trả lời của phiên hiện tại trong bộ nhớ trình duyệt (tối đa vài phút/một phiên), hiển thị "Mất kết nối, tớ giữ giúp cậu phần vừa làm."
-  2. Tự gửi lại khi có mạng; nếu quá hạn, hỏi người học có muốn bỏ.
-  3. Trang "Đang ngoại tuyến" nhẹ, giải thích và có nút "Thử lại".
-  4. Service worker chỉ phục vụ **khung ứng dụng (app shell) cho PWA** và trang ngoại tuyến, **không** cache nội dung bài học.
-- **Đa nền tảng:** web responsive + PWA cài được. Không làm app native ở giai đoạn này.
-- **Ngôn ngữ giao diện:** tiếng Việt (chính), tiếng Anh (phụ, Phase 5+).
-
-### 6.2 Bản đồ mô-đun
+### 6.0 Bản đồ & vòng Jiayou
 
 ```
-Trang chủ ─ Học (lộ trình) ─ Ôn tập (SRS) ─ Luyện (Chữ/Phát âm/Nói) ─ Khám phá (Đọc/Nghe/Video) ─ Tôi (Tiến bộ/Cài đặt)
-                │                │                │                         │
-                └── Từ điển & Tra nhanh (xuyên suốt: chạm chữ nào cũng tra được) ──┘
+Hôm nay ─ Học ─ Ôn ─ Luyện (Chữ/Phát âm/Nói) ─ Khám phá (Đọc/Nghe/Video/Tài nguyên) ─ Tôi
+          └──── Tra từ & Từ điển: chạm chữ nào cũng tra được; ô tra ở Hôm nay ────┘
+VÒNG JIAYOU: INPUT(nghe/đọc) → OUTPUT(nói/viết) → "CHỖ VƯỚNG" tự bắt → 1 chạm vào thẻ → ÔN(FSRS) → DÙNG LẠI trong bài/nhiệm vụ mới
 ```
 
-| Mô-đun                              | Mô tả ngắn                                                   | Phase |
-| ----------------------------------- | ------------------------------------------------------------ | ----- |
-| Onboarding + tên gọi                | Mục 5.2, 4.2                                                 | P1    |
-| Lộ trình học (Path)                 | Cấp độ → Chặng → Bài → Thẻ; bắt đầu từ "Chưa biết gì"        | P1    |
-| Ôn tập SRS                          | ts-fsrs; mỗi thẻ có chữ/pinyin/nghĩa/Hán–Việt/ví dụ/âm thanh | P1    |
-| Bộ luyện Pinyin & thanh điệu        | Nghe–phân biệt–nhại; mini-game thanh 1–4, nhẹ                | P1    |
-| Từ điển & Tra nhanh                 | CC-CEDICT + Hán–Việt; chạm chữ để tra                        | P1–P2 |
-| Luyện viết chữ Hán                  | Thứ tự nét, vẽ tay, SRS viết                                 | P2    |
-| Đọc phân cấp                        | Bài đọc, chạm tra, audio, thử thách hiểu                     | P2    |
-| Nghe/Podcast/Video                  | Nhúng hợp pháp, phụ đề tương tác, nghe theo câu              | P3    |
-| Speaking Gym                        | Mục 6.6                                                      | P3    |
-| Trung tâm thi                       | Mục 6.8                                                      | P4    |
-| Tiến bộ & hồ sơ                     | "Bạn đã làm được gì" có nhãn nguồn                           | P1→P4 |
-| Chế độ Nhí / phụ huynh              | Mục 2, 10.6                                                  | P5    |
-| Cộng đồng nhẹ (chia sẻ thẻ, bạn bè) | Tùy chọn, tắt mặc định                                       | P6    |
+"Chỗ vướng" được bắt từ: từ vừa tra, câu trả lời sai, từ không nói/viết được trong nhiệm vụ, từ đánh dấu ở bài đọc/video. Hiển thị nhẹ ("Thêm 3 chỗ vướng vào thẻ ôn?") — người học chọn, không tự nhồi.
 
-### 6.3 Vòng học một bài (lesson loop)
+### 6.1 VOC — Từ vựng (đặc tả sâu)
 
-1. **Giới thiệu 1–2 điều mới** (chữ hoặc từ hoặc mẫu câu) kèm chuyện nhớ/Hán–Việt.
-2. **Nhận biết** (chọn đúng) → **Gợi nhớ** (gõ pinyin hoặc chọn chữ) → **Nghe** → **Dùng trong câu**.
-3. **Củng cố:** các thẻ vừa sai quay lại cuối bài (không quá 2 lần).
-4. **Kết thúc:** tóm tắt "Cậu vừa học được…", một phút văn hóa, nút "Học tiếp / Nghỉ".
+**Job:** biết nghĩa + cách dùng + cách nghe/nói/viết của một từ, nhớ lâu, dùng được trong câu mới.
 
-Mỗi bài **5–8 phút**, 8–16 tương tác. Không quá 3 loại câu hỏi mới trong một bài. Không có câu hỏi "bẫy". Mọi câu hỏi phải có đáp án xác định, kiểm tra bằng bộ kiểm tra nội dung (mục 7.6).
+**A. Mô hình dữ liệu (`LexemeSense`, mỗi _nghĩa_ một bản ghi, không gộp theo chữ):** `senseId, headword(Giản), headwordTrad?, pinyin(dấu), pinyinNumeric, audioNormal, audioSlow?, posTag, measureWord?, meaningVi, meaningVi_short, hanViet?, hanVietNote, falseFriendWarning?, register(trang trọng/khẩu ngữ), level(registry+cấp), topics[], collocations[] (cụm cố định), chunks[] (khuôn câu), examples[3] (hán, pinyin, việt, audio, độ khó, nguồn/license), images[]? (nguồn, license, alt), mnemonicVi?, radicals/components, strokeRef?, relatedWords[] (đồng nghĩa/trái nghĩa/dễ nhầm), source, license, status(7.5), version`.
+**B. Thẻ từ (màn xem một từ) — bố cục:** Hán lớn + nút 🔊 thường/chậm + pinyin · **ảnh** (nếu có) · nghĩa Việt ngắn (+ mở rộng) · Hán–Việt + họ hàng · loại từ/lượng từ · **Collocation & chunk** (3–6 cụm hay gặp, có nghe) · **3 câu ví dụ** từ dễ→khó (nghe được, bật/tắt pinyin/Việt, chạm từ trong câu để tra) · "Dễ nhầm với…" · mnemonic/bộ thủ + nút "xem nét/luyện viết" · nút **Nghe thêm ngữ cảnh thật** (link-out YouGlish/Forvo, 6.1.E) · nút Lưu vào bộ thẻ · nút Báo lỗi.
+**C. Ảnh:** chỉ cho từ cụ thể (danh từ, hành động); từ trừu tượng dùng icon cảnh/không ảnh — **ảnh là phụ, thiếu thì thẻ vẫn đủ**. Nguồn hợp lệ: (1) minh họa gốc phong cách Tiểu Long; (2) ảnh CC0/miền công cộng (Wikimedia Commons, Openverse — lọc theo license; ghi tác giả + license); (3) ảnh AI tạo có giấy phép rõ. **Không** lấy ảnh từ app/sách đối thủ hay Google Images. WebP ≤ 30 KB, kích thước cố định (không layout shift), lazy-load, `alt` tiếng Việt có nghĩa; có tùy chọn "Ẩn ảnh" (tiết kiệm dữ liệu).
+**D. Âm thanh:** giọng người thật khi có; trước đó TTS gắn nhãn **"Giọng máy"** (kiểm điều khoản); thiếu audio → hiện "Chưa có âm thanh" + vẫn học được; âm thiết bị (speechSynthesis) chỉ là lựa chọn bổ sung, có nhãn. Tốc độ 0.75/1/1.25 (không đổi cao độ nếu hỗ trợ). Không tự phát khi vào trang.
+**E. Nghe collocation/ngữ cảnh thật (YouGlish & tương tự):** Jiayou **không tải/rehost** clip. Cách làm: (1) nút "Nghe thêm ngữ cảnh" mở **YouGlish** theo từ/cụm (dạng `https://youglish.com/pronounce/<từ>/chinese` — _cần xác minh đường dẫn, độ phủ tiếng Trung, điều khoản_), mở tab mới hoặc nhúng widget chính thức **theo click** nếu điều khoản cho phép; (2) Forvo (link tìm kiếm) cho phát âm người bản xứ; (3) nếu chỉ kiểm được link tìm kiếm thì gắn nhãn **"Tìm thêm ví dụ"**, không khẳng định có clip cụ thể; (4) kiểm link định kỳ (`ok/redirect/stale/broken`); (5) luôn có **phương án nội bộ tương đương** (3 câu ví dụ có audio) để học khi link ngoài hỏng; (6) trong bài tập nghe, chỉ giữ link-out ở _sau_ khi làm xong (không lộ đáp án).
+**F. Flashcard kiểu Anki — các loại thẻ (card templates):** (1) **Nhận mặt chữ** Hán→nghĩa; (2) **Nghe→nghĩa** (audio trước); (3) **Gợi nhớ chủ động** nghĩa Việt→nhớ Hán/pinyin (gõ pinyin hoặc chọn); (4) **Cloze** điền từ vào câu ví dụ (ẩn từ khóa, hiện nghĩa câu); (5) **Collocation** ghép cụm / điền vế còn lại; (6) **Nói to** (nhìn nghĩa+ảnh → nói → xem đáp án → tự chấm hoặc so playback); (7) **Viết** (từ trí nhớ, 6.4). Mỗi thẻ: mặt trước/sau cấu hình được; **thử nhớ trước khi lật**; 4 nút **Quên/Khó/Nhớ/Dễ** (có tooltip giải thích); phím tắt 1–4/Space; hoàn tác lượt vừa chấm; "chôn thẻ anh em" (không ôn 2 thẻ cùng từ liền nhau); thẻ _mới_ giới hạn/ngày (mặc định 10–15, chỉnh được); trần ôn/ngày, giải thích khi backlog tăng ("Tớ chia nhỏ giúp cậu"); chế độ "ôn nhanh 5 thẻ".
+**G. SRS:** `ts-fsrs` (đã ghim 5.2.0, ADR-001); lưu bất biến mỗi lượt: `reviewId, cardId, timestamp, rating, reviewMode, algorithmVersion`; nộp lại 1 lượt chỉ cập nhật 1 lần (idempotency); lịch tính lại theo thứ tự ổn định; hai thiết bị cùng thẻ → hợp nhất theo thời điểm sự kiện, giải thích xung đột. Tách bằng chứng _nhận diện / nghe / sản sinh_. Cùng một nghĩa không nhân bản thẻ khi lưu từ nhiều bài.
+**H. Bộ thẻ & quản lý:** bộ có sẵn theo cấp/chủ đề (HSK 1…, giao tiếp, công việc, du học…) · bộ cá nhân · thêm thủ công (Hán/pinyin tự gợi ý + nghĩa + câu) · "Thêm từ chỗ vướng" 1 chạm · lọc cấp/chủ đề/trạng thái (mới, đang học, thuộc, khó) · tạm ngưng/bỏ khỏi ôn · sắp xếp lại · tìm trong bộ thẻ.
+**I. Nhập/xuất (tận dụng Anki, miễn phí, không khóa người dùng):** **Xuất** bộ thẻ của chính người dùng ra `.csv/.tsv` (UTF-8, cột: Hán, pinyin, nghĩa, Hán–Việt, ví dụ, ghi chú, tag) để nhập vào Anki; tùy chọn `.apkg` kèm audio **chỉ khi** quyền audio/hình cho phép phân phối (nếu không: xuất không kèm media + link). Dữ liệu nguồn CC-CEDICT/Tatoeba giữ **ghi công + share-alike**. **Nhập** CSV của người dùng (dry-run, xem trước, giới hạn kích thước, validate Zod, từ chối nội dung độc hại). Có nút "Tải phiếu từ vựng PDF" (từ + pinyin + trống để tự kiểm tra) tạo ở client.
+**J. Tối ưu (sau lõi):** "cụm liên quan" gợi ý; giải thích lỗi giữa cặp gần nghĩa; đề xuất thẻ _sản sinh_ khi đã nhận diện đủ; học theo **chủ đề/tình huống**; "từ hôm nay" 5 từ gắn với bài; so sánh 7 ngày nhớ; A/B bộ thẻ chỉ với dữ liệu học đã đồng thuận, không kết luận từ vài click.
+**Biên/lỗi:** chữ đa âm, pinyin số/dấu/`ü`/`lüè`, Hán–Việt không hiện như định nghĩa, từ nhiều nghĩa, thiếu audio/ảnh, link ngoài hỏng, backlog lớn, hai máy ôn cùng thẻ, đổi múi giờ, thẻ bị sửa revision giữa chừng (giữ lịch sử).
+**AI-off:** toàn bộ VOC chạy L0/L1 (dữ liệu dựng sẵn + FSRS). AI chỉ _tùy chọn_: gợi ý câu ví dụ mới (nháp, nhãn "AI nháp", không tự phát hành).
+**Đo:** thẻ tới hạn hoàn thành; nhớ sau 7 ngày; dùng lại đúng trong câu mới; tỉ lệ lưu từ chỗ vướng. **Test:** FSRS golden, idempotency, đa âm/pinyin, import/export round-trip, axe + bàn phím + 4 nút, ảnh thiếu/audio thiếu.
 
-### 6.4 Pinyin & thanh điệu
+### 6.2 PLAN — Onboarding, xếp lớp, Planner
 
-- Hiển thị pinyin có dấu; tuỳ chọn tô màu thanh (có chế độ mù màu: dùng hình dạng đường cong cùng màu).
-- Bài "Thanh điệu cho người Việt": so sánh với 6 thanh của tiếng Việt, nêu rõ chỗ giống/khác, **không** nói "tiếng Việt giống hệt".
-- Mini-game phân biệt cặp tối thiểu (mā/má/mǎ/mà) với âm thanh **chuẩn đã chuẩn bị sẵn** (không TTS chưa kiểm).
+**Onboarding (≤ 5 màn, mọi màn Bỏ qua):** Tên gọi → Mục tiêu (P1) → Trình độ ("từ số 0" mặc định / đã học) → Thời gian/ngày (10/15/30/45/60/90/120/180 phút, tùy chỉnh theo ngày; khai báo tới 720 phút để lập kế hoạch sâu — _không tự nhồi thêm thẻ vì thời gian lớn_) → Bắt đầu. Hỏi sau (đúng lúc): kỹ năng ưu tiên, Giản/Phồn, ngày thi/địa điểm/format, giọng, múi giờ, giờ nhắc. Micro hỏi ngay trước khi cần.
+**Xếp lớp (tùy chọn):** bài ngắn nghe/đọc/từ-ngữ pháp/chữ + nói/viết tự đánh giá; thích ứng bằng **luật minh bạch** (không gọi CAT/hiệu chuẩn); trả **khoảng năng lực + độ tin cậy + kỹ năng chưa đo**; câu đã thấy dùng bộ khác; "bắt đầu từ Nhập môn/bỏ qua/thử lại" luôn có. Tránh nhãn "trình độ HSK của bạn" nếu chưa đủ chứng cứ.
+**Planner (hàm thuần, clock+timezone truyền vào, có `policyVersion`):** input = mục tiêu, ngày thi, năng lực theo kỹ năng, prerequisites, catalog đã phát hành, tiến độ, hàng đợi ôn, giờ học từng ngày; output = `essentialBlocks, optionalBlocks, estimatedMinutes, explainer(lý do ngắn), unmetNeeds, nextReview` + đề xuất khi bất khả thi. Thứ tự: ôn đến hạn (có trần) → kỹ năng yếu/phần thi cận ngày → bài mới đủ điều kiện → 1 đầu ra (nói/viết) → kiểm ngắn. **Luôn có output ≥ 30% (P7) và phần "tắm ngôn ngữ" 20 phút tùy chọn (P10).** Mẫu: 10′ = 2 ôn + 4 nghe/đọc/mẫu mới + 3 áp dụng + 1 tự kiểm; 30′ luyện thi = 5 ôn lỗi + 10 lỗ hổng + 12 dạng đề + 3 xem lỗi; 180′ = 3 ca có nghỉ (nghe+ghi chú / đọc+viết / thảo luận). Bỏ buổi → lập lại từ hôm nay, giữ học liệu đã học, giới hạn ôn dồn, không hứa đỗ; cận thi thiếu giờ → nhóm mục tiêu có thể đạt + rủi ro + phương án.
+**Màn Hôm nay:** 1 CTA, tiến độ phần bắt buộc, lý do; xem kế hoạch 7/30/90/180 ngày theo outcome; chỉnh lịch. **Test:** ngày nghỉ, 0/10/180/720 phút, cài đặt sai, lệch kỹ năng, mục tiêu xung đột, đổi tz/DST, quá ngày thi, học liệu chưa duyệt, hai thiết bị cùng chỉnh.
 
-### 6.5 Luyện viết chữ Hán
+### 6.3 LES & PRO — Bài học, tiến bộ
 
-- Dữ liệu nét có giấy phép rõ (mục 7.3). Thứ tự nét hiển thị bằng hoạt ảnh, người học vẽ theo; chấm nét bằng thuật toán xác định (độ gần đường chuẩn), **không** dùng AI.
-- Luôn có chế độ "xem – vẽ theo – tự vẽ" và gợi ý khi vẽ sai quá hai lần.
+**Lõi:** chọn cấp/track → xem mục tiêu bằng hành động → quan sát mẫu → luyện có hỗ trợ → tự áp dụng → giải thích → đánh giá câu mới → đặt lịch ôn → **nhiệm vụ dùng (P7)**. Bài 5–8 phút, 8–16 tương tác, ≤ 3 dạng câu mới/bài, đáp án xác định, bỏ qua mục đã biết có chủ đích, thoát giữ tiến độ. Lưu draft, checkpoint, pack revision (pack mới phát hành giữa phiên không đổi bài đang làm).
+**Tiến bộ:** dashboard theo kỹ năng, phân biệt _đã xem / đã luyện / làm độc lập / cần củng cố_, so sánh định kỳ bằng nhiệm vụ chuyển giao; thiếu bằng chứng ở kỹ năng nào hiển thị rõ; xuất dữ liệu có version. **Test:** nửa bài→đóng→mở đúng bước; xóa gói giữ lịch sử.
 
-### 6.6 Speaking Gym (nói, nhưng nói thật)
+### 6.4 HAN — Chữ Hán (đọc, viết tay, GÕ, tải phiếu về)
 
-Ba tầng, từ **chắc chắn** đến **nhận xét có điều kiện**:
+**Lõi:** xem hoạt ảnh nét → tô theo → tự viết từ trí nhớ → phản hồi nét (hướng/thứ tự, trong phạm vi asset chuẩn) → đặt lịch ôn. Hiển thị cấu kiện/bộ thủ, script (Giản/Phồn), "họ hàng bộ thủ" và **"cây gia phả" chữ Hán** (tách bộ nghĩa / gốc âm của chữ hình thanh — dữ liệu tự biên soạn hoặc từ nguồn có license). **Học bộ thủ theo kiểu P4:** 30 bộ thông dụng trước (氵 水, 扌 手, 亻人, 口, 心, 艹 …), còn lại học khi gặp chữ; mỗi bộ có ý + ví dụ + mnemonic tiếng Việt.
+**Chấm nét xác định** (không AI): dữ liệu nét có giấy phép xác minh (Make Me a Hanzi/Hanzi Writer — cần xác minh), đo độ gần đường chuẩn, thứ tự, hướng; gợi ý sau 2 lần sai; undo; hỗ trợ touch/bút/chuột; mất focus có hướng dẫn. **Tách bằng chứng:** nhận mặt chữ ≠ viết tay ≠ **gõ**. Thiếu asset chữ → học bằng hình/giải thích, ghi rõ "chưa đo viết tay".
+**HAN-05 Tải phiếu luyện viết (người dùng tự in/dùng ngoài app):** nút "Tải phiếu" tạo **PDF/PNG ngay trên trình duyệt** từ dữ liệu nét đã có quyền: ô 田字格/米字格, chữ mẫu mờ để tô, thứ tự nét đánh số, hàng trống để tự viết; chọn: bộ chữ (bài này/30 bộ đầu/từ ôn yếu/tự chọn), số dòng, cỡ ô, có/không pinyin+nghĩa, Giản/Phồn; khổ A4, in đen trắng rõ; ghi nguồn dữ liệu nét ở chân trang; **chỉ chữ có quyền phân phối**. Đây là file _do người dùng tạo_, không vi phạm "chỉ online". Có thêm "phiếu tự kiểm tra" (chỉ nghĩa/pinyin, trống chữ Hán) + "đáp án" tách trang.
+**HAN-06 Luyện gõ:** chế độ gõ Pinyin→chọn chữ (mô phỏng IME), nhập đúng thanh/số, gõ từ/câu; hỗ trợ IME thật (không submit khi Enter đang chọn ứng viên); đo tốc độ/độ đúng; nhãn "bằng chứng gõ". Gợi ý cài bàn phím Pinyin trên Windows/Android/iOS (hướng dẫn ngắn, không ép).
+**AI-off:** toàn bộ chạy. **Test:** nét sai/thừa/thiếu, đảo thứ tự, undo, nhiều ngón, bút, chữ phồn thể đúng font, xuất PDF đúng ô và chữ, IME composition.
 
-| Tầng                        | Hoạt động                                                                                                      | Nguồn dữ liệu                             | Nhãn hiển thị                                                                                                             |
-| --------------------------- | -------------------------------------------------------------------------------------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| **T1 Nghe–nhại**            | Nghe mẫu, ghi âm, **so đường cao độ (pitch)** và độ dài giữa bản mẫu và bản ghi, hiển thị hai đường chồng nhau | Web Audio, tính ở client, xác định        | **Đo được** (chỉ "đường cao độ gần/xa mẫu", không gọi là "điểm phát âm")                                                  |
-| **T2 Đọc theo kịch bản**    | Đọc câu, nhận dạng giọng nói trình duyệt/dịch vụ miễn phí, so khớp văn bản                                     | Web Speech API hoặc nhà cung cấp miễn phí | **Đo được một phần** ("Nghe ra: …" để người học tự đối chiếu); không kết luận đúng/sai thanh nếu nhận dạng không đáng tin |
-| **T3 Hội thoại tình huống** | Đối thoại với nhân vật AI (quán cà phê, phỏng vấn, hỏi đường)                                                  | LLM miễn phí qua router (mục 8)           | **AI nhận xét**, kèm dòng "Đây là nhận xét của AI, có thể sai."                                                           |
+### 6.5 PRN — Phát âm & thanh điệu (xây nền, P3)
 
-**Khi AI hỏng:** T3 chuyển sang **kịch bản có sẵn** (người học chọn câu trả lời/đọc câu mẫu), T1 và T2 vẫn chạy. Có kiểm thử cho trường hợp này (mục 12.6).
+**Lõi:** **trang tham khảo phát âm** (bảng thanh mẫu/vận mẫu tra cứu được, ký hiệu 4 thanh, nghe từng âm) + bảng thanh mẫu/vận mẫu/4 thanh + thanh nhẹ; **bài cơ chế tạo âm** (vị trí lưỡi, bật hơi/không bật hơi, tròn môi; hình minh họa gốc, không video của người khác); cặp dễ lẫn của người Việt (j/q/x, zh/ch/sh, n/ng, ü, thanh 1 cao hơn thanh ngang tiếng Việt, thanh 4); biến điệu 一/不/thanh 3/thanh nhẹ; **cấm "âm bồi"** — chỉ so sánh với tiếng Việt kèm cảnh báo khác biệt. Quy trình: nghe đối chiếu → chọn → nghe giải thích → ghi âm → nghe A/B → thử lại. **Tiến trình đơn→2→3 âm tiết→câu→đoạn**; sổ "âm tôi hay nhầm" tự tích lũy từ lỗi thật; dành 1–4 tuần đầu, không chặn bài khác. Tô màu thanh + đường cong (mù màu). Âm mẫu đã kiểm (không TTS chưa nghe kiểm). **Test:** `lüè`, đa âm, lọc dấu, giọng/vùng, mic bị từ chối, thiếu audio.
 
-### 6.7 Đọc, nghe, video, podcast
+### 6.6 DIC — Từ điển & tìm kiếm
 
-Xem chi tiết nguồn và giấy phép ở mục 7.4. Chức năng chung: **chạm chữ để tra**, nghe từng câu lặp lại, hiển thị/ẩn pinyin, chậm/nhanh, đánh dấu từ để ôn.
+Nhập Hán, pinyin số/dấu/trần, tiếng Việt có/không dấu, Hán–Việt; chính xác trước, rồi biến thể/giản–phồn. Trong bài: chạm token (câu đã tách từ) → nghĩa phù hợp ngữ cảnh trước + các nghĩa khác + giải thích khi mơ hồ → **lưu thẻ ≤ 2 chạm** (lưu đúng `senseId`, câu gốc, audio, đích quay lại). Tra toàn cục: bài, từ, ngữ pháp, tài nguyên. Phím tắt, quay lại đúng đoạn đang đọc. Nguồn: CC-CEDICT + Hán–Việt (ghi công). OCR ảnh = mở rộng sau khi chứng minh nhu cầu/quyền. Kết quả có nút _nghe_, _nét_, _ví dụ_, _Tìm thêm ví dụ_ (YouGlish/Forvo). **Test:** từ mơ hồ, chữ lạ, tìm không dấu, giản/phồn.
 
-### 6.8 Trung tâm thi
+### 6.7 GRM — Ngữ pháp
 
-- Mô phỏng **cấu trúc** đề HSK (nghe, đọc, viết) theo chuẩn hiện hành đã xác minh (mục 7.2). Nhãn rõ ràng: **"Luyện tập mô phỏng, không phải đề thi chính thức."**
-- Chấm tự động các phần đáp án cố định; phần viết/nói: chỉ có **tự đánh giá theo thang** và (nếu có) AI nhận xét có nhãn.
-- **Không** hiển thị "điểm dự đoán HSK" cho đến khi có dữ liệu hiệu chuẩn thật (mục 1.3).
+Thư viện tra theo **chức năng + cấp** (không dài dòng), giải thích tiếng Việt qua _câu đúng / câu dễ sai (lỗi người Việt: trật tự từ kiểu Việt, thiếu lượng từ…) / giới hạn dùng / trang trọng / cặp đối chiếu_; bài chọn, sắp xếp, sửa câu, sinh câu, nói/dùng trong thông điệp mới; chấp nhận nhiều đáp án đúng nghĩa-dạng; bài mở dùng rubric + đáp án neo. Luồng: tra từ bài → học cấu trúc → thử ví dụ mới → quay lại vị trí cũ. Ngữ pháp là _câu đặt ra từ từ vựng đã học_ (liên kết thẻ). **Test:** đáp án đúng thứ tự khác, `了` đa chức năng, giữ trạng thái khi tắt gợi ý.
 
----
+### 6.8 LIS — Nghe
 
-## 7. NỘI DUNG & HỌC LIỆU
+Chọn theo mục tiêu/độ khó/thể loại. Chuẩn bị ngữ cảnh → nghe ý chính → nghe chi tiết → trả lời → xem transcript/từ → nghe lại đoạn sai → kiểm đoạn mới. Dạng: hội thoại, thông báo, bài giảng, podcast trích có quyền, **nghe chép (dictation)**, nối thông tin. Tua theo câu, vòng lặp, tốc độ 0.75–1.25, transcript theo cue, nhãn giọng. **Dictation:** chuẩn hóa rõ (dấu, script, khoảng trắng), chấm độ khớp nội dung với các đáp án hợp lệ, highlight sai, nghe lại từng câu. Audio hỏng trong bài đo → không chấm câu đó là lỗi người học. Gợi ý **tắm ngôn ngữ 20 phút** (P10) với nội dung đúng cấp. **Test:** câu dài, resume gần mốc, bị chặn autoplay, cue khuyết.
 
-### 7.1 Nguyên tắc nội dung
+### 6.9 RED — Đọc
 
-1. **Giấy phép trước, nội dung sau.** Không đưa vào repo thứ gì chưa rõ giấy phép. Mỗi tệp nội dung có trường `source` và `license`.
-2. **Chất lượng hơn số lượng.** Một chặng HSK 1 hoàn chỉnh, đúng, có âm thanh tốt hơn 10 cấp dở dang.
-3. **Đa dạng loại:** từ vựng, chữ, ngữ pháp, hội thoại, bài đọc, nghe, video, podcast, văn hóa. Nhưng mỗi loại vào theo phase (mục 6.2), không đẩy tất cả cùng lúc.
-4. **Gắn nhãn trạng thái** (7.5) và hiển thị cho người học ở dạng nhẹ nhàng.
-5. **Tách nội dung khỏi code:** nội dung là gói JSON có schema, kiểm tra tự động, phiên bản hóa (mục 9.3).
-6. **Không phụ thuộc nội dung cũ.** Cái gì trong dự án cũ không qua audit (7.7) thì bỏ, kể cả bỏ cả lộ trình cũ nếu làm lại tốt hơn.
+Bài phân cấp theo dạng, độ quen từ vựng, cấu trúc; ý chính → tình tiết → suy luận → nối dữ kiện; cấp cao so sánh nguồn. Font lớn; **chạm tra đúng nghĩa**; đọc từng dòng theo audio; pinyin/dịch bật riêng; bookmark; lưu vị trí theo đoạn/ID; bài đo thì ẩn gợi ý trước khi nộp. **"Chỗ vướng" → thẻ** (vòng Jiayou). **Test:** bài dài, chọn văn bản, từ mơ hồ, HTML an toàn, font phồn thể đúng.
 
-### 7.2 Sổ dữ kiện (Fact Registry) — HSK
+### 6.10 SPK — Nói (Speaking Gym, nói thật, P7/P11)
 
-Tệp `docs/facts/hsk-facts.yml`, mỗi dữ kiện có: `id`, `claim`, `source_url`, `source_page`, `retrieved_at`, `status` (`verified` | `needs_verification`), `verified_by`.
+| Chế độ                       | Luồng                                                                                                  | Nhãn                                                    |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- |
+| **Phản xạ**                  | nghe/hình/cue Trung → tự nói → gợi ý sau khi thử → nói lại câu khác; Việt là phao ẩn (`lifeline_used`) | —                                                       |
+| **Shadowing**                | nghe → chọn câu/tốc độ → lặp → ghi âm → nghe A/B; so **đường cao độ + độ dài**                         | _Đo được_ ("gần/xa mẫu"; **không** gọi là điểm phát âm) |
+| **Nghe chép**                | 6.8                                                                                                    | _Đo được_                                               |
+| **Đọc theo kịch bản**        | đọc câu; nhận dạng cho "Nghe ra: …" để tự đối chiếu                                                    | _Đo được một phần_                                      |
+| **Kể lại 3 câu** (P11)       | sau mỗi bài nghe/video/đọc: tự nói điều vừa xem; tự nghe lại; checklist rubric                         | _Tự đánh giá_                                           |
+| **Kịch bản nhánh**           | mục tiêu + vai + lựa chọn có hệ quả → nói/gõ/chọn → tổng kết                                           | không AI                                                |
+| **Hội thoại AI (Phòng nói)** | nhân vật AI theo tình huống/cấp; xem 6.10.2                                                            | _AI nhận xét, có thể sai_                               |
+| **Nhật ký & Mirror**         | ghi âm riêng tư, nghe lại theo tuần, so 1 tiêu chí; xóa từng bản                                       | _Tự đánh giá_                                           |
+| **Nhiệm vụ thật**            | tự ghi → luyện với người → làm 1 hành động ngoài app → phản hồi                                        | —                                                       |
 
-Chỉ chuyển sang `verified` khi **trích trực tiếp từ tài liệu gốc** do cơ quan có thẩm quyền công bố (Trung tâm CTI/Hanban; chuẩn quốc gia GF0025-2021 và tài liệu đi kèm). Các dữ kiện dưới đây là **trí nhớ của người soạn, tất cả `needs_verification`**:
+**Luật nói:** không đỏ, không điểm khi đang nói; phản hồi sau lượt ≤ 3 ý + một việc làm lại; luôn "Nói lại"; nút ghi lớn, đồng hồ, chỉ báo đang ghi; xin mic ngay trước khi cần, từ chối → đường thay thế; thiếu dữ liệu đáng tin → **"Chưa đủ dữ liệu để góp ý phát âm"**; cấm `Math.random`/so ký tự/chia đều đoạn để suy ra điểm phát âm; chấm thanh điệu chỉ khi có bộ audio gán nhãn được thẩm định; `onsetLatency` chỉ khi VAD tin cậy; tôn trọng giọng vùng; ghi âm riêng tư mặc định, lưu cục bộ, không upload ngầm.
 
-| Dữ kiện                                          | Giá trị ghi nhớ                                                             | Trạng thái                                                  |
-| ------------------------------------------------ | --------------------------------------------------------------------------- | ----------------------------------------------------------- |
-| Chuẩn trình độ HSK mới                           | 3 giai đoạn, 9 cấp (1–3 sơ cấp, 4–6 trung cấp, 7–9 cao cấp)                 | needs_verification                                          |
-| Từ vựng tích lũy theo cấp                        | 1: 500 · 2: 1.272 · 3: 2.245 · 4: 3.245 · 5: 4.316 · 6: 5.456 · 7–9: 11.092 | needs_verification                                          |
-| Chữ Hán tích lũy                                 | 1: 300 · 2: 600 · 3: 900 · 4: 1.200 · 5: 1.500 · 6: 1.800 · 7–9: 3.000      | needs_verification                                          |
-| Kỳ thi chính thức theo chuẩn mới                 | Dự kiến kỳ thi đầu tiên vào **tháng 12/2026** (ghi nhận 13/12/2026)         | needs_verification, **xác minh trước khi nêu ra giao diện** |
-| HSK 2.0 (6 cấp, 5.000 từ) vẫn còn dùng song song | —                                                                           | needs_verification                                          |
+**6.10.2 Nói với AI lâu mà vẫn miễn phí — thiết kế "Phòng nói"** (không hứa vô hạn; hứa _công bằng, minh bạch, luôn có đường thay thế_):
 
-**Quy tắc hiển thị:** giao diện chỉ nêu con số/ngày tháng đã `verified`; chưa verified thì dùng cách nói không số ("theo chuẩn HSK mới") hoặc ẩn. Task **R-02** (Phase 0): lấy PDF chuẩn từ nguồn chính thức, trích số liệu, chuyển trạng thái.
+1. **Tách lượt:** mỗi lượt nói 15–60 giây → STT → LLM đáp ngắn ≤ ~40 chữ Hán đúng cấp → TTS/âm máy. Phiên _dài_ = nhiều lượt nhỏ, không streaming liên tục.
+2. **Nén ngữ cảnh:** system prompt ≤ ~300 token; chỉ gửi 3–4 lượt gần nhất + _tóm tắt cuộn_ (cập nhật mỗi ~6 lượt); không gửi tên/email; prompt có phiên bản.
+3. **STT miễn phí theo tầng:** (a) nhận dạng trình duyệt (miễn phí, tùy trình duyệt — Safari hạn chế) → (b) Whisper qua nhà cung cấp có gói miễn phí (xác minh hạn mức) → (c) tùy chọn **"chạy trên máy tôi"** (mô hình Whisper nhỏ trong trình duyệt, tải một lần, không tốn quota, chất lượng thấp hơn — phải benchmark) → (d) ghi âm + tự đối chiếu.
+4. **Ngân sách phút nói AI công bằng:** server tính "phút nói AI còn lại hôm nay" = quota nhà cung cấp còn lại ÷ số người đang hoạt động, có sàn mục tiêu (vd. ≥ 10 phút/ngày — _chỉ là mục tiêu, đo thật rồi chốt_), hiển thị **thanh còn lại** trung thực; nhiều nhà cung cấp độc lập + mạch ngắt; hết ngân sách → **không chặn học**: chuyển sang kịch bản nhánh/Shadowing/Phản xạ (không AI, không giới hạn) hoặc đặt lịch "mai mở lại".
+5. **Độc thoại 2–5 phút** (kể chuyện/thuyết trình): ghi **cục bộ**, chia đoạn 30–60 s có chunk ID/timestamp để STT, **chỉ 1 lần gọi LLM ở cuối** để nhận xét (rẻ), cho nghe lại/tự chấm; kiểm thật trên iOS/Android/desktop; xử lý tab ngủ/khóa màn.
+6. **Người thật > AI** cho giao tiếp thực (P12): gợi ý "lịch nói tuần", ghép cặp luyện (cộng đồng, P6, tùy chọn).
+7. **Nhãn & an toàn:** "AI nhận xét, có thể sai"; Nhí: không hội thoại tự do. Benchmark theo 8.4 trước khi bật.
 
-### 7.3 Nguồn dữ liệu miễn phí có thể dùng (cần xác minh giấy phép từng nguồn trước khi đưa vào)
+**Test:** AI-off, hết quota giữa phiên, STT sai ngôn ngữ, hủy/bấm lại, mic từ chối, tab nền, mất mạng giữa lượt.
 
-| Nguồn                                                  | Dùng cho                                               | Giấy phép (ghi nhớ)                              | Việc phải làm                                                                       |
-| ------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------ | ----------------------------------------------------------------------------------- |
-| CC-CEDICT                                              | Từ điển Hán–Anh                                        | CC BY-SA                                         | Ghi công, share-alike với dữ liệu phái sinh; xác minh                               |
-| Unihan (Unicode)                                       | Thuộc tính chữ Hán, âm Hán–Việt (trường `kVietnamese`) | Điều khoản Unicode                               | Xác minh phạm vi và chất lượng, đối chiếu thủ công cho chữ dùng trong lộ trình      |
-| Make Me a Hanzi (dữ liệu nét/phân rã)                  | Thứ tự nét, hoạt ảnh                                   | Dựa trên font mở (Arphic/…)                      | Xác minh giấy phép **trước** khi dùng thương mại hay phân phối                      |
-| Tatoeba                                                | Câu ví dụ                                              | CC BY 2.0 FR (phần lớn)                          | Ghi công người đóng góp; lọc chất lượng, không tin hoàn toàn                        |
-| Wiktionary/Wikisource                                  | Chuyện chữ, văn bản miền công cộng                     | CC BY-SA                                         | Ghi công                                                                            |
-| Văn bản miền công cộng (cổ văn, truyện ngụ ngôn)       | Đọc nâng cao                                           | Miền công cộng                                   | Kiểm bản dịch/bản chú giải có bản quyền riêng không                                 |
-| Nội dung **tự viết** (hội thoại, bài đọc, bài văn hóa) | Lõi lộ trình                                           | Của dự án (đặt giấy phép rõ)                     | Quy trình ở 7.6                                                                     |
-| Chuẩn HSK (danh sách từ)                               | Căn cứ lộ trình                                        | Tài liệu chính thức; điều khoản sao chép chưa rõ | Dùng như **tham chiếu** (id, cấp); không đăng lại nguyên bảng khi chưa rõ giấy phép |
+### 6.11 WRI & TRN — Viết văn bản, dịch
 
-**Không dùng:** giáo trình in (HSK Standard Course, Hán ngữ…), đề thi, ảnh/âm thanh từ app đối thủ, lời bài hát, phụ đề tải từ web không rõ nguồn.
+**WRI:** theo cấp/thể loại (tin nhắn, email, đoạn kể, báo cáo, lập luận, tổng hợp): mục tiêu + người nhận + giới hạn + rubric → lập ý → viết + lưu nháp → tự rà checklist/bài mẫu → viết lại → so sánh bản trước/sau. Chinese IME, giữ caret, undo khi autosave, bộ đếm Hán theo quy tắc đề, không submit khi Enter chọn ứng viên. AI góp ý theo trích đoạn + tiêu chí (tùy chọn, nhãn). **TRN:** dịch có bối cảnh, glossary, đáp án neo, rubric giữ nghĩa/giọng/thuật ngữ/bỏ sót; chia _người chấm / tự chấm / AI nhận xét có nhãn_; chấp nhận diễn đạt khác nhưng giữ nghĩa.
 
-### 7.4 Video, podcast, bài đọc — đa dạng nhưng hợp pháp
+### 6.12 CUL — Văn hóa
 
-| Loại                 | Cách làm                                                                                                                                                                             | Ranh giới pháp lý                                                                                                                                        |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Video**            | **Nhúng** trình phát chính thức (YouTube iframe) từ kênh có cho phép nhúng; Jiayou thêm lớp **câu hỏi + từ khóa + ghi chú tự soạn** quanh video (không sao chép video, không tải về) | Không tải/lưu lại nội dung của người khác; không cắt phụ đề từ video rồi đăng lại; kiểm điều khoản nhúng; ưu tiên nội dung CC hoặc video do dự án tự làm |
-| **Podcast**          | Liên kết ra/nhúng trình phát nguồn; ghi chú nghe + từ khóa tự soạn; **ưu tiên podcast tự thu** bằng giọng người thật (bạn bè, người tình nguyện, có đồng ý bằng văn bản)             | Không rehost âm thanh; tự thu thì lưu bản đồng ý                                                                                                         |
-| **Bài đọc phân cấp** | Tự soạn hoặc AI nháp → kiểm tra → chủ dự án duyệt → ghi trạng thái                                                                                                                   | Nhãn rõ "chưa có người bản xứ duyệt" nếu chưa có                                                                                                         |
-| **Âm thanh mẫu**     | Thu âm giọng người thật cho các bài lõi (HSK 1–2) khi có thể; trong lúc chưa có, dùng TTS miễn phí nhưng **kiểm điều khoản sử dụng** và gắn nhãn "Giọng máy"                         | Đừng nói "giọng bản xứ" nếu là TTS                                                                                                                       |
-| **Hình ảnh**         | Tự vẽ/AI tạo có giấy phép rõ/ảnh CC0                                                                                                                                                 | Ghi nguồn                                                                                                                                                |
+"Một phút văn hóa" sau bài: vùng/tình huống đời sống/công việc/du học; nhiều phương án lịch sự + điều kiện dùng; gắn nhiệm vụ thật; nguồn rõ, không suy diễn cả vùng từ một mẫu; có lối học nội bộ khi link ngoài hỏng.
 
-**Cách dùng:** nội dung bên thứ ba là **"lớp bọc" (wrapper)**: Jiayou tạo giá trị bằng cách chọn lọc, gắn mức độ (HSK/CEFR), tạo câu hỏi, giải thích Hán–Việt; không cạnh tranh với chính nội dung.
+### 6.13 RES — Tài nguyên ngoài (Resource Hub)
 
-### 7.5 Nhãn trạng thái nội dung
+Video/podcast/tài liệu công khai theo cấp/mục tiêu (P10). Mỗi mục: tiêu đề, chủ đề, cấp, giọng, thời lượng, mốc dùng, nền tảng, nguồn, license/điều kiện nhúng, ngày kiểm, trạng thái `ok/redirect/geo_unknown/stale/broken`; mỗi link có **hoạt động nội bộ tương đương** (câu hỏi, từ khóa, "Kể lại 3 câu"); nhúng theo click, không tải/rip/rehost; người duyệt khi thay thế. Link-out từng từ: YouGlish/Forvo/Hanzii (6.1.E).
 
-| Nhãn              | Nghĩa                                                                     | Hiển thị                                        |
-| ----------------- | ------------------------------------------------------------------------- | ----------------------------------------------- |
-| `draft`           | AI/người nháp, chưa kiểm                                                  | Chỉ dùng trong dev; không phát hành             |
-| `auto-checked`    | Qua bộ kiểm tra tự động (7.6)                                             | Có thể phát hành ở chế độ "Thử nghiệm", có nhãn |
-| `owner-reviewed`  | Chủ dự án đã đọc                                                          | Phát hành; không ghi là "chuyên gia duyệt"      |
-| `expert-reviewed` | Có người thật (giáo viên/người bản xứ) duyệt, kèm tên/ngày trong sổ duyệt | Chỉ khi có thật                                 |
+### 6.14 TUT — Gia sư AI
 
-Giao diện chỉ được nói "đã duyệt bởi chuyên gia" khi `expert-reviewed` và có bản ghi trong `docs/review-log.md`.
+Chọn một đoạn học → giải thích theo cấp **dựa trên nội dung đã duyệt có ID nguồn** → hỏi 1 câu kiểm lại; góp ý nói/viết theo bằng chứng, nhãn AI; AI bận → ghi chú/ví dụ/FAQ đã duyệt; không tự phát hành nội dung sinh lúc chạy; không đưa dữ liệu cá nhân vào log.
 
-### 7.6 Quy trình sản xuất & kiểm tra nội dung (không có giáo viên thật)
+### 6.15 ACC — Tài khoản, hồ sơ, dữ liệu
 
-1. **Nháp** (AI hoặc tự soạn) theo schema `content-schema`.
-2. **Kiểm tra tự động** (chạy trong CI, thất bại = chặn merge):
-   - Schema hợp lệ; id duy nhất; liên kết giữa thẻ/bài đúng.
-   - **Pinyin khớp chữ Hán** (dùng thư viện pinyin + từ điển, so sánh, đánh dấu khác biệt để người xem).
-   - Chữ trong bài **nằm trong phạm vi đã học + danh sách từ cho phép của cấp** (không "nhồi" chữ lạ không giải thích).
-   - Câu hỏi có **đúng một** đáp án; phương án nhiễu không trùng nghĩa; độ dài phương án cân bằng.
-   - Âm thanh có tồn tại, đúng thời lượng, đúng id.
-   - Giấy phép/nguồn có đủ trường.
-3. **Chủ dự án duyệt** theo danh sách rút gọn (Phụ lục B.3): đọc to thử, kiểm tra Hán–Việt, kiểm tra tự nhiên của câu.
-4. **Đối chiếu chéo bằng AI thứ hai** (mô hình khác hãng) để _tìm lỗi nghi ngờ_, **không** dùng để chứng nhận đúng.
-5. **Báo lỗi từ người dùng** → hàng đợi lỗi nội dung → sửa → đánh dấu `owner-reviewed`.
-6. Khi có điều kiện: tìm tình nguyện viên người bản xứ/giáo viên duyệt mẫu (5–10% nội dung mỗi đợt) và ghi vào `review-log`.
+Guest học ngay → magic link (Google hoãn) → hồ sơ, tùy chọn (cỡ chữ, sáng/tối, giảm chuyển động, pinyin/dịch, giọng, giờ nhắc, thống kê tắt/bật). Nâng guest→tài khoản: xem trước số mục, ghép idempotent, giữ draft tới khi server xác nhận; tách local store theo guest/user; đăng xuất dọn dữ liệu riêng. **Xuất dữ liệu** (JSON có version) + **xóa tài khoản** (≤ 3 chạm, xác thực lại, dọn media, trạng thái + retry). Thông báo: ít, giờ yên tĩnh, tắt dễ.
 
-### 7.7 Audit nội dung & mã cũ (Task R-03, Phase 0)
+### 6.16 ADM — Biên tập & quản trị
 
-AI đọc **báo cáo kiểm kê repo** (nếu có) và quét repo, lập bảng `docs/legacy-audit.md` với cột: _mục – giữ / sửa / bỏ – lý do – rủi ro pháp lý_. Bắt buộc xử lý:
+Role editor/reviewer/publisher/moderator/support quyền nhỏ nhất; schema/CLI + review log từ G0, CMS khi cần; import khô, diff, preview role learner, review queue, approve theo scope, publish revision, rollback, báo lỗi học liệu, audit log; **khóa publish khi validator/rights/review không đạt**.
 
-- **Các tệp nội dung thương mại/nguồn chưa rõ bản quyền** trong repo (báo cáo kiểm kê nhắc tới nhóm ~50 tệp "CTI"): coi là **không được xuất bản** cho tới khi xác minh nguồn; chuyển ra khỏi nhánh phát hành.
-- **Các tuyên bố không có căn cứ** trong "hành trình HSK 1" hiện có (số ngày, kết quả, độ phủ, "đã duyệt"): gỡ hoặc đổi thành cách nói đã xác minh.
-- Mọi chỗ "điểm số", "AI chấm" hay "đã kiểm tra bởi giáo viên" không có hệ thống thật đứng sau: gỡ.
+### 6.17 COM — Cộng đồng nhẹ (Phase 6, tắt mặc định)
+
+**Vòng luyện cùng nhau:** nộp bản đầu → chọn phạm vi chia sẻ → 1–2 góp ý gắn đoạn/câu theo rubric ("đoạn nào rõ / điểm cần sửa / gợi ý thử lại") → làm lại → xem trước/sau. Riêng tư mặc định, xem trước ai thấy được, rút lại/xóa, report/mute/block, queue kiểm duyệt có audit, không ghép người lớn–trẻ, không chat riêng với người lạ, dữ liệu nhóm không vào AI. Người mới không có bạn → route về rubric tự đánh giá.
+
+### 6.18 EXAM — Trung tâm thi
+
+Bốn chế độ: **Luyện theo dạng · Luyện trọn bộ đề · Thi thử toàn bộ · Placement/định kỳ**. Catalog hiển thị: kỳ thi, phiên bản, cấp/band, thời lượng, các phần, thiết bị, quyền mic, rubric, ngày kiểm. `ExamBlueprintVersion` + `FormVersion` bất biến (số câu, thời lượng, audio/replay, nộp bài, nguồn, quyền, hash, đáp án, rubric); validator kiểm đủ nhóm/số lượng/thời gian/media/đáp án rõ nghĩa/không lộ nội dung/cờ duyệt. Preflight (tải media, thử loa/mic, chính sách giờ); state machine `ready → in_progress → submitting → submitted → scored_partial/complete` + `interrupted/expired`; lưu từng câu idempotent; resume sau reload; không kéo dài giờ ngầm; mất mạng báo phần đã lưu; lỗi audio/mic → phần "chưa làm được". Online: chỉ trả câu/phần đang mở, đáp án sau nộp. Chấm: khách quan tự động (đúng/tổng, ngưỡng chỉ khi có công thức đã xác minh); viết/nói/dịch = rubric/tự đối chiếu/AI nhận xét nhãn; **không "điểm HSK dự đoán"** (HSK 7–9 dùng IRT của đơn vị tổ chức → điểm thô, nhãn luyện tập). Nhãn cố định: **"Luyện tập mô phỏng, không phải đề thi chính thức."** Sau khi xong một cấp → gợi ý đề đúng cấp (P13). **Test:** thiếu câu/clip, lộ đáp án, passage dùng chung, autoplay chặn, mic từ chối, hết giờ khi tắt màn, reload, nộp lặp, đổi bản đề giữa chừng; chạy trọn 1 form đã duyệt mỗi cấu hình phát hành.
 
 ---
 
-## 8. HỆ THỐNG AI — MIỄN PHÍ, NHIỀU TẦNG, KHÔNG ĐIỂM CHẾT ĐƠN
+## 7. NỘI DUNG, CHUẨN HSK & HỌC LIỆU
 
-### 8.1 Nguyên tắc
+**7.1 Nguyên tắc:** giấy phép trước nội dung sau (mỗi tệp có `source`+`license`) · chất lượng hơn số lượng (một chặng HSK1 đúng, có âm thanh, hơn 10 cấp dở) · gói JSON có schema, phiên bản, kiểm tự động · không phụ thuộc nội dung cũ chưa audit · sửa bằng revision, giữ attempt cũ, có đính chính và cách ẩn bản lỗi.
 
-1. **AI là gia vị, không là món chính.** Mọi luồng cốt lõi (học, ôn, tra, luyện viết, nghe–nhại) **không gọi AI**.
-2. **Mỗi chỗ dùng AI có phương án hạ cấp xác định** (8.4) và test chứng minh điều đó.
-3. **Không gửi dữ liệu cá nhân** (tên thật, email, ghi âm gắn danh tính) cho nhà cung cấp AI. Gửi nội dung đã ẩn danh, ngắn nhất có thể.
-4. **Mọi đầu ra AI** đều: qua schema JSON, qua bộ lọc an toàn, gắn nhãn "AI nhận xét", có nút "Báo cáo".
-5. Hạn mức/điều khoản của gói miễn phí **thay đổi**; mọi con số ở đây là `needs_verification`, router phải sống được khi bất kỳ nhà cung cấp nào biến mất.
+**7.2 Registry chuẩn (mọi dữ kiện `needs_verification` tới khi đối chiếu PDF gốc):** `gf0025_2021` (3 bậc 9 cấp, 5 kỹ năng nghe/nói/đọc/viết/dịch, hiệu lực 01/07/2021) · `hsk_3_0_1_6` · `hsk_3_0_speaking_3_6` · `hsk_7_9` (bài thi chung 5 phần; CTI mô tả "91 câu/nhiệm vụ theo cách đếm của CTI"; mốc học 7/8/9 vẫn có outcome riêng) · `hsk_legacy_2_0`, `hskk_legacy`, `tocfl_<ver>` (theo nhu cầu có căn cứ) · `jiayou_<ver>`.
+**Mốc (đối chiếu 28/11/2026, xác minh lại tại điểm thi):** CTI thí điểm thứ hai 20/09/2026; lịch chính thức toàn cầu từ **13/12/2026**; đề cương CTI ghi công bố 11/2025, áp dụng 07/2026 — lưu riêng ngày đề cương và ngày mở thi.
+**Số liệu cần đối chiếu (trí nhớ; KHÔNG hiển thị khi chưa `verified`):** từ tích lũy 1:500 · 2:1.272 · 3:2.245 · 4:3.245 · 5:4.316 · 6:5.456 · 7–9:11.092; chữ Hán 300/600/900/1.200/1.500/1.800/3.000. Phân biệt mục từ/biến thể/nghĩa/mục mới/tích lũy/nhận diện vs viết tay; test ranh giới; chỉ hiển thị độ phủ khi truy nguyên mẫu số.
+**Quy tắc nhập chuẩn** (`docs/facts/hsk-facts.yml`): `id, claim, sourceUrl, publisher, documentVersion, publishedAt, syllabusEffectiveAt, rolloutAt, verifiedAt, pageOrTable, checksum, rightsStatus, status, verifiedBy`. Số trang đề cương (nhiệm vụ tr.1, chủ đề tr.55, từ vựng tr.76, chữ Hán tr.352, viết tay tr.374, ngữ pháp tr.382) chỉ dùng với đúng bản PDF đã đối chiếu. Bất đồng → `needs_verification`.
+**Nguồn khởi đầu:** GF 0025–2021 (moe.gov.cn) · CTI (chinesetest.cn/HSK, PDF đề cương, HSK 7–9, HSK Speaking) · TOCFL (tocfl.edu.tw) — URL chi tiết ở `docs/source-registry.md`.
 
-### 8.2 Năm tầng (từ chắc chắn đến linh hoạt)
+**7.3 Nguồn dữ liệu miễn phí (xác minh giấy phép từng nguồn):** CC-CEDICT (CC BY-SA) · Unihan (`kVietnamese`, đối chiếu tay) · Make Me a Hanzi/Hanzi Writer (xác minh) · Tatoeba (CC BY) · Wikisource/Wiktionary (CC BY-SA) · Openverse/Wikimedia Commons (ảnh, lọc license) · miền công cộng · nội dung tự viết · danh sách từ HSK chỉ như tham chiếu. **Không dùng:** giáo trình in, đề thi, ảnh/âm/bộ thẻ của app đối thủ, lời bài hát, phụ đề tải từ web.
 
-| Tầng   | Tên                                    | Cách hoạt động                                                                                | Sập thì sao                        |
-| ------ | -------------------------------------- | --------------------------------------------------------------------------------------------- | ---------------------------------- |
-| **L0** | **Xác định (deterministic)**           | Quy tắc, so khớp, thuật toán (SRS, so pinyin, so nét, so pitch)                               | Không sập vì không phụ thuộc ngoài |
-| **L1** | **Nội dung dựng sẵn**                  | Giải thích, ví dụ, hội thoại, câu hỏi đã tạo và **đã kiểm** từ trước (lưu trong gói nội dung) | Không phụ thuộc runtime            |
-| **L2** | **Bộ nhớ đệm phản hồi**                | Phản hồi AI đã dùng trước đó cho cùng đầu vào chuẩn hóa (lưu ở server, thời hạn rõ ràng)      | Có sẵn khi AI sập                  |
-| **L3** | **Router nhiều nhà cung cấp miễn phí** | Gọi lần lượt/nhanh nhất theo thứ tự ưu tiên                                                   | Mạch ngắt chuyển nhà cung cấp      |
-| **L4** | **Chế độ "AI tắt"**                    | Giao diện ẩn/đổi các tính năng AI; hiện thông báo nhẹ; mọi thứ còn lại vẫn chạy               | Bản thân là phương án cuối         |
+**7.4 Nhãn trạng thái:** `draft` (không phát hành) → `auto-checked` (phát hành nhãn **"Thử nghiệm"**) → `owner-reviewed` (không ghi "chuyên gia") → `expert-reviewed` (chỉ khi có tên/ngày trong `docs/review-log.md`). **Agent không được tự gán `*-reviewed`.**
 
-### 8.3 Thiết kế router (`packages/ai-router`)
-
-- **Giao diện thống nhất** `generate({task, input, schema, timeoutMs})` trả về `{ok, data, provider, latencyMs, fromCache}` hoặc `{ok:false, reason}`. Code ứng dụng **không biết** nhà cung cấp nào.
-- **Danh sách nhà cung cấp cấu hình được** bằng tệp (không hard-code): mỗi mục có `id`, `endpoint`, `models`, `rateLimit`, `priority`, `enabled`. Ví dụ ứng viên (cần xác minh khả dụng/điều khoản trước khi bật): Google Gemini (gói miễn phí), Groq, OpenRouter (mô hình miễn phí), Cloudflare Workers AI, Mistral, các endpoint tương thích OpenAI khác. **Cần ít nhất 3 nhà cung cấp độc lập đã cấu hình trước khi tính năng AI nào được phát hành.**
-- **Mạch ngắt (circuit breaker)** cho mỗi nhà cung cấp: sau N lỗi liên tiếp → tạm ngưng X phút → thử lại từng ít.
-- **Thời gian chờ ngắn** (ví dụ 6–8 giây cho tương tác; 20 giây cho nội dung nền), **thử lại có giới hạn**, **jitter**.
-- **Tải chia đều & hạn mức:** đếm lượt theo nhà cung cấp; vượt ngân sách ngày → bỏ qua nhà cung cấp đó.
-- **Xác thực đầu ra:** schema (Zod), độ dài, ngôn ngữ, từ cấm; trả về lỗi `invalid_output` rồi thử nhà cung cấp kế.
-- **Bảo mật:** khóa API chỉ ở server (route/edge function), không bao giờ ở client; giới hạn tốc độ theo người dùng/IP; chặn lạm dụng.
-- **Prompt có phiên bản** (`prompts/<task>/vN.md`), mỗi prompt có bộ **ví dụ kiểm thử vàng** (golden set) chạy trong CI bằng mô hình giả (mock) và định kỳ bằng mô hình thật.
-- **Quan sát:** log ẩn danh `{task, provider, ok, latency}`; trang nội bộ `/admin/ai-health` (chỉ chủ dự án).
-
-### 8.4 Bảng hạ cấp theo tính năng
-
-| Tính năng dùng AI           | Khi AI không có sẵn                                                                      |
-| --------------------------- | ---------------------------------------------------------------------------------------- |
-| Giải thích "Vì sao sai?"    | Dùng giải thích dựng sẵn (L1) gắn với loại lỗi; nếu không có, hiện đáp án + quy tắc ngắn |
-| Hội thoại tình huống (T3)   | Chuyển sang kịch bản có sẵn, người học chọn câu                                          |
-| Nhận xét bài viết           | Đưa tiêu chí tự đánh giá (checklist) và ví dụ mẫu                                        |
-| Tạo bài đọc mới cá nhân hóa | Dùng bài đọc có sẵn theo cấp                                                             |
-| Gợi ý nội dung              | Gợi ý theo quy tắc (thẻ đến hạn → điểm yếu → bài tiếp theo)                              |
-| Nhận dạng giọng nói         | Nghe–nhại + so đường cao độ (T1)                                                         |
-
-**Quy tắc test:** bộ kiểm thử E2E "Mọi AI tắt" (mục 12.6) phải chạy xanh ở mỗi phase.
-
-### 8.5 An toàn & riêng tư với AI
-
-- Bộ lọc nội dung cho đầu vào/đầu ra, đặc biệt **chế độ Nhí** (chỉ dùng L0–L2, **không** hội thoại tự do với AI).
-- Chống prompt injection: nội dung người dùng đặt trong khối dữ liệu, không bao giờ ghép làm chỉ thị; đầu ra qua schema.
-- Không dùng nội dung người học để huấn luyện bất cứ gì; kiểm điều khoản của từng nhà cung cấp về việc lưu trữ/huấn luyện và **chỉ bật nhà cung cấp cho phép tắt việc này hoặc không dùng dữ liệu để huấn luyện** nếu có lựa chọn.
-
-### 8.6 Ngân sách 0đ & minh bạch chi phí
-
-- Mục tiêu: chi phí hạ tầng cố định = **0đ** ở giai đoạn đầu (gói miễn phí của hosting/DB/AI), có **trang công khai** "Jiayou vận hành thế nào": dùng dịch vụ nào, giới hạn gì, nếu hết hạn mức thì tính năng nào tạm dừng.
-- **Rủi ro cần quyết định sớm (đưa vào bảng quyết định 14.1):** các gói miễn phí có hạn mức và điều khoản có thể thay đổi; có thể một số tài nguyên không cho phép dùng thương mại. Khi vượt ngưỡng, ưu tiên: (1) bật bộ nhớ đệm; (2) tắt tính năng AI không lõi; (3) tối ưu thời gian cache; (4) mới tính đến khoản chi nhỏ/ủng hộ tự nguyện (không paywall).
-- **Cảnh báo ngưỡng:** khi sử dụng đạt 70% hạn mức bất kỳ dịch vụ nào, ghi cảnh báo trong `/admin`.
+**7.5 Pipeline & kiểm tự động (CI, đỏ = chặn merge):** schema; id duy nhất/gần trùng; liên kết thẻ↔bài; **pinyin khớp chữ theo ngữ cảnh** (đa âm, biến điệu); chữ nằm trong phạm vi cấp (báo tỷ lệ token ngoài cấp, tokenizer có version); câu hỏi đúng một đáp án, nhiễu hợp lý, không lộ đáp án; trùng câu dạy/luyện/đề đo; giản–phồn; audio/cue; nguồn+license; mức tuổi. Rồi: chủ dự án duyệt theo phiếu (A.3) → AI hãng khác _tìm lỗi nghi ngờ_ (không chứng nhận) → báo lỗi người dùng → revision → (khi có) người bản xứ/giáo viên duyệt mẫu 5–10%/đợt. **Coverage** cấp × outcome × kỹ năng × loại bài × script × phiên bản (nháp/duyệt/phát hành/thiếu/chờ quyền); một cấp chỉ gọi "đầy đủ" khi phủ 100% danh mục đã xác minh + đủ hoạt động + bằng chứng QA; trước đó "bản xem trước".
+**7.6 Bản đồ năng lực (mục tiêu bài tập; đối chiếu mô tả chính thức trước khi gắn nhãn HSK):** Nhập môn (nghe âm quen, giới thiệu tên) · Sơ cấp 1–3 (hỏi giá/gọi món; hẹn lại giờ; kể việc) · Trung cấp 4–6 (so sánh phương án, email; tóm tắt họp; đề xuất có phản biện) · Cao cấp 7–9 (tóm tắt/dịch chuyên môn; tổng hợp nguồn; bảo vệ lập luận). Mỗi outcome có ID, phiên bản, can-do, điều kiện, tiêu chí, prerequisites, rubric có ví dụ neo, hoạt động, bằng chứng từ nhiệm vụ mới.
+**Khối lượng mục tiêu (kế hoạch, đếm bài/task duy nhất+revision):** Nhập môn 7 bài · HSK1–3: đọc 25/30/40, nghe 40/60/90, nói 15/20/25, viết 10/12/15 · HSK4–6: 45/55/65 · 100/130/160 · 30/40/45 · 18/22/26 · 7–9: 90 đọc, 200 nghe, 60 nói, 36 viết, 30 dịch · đề: ≥ 1 form duyệt để mở thử, ≥ 3 form/blueprint để gọi "thư viện đầy đủ". _Mục tiêu, không phải hiện trạng._
 
 ---
 
-## 9. KIẾN TRÚC & HỆ SINH THÁI
+## 8. HỆ THỐNG AI — MIỄN PHÍ, NHIỀU TẦNG
 
-### 9.1 Nguyên tắc
+1. **AI là gia vị.** Mọi luồng lõi không gọi AI; mỗi chỗ dùng AI có hạ cấp xác định + test.
+2. Không gửi dữ liệu cá nhân; chỉ nội dung ẩn danh tối thiểu; khóa chỉ ở server.
+3. Mọi đầu ra AI qua schema (Zod), lọc an toàn, nhãn "AI nhận xét, có thể sai", nút Báo cáo; chống prompt injection (nội dung người dùng là khối dữ liệu).
+4. Hạn mức/điều khoản miễn phí thay đổi → mọi con số `needs_verification`; sống được khi bất kỳ nhà cung cấp nào biến mất.
 
-- **Đơn giản trước, mở rộng khi có lý do (YAGNI).** Chỉ tách thành gói/nền tảng khi có ít nhất hai nơi dùng hoặc khi nó giúp kiểm thử.
-- **Tách "ngôn ngữ" ra khỏi "nền tảng".** Lõi không được hard-code tiếng Trung; mọi thứ riêng của tiếng Trung nằm ở `lang-zh`. Khi làm ngôn ngữ thứ hai (Nhật, Anh, Hàn…) chỉ phải viết gói ngôn ngữ mới. **Không** xây gói `lang-ja` trước khi có người học thật của tiếng Trung.
-- **Học tại server là sự thật; trình duyệt chỉ giữ phiên làm việc tạm** (phù hợp "chỉ học online").
+| Tầng                                  | Cách hoạt động                                                                                                                                                                                                   |
+| ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| L0 Xác định                           | quy tắc, SRS, so pinyin/nét/pitch — không bao giờ sập                                                                                                                                                            |
+| L1 Nội dung dựng sẵn                  | giải thích, ví dụ, hội thoại, câu hỏi đã kiểm                                                                                                                                                                    |
+| L2 Bộ nhớ đệm                         | phản hồi AI cho đầu vào chuẩn hóa                                                                                                                                                                                |
+| L3 Router nhiều nhà cung cấp miễn phí | `generate({task,input,schema,timeoutMs})`; cấu hình bằng tệp; mạch ngắt + backoff/jitter + đếm hạn mức + chia tải; **≥ 3 nhà cung cấp độc lập** trước khi bật tính năng AI nào; prompt có phiên bản + golden set |
+| L4 AI tắt                             | UI ẩn/đổi tính năng AI; phần còn lại chạy                                                                                                                                                                        |
 
-### 9.2 Cấu trúc kho mã (monorepo, pnpm workspace)
+**Hạ cấp:** "Vì sao sai?"→giải thích dựng sẵn · T3→kịch bản chọn câu · nhận xét bài viết→checklist+mẫu · gợi ý→quy tắc · nhận dạng giọng→nghe–nhại+pitch · tutor→FAQ đã duyệt.
+**8.4 Benchmark trước khi chọn** (từng tác vụ: tutor, chat vai, STT, TTS, chấm thanh điệu): bộ mẫu có quyền; đúng rubric, lỗi cấu trúc, CER, latency p50/p95, fallback rate, chi phí; thiếu khóa/quota = **chưa đo**. Ứng viên (xác minh sau): Gemini, Groq, OpenRouter free, Cloudflare Workers AI, Edge/Piper TTS, Whisper trong trình duyệt, Ollama local (không phải dự phòng cho server công cộng).
+**8.6 Ngân sách 0đ:** hạ tầng miễn phí, **không bật billing/tự nâng gói**; trang công khai "Jiayou vận hành thế nào"; cảnh báo 70% hạn mức; khi vượt: bật cache → tắt AI không lõi → tối ưu cache → (cuối) ủng hộ tự nguyện, không paywall; mô hình chi phí thực cho beta 50 rồi 500/1.000+.
+
+---
+
+## 9. KIẾN TRÚC & DỮ LIỆU
+
+**Nguyên tắc:** YAGNI; modular monolith; tách _ngôn ngữ_ khỏi _nền tảng_ (đặc thù tiếng Trung ở `lang-zh`); máy chủ là nơi lưu chính, trình duyệt chỉ giữ phiên tạm; chưa xây ngôn ngữ thứ hai; một implementation duy nhất cho resolver/validator/luật miền.
 
 ```
-apps/
-  web/                 # Next.js (App Router), giao diện
-packages/
-  core/                # SRS, tiến độ, lộ trình, kiểu dữ liệu chung (không biết ngôn ngữ nào)
-  lang-zh/             # Pinyin, chữ Hán, thanh điệu, tách từ, Hán–Việt, luật HSK
-  content-schema/      # Zod schema + công cụ kiểm tra nội dung
-  ui/                  # Thiết kế token + component dùng lại
-  ai-router/           # Router nhiều tầng (mục 8)
-content/
-  zh/
-    packs/             # Gói nội dung JSON theo cấp/chặng
-    copy/              # Lời chào, microcopy (i18n)
-docs/
-  adr/  facts/  decision-log.md  friction-log.md  legacy-audit.md  review-log.md  _archive/
-tools/                 # Script kiểm tra, sinh dữ liệu, kiểm tra giấy phép
+apps/web/ (Next.js App Router) · packages/core (SRS, planner, lesson-engine, continue-selector, seeded-rng)
+packages/lang-zh (pinyin, thanh, tách từ, Hán–Việt, luật HSK) · packages/content-schema (Zod+validator)
+packages/ui (token, component, mascot) · packages/ai-router (P3) · content/zh/{packs,copy}
+supabase/migrations · tests/{unit,integration,e2e} · docs/ · tools/
 ```
 
-### 9.3 Giao diện gói ngôn ngữ (chỉ khai báo trước, hiện thực khi cần)
-
-```ts
-interface LanguagePack {
-  id: string; // 'zh'
-  script: "hanzi" | "kana" | "latin";
-  phonetics: PhoneticSystem; // pinyin / romaji / IPA
-  segment(text: string): Token[]; // tách từ
-  validateItem(item: ContentItem): Issue[];
-  levels: LevelFramework; // HSK / JLPT / CEFR
-}
-```
-
-### 9.4 Dữ liệu chính (Supabase/Postgres, RLS bật cho **mọi** bảng)
-
-`profiles` (tên gọi, `address_style`, mục tiêu, múi giờ, `is_child`, `guardian_consent`) · `content_packs` · `items` · `lessons` · `progress` · `review_cards` (trạng thái FSRS) · `review_logs` · `reports` (báo lỗi) · `ai_cache` · `feature_flags` · `consents`.
-
-**Quy tắc RLS:** người dùng chỉ đọc/ghi dòng của mình; nội dung công khai chỉ đọc; thao tác quản trị đi qua server với vai trò riêng. Mỗi migration kèm **test RLS** (thử truy cập chéo người dùng phải thất bại).
-
-### 9.5 Đồng bộ tiến độ (online-only)
-
-Máy chủ là nơi lưu chính. Client gửi sự kiện học theo lô nhỏ, **idempotent** (có `event_id` duy nhất), có hàng đợi ngắn trong phiên để chịu được gián đoạn vài giây–phút (mục 6.1). Xung đột: **máy chủ thắng**, trừ trường hợp cùng tài khoản học trên hai thiết bị — hợp nhất theo thời điểm sự kiện.
-
-### 9.6 Tầm nhìn hệ sinh thái (không làm sớm, chỉ chừa đường)
-
-Giai đoạn dài: một "nền tảng học ngôn ngữ" với (1) tài khoản và hồ sơ học chung; (2) gói nội dung/ngôn ngữ cắm thêm; (3) công cụ cho người soạn bài (editor nội dung có kiểm tra tự động, dùng lại bộ kiểm tra ở 7.6); (4) API công khai cho tra từ Hán–Việt (nếu giấy phép cho phép). Điều kiện để mở rộng: tiếng Trung đạt cổng G5 (mục 14.4) và có người học thật.
+**Dữ liệu (Supabase/Postgres, RLS MỌI bảng):** `profiles, content_packs, items(lexeme_senses…), lessons, study_events, review_cards, review_logs, reports, ai_cache, feature_flags, consents` + mở rộng. Mỗi bảng FK/checks, id ổn định, unique idempotency, index theo user/thời gian. Người dùng chỉ đọc/ghi dòng của mình; nội dung công khai chỉ đọc; quản trị qua server. **Mỗi migration kèm test RLS** (A không đọc/sửa/xóa dòng B; guest bị chặn). Migration expand-only, idempotent, một nguồn (Supabase CLI).
+**Đồng bộ (online-only):** sự kiện học theo lô nhỏ, idempotent (`event_id`); máy chủ thắng; hai thiết bị hợp nhất theo thời điểm; `reviewId, cardId, timestamp, rating, algorithmVersion` bất biến, replay xác định. Khách→tài khoản: xem trước, ghép idempotent, tách store theo guest/user.
+**Auth:** magic link + khách; Google OAuth hoãn (code giữ, nút tắt cờ); không lộ tài khoản tồn tại; allowlist redirect theo môi trường.
+**Môi trường:** dev (Supabase Docker local riêng) / staging / prod tách; `.env.example` placeholder. **Chỉ dùng GitHub/Supabase/Vercel mới của Jiayou; xác minh đúng đích trước mọi push/migration/deploy; không đụng Chinese Compass, EnVi, repo cũ.**
+**Hệ sinh thái (chừa đường):** hồ sơ học chung; gói ngôn ngữ cắm thêm; editor nội dung dùng lại validator; API Hán–Việt nếu license cho phép — chỉ sau G5 và có người học thật.
 
 ---
 
-## 10. LUẬT KỸ THUẬT (ENGINEERING CONSTITUTION)
+## 10. LUẬT KỸ THUẬT
 
-### 10.1 Công nghệ cố định (không đổi nếu chưa có ADR)
-
-Next.js (App Router) · TypeScript **strict** · pnpm workspace · Supabase (Auth, Postgres, RLS) · ts-fsrs · Zod · Vitest · Playwright · axe-core · Tailwind CSS (đọc token từ `packages/ui`) hoặc CSS variables thuần — **chọn một ở ADR-001, không trộn**. Mọi thư viện mới cần: lý do, giấy phép, kích thước, có người bảo trì (ghi vào ADR nhỏ).
-
-### 10.2 Quy tắc viết code
-
-1. `strict: true`, **cấm `any`** (dùng `unknown` + thu hẹp kiểu), cấm `@ts-ignore` (dùng `@ts-expect-error` kèm lý do và issue).
-2. **Hàm thuần cho logic học** (SRS, chấm, chọn câu): không chạm DOM/mạng; có test.
-3. Mọi dữ liệu vào (form, API, JSON nội dung) **qua Zod** trước khi dùng.
-4. Lỗi: dùng kết quả có kiểu (`Result<T,E>`) cho logic; không `catch` rồi nuốt. Mọi lỗi người dùng nhìn thấy có chuỗi i18n thân thiện + hành động tiếp.
-5. **Không có chuỗi hiển thị hard-code** trong component; dùng i18n. **Không hard-code số/ngày HSK**; đọc từ sổ dữ kiện đã `verified`.
-6. Component: một trách nhiệm, props rõ kiểu, không phụ thuộc vào vị trí trang. Tối đa ~200 dòng/tệp; vượt thì tách.
-7. Không logic nghiệp vụ trong component hiển thị; đặt ở `packages/core` hoặc `lang-zh`.
-8. Không đọc `Math.random()` ở nơi cần tái lập (chọn lời chào, sắp xếp câu hỏi): dùng **hàm ngẫu nhiên có hạt giống (seeded)** để test được.
-9. Không `console.log` thừa trong bản phát hành; dùng logger có cấp độ.
-10. Đặt tên: tiếng Anh cho code, tiếng Việt cho nội dung/UI. `camelCase` biến/hàm, `PascalCase` component/kiểu, `kebab-case` tệp, `SCREAMING_SNAKE` hằng. Boolean bắt đầu bằng `is/has/can/should`.
-11. Chú thích nói **vì sao**, không nhắc lại **cái gì**. Chỗ phức tạp (SRS, đồng bộ, RLS) có tài liệu ngắn trong `docs/`.
-
-### 10.3 Cấu trúc trang & route
-
-- Mỗi route trong `apps/web/app/...` chỉ gồm: `page.tsx` (ghép), `loading.tsx`, `error.tsx`, `not-found.tsx` khi cần. Logic ở gói; UI dùng component từ `packages/ui`.
-- Cách "xây một trang" xem công thức ở mục 11.10.
-- Dữ liệu học lấy trên server (Server Components/route handlers); client chỉ giữ trạng thái tương tác.
-
-### 10.4 Git, ADR, nhật ký quyết định
-
-- Nhánh: `main` (luôn xanh, luôn phát hành được) ← `feat/<phase>-<tên>` ← commit nhỏ. Commit theo kiểu _Conventional Commits_ (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
-- Mỗi PR/phiên làm việc: **một task**, kèm bằng chứng (kết quả test, ảnh chụp) và cập nhật `docs/decision-log.md` nếu có quyết định.
-- **ADR** (`docs/adr/NNN-tên.md`, mẫu ở Phụ lục C) cho quyết định kiến trúc khó đảo ngược: thư viện lớn, mô hình dữ liệu, nhà cung cấp, ranh giới gói.
-- Không đẩy trực tiếp lên `main` bằng việc chưa qua cổng kiểm tra (typecheck, lint, test, kiểm nội dung).
-
-### 10.5 Bảo mật
-
-- RLS bật cho mọi bảng; **test RLS** bắt buộc cho mỗi bảng mới.
-- Khóa/bí mật chỉ ở biến môi trường server; có `.env.example`, **không commit** bí mật; quét bí mật trong CI.
-- Header bảo mật: CSP chặt (liệt kê rõ nguồn nhúng video/podcast), `X-Content-Type-Options`, `Referrer-Policy`, `frame-ancestors`.
-- Giới hạn tốc độ cho API đăng nhập, báo lỗi, AI. Kiểm tra đầu vào, escape đầu ra (tên gọi, nhận xét, bình luận).
-- Phụ thuộc: bật cảnh báo lỗ hổng; cập nhật theo lịch hàng tháng.
-
-### 10.6 Riêng tư & trẻ em
-
-- **Thu thập tối thiểu:** email (hoặc đăng nhập Google), tên gọi, mục tiêu, tiến độ. Không thu thập thứ không cần.
-- Có **chính sách quyền riêng tư** bằng tiếng Việt dễ hiểu, trang **xuất dữ liệu** và **xóa tài khoản** (1 nơi, ≤ 3 chạm) trước khi mở cho người dùng ngoài.
-- **Trẻ em:** luật Việt Nam về bảo vệ dữ liệu cá nhân có quy định riêng về trẻ em và sự đồng ý của cha mẹ/người giám hộ (ghi nhớ: Nghị định 13/2023/NĐ-CP và Luật Bảo vệ dữ liệu cá nhân mới ban hành; **cần xác minh nội dung và hiệu lực hiện hành**, đây không phải tư vấn pháp lý). Chế độ Nhí chỉ bật ở Phase 5 **sau khi** task **R-04** (rà soát pháp lý, tìm tư vấn có chuyên môn nếu có thể) hoàn tất. Cho đến lúc đó: không dành riêng cho trẻ dưới độ tuổi quy định, có điều khoản độ tuổi và cơ chế xác nhận phụ huynh tối thiểu.
-- Không quảng cáo, không theo dõi bên thứ ba, không liên kết ra ngoài trong chế độ Nhí.
-
-### 10.7 Phân tích (analytics) ẩn danh
-
-Chỉ dùng công cụ **tôn trọng riêng tư**, tự lưu hoặc không cookie; không bán dữ liệu. Chỉ đo các sự kiện ở mục 1.3 (hoàn thành bài, phiên ôn, quay lại D7/D30, lỗi nội dung báo cáo, thời gian tới khoảnh khắc đầu). Người dùng tắt được ở Cài đặt, không đánh đổi chức năng.
-
-### 10.8 Hiệu năng (ngân sách)
-
-Mục tiêu trên điện thoại tầm trung + mạng 4G: **LCP ≤ 2,5 s**, **INP ≤ 200 ms**, **CLS ≤ 0,1**; JS ban đầu của trang chính **≤ 170 KB gzip** (con số này đặt để đo, điều chỉnh bằng ADR có số liệu). Phông chữ: nạp tập con chữ cần dùng, `font-display: swap`; âm thanh nạp khi cần, không nạp trước toàn bộ. Kiểm bằng Lighthouse CI/Playwright trên các trang chính.
-
-### 10.9 Truy cập (accessibility) — tiêu chuẩn WCAG 2.2 AA
-
-Tương phản tối thiểu 4,5:1 (chữ thường), 3:1 (chữ lớn, biểu tượng, viền ô nhập); điều hướng bàn phím đầy đủ, `focus` rõ; nhãn cho mọi điều khiển; không truyền đạt thông tin **chỉ bằng màu** (thanh điệu có cả hình dạng/ký hiệu); `prefers-reduced-motion` được tôn trọng; mục chạm ≥ **44×44 px**; thông báo lỗi liên kết với ô nhập; đọc được bằng trình đọc màn hình với chữ Hán có `lang="zh-Hans"`.
-
-### 10.10 Cờ tính năng & phụ thuộc ngoài
-
-- Mọi tính năng chưa hoàn tất nằm sau `feature_flags` (mặc định **tắt** ở môi trường phát hành). Cờ có chủ sở hữu, ngày xóa dự kiến.
-- Mọi dịch vụ ngoài (AI, TTS, nhúng video) bọc qua một lớp trung gian có thể thay thế; hỏng thì có phương án (mục 8.4).
+**10.1 Công nghệ cố định (đổi cần ADR):** Node 22 · Next.js App Router · TypeScript **strict** · pnpm workspace · Supabase · `ts-fsrs@5.2.0` · Zod · Vitest/node:test · Playwright · axe-core · Tailwind đọc token từ `packages/ui`. Thư viện mới: lý do + giấy phép + kích thước + người bảo trì.
+**10.2 Code:** cấm `any`, `@ts-ignore` · logic học = hàm thuần (clock/tz truyền vào, `policyVersion`) · mọi dữ liệu vào qua Zod · lỗi trả `Result`, không nuốt · không chuỗi UI hard-code (i18n) · không hard-code số/ngày HSK (đọc fact `verified`) · cấm `Math.random` nơi cần tái lập (`createSeededRng`) · component ≤ ~200 dòng, một trách nhiệm · không logic nghiệp vụ trong component · tên code tiếng Anh, UI tiếng Việt · chú thích nói _vì sao_ · PR nhỏ có rollback.
+**10.3 Git:** `main` ← `dev` ← `feat/<task-id>-<tên>`; Conventional Commits; mỗi task có allowed paths + handoff; không push thẳng `main`; không reset cưỡng bức; giữ thay đổi người dùng.
+**10.4 Bảo mật:** RLS+test; secret chỉ ở env server + quét CI; CSP chặt (liệt kê nguồn nhúng), `X-Content-Type-Options`, `Referrer-Policy`, `frame-ancestors`; rate limit đăng nhập/báo lỗi/AI; validate vào, escape ra; không cache dữ liệu riêng; không log secret/token/giọng/bản chép; media riêng bucket riêng + URL ngắn hạn; cập nhật phụ thuộc hằng tháng.
+**10.5 Riêng tư & trẻ em:** thu thập tối thiểu; chính sách tiếng Việt dễ hiểu; xuất + xóa tài khoản trước khi mở ngoài; trẻ em: xác minh luật (Nghị định 13/2023/NĐ-CP, Luật Bảo vệ dữ liệu cá nhân — _cần xác minh, không phải tư vấn pháp lý_) qua **R-04** trước Phase 5; không quảng cáo/theo dõi/liên kết ngoài ở chế độ Nhí. Analytics ẩn danh, tắt được.
+**10.6 Hiệu năng (điện thoại tầm trung + 4G):** LCP ≤ 2,5 s · INP ≤ 200 ms · CLS ≤ 0,1 · JS đầu ≤ 170 KB gzip (đổi bằng ADR có số). Font subset + `swap`; audio/ảnh nạp khi cần; lazy adapter nặng; công bố số đo cùng điều kiện.
+**10.7 Truy cập (WCAG 2.2 AA):** tương phản 4,5:1/3:1; bàn phím đủ; focus rõ; nhãn mọi điều khiển; không thông tin chỉ bằng màu; `prefers-reduced-motion`; chạm ≥ 44×44; lỗi liên kết ô nhập; `lang` đúng; reflow 320 px & zoom 200%; IME-safe.
+**10.8 Cờ tính năng:** chưa xong → sau cờ mặc định **tắt**; cờ có chủ + ngày xóa; dịch vụ ngoài bọc lớp thay thế được.
 
 ---
 
-## 11. LUẬT THIẾT KẾ & GIAO DIỆN
+## 11. GIAO DIỆN — ĐẸP, HIỆN ĐẠI, THU HÚT NGAY
 
-### 11.1 Nguyên tắc
+### 11.1 Bản sắc: **Đèn lồng** (chủ dự án chọn 01/12/2026)
 
-1. **Đẹp, hiện đại, dễ dùng:** ít thứ trên một màn hình; một việc chính một lần; phản hồi tức thì.
-2. **Bản sắc:** Đèn lồng, nền mận tối, vàng ấm và chữ Hán nổi bật. Giữ nét ngọc bích cho phản hồi đúng.
-3. **Mobile-first** (360–430 px), nhưng desktop không phải bản phóng to của điện thoại.
-4. **Chữ Hán là nhân vật chính:** to, rõ, có không gian xung quanh.
-5. **Mọi thứ đi qua token.** Không giá trị màu/cỡ/khoảng cách viết tay trong component.
+Tươi vui, năng động, giỏi giang: nền kem ấm, mực mận đậm, **son đỏ = hành động chính**, vàng đèn lồng = điểm nhấn, tím mận = thương hiệu, **ngọc bích (jade) = phản hồi đúng/thành công**; chữ Hán là nhân vật chính; có Tiểu Long. (Tài liệu quan trọng đề nghị jade+trắng ấm; chủ dự án đã chọn Đèn lồng và cho phép giữ — jade vẫn có mặt ở vai trò "đúng".) Sáng/tối riêng token; mặc định theo hệ điều hành; không nhấp sáng lúc khởi tạo. **Token thật ở `packages/ui/tokens/`** — bảng dưới chỉ để tra, mâu thuẫn thì token repo thắng + ghi decision-log.
 
-### 11.2 Màu sắc · Đèn lồng
+| Token                               | Sáng                              | Tối                               |
+| ----------------------------------- | --------------------------------- | --------------------------------- |
+| `--bg`                              | `#FFF9F2`                         | `#28162D`                         |
+| `--surface` / `--surface-2`         | `#FFFFFF` / `#F7E8EE`             | `#352039` / `#472743`             |
+| `--ink` / `--muted`                 | `#29182E` / `#65485F`             | `#FFF2EC` / `#DEC5D6`             |
+| `--primary` / `--on-primary`        | `#A1332B` / `#FFFFFF`             | `#FFCC74` / `#28162D`             |
+| `--brand-violet` / `--gold`         | `#623392` / `#FFE1A0`             | `#CEAAFF` / `#FFCC74`             |
+| `--success` / `--info` / `--danger` | `#08654E` / `#1A5988` / `#9D2A48` | `#62E0B4` / `#91DEFF` / `#FFA5B2` |
+| `--tone-1…4`                        | `#1D5FB8 #0B6B53 #6D3A9C #B42318` | `#87C3FF #74E2BD #D9ACFF #FFAAA2` |
 
-**Chế độ sáng**
+Tương phản kiểm bằng `pnpm contrast` (chữ ≥ 4,5:1; lớn/UI ≥ 3:1). Không pure black trên pure white. Màu nhận diện _nhóm cấp_ (Nhập môn · Sơ cấp · Trung cấp · Cao cấp) lấy **từ token có sẵn**, luôn kèm nhãn chữ.
 
-| Token | Hex | Tương phản |
-|---|---|---|
-| `--bg` | `#FFF9F2` | — |
-| `--surface` | `#FFFFFF` | — |
-| `--surface-2` | `#F7E8EE` | — |
-| `--ink` | `#29182E` | Trên bề mặt thẻ 16.61:1 |
-| `--muted` | `#65485F` | Trên bề mặt thẻ 7.94:1 |
-| `--primary` | `#A1332B` | Trên bề mặt thẻ 6.94:1 |
-| `--on-primary` | `#FFFFFF` | Trên nút chính 6.94:1 |
-| `--brand-violet` | `#623392` | Trên bề mặt thẻ 8.72:1 |
-| `--gold` | `#FFE1A0` | — |
-| `--success` | `#08654E` | Trên bề mặt thẻ 7.04:1 |
-| `--info` | `#1A5988` | Trên bề mặt thẻ 7.42:1 |
-| `--danger` | `#9D2A48` | Trên bề mặt thẻ 7.35:1 |
-| `--border-strong` | `#82627C` | Trên bề mặt thẻ 5.27:1 |
-| `--border` | `#E6D2DE` | — |
-| `--focus` | `#6636A0` | Trên bề mặt thẻ 8.08:1 |
-| `--tone-1` | `#1D5FB8` | Trên bề mặt thẻ 6.21:1 |
-| `--tone-2` | `#0B6B53` | Trên bề mặt thẻ 6.48:1 |
-| `--tone-3` | `#6D3A9C` | Trên bề mặt thẻ 7.68:1 |
-| `--tone-4` | `#B42318` | Trên bề mặt thẻ 6.57:1 |
-| `--tone-neutral` | `#5B6B65` | Trên bề mặt thẻ 5.62:1 |
+### 11.2 Năm chữ D (kiểm mỗi màn)
 
-**Chế độ tối**
+**Desirable** đẹp ngay cái nhìn đầu (1 lời hứa, 1 CTA, chữ Hán lớn, minh họa gốc) · **Delightful** phản hồi ≤ 200 ms, micro-interaction nhẹ, Tiểu Long đúng lúc · **Doable** tác vụ chính ≤ 3 thao tác · **Dependable** không layout shift/kẹt/mất nháp, nút nộp khóa ngay sau click, nói rõ phần đã lưu · **Distinct** chất riêng từ học liệu tiếng Việt, tiến bộ có chứng cứ (không bản sao Linear/Notion/Duolingo).
 
-| Token | Hex | Tương phản |
-|---|---|---|
-| `--bg` | `#28162D` | — |
-| `--surface` | `#352039` | — |
-| `--surface-2` | `#472743` | — |
-| `--ink` | `#FFF2EC` | Trên bề mặt thẻ 13.52:1 |
-| `--muted` | `#DEC5D6` | Trên bề mặt thẻ 9.22:1 |
-| `--primary` | `#FFCC74` | Trên bề mặt thẻ 9.98:1 |
-| `--on-primary` | `#28162D` | Trên nút chính 11.38:1 |
-| `--brand-violet` | `#CEAAFF` | Trên bề mặt thẻ 7.63:1 |
-| `--gold` | `#FFCC74` | — |
-| `--success` | `#62E0B4` | Trên bề mặt thẻ 9.06:1 |
-| `--info` | `#91DEFF` | Trên bề mặt thẻ 9.95:1 |
-| `--danger` | `#FFA5B2` | Trên bề mặt thẻ 7.96:1 |
-| `--border-strong` | `#AA82A1` | Trên bề mặt thẻ 4.53:1 |
-| `--border` | `#694660` | — |
-| `--focus` | `#FFD99B` | Trên bề mặt thẻ 11.04:1 |
-| `--tone-1` | `#87C3FF` | Trên bề mặt thẻ 7.96:1 |
-| `--tone-2` | `#74E2BD` | Trên bề mặt thẻ 9.43:1 |
-| `--tone-3` | `#D9ACFF` | Trên bề mặt thẻ 7.97:1 |
-| `--tone-4` | `#FFAAA2` | Trên bề mặt thẻ 8.13:1 |
-| `--tone-neutral` | `#DEC5D6` | Trên bề mặt thẻ 9.22:1 |
+### 11.3 Chữ · khoảng cách · chuyển động
 
-Màu thanh điệu luôn có nhãn hoặc đường cong đi kèm. Script kiểm tra WCAG tái tạo các tỉ lệ, kiểm tra thêm chữ trên nền trang, thẻ nổi và viền điều khiển.
+- **Chữ:** Be Vietnam Pro + Noto Sans SC/TC theo `lang`; scale `12/14/16/18/20/24/32/40`; Hán học `48/72/96/128`; weight 400/500/600–700; body 16–18; line-height 1,5; tiêu đề 1,25 (dòng chồng dấu Việt ≥ 1,3); dòng có pinyin trên Hán ≥ 1,8; dòng đọc ≤ 70 ký tự; chỉnh 100/125/150%; fallback stack đủ.
+- **Khoảng cách:** lưới 4 (`4/8/12/16/20/24/32/40/48/64/80/96`); radius `8/12/20/full`; shadow 3 mức; lề 16/24; khung ≤ 1120; whitespace hào phóng.
+- **Chuyển động:** `120/200/320 ms`, chỉ `transform/opacity`, ease-out vào/ease-in ra; không lặp vô hạn trừ chỉ báo tải; `prefers-reduced-motion` → mờ/khung cuối; nút `scale(.98)` khi nhấn.
 
-### 11.3 Chữ
+### 11.4 Bố cục & điều hướng
 
-- **Be Vietnam Pro** (giao diện, tiếng Việt), **Noto Sans SC** (chữ Hán). Tùy chọn kiểu chữ Khải (thư pháp) cho chữ lớn ở màn chữ tượng hình — kiểm tra giấy phép phông.
-- Thang cỡ (px, cơ sở 16): `12 / 14 / 16 / 18 / 20 / 24 / 32 / 40`; chữ Hán hiển thị học: `48 / 72 / 96 / 128`.
-- `line-height`: văn bản 1,5; tiêu đề 1,25; **dòng có dấu tiếng Việt chồng không dưới 1,3**; dòng có pinyin trên chữ Hán không dưới 1,8.
-- Độ rộng dòng đọc ≤ 70 ký tự. Người dùng chỉnh được cỡ chữ 100/125/150%, mọi bố cục không vỡ.
+Điện thoại: thanh dưới 5 mục **Hôm nay · Học · Ôn · Khám phá · Tôi**, tra nhanh luôn sẵn, nút chính ở vùng ngón cái. Máy tính: thanh bên trái thu gọn, nội dung giữa, khung tra từ bên phải. Trong bài: ẩn điều hướng, chỉ X + tiến độ + nút kiểm tra; thoát hỏi nhẹ và giữ tiến độ. Skip link, landmark, heading đúng thứ tự, deep link quay lại đúng chỗ.
 
-### 11.4 Khoảng cách, bo góc, đổ bóng
+### 11.5 Công thức "xây một trang" (dùng cho mọi màn)
 
-- Lưới **4px**; token `space-1…space-12` = 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96 px.
-- Bo góc: `radius-sm 8`, `radius-md 12`, `radius-lg 20`, `radius-full`. Đổ bóng: 3 mức (`shadow-1/2/3`), mềm, một nguồn sáng.
-- Lề ngang trang: **16 px** (điện thoại), 24 px (máy tính bảng), khung nội dung tối đa 1120 px.
+1. ghi mục đích + lời hứa L1–L5 · 2) phác mobile, **một việc chính** · 3) chọn component có sẵn; thiếu thì tạo (biến thể+trạng thái+test) · 4) chỉ token · 5) đủ trạng thái (bảng 11.6), i18n, a11y · 6) test: component, E2E, ảnh, axe · 7) chụp 360/768/1280 × sáng/tối + zoom 200%/400% · 8) ghi `friction-log` · 9) tự chấm 5D.
 
-### 11.5 Chuyển động
+### 11.6 Trạng thái bắt buộc mỗi màn
 
-- Thời lượng: `fast 120ms`, `base 200ms`, `slow 320ms`; hàm `ease-out` cho vào, `ease-in` cho ra. Không hoạt ảnh vô hạn trừ chỉ báo tải.
-- **Giảm chuyển động:** khi `prefers-reduced-motion`, thay bằng chuyển mờ; hoạt ảnh chữ tượng hình hiển thị khung cuối.
-- Phản hồi đúng/sai: ≤ 200 ms; âm thanh nhỏ, **tắt được**, không tự phát khi vào trang.
+| Trạng thái    | Yêu cầu                                                                |
+| ------------- | ---------------------------------------------------------------------- |
+| Đang tải      | skeleton đúng kích thước, không nhảy bố cục (không spinner toàn trang) |
+| Rỗng          | giải thích + một hành động                                             |
+| Lỗi           | xin lỗi + **Thử lại** + đường thoát; nói rõ còn lưu gì                 |
+| Thành công    | phản hồi cụ thể + bước kế                                              |
+| Ngoại tuyến   | giữ phiên tạm + trang "Đang ngoại tuyến"                               |
+| (khi áp dụng) | AI tắt · từ chối quyền · hết phiên · đang đồng bộ                      |
 
-### 11.6 Bố cục & điều hướng
+### 11.7 Bố cục các màn chính (phác bằng chữ để AI dựng đúng)
 
-- **Điện thoại:** thanh dưới 5 mục — _Trang chủ · Học · Ôn · Khám phá · Tôi_. Nút hành động chính ở vùng ngón cái. Tra nhanh là nút nổi/thanh tìm kiếm đầu trang.
-- **Máy tính:** thanh bên trái thu gọn; nội dung bài học ở giữa, khung tra từ bên phải.
-- Trong bài học: ẩn thanh điều hướng, chỉ còn **thoát (X)**, thanh tiến độ, và nút kiểm tra; thoát luôn hỏi lại nhẹ nhàng và **giữ tiến độ**.
+- **Hôm nay:** lời chào theo tên → _CTA lớn_ "Tiếp tục: <tên bài> (còn 4 phút)" + lý do 1 dòng → ô tra từ → nút **"Ôn nhanh 5 thẻ"** 1 chạm → ≤ 3 nhiệm vụ (ôn 8 thẻ · 1 bài · nói 1 câu) → lưới cấp có màu + 4 hoạt động → lịch 90 ngày nhỏ + streak (không nhắc ngày bỏ lỡ). Chân trang/Tôi có link **"Nguồn & bản quyền học liệu"** (4.4 #10). Khách: hero "Học thử" + thẻ mẫu thật có phản hồi (không số người học).
+- **Bài học:** thanh tiến độ + X · khối câu hỏi (Hán lớn) · vùng trả lời (≥ 44 px) · phản hồi đúng/sai nhẹ + giải thích 1–2 dòng + "Tiếp" · Tiểu Long góc nhỏ.
+- **Thẻ từ / ôn thẻ:** như 6.1.B/F; ôn: một thẻ giữa màn, 4 nút ở vùng ngón cái, phím 1–4, thanh còn lại.
+- **Tra từ:** ô tìm to · kết quả theo nghĩa phù hợp trước · nút Lưu ≤ 2 chạm.
+- **Luyện viết:** ô viết lớn + mẫu mờ + nét đánh số + nút Tải phiếu.
+- **Phòng nói:** cảnh tình huống · nút ghi lớn · đồng hồ · "Nói lại" · thanh phút AI còn lại (trung thực) · nút chuyển sang kịch bản.
+- **Thi:** preflight (loa/mic) → bắt đầu → timer rõ → điều hướng phần → nộp (khóa ngay) → báo cáo kèm phần chưa chấm.
 
-### 11.7 Giải phẫu một trang & các trạng thái bắt buộc
+### 11.8 Component lõi (`packages/ui`, chỉ token)
 
-Mỗi trang gồm: **tiêu đề rõ + việc chính + nội dung**. Và **bắt buộc có** 5 trạng thái:
-
-| Trạng thái  | Yêu cầu                                                               |
-| ----------- | --------------------------------------------------------------------- |
-| Đang tải    | Khung xương (skeleton) cùng kích thước nội dung, không nhảy bố cục    |
-| Rỗng        | Giải thích + một hành động ("Chưa có thẻ nào. Bắt đầu bài đầu tiên?") |
-| Lỗi         | Câu xin lỗi + **Thử lại** + đường thoát (về trang chủ/ôn bài)         |
-| Thành công  | Phản hồi cụ thể, hướng tới bước kế tiếp                               |
-| Ngoại tuyến | Giữ phiên tạm, trang "Đang ngoại tuyến" (mục 6.1)                     |
-
-### 11.8 Bộ component lõi (`packages/ui`)
-
-`Button` (primary/secondary/ghost, 3 cỡ) · `IconButton` · `Card` · `ProgressBar` · `Chip` · `Input` · `Toast` · `Dialog/Sheet` · `Tabs` · `Tooltip` · `Skeleton` · `EmptyState` · `HanziBlock` · `PinyinText` · `ToneBadge` · `AudioButton` · `StreakBadge` · `LessonCard` · `QuestionCard` · `ReportFlag`. Mỗi component có: các biến thể, trạng thái (hover/focus/active/disabled/loading), tài liệu ngắn, test giao diện, và dùng **chỉ token**.
-
-### 11.9 Quy tắc hiển thị chữ Hán – pinyin – tiếng Việt
-
-- Thứ tự mặc định trong thẻ: **Chữ Hán (to) → pinyin → nghĩa tiếng Việt → Hán–Việt → ví dụ**. Người dùng bật/tắt từng lớp.
-- Pinyin dùng thẻ `ruby` khi trên chữ, canh giữa từng âm tiết; không tự động xuống dòng giữa chữ và pinyin của nó.
-- Luôn gắn `lang="zh-Hans"` cho chữ Hán, `lang="vi"` cho tiếng Việt.
-- Chữ Hán bồi dưỡng: có nút **phát âm**, **thứ tự nét**, **tra**; chữ Hán phồn thể chỉ ở mục tham khảo, ghi rõ.
-
-### 11.10 Công thức "xây một trang"
-
-1. Ghi mục đích trang (một câu) và lời hứa liên quan (L1–L5).
-2. Phác bố cục điện thoại trước; xác định **một việc chính**.
-3. Chọn component từ `packages/ui`; nếu thiếu, **tạo component dùng lại** (có biến thể, trạng thái, test) trước.
-4. Dùng token; không số viết tay.
-5. Làm đủ **5 trạng thái** (11.7), i18n, truy cập (10.9).
-6. Thêm test: component, E2E hành trình, ảnh chụp (12.5), axe.
-7. Chụp ảnh ở 360/768/1280; zoom 200% và 400% tự kiểm.
-8. Điền đầu ra vào `docs/friction-log.md` (số bước).
+`Button`(primary/secondary/ghost/danger × default/hover/active/disabled/focus-visible/loading) · `IconButton` · `Card` · `ProgressBar` · `Chip` · `Input` · `Toast` · `Dialog/Sheet`(focus trap, Esc, khôi phục focus) · `Tabs` · `Tooltip` · `Skeleton` · `EmptyState` · `HanziBlock` · `PinyinText`(ruby) · `ToneBadge` · `AudioButton` · `FlashCard` · `RatingButtons`(Quên/Khó/Nhớ/Dễ) · `StrokeCanvas` · `StreakBadge` · `LessonCard` · `QuestionCard` · `ReportFlag` · `Mascot`. Mỗi cái: biến thể, trạng thái, doc ngắn, test giao diện.
+**Hán–pinyin–Việt:** thứ tự Hán→pinyin→Việt→Hán–Việt→ví dụ; pinyin dùng `ruby` canh giữa từng âm tiết, không xuống dòng giữa chữ và pinyin; `lang="zh-Hans"/"vi"`; phồn thể chỉ ở mục tham khảo, ghi rõ.
 
 ---
 
-## 12. LUẬT KIỂM THỬ
+## 12. KIỂM THỬ
 
-### 12.1 Tháp kiểm thử
+| Tầng      | Công cụ                             | Phủ                                                                                                   |
+| --------- | ----------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| Đơn vị    | Vitest/node:test                    | SRS, chấm, planner, pinyin, schema, router AI. **Logic học ≥ 90% coverage**; mọi bug có test tái hiện |
+| Nội dung  | script                              | toàn bộ gói (7.5)                                                                                     |
+| Component | Testing Library                     | trạng thái, a11y                                                                                      |
+| DB/RLS    | Supabase local                      | A/B + guest, migration từ trống/bản trước                                                             |
+| E2E       | Playwright                          | 8 hành trình × (thường, AI-off)                                                                       |
+| Giao diện | screenshot                          | trang chính × 360/768/1280 × sáng/tối                                                                 |
+| Truy cập  | axe + bàn phím + trình đọc màn hình | mọi trang                                                                                             |
+| Hiệu năng | Lighthouse CI                       | Hôm nay, Học, Bài, Ôn                                                                                 |
 
-| Tầng          | Công cụ                  | Phủ                                                         |
-| ------------- | ------------------------ | ----------------------------------------------------------- |
-| Đơn vị (unit) | Vitest                   | Logic thuần: SRS, chấm, chọn câu, pinyin, schema, router AI |
-| Nội dung      | Script + Vitest          | Toàn bộ gói nội dung (mục 7.6)                              |
-| Component     | Vitest + Testing Library | Trạng thái, truy cập                                        |
-| Hợp đồng/DB   | Vitest + Supabase local  | **RLS**, migration                                          |
-| E2E           | Playwright               | Hành trình quan trọng (12.4)                                |
-| Giao diện     | Playwright screenshots   | Trang chính × 3 kích thước × sáng/tối                       |
-| Truy cập      | axe + kiểm thủ công      | Mọi trang                                                   |
-| Hiệu năng     | Lighthouse CI            | Trang chính                                                 |
-
-Quy tắc: **logic học có độ phủ ≥ 90%**, phần còn lại không đặt chỉ tiêu phần trăm máy móc nhưng **mọi bug sửa xong phải có test tái hiện**.
-
-### 12.2 Cổng chặn trước khi gộp (CI)
-
-`typecheck` → `lint` → `unit` → `content-check` → `component` → `e2e (smoke)` → `axe` → `build`. Bất kỳ bước nào đỏ thì **không gộp**. Kiểm thử chậm (ảnh chụp đầy đủ, hiệu năng) chạy hằng đêm/trước phát hành.
-
-### 12.3 Kiểm thử nội dung
-
-Chạy bộ kiểm tra ở mục 7.6 trên mọi gói. Ngoài ra: kiểm tra **mọi chữ trong lộ trình có hoạt ảnh nét và âm thanh** (hoặc cờ "chưa có" được ghi rõ), không có bài nào dẫn tới thẻ không tồn tại.
-
-### 12.4 Hành trình E2E bắt buộc (smoke)
-
-1. Khách mở app → làm xong câu đầu tiên (≤ 3 bước).
-2. Đăng ký/đăng nhập → nhập tên → thấy lời chào đúng tên (ví dụ "Mutsugi") → vào Trang chủ.
-3. Hoàn thành một bài → tiến độ lưu → thoát và quay lại thấy "Tiếp tục".
-4. Phiên ôn tập: bắt đầu bằng 1 chạm → hoàn thành → thẻ lên lịch.
-5. Tra từ bằng chạm vào chữ trong bài.
-6. Báo lỗi nội dung từ một thẻ.
-7. Mất mạng giữa bài → thông báo → có mạng → tiếp tục, dữ liệu không mất.
-8. Xóa tài khoản và xuất dữ liệu.
-
-### 12.5 Kiểm thử giao diện & truy cập
-
-- Ảnh chụp chuẩn cho trang chính ở 360, 768, 1280 px, sáng/tối; so khớp với ngưỡng đã định; thay đổi có chủ ý phải **duyệt ảnh mới** trong cùng PR.
-- axe không có lỗi mức nghiêm trọng/vừa; kiểm thủ công: chỉ dùng bàn phím, phóng 200%, trình đọc màn hình (NVDA/VoiceOver) cho hành trình 1–3.
-
-### 12.6 Kiểm thử "mọi AI tắt" (chaos)
-
-Một chế độ chạy E2E trong đó **mọi nhà cung cấp AI trả lỗi/timeout**. Hành trình 1–8 và Speaking Gym T1–T2 phải **vẫn xanh**; tính năng T3 phải hạ cấp theo bảng 8.4. Chạy ở **mỗi phase**; đỏ = không qua cổng.
-
-### 12.7 Kiểm thử hiệu năng
-
-Lighthouse CI trên Trang chủ, Học, Bài học, Ôn tập: đạt ngân sách ở mục 10.8; vượt ngân sách = lỗi.
-
-### 12.8 Khi không có người kiểm thử thật
-
-Chủ dự án làm một mình, nên phải **nói thật** về những gì đã/chưa kiểm:
-
-1. **Tự dùng hằng ngày** (dogfooding): ghi nhật ký 3 dòng/ngày vào `docs/dogfood-log.md` (cản trở, bực mình, vui).
-2. **Kịch bản nhân vật:** AI đóng vai mỗi nhóm ở mục 2 và đi qua hành trình theo kịch bản, ghi chỗ vướng. Kết quả gắn nhãn **"mô phỏng bởi AI, không thay thế người thật"**.
-3. **Bộ kiểm thử xác định thay cho "cảm giác":** bảng số bước (4.2), ngân sách hiệu năng (10.8), tương phản (11.2), axe.
-4. **Người thật dù ít:** trước cổng G4 (ra mắt rộng), nhờ **5–10 người thật** (bạn bè, người quen đúng nhóm mục tiêu) thử 15 phút trên điện thoại của họ, **ghi hình/ghi chú**; không có bước này thì **không được tuyên bố** "đã thử nghiệm với người dùng".
-5. **Kênh phản hồi trong app:** nút báo lỗi nội dung và nút "Góp ý" luôn có mặt.
+**CI trước merge:** `typecheck → lint → unit → content-check → component → e2e(smoke) → axe → build`; đỏ = không gộp. Lệnh: `npm.cmd run lint | typecheck | test | build`; tổng: `pnpm g1:verify`.
+**8 hành trình E2E:** (1) khách → xong câu đầu ≤ 3 bước · (2) đăng nhập → nhập tên → lời chào đúng → Hôm nay · (3) hoàn thành bài → thoát → "Tiếp tục" · (4) ôn 1 chạm → thẻ lên lịch · (5) tra từ bằng chạm chữ · (6) báo lỗi nội dung · (7) mất mạng giữa bài → có mạng → không mất dữ liệu · (8) xuất dữ liệu + xóa tài khoản. _(Thêm theo phase: lưu từ chỗ vướng → ôn; tải phiếu PDF; xuất CSV; nói với AI hết quota → fallback; làm trọn một đề.)_
+**AI-off (chaos):** mọi nhà cung cấp AI lỗi/timeout; hành trình 1–8 + Shadowing/Phản xạ xanh; T3 hạ cấp đúng. Mỗi phase; đỏ = không qua cổng.
+**Khi chưa có người thật (nói thật):** dogfood 3 dòng/ngày · kịch bản nhân vật do AI đóng, nhãn "mô phỏng bởi AI" · bộ kiểm xác định (số bước, hiệu năng, tương phản, axe) · **5–10 người thật** thử 15 phút trước ra mắt rộng — không có thì **không tuyên bố "đã thử với người dùng"** · nút Báo lỗi + Góp ý luôn có.
+**Checklist đóng task (pass/fail/blocked/n-a + lý do):** token & reflow · contrast · focus · dấu Việt/pinyin/CJK · loading/empty/error/retry · sáng/tối · reduced motion · quyền · AI-off · nội dung/đề · hiệu năng · rollback.
 
 ---
 
-## 13. QUY TRÌNH LÀM VIỆC VỚI AI AGENT
+## 13. VIBECODE: LÀM VIỆC VỚI AI AGENT — CHÍNH XÁC, ĐỦ YÊU CẦU, TIẾT KIỆM TOKEN
 
-### 13.1 Làn việc (lanes) để tránh dẫm chân
+### 13.1 Làn việc (một phiên = một làn, một task)
 
-| Làn                  | Phạm vi sửa                                     | Không được chạm              |
-| -------------------- | ----------------------------------------------- | ---------------------------- |
-| **A: Nền tảng**      | `apps/web`, hạ tầng, CI, DB, RLS                | Nội dung học                 |
-| **B: Giao diện**     | `packages/ui`, token, trang                     | Logic học, DB                |
-| **C: Logic học**     | `packages/core`, `lang-zh`                      | UI                           |
-| **D: Nội dung**      | `content/`, `content-schema`, kiểm tra nội dung | Code ứng dụng                |
-| **E: AI**            | `packages/ai-router`, prompt                    | Nội dung đã `owner-reviewed` |
-| **F: QA & Tài liệu** | test, `docs/`                                   | Code sản phẩm (chỉ báo lỗi)  |
+A Nền tảng (`apps/web`, hạ tầng, CI, DB, RLS) · B Giao diện (`packages/ui`, token, trang) · C Logic học (`packages/core`, `lang-zh`) · D Nội dung (`content/`, `content-schema`) · E AI (`packages/ai-router`, prompt) · F QA & tài liệu (test, `docs/`). Cần chạm làn khác → ghi `docs/handoff.md` và hỏi. Schema/contract/token dùng chung: đề xuất → **một integrator** giữ lockfile/migration/token/ledger. Agent song song dùng nhánh/worktree + port riêng.
 
-Một phiên làm việc = **một làn, một task**. Cần chạm làn khác thì dừng, ghi vào `docs/handoff.md` và hỏi chủ dự án.
+### 13.2 Gói ngữ cảnh gọn ("Context Pack") — đọc đúng chỗ, không đọc cả file
 
-### 13.2 Chu trình một task
+Mỗi phiên đọc **theo thứ tự và chỉ phần cần**: (1) §0 + §13 (luôn) → (2) _mục tính năng của task_ (vd. task VOC → §6.1 + §7.4 + §11.5) → (3) `docs/handoff.md` (phần cuối) + `docs/decision-log.md` → (4) task card. **Không đọc lại cả file 90 KB.** Dùng `grep`/đọc theo số dòng; trích mục bằng "§số". Agent tạo/duy trì `docs/CONTEXT.md` (≤ 150 dòng): trạng thái cổng, lệnh chạy, cấu trúc thư mục, 10 quy ước hay sai, link tới mục — để phiên sau đọc _một file nhỏ_ thay vì quét repo.
 
-1. Đọc: Phụ lục B (task card), phần liên quan của file này, `docs/handoff.md`.
-2. **Nêu kế hoạch ngắn** (3–7 dòng) + tiêu chí hoàn thành **trước khi** viết code.
-3. Làm nhỏ, test cùng lúc.
-4. Chạy cổng CI cục bộ (12.2).
-5. Tự đối chiếu **DoD (13.8)** và checklist omotenashi nếu động tới UI (5.7).
-6. Báo cáo cho chủ dự án (0.1.6); cập nhật `handoff.md`.
+### 13.3 Tiết kiệm token (bắt buộc)
 
-### 13.3 Điều AI **không được** làm
+1. **Đọc có mục tiêu:** `Grep`/`Glob` trước, `Read` kèm `offset/limit`; không đọc file đã sửa chỉ để "kiểm lại". 2. **Không dán log dài:** chạy lệnh với `| tail -40`; chỉ nêu dòng lỗi + file:dòng. 3. **Sửa bằng diff nhỏ** (Edit), không viết lại cả file; không refactor ngoài phạm vi. 4. **Test từ hẹp ra rộng:** chạy test của file/module trước → cổng đầy đủ cuối task (`pnpm g1:verify` chỉ khi cần, vì chậm). 5. **Dùng lại, đừng viết lại:** tìm component/hàm có sẵn (`packages/ui`, `core`) trước khi tạo. 6. **Một task, một phiên;** cuối phiên ghi `handoff.md` ≤ 15 dòng (đã làm/lệnh/kết quả/blocker/bước kế) để phiên sau không phải đoán. 7. **Không giải thích dài** với chủ dự án: dùng mẫu báo cáo 13.7. 8. **Song song hợp lý:** gọi công cụ độc lập cùng lúc; ủy quyền (subagent) chỉ khi quét nhiều file, và giao _câu hỏi cụ thể_, nhận _kết luận_. 9. **Dữ liệu lớn** (bài học, từ điển) nằm trong `content/` sinh bằng script, không dán vào prompt. 10. **Quyết định mặc định** (13.5) để khỏi hỏi lại những thứ nhỏ.
 
-Tự đổi phạm vi/phase · thêm thư viện lớn không ADR · bịa nguồn/giấy phép/số liệu · tắt test để qua cổng · commit bí mật · sao chép nội dung có bản quyền · dùng "AI" giả (chọn ngẫu nhiên giả làm chấm điểm) · đổi giao diện mà không chạy ảnh chụp/axe · báo "xong" khi chưa chạy bằng chứng.
+### 13.4 Quy trình một task (chu trình)
 
-### 13.4 Mẫu báo cáo cuối task (AI → chủ dự án)
+Đọc Context Pack → **nêu kế hoạch 3–7 dòng + tiêu chí hoàn thành _trước khi_ code** → viết/ cập nhật _test thất bại trước_ (với logic) → làm nhỏ → chạy test hẹp → thử luồng người học thật (trình duyệt/Playwright, đủ trạng thái) → chạy cổng CI → tự đối chiếu DoD + checklist 12 + omotenashi (nếu UI) → báo cáo + `handoff.md` + ledger.
+
+### 13.5 Quyết định mặc định (không cần hỏi chủ dự án)
+
+Tên/chuỗi UI theo giọng §5 · bố cục theo §11.7 · token có sẵn thay vì màu mới · thư viện đã có thay vì thêm mới · nhãn nội dung `auto-checked` "Thử nghiệm" · thiếu audio → cờ "Chưa có âm thanh" · thiếu ảnh → không ảnh · số/ngày HSK chưa `verified` → không hiển thị · AI lỗi → hạ cấp theo §8 · lỗi hệ thống → xin lỗi + đường ra. **Chỉ hỏi** khi: secret/billing/production/xóa dữ liệu/đổi phạm vi/cần người thật/ADR thư viện lớn.
+
+### 13.6 Quy trình sửa lỗi (debug) — tối ưu & chống vòng lặp
+
+1. **Tái hiện** bằng một test thất bại (hoặc lệnh tối thiểu); không đoán. 2. **Đọc lỗi từ trên xuống**, mở _một_ file/dòng liên quan. 3. Nêu **≤ 3 giả thuyết**, kiểm giả thuyết rẻ nhất trước (log có mục tiêu, `git diff`, `git log -p -1 <file>`). 4. **Sửa tối thiểu**, đúng nguyên nhân gốc (không né bằng try/catch, không tắt test). 5. Chạy test hẹp → cổng. 6. **Thêm test hồi quy.** 7. **Chặn vòng lặp:** quá **3 lần sửa không tiến triển** → _dừng_, ghi blocker (triệu chứng, đã thử, giả thuyết còn lại, file liên quan) vào `handoff.md` và báo chủ dự án. 8. Lỗi môi trường (cổng bận, Docker, cache `.next`, lockfile): xử lý theo `docs/runbook.md`; không xóa dữ liệu người dùng; không `--force`/`reset --hard`.
+   **Bảng triệu chứng thường gặp** (agent bổ sung dần vào `docs/runbook.md`): hydration mismatch (lang/theme/ngày giờ) · RLS "không thấy dữ liệu" (thiếu policy/`auth.uid()`) · FSRS lệch ngày (tz/clock) · pinyin sai đa âm (thiếu ngữ cảnh) · IME gửi sớm (Enter khi composition) · autoplay audio bị chặn · layout shift do ảnh/font · test flaky do đồng hồ (dùng clock giả).
+
+### 13.7 Mẫu báo cáo cuối task (ngắn)
 
 ```
 Task: <id> — <tên>
 Đã làm: <2–4 dòng>
-Bằng chứng: <lệnh + kết quả / ảnh / liên kết PR>
+Bằng chứng: <lệnh + kết quả N/N pass / ảnh / log>
 Chưa làm / rủi ro: <thẳng thắn>
-Cần anh/chị quyết: <nếu có>
+Cần anh quyết: <nếu có>
 Tệp đã đổi: <danh sách>
+Chạy thử: <lệnh hoặc URL local>
 ```
 
-### 13.5 Gói ngữ cảnh khi bắt đầu phiên mới
-
-AI mới đọc theo thứ tự: file này (mục 0, mục liên quan) → `docs/handoff.md` → `docs/decision-log.md` → task card. Không đoán điều chưa được viết.
-
-### 13.6 Quản lý phiên bản nội dung và dữ liệu
-
-Gói nội dung có `version` (semver); đổi cấu trúc = nâng major và viết migration; đổi nội dung = minor/patch + ghi `CHANGELOG`. Dữ liệu người học không bao giờ bị mất khi nâng cấp gói (migration có test).
-
-### 13.7 Xử lý sự cố
-
-Có `docs/runbook.md`: (1) AI hỏng → bật L4 thủ công; (2) hết hạn mức DB/hosting → bật chế độ chỉ đọc + thông báo; (3) lộ bí mật → xoay khóa; (4) nội dung sai nghiêm trọng → ẩn bằng cờ trong vài phút; (5) khiếu nại dữ liệu cá nhân → quy trình xóa/xuất.
-
-### 13.8 Definition of Done (một task/tính năng xong khi…)
-
-- [ ] Đáp ứng tiêu chí của task card, không hơn không kém.
-- [ ] Typecheck, lint, test, kiểm nội dung **xanh**; có test cho hành vi mới/bug đã sửa.
-- [ ] 5 trạng thái giao diện (11.7), i18n, truy cập (10.9) nếu có UI.
-- [ ] Số bước trong ngân sách (4.2), đã ghi `friction-log`.
-- [ ] **Chạy được khi AI tắt** (12.6) nếu động tới AI/hành trình chính.
-- [ ] Không có tuyên bố chưa có căn cứ trong giao diện/nội dung (1.4).
-- [ ] Tài liệu/ADR/decision-log đã cập nhật; có bằng chứng đính kèm.
+**13.8 AI không được làm:** tự đổi phạm vi/phase · thêm thư viện lớn không ADR · bịa nguồn/giấy phép/số liệu · tắt test để qua cổng · commit secret · sao chép nội dung có bản quyền · "AI" giả · tự gán `*-reviewed` · báo pass bằng mock cho thứ chạy thật · đổi UI mà không chạy ảnh/axe · báo "xong" khi chưa có bằng chứng · bật billing · thao tác ngoài repo/tài khoản Jiayou · đọc repo cũ (Compass/EnVi).
+**13.9 Definition of Done (task):** ☐ đạt tiêu chí task card, không hơn không kém ☐ typecheck/lint/test/content-check xanh + test cho hành vi mới/bug ☐ đủ trạng thái UI (11.6), i18n, a11y ☐ số bước trong ngân sách (friction-log) ☐ **chạy được khi AI tắt** ☐ không tuyên bố thiếu căn cứ ☐ bằng chứng đúng môi trường (local/staging/thiết bị thật ghi đúng nhãn) ☐ docs/ADR/decision-log/ledger/handoff cập nhật. **Một cấp HSK "đầy đủ"** (7.5) · **Toàn dự án "đầy đủ"** = cấp 0–9 + vận hành/quota/riêng tư/backup có bằng chứng + không lỗi chặn. Nhãn phát hành: _prototype · alpha local · beta mời · phát hành phạm vi X_; "đã phát hành" chỉ khi smoke test ở môi trường người dùng thật đạt.
+**13.10 Tài liệu quản lý:** `AGENTS.md` · `docs/ledger.md` (yêu cầu→task→trạng thái `todo/in_progress/implemented/verified_local/verified_staging/released/blocked`→bằng chứng→blocker→bước kế) · `docs/decision-log.md` · `docs/handoff.md` · `docs/CONTEXT.md` · `docs/G1-STATE.md` · `docs/PROJECT_MAP.md` · `docs/rules/` · `docs/OPEN_QUESTIONS.md` · `FINAL-HUMAN-TODO.md` · `docs/evidence/` · `docs/adr/` · `docs/runbook.md`. Quyết định chỉ viết một lần rồi dẫn link.
 
 ---
 
-## 14. LỘ TRÌNH THEO PHASE, CỔNG KIỂM SOÁT & QUYẾT ĐỊNH
+## 14. LỘ TRÌNH, CỔNG, PROMPT KHỞI ĐỘNG
 
-### 14.1 Bảng quyết định (chủ dự án chốt; mặc định là đề xuất)
+### 14.1 Quyết định đã chốt
 
-| #   | Quyết định                          | Đề xuất mặc định                                                                                                                                                                                                          | Trạng thái         |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| D1  | Giữ code cũ hay làm lại?            | **Giữ repo và lịch sử, mở nhánh `rebuild/v3`, chuyển mã cũ vào `legacy/` (đóng băng), chỉ chuyển sang mã mới những phần qua audit R-03.** Lý do: tránh sa lầy sửa mã chứa tuyên bố không căn cứ, nhưng không mất tài sản. | Chờ chủ dự án      |
-| D2  | Tailwind hay CSS variables thuần    | Tailwind đọc token từ `packages/ui`                                                                                                                                                                                       | ADR-001            |
-| D3  | Hosting miễn phí                    | Cloudflare Pages/Vercel; **cần xác minh điều khoản gói miễn phí** (một số gói miễn phí giới hạn mục đích thương mại)                                                                                                      | needs_verification |
-| D4  | Đăng nhập                           | Supabase Auth: email magic link + Google; **khách học được ngay**                                                                                                                                                         | Đề xuất            |
-| D5  | Âm thanh mẫu                        | Thu giọng người thật cho lõi HSK 1–2; TTS tạm thời có nhãn "Giọng máy"                                                                                                                                                    | Chờ chủ dự án      |
-| D6  | Cách xưng hô mặc định               | "Tớ – Cậu" (đổi được)                                                                                                                                                                                                     | Đề xuất            |
-| D7  | Chế độ Nhí                          | Phase 5, **sau R-04** (pháp lý)                                                                                                                                                                                           | Đã quyết           |
-| D8  | Giấy phép nội dung do dự án tự soạn | Chủ dự án chọn (ví dụ CC BY-NC-SA hoặc giữ bản quyền); phải chốt **trước** khi nhận nội dung từ người khác                                                                                                                | Chờ chủ dự án      |
-| D9  | Nhà cung cấp AI ban đầu             | ≥ 3 nhà cung cấp miễn phí độc lập, xác minh điều khoản (8.3)                                                                                                                                                              | Chờ R-05           |
-| D10 | Linh vật/nhân vật                   | Nhân vật **gốc** của dự án (không dùng hình tương tự nhân vật có bản quyền)                                                                                                                                               | Chờ chủ dự án      |
+D1 giữ repo, nhánh `feat/p1-g1`, mã ngoài P1 vào `legacy/` hoặc cờ tắt ✅ · D2 Tailwind đọc token `packages/ui` ✅ · D3 hosting miễn phí (Vercel/Cloudflare) — chờ xác minh điều khoản (R-05) · D4 magic link + khách; **Google hoãn** ✅ · D5 âm thanh TTS nhãn "Giọng máy"/cờ "Chưa có âm thanh" ✅ · D6 xưng hô "Tớ–Cậu" ✅ · D7 chế độ Nhí P5 sau R-04 ✅ · D8 giấy phép nội dung tự soạn tạm "giữ toàn bộ bản quyền" ✅ tạm · D9 AI ≥ 3 nhà cung cấp miễn phí — chờ R-05 · D10 linh vật **Tiểu Long** ✅ · D11 **chỉ online** ✅ · D12 bản sắc **Đèn lồng** ✅ · D13 nội dung tối đa `auto-checked` tới khi có người thật duyệt ✅.
 
-### 14.2 Phương pháp: "Khung xương đi bộ" (walking skeleton) rồi mở rộng theo chiều sâu
+### 14.2 Phương pháp
 
-Trước hết dựng **một lát cắt mỏng đi xuyên toàn hệ thống** (khách mở app → bài đầu tiên → lưu tiến độ → ôn → tra từ → báo lỗi) bằng nội dung tối thiểu, đã có CI, kiểm thử, RLS, giao diện đúng token. Sau đó mới thêm nội dung và tính năng. Mỗi phase **kết thúc ở trạng thái phát hành được**.
+**Khung xương đi bộ → mở rộng chiều sâu.** Mỗi cổng thêm một hành trình trọn vẹn, kết thúc ở trạng thái phát hành được. Hai luồng song song khi có agent: **chuẩn/học liệu** và **thiết kế/UX**. Học liệu cao cấp tiếp tục trong khi G1–G3 chạy.
 
-### 14.3 Cố ý **chưa** làm
+### 14.3 Trạng thái thật 01/12/2026 & việc kế tiếp
 
-Học ngoại tuyến · ứng dụng native · thanh toán/gói trả phí · chat cộng đồng công khai · bảng xếp hạng công khai · hội thoại AI tự do cho trẻ em · ngôn ngữ thứ hai · "điểm HSK dự đoán" · nhận dạng chữ viết tay bằng AI · bất kỳ nội dung sao chép từ đối thủ.
+**G1:** code-complete; `pnpm g1:verify` thoát 0 (15 bước): E2E 8/8 thường + 8/8 AI-off, axe sáng/tối, 54 ảnh, Lighthouse CI 21 lượt/7 route; 14 bài _Thử nghiệm_ (Pinyin 6 + HSK1 ×8), FSRS, tra từ, báo lỗi, magic link, RLS, xuất/xóa (fixture local), app shell offline + `/offline`. **Chưa xác nhận:** CI từ xa, thiết bị thật, âm thanh thật, review người thật, staging. **Phase 1.5:** Đèn lồng + Tiểu Long đã dựng (commit `3dc693e`), còn thay đổi chưa commit (`catalog-learner.tsx`, `experience.css`, `docs/evidence/final/*`). **Chủ dự án còn nợ:** tự kiểm 30 phút · dùng 7 ngày + dogfood-log · duyệt 14 bài (tùy chọn).
 
-### 14.4 Các phase và cổng
+| ID       | Làn | Việc                                                                                                                                                                                                      | Qua khi                                                   |
+| -------- | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| **F-00** | F   | Sao file này vào gốc repo thay v3.0; đồng bộ `docs/Jiayou-Chinese-Master-Prompt.md` (SHA-256 trùng); cập nhật `AGENTS.md` trỏ đúng tên; decision-log (D11, D12, hợp nhất tài liệu); tạo `docs/CONTEXT.md` | hash khớp; có dòng log                                    |
+| **F-01** | F   | Rà `git status`; commit riêng Phase 1.5 + bằng chứng; chạy lại `pnpm g1:verify`                                                                                                                           | cây sạch; exit 0                                          |
+| **F-02** | F   | **Đã chạy WaterCrawl** (4 site) → `docs/research/competitors.md`. Còn: tự dùng thử luồng trên điện thoại + đếm bước; Duolingo/Pleco/Hanzii/Du Chinese/Skritter                                            | mỗi app có ≥ 1 luồng nguồn thật; không có học liệu của họ |
+| **B-01** | B   | **G1.5:** Hôm nay theo 11.7, lưới cấp có màu + thẻ 4 hoạt động, ô tra từ, rỗng có hành động; ảnh 3 cỡ × sáng/tối; thử 5 giây                                                                              | checklist omotenashi + 11.5; axe sạch                     |
+| **C-01** | C   | Planner thuần (6.2) có `policyVersion`+tz, nối `selectContinueActivity`+FSRS, trần ôn dồn                                                                                                                 | test ngày nghỉ/0/10/180/720′, đổi tz, quá tải             |
+| **D-01** | D   | R-02: `hsk-facts.yml` `verified` từ PDF CTI + checksum; fixture ranh giới                                                                                                                                 | mỗi dữ kiện có trang/nguồn/hash                           |
+| **A-01** | A   | Staging Supabase + Vercel **mới của Jiayou**; test A/B; magic link email thật (chủ cấu hình SMTP)                                                                                                         | RLS pass trên staging                                     |
 
-> Mốc thời gian **không** ghi cứng vì chủ dự án làm một mình. Mỗi phase chỉ kết thúc khi qua cổng. Ước lượng chỉ là ý tưởng: P0 vài ngày, P1 vài tuần.
+### 14.4 Phase, phạm vi, cổng (mốc thời gian không ghi cứng; chỉ qua khi đạt cổng)
 
----
+Mỗi phase: **Phạm vi → Task card chính → Context Pack → DoD (cổng)**.
 
-#### PHASE 0 — Nền móng & quyết định → **Cổng G0**
+| Phase                                 | Phạm vi & task chính                                                                                                                                                                                                                                                                                          | Context Pack (đọc) | Cổng / DoD                                                                                                                                                                                                           |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **P0 ✔** Nền                          | rules, token, quyết định, fact registry, F-02                                                                                                                                                                                                                                                                 | §0,4,11            | G0: CI xanh · contrast chạy · fact có nguồn · D1–D13 · không tuyên bố thiếu căn cứ                                                                                                                                   |
+| **P1 ✔ code** Vòng học lõi            | onboarding, lesson engine, FSRS, tra từ, báo lỗi, đồng bộ                                                                                                                                                                                                                                                     | §6.2–6.3,6.6,9     | **G1:** 8 hành trình xanh (thường+AI-off) · RLS test · bước trong ngân sách · axe sạch · ảnh chuẩn · nội dung ≥ `auto-checked` · **chủ dùng 7 ngày + dogfood-log** (chờ)                                             |
+| **P1.5** Bản sắc                      | B-01, Tiểu Long, Hôm nay, lưới cấp                                                                                                                                                                                                                                                                            | §5,11              | **G1.5:** B-01 · checklist omotenashi · thử 5 giây · không thêm tính năng học                                                                                                                                        |
+| **P2** Từ vựng sâu + Chữ + Đọc        | **VOC-01…09** (thẻ đầy đủ: ảnh, audio, ví dụ, collocation, Anki-style 7 loại thẻ, "chỗ vướng"→thẻ, xuất/nhập CSV, link-out YouGlish) · **HAN-01…06** (nét, chấm xác định, **tải phiếu PDF**, **luyện gõ**, 30 bộ thủ) · RED (chạm tra) · GRM tra cứu · PRN-01 (nền phát âm, sổ âm hay nhầm) · HSK1 hoàn chỉnh | §6.1,6.4–6.7,6.9,7 | **G2:** nét + dữ liệu có license xác minh · chấm nét có test · thẻ qua kiểm 7.5 · FSRS golden · import/export round-trip · phiếu PDF đúng ô/chữ · AI-off xanh · hiệu năng trong ngân sách                            |
+| **P3** Nghe + Nói + AI                | LIS (dictation), Video/Podcast nhúng, **SPK** (Phản xạ, Shadowing, Kể lại 3 câu, kịch bản, **Phòng nói AI** 6.10.2), router AI ≥ 3 nhà cung cấp, benchmark                                                                                                                                                    | §6.8,6.10,8        | **G3:** T1 nhãn "Đo được" đúng nghĩa · mạch ngắt có test · AI-off + hết quota → fallback đúng · bảng nhúng đã kiểm điều khoản · chính sách dữ liệu ghi âm · độc thoại 2–5′ kiểm trên thiết bị thật (ghi rõ nếu chưa) |
+| **P4** Thi + ra mắt rộng              | EXAM (HSK1–3, ≥ 1 form duyệt chạy trọn), củng cố, vận hành, **ra mắt theo đợt**                                                                                                                                                                                                                               | §6.18,12           | **G4:** omotenashi đầy đủ · **5–10 người thật** có bằng chứng · Lighthouse đạt · runbook diễn tập · cảnh báo hạn mức · A/B staging · thiết bị thật                                                                   |
+| **P5** HSK 2–3 + Nhí + EN             | HSK2–3 đầy đủ, chế độ Nhí (sau R-04), UI tiếng Anh                                                                                                                                                                                                                                                            | §3,10.5            | **G5:** không AI tự do với trẻ · không quảng cáo/liên kết ngoài · đồng ý phụ huynh kiểm được                                                                                                                         |
+| **P6** HSK 4–6 + ứng dụng + cộng đồng | track du học/công việc, chủ đề ngành (P14), viết/dịch, COM có điều phối                                                                                                                                                                                                                                       | §6.11,6.17         | **G6:** coverage + đề đủ + rubric · kiểm duyệt cộng đồng · không rò dữ liệu                                                                                                                                          |
+| **P7** HSK 7–9                        | can-do 7/8/9, dịch, form chung 5 phần                                                                                                                                                                                                                                                                         | §6.18,7            | **G7:** form đầy đủ · review cao cấp · hồi quy toàn hệ thống · cổng toàn dự án (13.9)                                                                                                                                |
 
-**Mục tiêu:** biết chắc mình đang đứng ở đâu, chốt luật, dựng khung đúng.
+### 14.5 Prompt khởi động một task (dán cho AI; điền `<…>`)
 
-**Công việc:**
+```
+Đọc theo thứ tự: AGENTS.md → Jiayou-Chinese-Master-Prompt-Final.md §0, §13 và các mục: <§…> → docs/CONTEXT.md → docs/handoff.md (cuối) → docs/decision-log.md.
+Task: <ID> — <tên>. Làn: <A–F>. Allowed paths: <…>. Không đụng ngoài phạm vi.
+Trước khi code: nêu kế hoạch 3–7 dòng + tiêu chí hoàn thành đo được.
+Làm: test thất bại trước (nếu là logic) → cài đặt nhỏ → test hẹp → thử luồng người học thật (đủ 5 trạng thái, AI-off) → cổng CI.
+Luật cứng: không bịa nguồn/số liệu/giấy phép; không tự gán *-reviewed; mock chỉ để test, có nhãn; token có sẵn, i18n, a11y; thiếu dữ liệu → cờ/`needs_verification`, không đoán.
+Tiết kiệm token: Grep/Glob + Read theo dòng; không dán log dài (| tail -40); Edit diff nhỏ; quá 3 lần sửa không tiến triển thì dừng và ghi blocker.
+Kết thúc: báo cáo theo mẫu 13.7 + cập nhật handoff.md/ledger. Chỉ hỏi tôi khi: secret/billing/production/xóa dữ liệu/đổi phạm vi/cần người thật.
+```
 
-- **R-01** Audit đối thủ bằng trình duyệt theo Phụ lục F (Duolingo, HelloChinese, Baolingo, Pleco, PandaBoo, Hanzii, Skritter, SuperChinese; tham khảo thêm app Nhật/Anh). Đầu ra: `docs/competitor-audit.md` + bảng số bước.
-- **R-02** Trích số liệu HSK từ tài liệu chính thức → `docs/facts/hsk-facts.yml`.
-- **R-03** Audit mã và nội dung cũ → `docs/legacy-audit.md` (mục 7.7); quyết D1.
-- **R-04** Rà soát pháp lý (dữ liệu cá nhân, trẻ em, nội dung, điều khoản nhúng).
-- **R-05** Xác minh nhà cung cấp AI/TTS/hosting miễn phí (điều khoản, hạn mức, cho phép dùng gì).
-- **F-01** Dựng monorepo sạch, CI (typecheck, lint, test), `packages/ui` với token (11.2), kiểm tra tương phản.
-- **F-02** Lưu file này và lưu trữ hai file cũ; tạo bộ tài liệu theo Phụ lục A.
-
-**Cổng G0 (đạt hết):** CI xanh trên repo sạch · token & script tương phản chạy · `hsk-facts.yml` có nguồn · `legacy-audit` có quyết định · bảng quyết định D1–D10 đã chốt (hoặc có ngày chốt) · không còn tuyên bố chưa căn cứ trên bất kỳ trang công khai nào.
-
-**Chủ dự án kiểm (20 phút):** đọc `competitor-audit.md` (phần "Jiayou làm gì khác"), `legacy-audit.md` (bảng giữ/bỏ), duyệt D1–D10.
-
----
-
-#### PHASE 1 — Vòng học lõi (MVP, alpha riêng tư) → **Cổng G1**
-
-**Mục tiêu:** một người học thật có thể bắt đầu từ số 0 và học đều đặn, **không cần AI**.
-
-**Phạm vi:**
-
-- Khách học ngay + đăng nhập (Supabase) + **màn hỏi tên gọi & lời chào** (5.2).
-- Onboarding ≤ 5 màn (4.2).
-- Lộ trình: **Pinyin & thanh điệu** (chặng nhập môn) + **chặng đầu HSK 1** (mục tiêu ban đầu: khoảng 8–10 bài; số lượng chốt sau R-02 và thực tế sản xuất nội dung).
-- Vòng học (6.3), ôn SRS (ts-fsrs), tra từ cơ bản (CC-CEDICT + Hán–Việt), "Tiếp tục", Tiến bộ cơ bản có nhãn nguồn, báo lỗi nội dung.
-- "Một phút văn hóa" cho mỗi bài.
-- PWA cài đặt được + trang ngoại tuyến (6.1).
-- Chủ đề sáng/tối, thang chữ, i18n.
-
-**Ngoài phạm vi:** viết chữ, đọc dài, nghe/video, nói, thi, AI, Nhí.
-
-**Cổng G1:** 8 hành trình E2E (12.4) xanh · "mọi AI tắt" xanh (không có AI nào để tắt, nhưng chế độ này vẫn phải chạy) · RLS có test · số bước trong ngân sách · axe sạch · ảnh chụp chuẩn · nội dung P1 ở trạng thái ≥ `owner-reviewed` · chủ dự án **dùng liên tục 7 ngày** và ghi dogfood-log.
-
-**Chủ dự án kiểm (30 phút):** tự đi qua hành trình mới → đếm bước → xem 5 thẻ ngẫu nhiên (pinyin, Hán–Việt, câu tự nhiên?) → thử tắt mạng giữa bài.
+**Prompt "Bắt đầu phiên mới"** (khi không biết đang ở đâu): `Đọc docs/CONTEXT.md và cuối docs/handoff.md, chạy git status và pnpm g1:verify (chỉ nếu cần), rồi tóm tắt 5 dòng: đang ở cổng nào, thiếu gì, task kế tiếp theo §14.3. Chưa sửa code.`
 
 ---
 
-#### PHASE 1.5 — Bản sắc thị giác & trải nghiệm "3 giây" → **Cổng G1.5**
-
-**Điều kiện bắt đầu:** G1 CODE-COMPLETE (`pnpm g1:verify` xanh). Phase 1.5 không thêm tính năng học; nó làm lại LỚP TRÌNH BÀY và CẢM XÚC của những gì Phase 1 đã có. Phase 2 trở đi dùng giao diện mới.
-
-**Mục tiêu:** người trẻ 15–30 tuổi mở app và trong 3 giây đầu muốn thử học. Cảm giác: tươi, năng động, thông minh, "xịn" — nhưng vẫn nói thật (1.4) và vẫn miễn phí thật.
-
-**Quyết định ghi vào docs/decision-log.md (ngày thực hiện) — những mục cũ BỊ GHI ĐÈ:**
-
-| Mục cũ                                            | Thay bằng                                                                               |
-| ------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| 11.1 điểm 2 (bản sắc ngọc bích + giấy sáng + mực) | Hướng "Tươi vui – năng động – giỏi giang" (xem 1.5.2)                                   |
-| 11.2 bảng màu v3.0                                | Bảng màu mới (1.5.3); script `tools/check-contrast.ts` phải tái tạo từng tỉ lệ          |
-| D10 (không linh vật ở P1)                         | CÓ linh vật: nhân vật gốc, rồng con (1.5.4)                                             |
-| 11.1 điểm 1 ("ít thứ trên một màn hình")          | Vẫn "một việc chính mỗi màn", nhưng cho phép minh họa, màu, hoạt ảnh phục vụ việc chính |
-| 5.4 "khoảnh khắc đáng nhớ"                        | Mở rộng bằng hoạt ảnh/linh vật (1.5.5)                                                  |
-
-**Không đổi (ràng buộc cứng):** 1.2 (năm lời hứa), 1.4 (bảy điều không làm), 5.5 (streak nhẹ, không tội lỗi), 10.8 (ngân sách hiệu năng), 10.9 (WCAG 2.2 AA), 12.x (toàn bộ cổng kiểm thử), 14.3 (chưa làm bảng xếp hạng công khai, chat công khai).
-
-##### 1.5.1 Quy trình bắt buộc (thiết kế trước, code sau)
-
-1. **Phân tích tham chiếu** → `docs/design/reference-analysis.md`. Nếu có ảnh trong `docs/design/references/` thì đọc; học CẤU TRÚC (bố cục, nhịp, cách dẫn dắt, vi tương tác), KHÔNG chép hình, màu đặc trưng, nhân vật, câu chữ của ai (1.4.6). Ghi mỗi tham chiếu: điều đáng học / điều không làm vì vi phạm 1.4.
-2. **Tạo 3 hướng thị giác** (mockup tĩnh HTML hoặc Design artifact) cho 3 màn: Trang chủ khách (màn đầu), Bản đồ học, Một câu hỏi trong bài. Mỗi hướng khác rõ về palette, hình khối, giọng linh vật. Lưu `docs/design/directions/`.
-3. **Chọn hướng:** chủ dự án chọn 1 trong 3 (2 phút). Nếu không có phản hồi trong phiên, chọn hướng 1 và ghi vào decision-log. KHÔNG chặn tiến độ.
-4. **Dựng design tokens + linh vật + bộ component** (1.5.6) trước khi sửa trang.
-5. **Làm lại trang** theo thứ tự 1.5.7, mỗi trang xong chạy `g1:verify` (không được làm đỏ cổng G1).
-6. **Kiểm "3 giây"** (1.5.8) và đóng cổng.
-
-##### 1.5.2 Hướng thị giác (định hướng cho cả 3 mockup)
-
-- **Dark-first, có chế độ sáng.** Nền tối sâu, màu rực làm điểm nhấn: người trẻ quen cảm giác app game/TikTok. Chế độ sáng ấm, không lạnh.
-- **Hình khối mềm, dày, "chạm được":** bo góc lớn, nút có chiều sâu (viền đáy dày), thẻ nổi nhẹ. Cảm giác "bấm là sướng".
-- **Chữ Hán là ngôi sao:** to, sắc, có hiệu ứng nhẹ (phát sáng nhẹ viền, nét vẽ ra khi vào bài đầu).
-- **Mỗi cấp HSK một màu** (chỉ trang trí, luôn kèm nhãn chữ "HSK 1"... không dùng màu làm kênh duy nhất).
-- **Giọng điệu năng động, tự tin, vẫn ấm** ("Tớ–Cậu"). Câu ngắn, có nhịp. Khen cụ thể (5.3), không nịnh.
-- **Tuyệt đối không:** số liệu giả, "chỉ còn X suất", tim chặn học, đồng hồ đếm ngược, popup xin đánh giá che nội dung.
-
-##### 1.5.3 Bảng màu (giá trị KHỞI ĐIỂM; AI phải chạy script tương phản và điều chỉnh cho đạt, rồi cập nhật bảng 11.2 trong cùng PR)
-
-| Token (tối)                 | Hex khởi điểm         | Vai trò                                         |
-| --------------------------- | --------------------- | ----------------------------------------------- |
-| `--bg`                      | `#14102B`             | Nền "mực đêm"                                   |
-| `--surface` / `--surface-2` | `#1F1A3D` / `#2A2452` | Thẻ / thẻ nổi                                   |
-| `--ink-100`                 | `#F6F3FF`             | Chữ chính                                       |
-| `--ink-400`                 | `#B9B2DE`             | Chữ phụ                                         |
-| `--primary`                 | `#FF5A3C`             | Đỏ son–cam lửa: nút chính, điểm nhấn            |
-| `--brand-violet`            | `#7C5CFF`             | Tím điện: nhấn phụ, tiến độ                     |
-| `--gold`                    | `#FFC93C`             | XP, huy hiệu, sao                               |
-| `--success` (jade)          | `#2DD4A0`             | Đúng, hoàn thành (giữ nét ngọc bích như dấu ấn) |
-| `--info`                    | `#4CC9F0`             | Gợi ý, thông tin                                |
-| `--danger`                  | `#FF6B81`             | Sai nhẹ nhàng, lỗi                              |
-
-Chế độ sáng: nền giấy ấm (`#FFF9F2` làm điểm khởi), thẻ trắng, màu nhấn đậm hơn để chữ đạt 4,5:1. **Quy tắc:** chữ trên nút `--primary` chọn màu đạt ≥ 4,5:1 (có thể là chữ tối); mọi cặp chữ/nền, biểu tượng (≥ 3:1), viền điều khiển đều qua script. Màu thanh điệu giữ nguyên nguyên tắc 11.2 (kèm hình đường cong).
-
-##### 1.5.4 Linh vật: rồng con (nhân vật GỐC)
-
-- Tên tạm: **Tiểu Long 小龙** (đổi được trong `content/copy`). Rồng con chibi, thân màu son–cam, bụng vàng, sừng nhỏ, mắt to, thích cầm cọ/mực. Phải khác rõ mọi nhân vật có bản quyền; không dùng gấu trúc, không chép nhân vật của đối thủ. Ghi vào `docs/design/mascot.md`: mô tả, bảng tạo hình, ngày, nguồn tạo (tự vẽ/AI tạo có giấy phép rõ) — phục vụ mục D10 và Phụ lục E.
-- **Trạng thái biểu cảm tối thiểu (8):** `idle`, `happy`, `cheer` (ăn mừng), `think`, `oops` (sai nhẹ, an ủi, không buồn thảm), `sleep` (giờ yên tĩnh), `wave` (chào), `focus` (đang làm bài).
-- **Kỹ thuật:** SVG inline theo bộ phận (mắt chớp, đuôi vẫy, miệng) để hoạt ảnh bằng CSS/WAAPI; tổng ≤ 40 KB gzip cho cả bộ; có bản tĩnh khi `prefers-reduced-motion`. Không dùng thư viện hoạt ảnh nặng nếu chưa có ADR kèm số đo ngân sách JS.
-- **Cơ chế thay được:** component `Mascot` nhận `state`; tài nguyên nằm trong `packages/ui/mascot/`. Nếu chủ dự án sau này có hình vẽ chuyên nghiệp, chỉ thay thư mục này, không sửa trang. Nói thật trong báo cáo: hình do AI vẽ SVG có thể chưa đạt chất lượng minh họa chuyên nghiệp; đây là bản chạy được.
-- Linh vật KHÔNG: chặn học, hờn dỗi/ép streak, thay lời giải thích của bài. Chế độ Nhí dùng cùng nhân vật (Phase 5).
-
-##### 1.5.5 Chuyển động & vi tương tác (làm vui, không làm chậm)
-
-| Khoảnh khắc                | Hiệu ứng                                                                                   | Ràng buộc                                         |
-| -------------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------------- |
-| Vào Trang chủ khách        | Tiểu Long `wave`, chữ Hán 人 vẽ nét rồi "biến hình"                                        | ≤ 1,2 s, bỏ qua được, có khung cuối tĩnh          |
-| Chạm đáp án                | Nút lún xuống (≤ 120 ms), âm "tick" nhỏ nếu bật âm                                         | Âm tắt được, mặc định không tự phát khi vào trang |
-| Đúng                       | Nút sáng `--success`, Tiểu Long `happy`, +XP bay lên, rung nhẹ                             | ≤ 200 ms phản hồi (11.5)                          |
-| Sai                        | Rung ngang nhẹ + câu giải thích ngắn, Tiểu Long `oops`                                     | Không đỏ chói, không "Sai!" (5.3)                 |
-| Chuỗi đúng liên tiếp       | Thanh combo đầy dần                                                                        | Không phạt khi đứt                                |
-| Xong bài                   | Màn ăn mừng: pháo giấy nhẹ (canvas/CSS), tóm tắt "Cậu vừa học được…", XP, một phút văn hóa | Tối đa 1,5 s hoạt ảnh chính; nút "Tiếp" hiện ngay |
-| Lên mốc (100 chữ, 500 từ…) | Huy hiệu mở khóa, linh vật `cheer`                                                         | Khiêm tốn, không che nút                          |
-| Chuyển trang               | Chuyển mờ/trượt ngắn                                                                       | `fast/base` theo 11.5                             |
-
-Mọi hoạt ảnh: tôn trọng `prefers-reduced-motion`, không gây chớp > 3 lần/giây, không làm INP > 200 ms, không làm CLS > 0,1.
-
-Trò chơi hóa ĐƯỢC: XP, cấp độ người học, streak có "ngày nghỉ được phép" (5.5), tối đa 3 nhiệm vụ ngày bằng việc học thật, huy hiệu cosmetic. KHÔNG: tim chặn học, bảng xếp hạng công khai, số liệu cộng đồng giả.
-
-##### 1.5.6 Bộ component & tài sản (packages/ui)
-
-Cập nhật token (màu, bóng, bo góc, khoảng cách, thời lượng/easing chuyển động) rồi làm lại: `Button` (chiều sâu, trạng thái lún), `Card`, `ProgressBar` (có hiệu ứng nạp), `Chip`, `LessonNode` (nút trên bản đồ: khóa/đang học/xong/đã vàng), `QuestionCard`, `AnswerOption` (4 trạng thái), `FeedbackSheet` (đúng/sai), `XpBadge`, `StreakBadge`, `LevelChip`, `Mascot`, `CelebrationOverlay`, `HanziBlock` (glow + vẽ nét), `EmptyState` (có linh vật), `Toast`, `NavShell` (thanh dưới trên điện thoại; thanh bên có icon trên máy tính). Bộ icon: một bộ SVG nhất quán, giấy phép rõ, ghi nguồn. Mỗi component có biến thể, trạng thái, test, chỉ dùng token.
-
-##### 1.5.7 Trang làm lại (thứ tự ưu tiên)
-
-1. **Trang đầu cho khách** — "màn 3 giây": (a) một câu giá trị rõ ràng bằng tiếng Việt, (b) khối **demo chơi được ngay** (một câu hỏi thật của HSK 1, bấm là có phản hồi, không cần tài khoản), (c) Tiểu Long, (d) MỘT nút chính "Học thử 1 phút" + nút phụ "Đăng nhập", (e) chữ nhỏ trung thực: miễn phí, không paywall, nội dung đang ở trạng thái Thử nghiệm. KHÔNG số liệu cộng đồng nào nếu chưa có thật (L1).
-2. **Bản đồ học (Học):** lộ trình dạng đường đi các nút `LessonNode`, màu theo cấp, nút "Tiếp tục" nổi bật, Tiểu Long đứng ở chỗ dừng.
-3. **Màn bài học:** QuestionCard lớn, chữ Hán ngôi sao, thanh tiến độ, phản hồi sheet, màn ăn mừng.
-4. **Trang chủ đã đăng nhập:** lời chào đúng Phụ lục D, thẻ "Tiếp tục", thẻ "Ôn tập hôm nay", streak/XP, nhiệm vụ ngày.
-5. **Ôn tập, Tra từ, Tiến bộ (nhãn nguồn L1 giữ nguyên), Onboarding, Cài đặt (thêm tùy chọn "giảm chuyển động" và "âm thanh").**
-6. Điều hướng: điện thoại thanh dưới 5 mục (11.6) có icon + nhãn; máy tính thanh bên có icon.
-
-Không đổi hành vi nghiệp vụ, số bước (4.2), dữ liệu, RLS. Chỉ đổi trình bày và hoạt ảnh.
-
-##### 1.5.8 Kiểm "3 giây" và cổng G1.5
-
-**Danh sách kiểm quan sát được (trên 360 px, không cuộn):** thấy giá trị app trong một câu · thấy một thứ tương tác được · thấy MỘT nút chính nổi bật · thấy linh vật/chữ Hán có chuyển động nhẹ · không có số liệu không căn cứ · LCP ≤ 2,5 s.
-**Kiểm với người:** nhờ ≥ 5 người thuộc nhóm 15–30 tuổi xem 5 giây rồi hỏi "app này làm gì, bạn có muốn thử không?" — ghi `docs/design/five-second-test.md`. Nếu chưa có người thật, ghi "chưa thực hiện"; có thể thêm kết quả mô phỏng bởi AI nhưng phải gắn nhãn "mô phỏng bởi AI, không thay thế người thật" (12.8). KHÔNG được tuyên bố "đã thử nghiệm với người dùng" nếu chưa có.
-
-**Cổng G1.5 (đạt hết):**
-
-- `pnpm g1:verify` vẫn PASS toàn bộ A–K trên giao diện mới (E2E 8 hành trình, AI-tắt, RLS, axe, Lighthouse, build).
-- Ảnh chuẩn 360/768/1280 × sáng/tối được tạo lại và chủ dự án duyệt một lượt.
-- Script tương phản chạy xanh với bảng màu mới; bảng 11.2 đã cập nhật.
-- Hiệu năng trong ngân sách 10.8 (JS đầu ≤ 170 KB gzip, bộ linh vật ≤ 40 KB gzip).
-- `prefers-reduced-motion`: mọi hoạt ảnh có bản tĩnh, có test.
-- Danh sách kiểm 3 giây đạt trên 360 px.
-- `docs/design/` có: reference-analysis, direction đã chọn, mascot.md, bảng tài sản + giấy phép từng icon/phông/hình.
-- Không dùng/không chép hình, tên, nhân vật của đối thủ; linh vật là nhân vật gốc.
-- Mọi tuyên bố trên giao diện còn căn cứ (1.4).
-
-**Chủ dự án kiểm (15 phút):** xem 3 hướng và chọn một (nếu chưa chọn) → mở Trang đầu trên điện thoại, tự hỏi "3 giây có muốn bấm không" → đi hết một bài, xem phản hồi đúng/sai và màn ăn mừng → bật "giảm chuyển động" xem còn dùng được không.
-
-#### PHASE 2 — Chữ Hán & Đọc → **Cổng G2**
-
-**Phạm vi:** luyện viết (6.5), hoạt ảnh chữ tượng hình (M2) cho nhóm chữ nền (khoảng 30–50 chữ đầu), đọc phân cấp có chạm tra (6.7), mở rộng HSK 1 → HSK 2, tra từ nâng cao (họ hàng Hán–Việt, từ giả bạn).
-
-**Cổng G2:** nét chữ có giấy phép đã xác minh · chấm nét xác định có test · bài đọc qua quy trình 7.6 · hiệu năng trong ngân sách · "mọi AI tắt" xanh.
-
----
-
-#### PHASE 3 — Nghe, Video/Podcast & Speaking Gym → **Cổng G3**
-
-**Phạm vi:** nghe từng câu, video/podcast nhúng hợp pháp có câu hỏi (7.4), Speaking Gym T1–T2, **AI router + T3** (nếu R-05 xác minh đủ nhà cung cấp), bộ nhớ đệm AI, trang `/admin/ai-health`.
-
-**Cổng G3:** Speaking Gym T1 có nhãn "Đo được" đúng nghĩa · router có ≥ 3 nhà cung cấp, mạch ngắt có test · **"mọi AI tắt" xanh với T3 hạ cấp đúng** · bảng nhúng đã kiểm điều khoản · tài liệu quyền riêng tư cho dữ liệu ghi âm (không lưu ghi âm nếu không cần).
-
----
-
-#### PHASE 4 — Trung tâm thi, củng cố & **ra mắt rộng** → **Cổng G4**
-
-**Phạm vi:** mô phỏng cấu trúc đề (6.8) cho cấp có dữ kiện `verified`, xuất/xóa dữ liệu, chính sách riêng tư, trang "vận hành thế nào", theo dõi lỗi, runbook, kiểm thử với **5–10 người thật** (12.8), tối ưu hiệu năng, kiểm tra pháp lý (R-04).
-
-**Cổng G4:** toàn bộ checklist omotenashi (5.7) · báo cáo thử nghiệm người thật có bằng chứng · Lighthouse đạt · không còn tuyên bố chưa căn cứ · hạn mức hạ tầng có cảnh báo · runbook đã diễn tập.
-
----
-
-#### PHASE 5 — Chế độ Nhí, giao diện tiếng Anh, mở rộng nội dung → **Cổng G5**
-
-**Phạm vi:** Chế độ Nhí (sau R-04), cơ chế đồng ý phụ huynh, giao diện tiếng Anh, mở rộng HSK 3–4+, đa dạng chủ đề (công việc, du học), thêm nội dung `expert-reviewed` nếu có người thật.
-
-**Cổng G5:** không AI tự do với trẻ · không quảng cáo/liên kết ngoài trong chế độ Nhí · quy trình đồng ý phụ huynh được kiểm · nội dung Nhí qua kiểm duyệt riêng.
-
----
-
-#### PHASE 6 — Cộng đồng nhẹ & hệ sinh thái → **Cổng G6**
-
-**Phạm vi:** bạn bè/chia sẻ thẻ (tùy chọn), editor nội dung cho người đóng góp (dùng lại bộ kiểm tra 7.6), thử nghiệm gói ngôn ngữ thứ hai **chỉ khi** G5 đạt và có người học thật, API tra Hán–Việt (nếu giấy phép cho phép).
-
-**Cổng G6:** thang kiểm duyệt cộng đồng · không rò rỉ dữ liệu · gói ngôn ngữ thứ hai chạy không đổi lõi.
-
----
-
-### 14.5 Quy tắc nâng cấp phạm vi
-
-Thêm tính năng ngoài phase hiện tại chỉ khi: (1) chủ dự án ghi vào `decision-log`, (2) bỏ ra một thứ có giá trị tương đương, hoặc (3) đẩy sang phase sau. **Mặc định là không thêm.**
-
----
-
-## 15. HƯỚNG DẪN CHO CHỦ DỰ ÁN (HIỂU & QUẢN LÝ MỘT MÌNH)
-
-### 15.1 Dự án trong một trang (so sánh với một nhà hàng)
-
-- **Nội dung học** = nguyên liệu. Phải tươi, rõ nguồn, đúng giấy phép → quy trình ở mục 7.
-- **Logic học (SRS, lộ trình)** = công thức nấu. Phải ổn định, ai nấu cũng ra cùng vị → `packages/core`, `lang-zh`.
-- **Giao diện** = cách bày món và phục vụ. Phải đẹp, tiện, tận tâm → mục 5 và 11.
-- **AI** = đầu bếp phụ. Có thì nhanh hơn, vắng thì nhà hàng vẫn mở → mục 8.
-- **Kiểm thử và cổng** = kiểm tra vệ sinh trước khi mở cửa → mục 12, 14.
-- **Bạn (chủ dự án)** = chủ quán: chọn thực đơn, duyệt món, quyết định khi có chuyện, không cần tự nấu từng món.
-
-### 15.2 Mười câu hỏi chủ dự án nên hỏi AI sau mỗi task
-
-1. Bằng chứng nào cho thấy nó chạy? (lệnh, ảnh, test)
-2. Có làm gì ngoài phạm vi task không?
-3. Nếu AI/mạng hỏng, người học còn đi tiếp được không?
-4. Tuyên bố nào trên màn hình này _chưa có căn cứ_?
-5. Người học thao tác bao nhiêu bước?
-6. Còn thiếu trạng thái nào (rỗng, lỗi, ngoại tuyến)?
-7. Dữ liệu cá nhân nào đi đâu?
-8. Nguồn và giấy phép của cái mới thêm là gì?
-9. Chỗ nào AI **không chắc**?
-10. Việc gì tôi cần tự quyết mà bạn chưa hỏi?
-
-### 15.3 Nhịp làm việc gợi ý (một mình)
-
-- **Mỗi ngày:** dùng app 10 phút như người học; ghi 3 dòng dogfood.
-- **Mỗi tuần:** chọn task theo phase; cuối tuần xem `friction-log`, danh sách báo lỗi nội dung, mức dùng hạn mức dịch vụ.
-- **Mỗi cổng:** làm đúng phần "Chủ dự án kiểm" của phase (15–30 phút) trước khi cho phép sang phase kế.
-
-### 15.4 Năm chỉ số sức khỏe dự án (nhìn là hiểu)
-
-| Chỉ số                   | Ngưỡng ổn                                      |
-| ------------------------ | ---------------------------------------------- |
-| CI                       | Xanh trên `main`                               |
-| Lỗi nội dung đang mở     | Giảm dần, không có lỗi nghiêm trọng quá 48 giờ |
-| Số bước các luồng chính  | Trong ngân sách (4.2)                          |
-| Hạn mức dịch vụ miễn phí | Dưới 70%                                       |
-| Tuyên bố chưa căn cứ     | **0**                                          |
-
-### 15.5 Khi mất phương hướng
-
-Quay lại ba câu hỏi ở 1.5 và năm lời hứa ở 1.2. Tính năng nào không phục vụ lời hứa nào thì để lại.
-
----
-
-## 16. RỦI RO CHÍNH & CÁCH XỬ LÝ
-
-| Rủi ro                                          | Mức             | Xử lý                                                                                                                |
-| ----------------------------------------------- | --------------- | -------------------------------------------------------------------------------------------------------------------- |
-| Làm một mình, kiệt sức, phạm vi phình           | Cao             | Phase nhỏ, cổng rõ, "mặc định là không thêm" (14.5), nội dung lõi ít mà chắc                                         |
-| Nội dung sai (không có giáo viên thật)          | Cao             | Quy trình 7.6, nhãn trạng thái 7.5, nút báo lỗi, tìm người duyệt mẫu khi có thể, **không tuyên bố chuyên gia duyệt** |
-| Bản quyền nội dung/âm thanh/phông               | Cao             | Bảng nguồn 7.3, audit 7.7, nhúng thay vì sao chép, ghi công                                                          |
-| Gói miễn phí đổi điều khoản/hạn mức             | Cao             | Router nhiều nhà cung cấp, bộ nhớ đệm, trang minh bạch, ngưỡng cảnh báo, không phụ thuộc AI cho lõi                  |
-| Pháp lý dữ liệu cá nhân/trẻ em                  | Trung bình–Cao  | R-04, thu thập tối thiểu, Nhí chỉ ở Phase 5                                                                          |
-| Phát âm/thanh điệu "chấm điểm" sai gây hiểu lầm | Trung bình      | Chỉ gắn nhãn đo được thật (6.6); AI chỉ là nhận xét                                                                  |
-| Số liệu HSK sai/đổi (chuẩn mới, ngày thi)       | Trung bình      | Sổ dữ kiện, chỉ hiển thị `verified` (7.2)                                                                            |
-| Giao diện đẹp nhưng chậm                        | Trung bình      | Ngân sách hiệu năng (10.8), Lighthouse CI                                                                            |
-| Phụ thuộc nhúng video/podcast bị gỡ             | Thấp–Trung bình | Lớp bọc, kiểm tra liên kết định kỳ, bài vẫn hiển thị nghĩa/câu hỏi khi video mất                                     |
-| AI viết code sai/ lệch phong cách               | Trung bình      | Làn việc, DoD, cổng CI, báo cáo có bằng chứng                                                                        |
+## 15. HƯỚNG DẪN CHO CHỦ DỰ ÁN
+
+**Dự án trong một trang:** học liệu = món ăn (đúng nguồn, đúng công thức) · lesson engine/SRS = bếp · giao diện = không gian & cách phục vụ · RLS/Auth = khóa cửa · test/CI = đầu bếp trưởng nếm thử · ledger = sổ sách.
+**10 câu hỏi sau mỗi task:** (1) người học làm được gì mới? (2) bằng chứng ở đâu? (3) tắt AI thì sao? (4) mất mạng thì sao? (5) đủ trạng thái chưa? (6) có tuyên bố thiếu căn cứ không? (7) bước có trong ngân sách? (8) nội dung nào còn nháp? (9) cái gì chưa test? (10) rollback thế nào?
+**Nhịp một mình:** mỗi ngày 15–20′ tự học bằng chính app + 3 dòng dogfood; mỗi cổng 15–30′ kiểm theo danh sách; mỗi tuần xem 5 chỉ số: CI xanh? · lỗi nội dung mở · tỉ lệ `auto-checked`→`owner-reviewed` · E2E pass · hạn mức hạ tầng.
+**Việc chỉ bạn làm được (agent chuẩn bị sẵn):** duyệt học liệu (`docs/content-review-packet.md`) · tạo project Supabase/Vercel mới, giữ secret trong env · cấu hình SMTP/sender cho magic link thật · mời giáo viên Việt/người bản xứ · thử iPhone/Android thật · chọn giấy phép nội dung (D8) · cấp key AI nếu muốn · cho phép chạy WaterCrawl/Docker (F-02). Mỗi việc tay phải nêu: vì sao bạn làm, nút nào, điền đâu, dấu hiệu thành công, lỗi thường gặp, cách hoàn tác, agent làm gì trong lúc chờ. **Giữ secret ngoài Markdown, chat, log.**
+**Mất phương hướng:** dùng "Prompt bắt đầu phiên mới" (14.5).
 
 ---
 
 ## PHỤ LỤC
 
-### Phụ lục A — Tệp tài liệu bắt buộc tạo ở Phase 0
+### A. Mẫu task card
 
 ```
-docs/
-  Jiayou-Chinese-Master-Prompt.md     # file này (nguồn sự thật)
-  decision-log.md                     # ngày · quyết định · lý do · người quyết
-  handoff.md                          # trạng thái hiện tại, việc kế tiếp, vướng mắc
-  friction-log.md                     # số bước các luồng chính, kèm ngày đo
-  dogfood-log.md                      # nhật ký tự dùng
-  review-log.md                       # ai duyệt nội dung nào, ngày nào (chỉ ghi người THẬT)
-  legacy-audit.md                     # kết quả R-03
-  competitor-audit.md                 # kết quả R-01
-  runbook.md                          # xử lý sự cố (13.7)
-  facts/hsk-facts.yml                 # sổ dữ kiện (7.2)
-  adr/                                # quyết định kiến trúc
-  _archive/                           # hai file cũ
-```
-
-### Phụ lục B — Mẫu task card
-
-**B.1 Mẫu**
-
-```
-ID: <P1-007>
+ID: <P2-VOC-03>
 Làn: <A|B|C|D|E|F>
-Tiêu đề: <động từ + kết quả>
-Lời hứa phục vụ: <L1..L5>
-Bối cảnh: <1–3 dòng, trỏ tới mục trong file này>
-Phạm vi: <làm> / Ngoài phạm vi: <không làm>
-Tiêu chí hoàn thành: <3–6 gạch đầu dòng đo được>
-Test bắt buộc: <loại test>
-Ngân sách bước/hiệu năng liên quan: <nếu có>
-Bằng chứng cần nộp: <lệnh/ảnh>
-Rủi ro/Điều chưa biết: <...>
+Mục tiêu người học: <họ làm được gì>
+Lời hứa phục vụ: <L1..L5> · Nguyên lý sư phạm: <P1..P15>
+Bối cảnh: <§ trong file này>
+Phạm vi (làm) / Ngoài phạm vi (không làm): <…>
+Allowed paths: <…>
+Tiêu chí hoàn thành (đo được): <3–6 gạch>
+Test bắt buộc: <loại>   Ngân sách bước/hiệu năng: <…>
+Bằng chứng cần nộp: <lệnh/ảnh/log>
+Rủi ro / điều chưa biết: <…>
+Không được tự mở rộng phạm vi.
 ```
 
-**B.2 Ví dụ task card (rút gọn)**
+**A.2 Ví dụ — P2-VOC-03 "Thẻ từ đầy đủ"**
 
 ```
-ID: P1-003 · Làn B/C · "Màn hỏi tên gọi và lời chào"
-Lời hứa: L5
-Phạm vi: Màn nhập tên (1–24 ký tự), chọn xưng hô, lưu hồ sơ, lời chào ở Trang chủ.
-Tiêu chí:
- - Nhập "Mutsugi" → Trang chủ hiện "Chào Mutsugi! Tớ chúc cậu thuận buồm xuôi gió. Good luck with your studies, Jiayou! 加油!"
- - Tên chứa `<script>` được escape khi hiển thị; chuỗi chỉ gồm ký tự điều khiển bị từ chối.
- - Có "Bỏ qua" (dùng tên mặc định "bạn").
- - Đổi xưng hô trong Cài đặt có hiệu lực ngay.
-Test: unit (làm sạch tên), component, E2E hành trình 2, axe.
+Làn B/C/D · Lời hứa L4,L5 · P6,P9
+Phạm vi: màn thẻ từ 6.1.B (Hán, 🔊 thường/chậm, ảnh nếu có, nghĩa, Hán–Việt, 3 ví dụ có audio, collocation, dễ nhầm, Lưu, Báo lỗi); Ngoài: link-out YouGlish (task VOC-06)
+Tiêu chí: thiếu ảnh/audio vẫn hiển thị đủ + nhãn · lưu thẻ ≤ 2 chạm · không layout shift · chạm từ trong câu → tra · axe sạch sáng/tối · 360/768/1280
+Test: component, E2E (lưu→ôn), axe, screenshot, fixture từ đa nghĩa
 ```
 
-**B.3 Danh sách chủ dự án duyệt một thẻ/bài nội dung (≤ 3 phút/thẻ)**
+**A.3 Phiếu chủ dự án duyệt một thẻ/bài (≤ 3 phút/thẻ):** ☐ đọc to, tự nhiên? ☐ pinyin đúng chữ/dấu/biến điệu? ☐ nghĩa Việt chính xác, không dịch máy cứng? ☐ Hán–Việt đúng, giúp nhớ; có từ giả bạn? ☐ collocation/chunk thật sự hay gặp? ☐ câu hỏi đúng một đáp án, nhiễu hợp lý? ☐ âm thanh/ảnh khớp, license ghi đủ? ☐ không định kiến? Không chắc → `needs_second_opinion`, **không** nâng nhãn.
 
-- [ ] Đọc to câu tiếng Trung, nghe có tự nhiên không?
-- [ ] Pinyin đúng chữ, đúng dấu thanh, đúng biến điệu quen thuộc (không bắt buộc tả biến điệu nếu chưa dạy)?
-- [ ] Nghĩa tiếng Việt chính xác, không dịch máy cứng nhắc?
-- [ ] Hán–Việt đúng, có thật sự giúp nhớ? Có "từ giả bạn" cần cảnh báo?
-- [ ] Câu hỏi chỉ có **một** đáp án đúng; đáp án nhiễu hợp lý?
-- [ ] Âm thanh khớp nội dung?
-- [ ] Nguồn/giấy phép đã ghi?
-- [ ] Có câu nào mang định kiến hoặc văn hóa rập khuôn không?
+### B. Mẫu ADR
 
-Nếu không chắc → đánh dấu `needs_second_opinion`; **không** nâng lên `owner-reviewed`.
+`ADR-NNN: <tên> · Trạng thái (proposed/accepted/superseded) · Bối cảnh · Quyết định · Phương án đã xét (≥ 2) · Hệ quả · Giấy phép/kích thước/người bảo trì · Rollback.`
 
-### Phụ lục C — Mẫu ADR
+### C. Thuật ngữ
 
-```
-# ADR-NNN: <tên>
-Ngày: · Trạng thái: đề xuất | chấp nhận | thay thế bởi ADR-XXX
-Bối cảnh: <vấn đề, ràng buộc>
-Các lựa chọn: <A, B, C và ưu/nhược>
-Quyết định: <chọn gì, vì sao>
-Hệ quả: <được gì, mất gì, khi nào xem lại>
-```
-
-### Phụ lục D — Ngân hàng lời chào & vi mô tả (mẫu `content/copy/greetings.vi.json`)
-
-```json
-{
-  "address_styles": {
-    "to_cau": { "i": "Tớ", "you": "cậu", "name_suffix": "" },
-    "minh_ban": { "i": "Mình", "you": "bạn", "name_suffix": "" },
-    "em_anh_chi": { "i": "Em", "you": "anh/chị", "name_suffix": "" },
-    "toi_ban": { "i": "Tôi", "you": "bạn", "name_suffix": "" }
-  },
-  "first_greeting": "Chào {name}! {I} chúc {you} thuận buồm xuôi gió. Good luck with your studies, Jiayou! 加油!",
-  "morning": [
-    "Chào buổi sáng, {name}! Hôm nay mình bắt đầu bằng một bài nhỏ nhé?"
-  ],
-  "evening": ["Tối rồi, {name}. Ôn nhẹ vài thẻ rồi nghỉ nhé?"],
-  "welcome_back": [
-    "Chào mừng {you} quay lại, {name}. Mình ôn nhẹ 5 thẻ trước nhé?"
-  ],
-  "wrong_answer": ["Gần đúng rồi! {hint}"],
-  "system_error": [
-    "Xin lỗi {you}, phần này đang trục trặc. {You} có thể ôn bài đã học trong lúc {I} sửa."
-  ]
-}
-```
-
-Chọn câu: `choose(seed = userId + yyyymmdd)` để **cùng ngày ra cùng câu**, test được. Tên người dùng luôn escape.
-
-### Phụ lục E — Danh sách kiểm tra pháp lý & giấy phép (R-04, trước G4)
-
-- [ ] Nguồn dữ liệu (CC-CEDICT, Unihan, nét chữ, Tatoeba…): đã đọc giấy phép gốc, ghi công đúng yêu cầu, xử lý share-alike.
-- [ ] Phông chữ: giấy phép cho phép nhúng web.
-- [ ] Nhúng video/podcast: đã đọc điều khoản của nền tảng; không tải về, không rehost.
-- [ ] TTS/âm thanh: điều khoản về sử dụng và phân phối đầu ra.
-- [ ] Nhà cung cấp AI: điều khoản về lưu trữ/huấn luyện dữ liệu; không gửi dữ liệu cá nhân.
-- [ ] Chính sách quyền riêng tư và điều khoản sử dụng tiếng Việt; trang xuất/xóa dữ liệu.
-- [ ] Dữ liệu cá nhân và trẻ em: đã rà theo quy định hiện hành của Việt Nam (**cần xác nhận văn bản và hiệu lực**; tìm tư vấn có chuyên môn nếu có thể).
-- [ ] Không dùng tên/logo/nhân vật của bên khác.
-- [ ] Giấy phép của chính dự án (D8) đã chọn.
-
-### Phụ lục F — Giao thức audit đối thủ (R-01)
-
-**Mục đích:** học cách thiết kế, đếm bước, tìm thừa/thiếu. **Không** sao chép nội dung, tài sản hình ảnh, âm thanh, dữ liệu.
-
-**Phạm vi app:** Duolingo, HelloChinese, Baolingo (https://baolingo.app/vi/home), PandaBoo (xác định đúng app), Pleco, Hanzii, Skritter, SuperChinese; tham khảo: WaniKani, Bunpro, Mochi, LingoDeer, Busuu, Speak/ELSA, Language Reactor, một app tiếng Nhật và một app tiếng Anh nổi tiếng.
-
-**Cách làm:** dùng trình duyệt thật (trang render bằng JS), tài khoản miễn phí tạo bằng email của chủ dự án, ghi màn hình hoặc chụp ảnh, đếm chạm. Không đưa dữ liệu thật của người khác vào. Không bẻ khóa/crawl hàng loạt nội dung.
-
-**Luồng cần đi qua (mỗi app):** (1) mở lần đầu → bài đầu tiên; (2) onboarding; (3) một bài học đầy đủ; (4) ôn tập; (5) tra từ; (6) luyện viết chữ; (7) luyện nói; (8) trạng thái lỗi/mất mạng; (9) thông báo/streak; (10) trả phí/quảng cáo ở đâu, bao lâu hiện một lần.
-
-**Bảng ghi (mỗi luồng):**
-
-| Trường                                                  | Ghi |
-| ------------------------------------------------------- | --- |
-| App · luồng · ngày đo                                   |     |
-| Số chạm/bước · thời gian                                |     |
-| Bước thừa (không đổi kết quả)                           |     |
-| Bước thiếu (gây bối rối)                                |     |
-| Phản hồi: nhanh/rõ/nói thật?                            |     |
-| Dark pattern?                                           |     |
-| Điều đáng học                                           |     |
-| Jiayou làm khác/tốt hơn thế nào, ngân sách bước đề xuất |     |
-
-**Đầu ra:** `docs/competitor-audit.md` (bảng + 1 trang kết luận) và cập nhật ngân sách bước ở 4.2 nếu số liệu khác.
-
-### Phụ lục G — Thuật ngữ
-
-| Từ                    | Nghĩa                                                              |
-| --------------------- | ------------------------------------------------------------------ |
-| **SRS / FSRS**        | Ôn tập ngắt quãng; thuật toán lên lịch ôn dựa trên khả năng quên   |
-| **RLS**               | Row Level Security: mỗi người chỉ thấy dữ liệu của mình trong DB   |
-| **ADR**               | Bản ghi quyết định kiến trúc                                       |
-| **Fact registry**     | Sổ ghi dữ kiện kèm nguồn và trạng thái xác minh                    |
-| **Deterministic**     | Cùng đầu vào luôn cho cùng đầu ra, không ngẫu nhiên, không AI      |
-| **Mạch ngắt**         | Tạm ngừng gọi một dịch vụ đang hỏng để không kéo cả hệ thống xuống |
-| **Visual regression** | So ảnh chụp giao diện giữa các lần đổi để phát hiện lệch           |
-| **Dogfooding**        | Tự dùng sản phẩm của mình hằng ngày                                |
-| **Omotenashi**        | Tinh thần tiếp đãi: đoán trước nhu cầu, tận tâm, không đòi đáp lại |
-| **Hán–Việt**          | Âm đọc chữ Hán trong tiếng Việt (學 → học)                         |
-| **HSK**               | Kỳ thi trình độ tiếng Hán quốc tế                                  |
+**Task card** thẻ việc · **ADR** bản ghi quyết định kiến trúc · **RLS** bảo mật cấp dòng · **FSRS** ôn cách quãng · **Hán–Việt** âm đọc Hán trong tiếng Việt · **Collocation** cụm đi cùng nhau · **Chunk** khuôn câu dùng nguyên khối · **Cloze** điền chỗ trống · **Shadowing** nghe và nói theo ngay · **Vòng Jiayou** input→output→chỗ vướng→thẻ→ôn→dùng lại · **Friction budget** ngân sách số bước · **AI-off** chế độ mọi AI tắt · **Context Pack** bộ mục tối thiểu cho một task · **CTI/CLEC** đơn vị tổ chức HSK · **GF 0025–2021** chuẩn năng lực tiếng Trung quốc tế.
 
 ---
 
-_Hết. Mọi thay đổi lớn đối với file này phải ghi vào `docs/decision-log.md`. Không sửa trực tiếp theo trí nhớ — sửa theo bằng chứng._
+**Bắt đầu: F-00 → F-01 → F-02 → B-01 (G1.5) → P2. Sau mỗi task: cập nhật ledger + handoff, chạy cổng kiểm chứng, ghi bằng chứng, báo cáo theo 13.7, rồi làm task kế tiếp đủ điều kiện.**

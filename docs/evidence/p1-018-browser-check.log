@@ -1,6 +1,0 @@
-Production browser check on http://127.0.0.1:3000/
-
-- Selected theme "dark" and text scale "150%".
-- Observed html data-theme="dark", data-text-scale="150", computed root font size 24px.
-- Reloaded the page and confirmed both preferences remained applied.
-- Restored theme "light" and scale "100%"; observed computed root font size 16px.
