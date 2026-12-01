@@ -10,9 +10,11 @@ Lịch sử các task P1-003…P1-030 nằm trong Git (`git log -- docs/handoff.
 - Dọn: bỏ tài liệu SDLC cũ (`01-planning`, `02-requirements`, `03-design`), ảnh P1-026 cũ, log per-task cũ, G4-TODO, ledger cũ.
 - Nghiên cứu đối thủ: [competitors](research/competitors.md). WaterCrawl đã chạy (cần đổi image MinIO sang `bitnamilegacy/minio:2024.11.7`).
 
+- **Staging (A-01):** Supabase `jiayou-chinese` (3 migration, RLS 8/8) và Vercel `jiayou-chinese` đã tạo; chi tiết, lưu ý và việc lặp lại ở [staging](staging.md). Code đã push lên `mutsugi84/Jiayou-Chinese-App` (`main`, `dev`).
+
 ## Việc kế tiếp
 
-1. Chủ dự án: dùng 7 ngày + ghi [dogfood-log](dogfood-log.md); chọn repo đích để push (OQ-01).
+1. Chủ dự án: dùng 7 ngày + ghi [dogfood-log](dogfood-log.md); quyết SMTP thật và có mở công khai staging không (OQ-04).
 2. P2-VOC: thẻ từ đầy đủ (ví dụ, collocation, ảnh, 7 loại thẻ, "chỗ vướng" → thẻ, CSV Anki) — Master Prompt §6.1.
 3. P2-HAN: nét, phiếu luyện viết PDF, luyện gõ — §6.4.
 4. D-01 registry HSK `verified`; A-01 staging; C-01 planner.

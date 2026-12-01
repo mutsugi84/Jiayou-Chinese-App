@@ -1,0 +1,23 @@
+# Chỉ gửi mã nguồn app lên Vercel. Không gửi bí mật, bằng chứng, kho cách ly, test.
+.env*
+!.env.example
+.git
+.vercel
+.next
+.lighthouseci
+.jiayou-preview
+test-results
+playwright-report
+node_modules
+legacy
+docs
+prototype
+tests
+tools
+scripts
+supabase
+data
+*.log
+*.tsbuildinfo
+Jiayou-Chinese-Master-Prompt*.md
+FINAL-HUMAN-TODO.md

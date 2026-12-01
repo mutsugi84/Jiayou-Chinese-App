@@ -14,4 +14,4 @@ Trạng thái kỹ thuật: `todo` · `in_progress` · `implemented` · `verifie
 | P6 | HSK 4–6, du học/công việc, cộng đồng có điều phối | todo | | |
 | P7 | HSK 7–9, dịch, form chung | todo | | |
 
-Việc song song chưa đóng: F-02 (tự dùng thử đối thủ, [competitors](research/competitors.md)), A-01 (staging), C-01 (planner), D-01 (registry HSK).
+Việc song song: **A-01 staging** đã tạo (Supabase + Vercel riêng của Jiayou, xem [staging](staging.md); còn SMTP thật, test A/B trên bản thật, mở công khai). Chưa đóng: F-02 ([competitors](research/competitors.md)), C-01 (planner), D-01 (registry HSK).
