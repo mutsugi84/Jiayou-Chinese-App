@@ -8,5 +8,11 @@
     "reviewLabel": "Ôn tập",
     "reviewDescription": "Mở danh sách nội dung đến hạn ôn.",
     "sourceLabel": "Bản thử local · học liệu chưa được duyệt"
+  },
+  "lesson": {
+    "heading": "Chưa có bài học được duyệt",
+    "description": "Bài học sẽ xuất hiện sau khi nội dung Phase 1 được xác minh. Tiến độ hiện có không bị thay đổi.",
+    "close": "Đóng",
+    "sourceLabel": "Nội dung bài học: chưa có nguồn được duyệt"
   }
 }

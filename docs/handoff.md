@@ -49,3 +49,15 @@
 - Các route đích sẽ được triển khai lần lượt ở P1-012 và P1-013; kiểm tra đủ trạng thái UI trên toàn bộ trang còn lại thuộc P1-019.
 - `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd test` (28/28) và `npm.cmd run build` pass. Bằng chứng: [p1-011-lint.log](./evidence/p1-011-lint.log), [p1-011-typecheck.log](./evidence/p1-011-typecheck.log), [p1-011-workspace-tests.log](./evidence/p1-011-workspace-tests.log), [p1-011-build.log](./evidence/p1-011-build.log).
 - Không sửa Auth, migration hay RLS.
+
+## AI2 · P1-012
+
+- **BLOCKED (luồng bài học đầy đủ):** P1-003/004 đang bị chặn do baseline không có schema/validator và nội dung bài Phase 1 đã xác minh. Không dùng pack G2 có nghe/nói/viết làm dữ liệu Phase 1, không tạo câu hỏi giả.
+- Đã thêm route `/lesson` với trạng thái rỗng rõ ràng để nút trang chủ không dẫn tới 404; chưa tích hợp Lesson Engine vào luồng UI hoặc lưu checkpoint vì chưa có lesson pack hợp lệ.
+- Tiến độ tác vụ UI đầy đủ (Lesson Engine, nút đóng giữ điểm dừng) vẫn phụ thuộc nội dung đã xác minh; cần tiếp tục xử lý sau khi có dữ liệu.
+- Lint, typecheck, test (28/28) và build pass. Bằng chứng: [p1-012-lint.log](./evidence/p1-012-lint.log), [p1-012-typecheck.log](./evidence/p1-012-typecheck.log), [p1-012-workspace-tests.log](./evidence/p1-012-workspace-tests.log), [p1-012-build.log](./evidence/p1-012-build.log).
+
+## Blocked
+
+- **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.
+- **P1-012:** nội dung bài học phụ thuộc P1-003/P1-004; route empty-state đã thêm, nhưng engine/UI và lưu điểm dừng chưa thể kiểm chứng với dữ liệu thật.

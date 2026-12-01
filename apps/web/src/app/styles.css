@@ -75,3 +75,4 @@ textarea { font: inherit; color: var(--ink); background: var(--paper); border: 1
 .home-action:hover { text-decoration: underline; border-color: var(--primary); }
 .home-action-primary { background: var(--primary); color: var(--on-primary); }
 .home-source { color: var(--muted); font-size: .875rem; }
+.lesson-empty { max-width: var(--reading); margin: clamp(1rem, 8vh, 5rem) auto; }
