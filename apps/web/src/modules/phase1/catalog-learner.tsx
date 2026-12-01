@@ -27,7 +27,12 @@ export function CatalogLearner({ view, showMap = false }: { view: "lesson" | "re
   const [pending, setPending] = useState(false);
   const [query, setQuery] = useState("");
   useEffect(() => {
-    if (view === "lookup") return;
+    if (view === "lookup") {
+      // Ô tra từ ở trang chủ gửi /lookup?q=…; đọc ở client để trang giữ nguyên dạng tĩnh.
+      const initial = new URLSearchParams(window.location.search).get("q");
+      if (initial) queueMicrotask(() => setQuery(initial.slice(0, 60)));
+      return;
+    }
     let active = true;
     let scope: string | undefined;
     readCatalogProgress().then((value) => {
@@ -106,17 +111,6 @@ export function CatalogLearner({ view, showMap = false }: { view: "lesson" | "re
           })}</ol>
         </details>
       </div>}
-      {lesson.audio.status === "missing" && <p>{labels.audioMissing}</p>}
-      {lesson.introduces.map((id) => {
-        const word = catalogWords.get(id);
-        return word && <div key={id}>
-          <details>
-            <summary><span lang="zh-Hans">{word.hanzi}</span> · {labels.lookup}</summary>
-            <p>{word.pinyin} · {word.meaning} · {word.hanViet}</p>
-          </details>
-          <CatalogReport lessonId={lesson.id} cardId={word.id} />
-        </div>;
-      })}
       {playing && progress && session && question && <QuestionCard>
         <ProgressBar label="Tiến độ bài học" value={Math.max(1, lesson.questions.indexOf(question) + 1)} max={lesson.questions.length}/>
         {combo > 1 && <p className="combo-label">{combo} câu đúng liên tiếp <progress value={Math.min(combo, 8)} max={8} aria-label="Chuỗi câu đúng"/></p>}
@@ -132,6 +126,19 @@ export function CatalogLearner({ view, showMap = false }: { view: "lesson" | "re
             onClick={() => update(() => saveCatalogAction(progress.scope, lesson, question.id + ":" + choice))}>{copy.next}</button>
         </FeedbackSheet>}
       </QuestionCard>}
+      <div className="lesson-materials">
+      {lesson.audio.status === "missing" && <p>{labels.audioMissing}</p>}
+      {lesson.introduces.map((id) => {
+        const word = catalogWords.get(id);
+        return word && <div key={id}>
+          <details>
+            <summary><span lang="zh-Hans">{word.hanzi}</span> · {labels.lookup}</summary>
+            <p>{word.pinyin} · {word.meaning} · {word.hanViet}</p>
+          </details>
+          <CatalogReport lessonId={lesson.id} cardId={word.id} />
+        </div>;
+      })}
+      </div>
       {playing && session?.status === "completed" && <div className="celebration-card">
         <CelebrationOverlay/><Mascot state="cheer"/><XpBadge value={(progress?.credited[lesson.id]?.length ?? 0) * 10}/>
         <p>Cậu vừa học được {lesson.introduces.map((id) => catalogWords.get(id)?.hanzi).join(" · ")}.</p>

@@ -196,3 +196,21 @@ test("08 exports and deletes only the authenticated local fixture account", asyn
   await expect(page.getByText("Đã xóa tài khoản Jiayou.", { exact: true })).toBeVisible();
   expect((await page.request.get("/api/account/export")).status()).toBe(401);
 });
+
+test("09 Home offers search, an honest level grid and a public sources page", async ({ page }) => {
+  const word = catalog.words[0];
+  await page.goto("/", { waitUntil: "networkidle" });
+  await expect(page.getByRole("heading", { name: "Lộ trình", exact: true })).toBeVisible();
+  await expect(page.getByText("Chưa có", { exact: true }).first()).toBeVisible();
+  const search = budget("home-search", 2);
+  await search.act(() => page.getByRole("searchbox", { name: "Tra từ" }).fill(word.hanzi));
+  await search.act(() => page.getByRole("button", { name: "Tra", exact: true }).click());
+  await expect(page).toHaveURL(/\/lookup\?q=/);
+  await expect(page.locator("main li").filter({ hasText: word.pinyin }).first()).toBeVisible();
+  search.finish();
+  await page.goto("/", { waitUntil: "networkidle" });
+  await page.getByRole("link", { name: "Nguồn & bản quyền học liệu" }).click();
+  await expect(page).toHaveURL(/\/nguon$/);
+  await expect(page.getByRole("heading", { name: "Nguồn & bản quyền học liệu", level: 1 })).toBeVisible();
+  await expect(page.getByText("chưa có giáo viên hay người bản xứ duyệt", { exact: false })).toBeVisible();
+});

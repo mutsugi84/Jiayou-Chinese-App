@@ -164,6 +164,51 @@
       "today": "Về Hôm nay"
     }
   },
+  "today": {
+    "searchLabel": "Tra từ",
+    "searchHint": "Gõ chữ Hán, pinyin hoặc tiếng Việt",
+    "searchButton": "Tra",
+    "quickReview": "Ôn nhanh {n} thẻ",
+    "quickReviewHint": "Chỉ mất vài phút, thẻ đến hạn ôn.",
+    "gridHeading": "Lộ trình",
+    "gridNote": "Mục nào chưa có sẽ ghi \"Chưa có\", không giả vờ đã có.",
+    "totalLessons": "{total} bài",
+    "doneLessons": "{done}/{total} bài",
+    "open": "Mở lộ trình",
+    "activityHeading": "Hoạt động",
+    "activityReady": "Có · Thử nghiệm",
+    "activityNone": "Chưa có",
+    "activities": { "vocab": "Từ vựng", "listen": "Nghe", "read": "Đọc", "practice": "Luyện" },
+    "groups": {
+      "pinyin": { "title": "Pinyin & thanh điệu", "note": "Nền phát âm. Học đúng ngay từ đầu, không đọc bồi bằng tiếng Việt." },
+      "hsk1": { "title": "HSK 1 · bài mở đầu", "note": "Chào hỏi, tên, số, lớp học, đồ uống, nơi chốn, ngày tháng." }
+    },
+    "steps": ["Chọn một bài", "Làm vài câu", "Ôn lại khi đến hạn"],
+    "stepsHeading": "Học thế nào",
+    "sourcesLink": "Nguồn & bản quyền học liệu"
+  },
+  "sources": {
+    "title": "Nguồn & bản quyền học liệu",
+    "intro": "Jiayou nói rõ học liệu đến từ đâu và đã được kiểm đến mức nào. Điều gì chưa kiểm, Jiayou ghi là chưa kiểm.",
+    "statusHeading": "Trạng thái nội dung",
+    "statusLine": "{n} bài đang ở mức \"Thử nghiệm\": đã qua kiểm tra tự động, chưa có giáo viên hay người bản xứ duyệt.",
+    "statusNotes": [
+      "Chủ dự án chưa ghi nhận lượt duyệt nào của chuyên gia. Khi có, tên và ngày duyệt sẽ hiện ở đây.",
+      "Bài chưa có âm thanh được ghi \"Chưa có âm thanh\". Jiayou không dùng giọng máy giả làm giọng người."
+    ],
+    "audioLine": "{n} bài hiện chưa có âm thanh.",
+    "listHeading": "Danh sách nguồn",
+    "citation": "Trích dẫn",
+    "license": "Giấy phép",
+    "ownContentHeading": "Điều Jiayou không làm",
+    "ownContent": [
+      "Không sao chép từ vựng, câu, âm thanh, hình ảnh hay bộ thẻ của ứng dụng khác.",
+      "Không hiển thị số liệu \"người đã học\" hay \"tỷ lệ đỗ\" khi chưa có dữ liệu thật."
+    ],
+    "reportHeading": "Thấy lỗi?",
+    "reportText": "Mỗi thẻ từ trong bài có nút \"Báo lỗi nội dung\". Báo lỗi chỉ mất hai lần chạm.",
+    "back": "Về trang chủ"
+  },
   "uiCatalog": {
     "title": "Thành phần giao diện",
     "controlsHeading": "Nút và trường nhập",

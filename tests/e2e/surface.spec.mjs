@@ -6,7 +6,7 @@ import { readFileSync } from "node:fs";
 
 const pages = {
   home: "/", lesson: "/lesson", review: "/review", lookup: "/lookup",
-  progress: "/progress", settings: "/cai-dat", account: "/tai-khoan", offline: "/offline", privacy: "/rieng-tu",
+  progress: "/progress", settings: "/cai-dat", account: "/tai-khoan", offline: "/offline", privacy: "/rieng-tu", sources: "/nguon",
 };
 const catalog = JSON.parse(readFileSync(new URL("../../content/zh/phase1/catalog.json", import.meta.url), "utf8"));
 const screenshots = fileURLToPath(new URL("../../docs/evidence/final/visual/", import.meta.url));

@@ -4,6 +4,8 @@ import { catalog } from "../phase1/catalog";
 import Link from "next/link";
 import copy from "@/i18n/vi.json";
 import { HomeGreeting } from "./home-greeting";
+import { HomeSearch } from "./home-search";
+import { LevelGrid } from "./level-grid";
 import { supabaseServer } from "@/platform/supabase";
 
 export async function Home() {
@@ -26,7 +28,13 @@ export async function Home() {
         <Link prefetch={false} className="primary-cta" href="/lesson" aria-label="Học thử 1 phút">Học thử 1 phút</Link>
         <Link prefetch={false} href="/tai-khoan">Đăng nhập</Link>
       </div>
-      <p className="home-source">Miễn phí, không paywall · Nội dung Thử nghiệm</p>
+      <HomeSearch/>
+      <section className="how-it-works" aria-labelledby="how-heading">
+        <h2 id="how-heading">{copy.today.stepsHeading}</h2>
+        <ol>{copy.today.steps.map((step) => <li key={step}>{step}</li>)}</ol>
+      </section>
+      <LevelGrid/>
+      <p className="home-source">Miễn phí, không paywall · Nội dung Thử nghiệm · <Link prefetch={false} href="/nguon">{copy.today.sourcesLink}</Link></p>
     </section>;
   }
   return (
@@ -45,8 +53,9 @@ export async function Home() {
           <span>{text.reviewDescription}</span>
         </Link>
       </nav>
-      <Link prefetch={false} href="/lookup">{copy.lookup.heading}</Link>
-      <p className="home-source">{copy.phase1.experimental}</p>
+      <HomeSearch/>
+      <LevelGrid/>
+      <p className="home-source">{copy.phase1.experimental} · <Link prefetch={false} href="/nguon">{copy.today.sourcesLink}</Link></p>
     </section>
   );
 }

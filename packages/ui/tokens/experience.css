@@ -87,3 +87,35 @@ button[data-variant="quiet"] { color: var(--primary); background: transparent; }
 .ui-progress { animation: progress-in var(--base) var(--ease-out) both; transform-origin: left center; }
 .ui-toast { color: var(--success); margin-block: .5rem; }
 @keyframes progress-in { from { opacity: .55; transform: scaleX(.97); } to { opacity: 1; transform: none; } }
+
+.lesson-empty[data-playing="true"] { margin-top: 0; }
+.lesson-empty[data-playing="true"] > h1 { font-size: clamp(1.3rem, 4vw, 1.9rem); margin-bottom: .6rem; }
+.lesson-empty[data-playing="true"] .question-card { margin-block: .8rem; }
+.lesson-materials { margin-top: 1rem; }
+
+/* B-01 · Hôm nay: ô tra, ôn nhanh, lưới cấp, trang nguồn. Chỉ dùng token. */
+.home-search { display: grid; gap: .35rem; margin-block: var(--section-gap); }
+.home-search label { font-weight: 700; }
+.home-search-row { display: flex; gap: .5rem; }
+.home-search input { flex: 1; min-width: 0; min-height: var(--tap); padding: .5rem .75rem; color: var(--ink); background: var(--bg); border: 1px solid var(--control-border); border-radius: .75rem; font: inherit; }
+.quick-review { min-height: 5rem; margin-block: .75rem; border-color: var(--primary); }
+.how-it-works ol { display: grid; gap: .5rem; margin: .5rem 0 0; padding-left: 1.5rem; }
+.level-section { margin-block: var(--section-gap); }
+.level-grid { display: grid; gap: var(--gap); list-style: none; margin: var(--gap) 0 0; padding: 0; }
+.level-card { display: grid; gap: .5rem; padding: 1.1rem; border: 1px solid var(--border); border-top: .4rem solid var(--tone-1); border-radius: var(--radius); background: var(--surface); }
+.level-card[data-group="hsk1"] { border-top-color: var(--tone-2); }
+.level-card h3 { margin: 0; font-size: 1.125rem; }
+.level-card p { margin: 0; }
+.level-progress { font-weight: 700; }
+.activity-chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; list-style: none; margin: 0; padding: 0; }
+.activity-chips li { display: grid; padding: .4rem .6rem; border: 1px solid var(--border); border-radius: .75rem; background: var(--surface-2); }
+.activity-chips li[data-ready="true"] { border-color: var(--success); }
+.activity-chips small { color: var(--muted); }
+.activity-chips li[data-ready="true"] small { color: var(--success); }
+.level-open { display: inline-flex; align-items: center; min-height: var(--tap); }
+.sources-page { max-width: var(--reading); margin: clamp(1rem, 8vh, 5rem) auto; }
+.sources-page dl { display: grid; gap: var(--gap); }
+.source-item { padding: .75rem; border: 1px solid var(--border); border-radius: .75rem; background: var(--surface-2); }
+.source-item dt { color: var(--muted); font-size: .875rem; }
+.source-item dd { margin: 0 0 .5rem; overflow-wrap: anywhere; }
+@media (min-width: 48rem) { .level-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
