@@ -1,0 +1,5 @@
+$ node scripts/web.mjs typegen && tsc -p apps/web/tsconfig.json --noEmit
+Generating route types...
+✓ Types generated successfully
+
+Exit: 0

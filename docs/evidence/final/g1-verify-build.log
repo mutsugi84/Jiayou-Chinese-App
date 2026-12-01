@@ -1,0 +1,43 @@
+$ node scripts/web.mjs build
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 46ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1783ms
+  Running TypeScript ...
+  Finished TypeScript in 3.2s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/19) ...
+  Generating static pages using 7 workers (4/19)
+  Generating static pages using 7 workers (9/19)
+  Generating static pages using 7 workers (14/19)
+✓ Generating static pages using 7 workers (19/19) in 838ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ƒ /
+├ ○ /_not-found
+├ ƒ /api/account/export
+├ ƒ /api/phase1/import
+├ ƒ /api/phase1/report
+├ ƒ /api/study
+├ ƒ /auth/callback
+├ ƒ /auth/confirm
+├ ○ /cai-dat
+├ ƒ /dev/ui
+├ ○ /lesson
+├ ○ /lookup
+├ ○ /manifest.webmanifest
+├ ○ /offline
+├ ○ /progress
+├ ○ /review
+├ ○ /rieng-tu
+├ ƒ /tai-khoan
+└ ƒ /today
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+Exit: 0

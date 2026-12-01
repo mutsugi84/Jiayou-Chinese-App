@@ -19,3 +19,21 @@
 | Đăng ký / đăng nhập | ≤ 3 thao tác | Chưa tích hợp xác nhận magic link và Google trong checkout này | Chưa đo |
 | Đổi lộ trình / mục tiêu | ≤ 3 thao tác | Chưa có điều khiển mục tiêu | Chưa đo |
 | Báo lỗi nội dung | ≤ 2 thao tác | Chưa có nút gửi báo cáo trên thẻ đang học | Chưa đo |
+
+<!-- G1-FRICTION-BEGIN -->
+## Playwright · bản G1 local
+
+Lượt đo trên catalog Thử nghiệm, tài khoản và mail fixture. Nguồn là log E2E trong g1:verify. Thao tác báo lỗi đo khi đã đăng nhập.
+
+| Luồng | Số thao tác hoặc màn | Ngân sách |
+|---|---:|---:|
+| first-question | 3 | 3 |
+| onboarding-screens | 1 | 5 |
+| new-lesson | 1 | 1 |
+| open-review | 1 | 1 |
+| answer-and-continue | 2 | 2 |
+| dictionary | 1 | 2 |
+| sign-in | 3 | 3 |
+| change-goal | 3 | 3 |
+| report-card | 2 | 2 |
+<!-- G1-FRICTION-END -->

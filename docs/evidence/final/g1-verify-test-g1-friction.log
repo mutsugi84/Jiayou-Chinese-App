@@ -1,0 +1,4 @@
+$ node scripts/g1-friction.mjs
+Friction budgets passed for 9 measured flows.
+
+Exit: 0

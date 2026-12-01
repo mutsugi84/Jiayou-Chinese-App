@@ -1,0 +1,20 @@
+$ node --experimental-strip-types scripts/content-check.mjs
+(node:31248) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+hanzi-pinyin: audio missing (explicit flag)
+first-fourth-tone: audio missing (explicit flag)
+second-third-tone: audio missing (explicit flag)
+tone-mark-position: audio missing (explicit flag)
+neutral-tone: audio missing (explicit flag)
+two-and-three-syllables: audio missing (explicit flag)
+greet: audio missing (explicit flag)
+name: audio missing (explicit flag)
+thanks: audio missing (explicit flag)
+count: audio missing (explicit flag)
+classroom: audio missing (explicit flag)
+drink: audio missing (explicit flag)
+places: audio missing (explicit flag)
+dates: audio missing (explicit flag)
+Content checks passed for 14 lessons.
+
+Exit: 0

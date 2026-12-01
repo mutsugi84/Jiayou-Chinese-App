@@ -7,3 +7,5 @@ Node 22, pnpm, Next.js/TypeScript strict, Supabase local; xem [README](README.md
 Giữ thay đổi người dùng và migration cũ. Chỉ thao tác trong Jiayou. Không ghi secret, không đọc repo cũ, không bật billing, không ghi số liệu chuẩn chưa xác minh vào runtime. Nội dung công khai cần xác minh nguồn/quyền và review người thật.
 
 Jiayou dùng tài khoản và repo GitHub mới của chủ dự án, project Supabase mới và project Vercel mới dành riêng cho Jiayou. Xác minh đúng tài khoản và đích trước push, migration hoặc deploy. Chỉ dùng dữ liệu, cấu hình và thông tin xác thực của Jiayou. G1 local chạy với Supabase Docker riêng của Jiayou.
+
+Phạm vi G1 đã chốt theo mục 14.4 và [decision log](docs/decision-log.md). Theo dõi việc thực thi trong [G1-STATE](docs/G1-STATE.md), các quy tắc trong [docs/rules](docs/rules/) và nghiệm thu của chủ dự án trong [FINAL-HUMAN-TODO](FINAL-HUMAN-TODO.md).
