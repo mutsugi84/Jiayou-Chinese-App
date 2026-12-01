@@ -38,6 +38,7 @@
     "continueDescription": "Mở bài học và tiếp tục từ điểm đang dở.",
     "reviewLabel": "Ôn tập",
     "reviewDescription": "Mở danh sách nội dung đến hạn ôn.",
+    "emptyMessage": "Chưa có nội dung bài học hoặc thẻ ôn nào được duyệt.",
     "sourceLabel": "Bản thử local · học liệu chưa được duyệt"
   },
   "lesson": {
@@ -107,5 +108,14 @@
     "sampleLabel": "Câu mẫu",
     "sampleSentence": "请给我一碗面。",
     "statusLabel": "Trạng thái trong bài"
+  },
+  "states": {
+    "loadingHeading": "Đang tải",
+    "loadingDescription": "Đang chuẩn bị nội dung của trang.",
+    "errorHeading": "Không tải được trang",
+    "errorDescription": "Đã xảy ra lỗi khi mở trang. Bạn có thể thử lại.",
+    "retry": "Thử lại",
+    "offlineMessage": "Trình duyệt báo đang ngoại tuyến. Nội dung trực tuyến có thể chưa dùng được.",
+    "offlineRetry": "Thử kết nối lại"
   }
 }

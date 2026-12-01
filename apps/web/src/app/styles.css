@@ -85,3 +85,6 @@ textarea { font: inherit; color: var(--ink); background: var(--paper); border: 1
 .preferences-content label { display: grid; gap: .25rem; }
 .preferences-content select { min-height: var(--tap); padding: .5rem; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: .5rem; font: inherit; }
 .preferences-content p { margin: 0; }
+.page-state { max-width: var(--reading); margin: clamp(1rem, 8vh, 5rem) auto; }
+.offline-notice { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .75rem; padding: .75rem var(--gap); border-bottom: 1px solid var(--border); background: var(--accent); color: var(--ink); }
+.offline-notice p { margin: 0; }

@@ -94,6 +94,12 @@
 - Browser production check: dark + 150% giữ qua reload, computed root font 24px; đặt lại light + 100% (16px). Log: [p1-018-browser-check.log](./evidence/p1-018-browser-check.log).
 - Lint/typecheck, test (31/31), contrast test và build pass. Bằng chứng: [p1-018-lint.log](./evidence/p1-018-lint.log), [p1-018-typecheck.log](./evidence/p1-018-typecheck.log), [p1-018-workspace-tests.log](./evidence/p1-018-workspace-tests.log), [p1-018-build.log](./evidence/p1-018-build.log).
 
+## AI2 · P1-019
+
+- **PARTIAL; BLOCKED cho trạng thái success phụ thuộc dữ liệu:** thêm loading boundary, error boundary có nút thử lại, và offline notice toàn cục; trang chủ và các route empty hiện tại có thông báo không có nội dung đã duyệt. Lesson/review/lookup chưa có success state thật vì P1-003/004/012/013/014 còn thiếu nội dung đã xác minh.
+- Ma trận trạng thái theo route: [p1-019-page-state-matrix.md](./evidence/p1-019-page-state-matrix.md). Browser check xác nhận notice xuất hiện ngoại tuyến và biến mất khi online: [p1-019-browser-check.md](./evidence/p1-019-browser-check.md). Đây không phải bằng chứng rằng dữ liệu học hoạt động offline hoặc P1-021/G1 đã qua.
+- Lint, typecheck, test (31/31) và build pass. Bằng chứng: [p1-019-lint.log](./evidence/p1-019-lint.log), [p1-019-typecheck.log](./evidence/p1-019-typecheck.log), [p1-019-tests.log](./evidence/p1-019-tests.log), [p1-019-build.log](./evidence/p1-019-build.log).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.
@@ -101,3 +107,4 @@
 - **P1-013:** chưa có thẻ từ học liệu đã xác minh hoặc lịch ôn của người học để nối vào SRS; route empty-state đã thêm, không tạo thẻ/lịch ôn giả.
 - **P1-014:** dictionary CC-CEDICT/Hán-Việt không có trên baseline; tra cứu đầy đủ và attribution cần nguồn được xác minh.
 - **P1-015:** thiếu reports schema/API contract và card học hợp lệ; chưa tạo migration hoặc route ghi dữ liệu.
+- **P1-019:** đã có fallback loading/error/offline dùng chung, nhưng chưa thể xác nhận success state cho lesson/review/lookup khi thiếu dữ liệu đã xác minh.

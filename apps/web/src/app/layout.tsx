@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { HomeLink } from "@/ui/home-link";
+import { OfflineNotice } from "@/ui/offline-notice";
 import { Preferences } from "@/ui/preferences";
 import copy from "@/i18n/vi.json";
 import "@jiayou/ui/tokens";
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           </nav>
           <Preferences />
         </header>
+        <OfflineNotice />
         <main id="main" tabIndex={-1}>{children}</main>
       </body>
     </html>
