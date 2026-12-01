@@ -1,0 +1,24 @@
+﻿
+> jiayou-chinese@0.1.0 test:e2e:ai-off
+> node scripts/g1-e2e.mjs --ai-off
+
+[WebServer] (node:16304) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:27500) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 1 worker
+
+(node:26676) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests\e2e\phase1.spec.mjs:41:1 › 01 guest answers a curriculum question in at most three actions (6.7s)
+  ✓  2 tests\e2e\phase1.spec.mjs:72:1 › 02 completes real local magic link onboarding and reads the exact personal greeting (6.7s)
+  ✓  3 tests\e2e\phase1.spec.mjs:81:1 › 03 guest resumes the saved question and reads measured progress (6.8s)
+  ✓  4 tests\e2e\phase1.spec.mjs:92:1 › 04 opens review from Home and schedules real catalog words (9.3s)
+  ✓  5 tests\e2e\phase1.spec.mjs:106:1 › 05 opens the dictionary from a Hanzi during the lesson (3.1s)
+  ✓  6 tests\e2e\phase1.spec.mjs:112:1 › 06 signed-in learner reports a curriculum card in two actions (4.7s)
+  ✓  7 tests\e2e\phase1.spec.mjs:121:1 › 07 disconnecting during the current lesson preserves its checkpoint (4.5s)
+  ✓  8 tests\e2e\phase1.spec.mjs:132:1 › 08 exports and deletes only the authenticated local fixture account (7.5s)
+
+  8 passed (1.1m)
+Exit: 0

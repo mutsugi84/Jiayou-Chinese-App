@@ -1,33 +1,29 @@
 $ node scripts/g1-e2e.mjs
-[WebServer] (node:14988) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
-[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:11728) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
-[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
 
-Running 8 tests using 1 worker
+Running 9 tests using 1 worker
 
-(node:15644) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
-(Use `node --trace-warnings ...` to show where the warning was created)
 G1_FRICTION {"id":"first-question","count":3,"limit":3}
-  ✓  1 tests\e2e\phase1.spec.mjs:53:1 › 01 guest answers a curriculum question in at most three actions (4.8s)
+  ✓  1 tests\e2e\phase1.spec.mjs:53:1 › 01 guest answers a curriculum question in at most three actions (5.2s)
 G1_FRICTION {"id":"sign-in","count":3,"limit":3}
 G1_FRICTION {"id":"onboarding-screens","count":1,"limit":5}
 G1_FRICTION {"id":"change-goal","count":3,"limit":3}
-  ✓  2 tests\e2e\phase1.spec.mjs:88:1 › 02 completes real local magic link onboarding and reads the exact personal greeting (8.7s)
+  ✓  2 tests\e2e\phase1.spec.mjs:88:1 › 02 completes real local magic link onboarding and reads the exact personal greeting (11.5s)
 G1_FRICTION {"id":"answer-and-continue","count":2,"limit":2}
 G1_FRICTION {"id":"new-lesson","count":1,"limit":1}
-  ✓  3 tests\e2e\phase1.spec.mjs:120:1 › 03 guest resumes the saved question and reads measured progress (7.0s)
+  ✓  3 tests\e2e\phase1.spec.mjs:120:1 › 03 guest resumes the saved question and reads measured progress (5.0s)
 G1_FRICTION {"id":"open-review","count":1,"limit":1}
-  ✓  4 tests\e2e\phase1.spec.mjs:138:1 › 04 opens review from Home and schedules real catalog words (6.2s)
+  ✓  4 tests\e2e\phase1.spec.mjs:138:1 › 04 opens review from Home and schedules real catalog words (6.5s)
 G1_FRICTION {"id":"dictionary","count":1,"limit":2}
-  ✓  5 tests\e2e\phase1.spec.mjs:155:1 › 05 opens the dictionary from a Hanzi during the lesson (2.1s)
+  ✓  5 tests\e2e\phase1.spec.mjs:155:1 › 05 opens the dictionary from a Hanzi during the lesson (2.3s)
 G1_FRICTION {"id":"sign-in","count":3,"limit":3}
 G1_FRICTION {"id":"report-card","count":2,"limit":2}
-  ✓  6 tests\e2e\phase1.spec.mjs:163:1 › 06 signed-in learner reports a curriculum card in two actions (3.8s)
-  ✓  7 tests\e2e\phase1.spec.mjs:174:1 › 07 disconnecting during the current lesson preserves its checkpoint (2.5s)
+  ✓  6 tests\e2e\phase1.spec.mjs:163:1 › 06 signed-in learner reports a curriculum card in two actions (3.7s)
+  ✓  7 tests\e2e\phase1.spec.mjs:174:1 › 07 disconnecting during the current lesson preserves its checkpoint (3.0s)
 G1_FRICTION {"id":"sign-in","count":3,"limit":3}
-  ✓  8 tests\e2e\phase1.spec.mjs:185:1 › 08 exports and deletes only the authenticated local fixture account (3.4s)
+  ✓  8 tests\e2e\phase1.spec.mjs:185:1 › 08 exports and deletes only the authenticated local fixture account (3.5s)
+G1_FRICTION {"id":"home-search","count":2,"limit":2}
+  ✓  9 tests\e2e\phase1.spec.mjs:200:1 › 09 Home offers search, an honest level grid and a public sources page (5.2s)
 
-  8 passed (49.1s)
+  9 passed (1.2m)
 
 Exit: 0

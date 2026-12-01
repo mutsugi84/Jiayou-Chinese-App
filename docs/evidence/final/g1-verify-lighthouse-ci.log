@@ -1,18 +1,18 @@
 $ node scripts/lighthouse-ci.mjs
-Lighthouse output: C:\Users\LENOVO\Desktop\Jiayou Chinese\.lighthouseci\p1-027-eDmxsv
+Lighthouse output: C:\Users\LENOVO\Desktop\Jiayou Chinese\.lighthouseci\p1-027-c7iqNX
 ▲ Next.js 16.4.6 (Turbopack)
-✓ Running next.config.ts took 64ms
+✓ Running next.config.ts took 103ms
 
   Creating an optimized production build ...
-✓ Compiled successfully in 3.3s
+✓ Compiled successfully in 6.5s
   Running TypeScript ...
-  Finished TypeScript in 4.5s ...
+  Finished TypeScript in 6.4s ...
   Collecting page data using 7 workers ...
-  Generating static pages using 7 workers (0/19) ...
-  Generating static pages using 7 workers (4/19)
-  Generating static pages using 7 workers (9/19)
-  Generating static pages using 7 workers (14/19)
-✓ Generating static pages using 7 workers (19/19) in 795ms
+  Generating static pages using 7 workers (0/20) ...
+  Generating static pages using 7 workers (5/20)
+  Generating static pages using 7 workers (10/20)
+  Generating static pages using 7 workers (15/20)
+✓ Generating static pages using 7 workers (20/20) in 1027ms
   Finalizing page optimization ...
 
 Route (app)
@@ -26,9 +26,10 @@ Route (app)
 ├ ƒ /auth/confirm
 ├ ○ /cai-dat
 ├ ƒ /dev/ui
-├ ○ /lesson
+├ ƒ /lesson
 ├ ○ /lookup
 ├ ○ /manifest.webmanifest
+├ ○ /nguon
 ├ ○ /offline
 ├ ○ /progress
 ├ ○ /review
@@ -43,8 +44,8 @@ Route (app)
 ▲ Next.js 16.4.6
 - Local:         http://127.0.0.1:3100
 - Network:       http://127.0.0.1:3100
-✓ Ready in 513ms
-✓ Running next.config.ts took 71ms
+✓ Ready in 359ms
+✓ Running next.config.ts took 76ms
 ✅  .lighthouseci/ directory writable
 ✅  Configuration file found
 ✅  Chrome installation found
@@ -85,10 +86,10 @@ Checking assertions against 7 URL(s), 21 total run(s)
 
 All results processed!
 
-Dumping 21 reports to disk at C:\Users\LENOVO\Desktop\Jiayou Chinese\.lighthouseci\p1-027-eDmxsv\.lighthouseci\reports...
+Dumping 21 reports to disk at C:\Users\LENOVO\Desktop\Jiayou Chinese\.lighthouseci\p1-027-c7iqNX\.lighthouseci\reports...
 Done writing reports to disk.
 
 Done running autorun.
-Synthetic interaction latency: <=16ms / 200ms (3 observed interactions; not field INP).
+Synthetic interaction latency: <=48ms / 200ms (3 observed interactions; not field INP).
 
 Exit: 0

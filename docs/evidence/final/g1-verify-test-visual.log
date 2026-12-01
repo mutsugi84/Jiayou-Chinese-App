@@ -1,19 +1,13 @@
 $ node scripts/g1-e2e.mjs --visual
-[WebServer] (node:19652) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
-[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
-[WebServer] (node:14164) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
-[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
 
 Running 6 tests using 1 worker
 
-(node:27724) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
-(Use `node --trace-warnings ...` to show where the warning was created)
-  ✓  1 tests\e2e\surface.spec.mjs:57:5 › visual light 360 with a saved lesson and due cards (16.9s)
-  ✓  2 tests\e2e\surface.spec.mjs:57:5 › visual light 768 with a saved lesson and due cards (12.4s)
-  ✓  3 tests\e2e\surface.spec.mjs:57:5 › visual light 1280 with a saved lesson and due cards (10.0s)
-  ✓  4 tests\e2e\surface.spec.mjs:57:5 › visual dark 360 with a saved lesson and due cards (8.8s)
-  ✓  5 tests\e2e\surface.spec.mjs:57:5 › visual dark 768 with a saved lesson and due cards (9.3s)
-  ✓  6 tests\e2e\surface.spec.mjs:57:5 › visual dark 1280 with a saved lesson and due cards (10.3s)
+  ✓  1 tests\e2e\surface.spec.mjs:80:5 › visual light 360 with a saved lesson and due cards (13.0s)
+  ✓  2 tests\e2e\surface.spec.mjs:80:5 › visual light 768 with a saved lesson and due cards (10.0s)
+  ✓  3 tests\e2e\surface.spec.mjs:80:5 › visual light 1280 with a saved lesson and due cards (10.4s)
+  ✓  4 tests\e2e\surface.spec.mjs:80:5 › visual dark 360 with a saved lesson and due cards (15.4s)
+  ✓  5 tests\e2e\surface.spec.mjs:80:5 › visual dark 768 with a saved lesson and due cards (11.0s)
+  ✓  6 tests\e2e\surface.spec.mjs:80:5 › visual dark 1280 with a saved lesson and due cards (10.4s)
 
   6 passed (1.3m)
 

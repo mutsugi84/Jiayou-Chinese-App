@@ -1,273 +1,292 @@
 $ node --experimental-strip-types --experimental-test-coverage --test-coverage-include=packages/core/src/*.ts --test-coverage-include=packages/lang-zh/src/pinyin.ts --test-coverage-lines=90 --test-coverage-functions=90 --test-coverage-branches=90 --test tests/*.test.mjs
 TAP version 13
-# (node:29284) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:19784) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: resumes the most recently active lesson before reviews or new lessons
 ok 1 - resumes the most recently active lesson before reviews or new lessons
   ---
-  duration_ms: 7.2837
+  duration_ms: 4.9183
   type: 'test'
   ...
 # Subtest: uses a stable identifier tie-break for equally recent lessons
 ok 2 - uses a stable identifier tie-break for equally recent lessons
   ---
-  duration_ms: 0.4882
+  duration_ms: 0.4994
   type: 'test'
   ...
 # Subtest: reviews the earliest due item before starting the next lesson
 ok 3 - reviews the earliest due item before starting the next lesson
   ---
-  duration_ms: 0.9111
+  duration_ms: 0.4188
   type: 'test'
   ...
 # Subtest: starts available lessons by sequence and stable identifier
 ok 4 - starts available lessons by sequence and stable identifier
   ---
-  duration_ms: 0.3859
+  duration_ms: 0.3618
   type: 'test'
   ...
 # Subtest: returns an explicit empty action when there is no available work
 ok 5 - returns an explicit empty action when there is no available work
   ---
-  duration_ms: 0.4565
+  duration_ms: 0.3334
   type: 'test'
   ...
 # Subtest: rejects invalid input and candidate fields with typed errors
 ok 6 - rejects invalid input and candidate fields with typed errors
   ---
-  duration_ms: 0.8294
+  duration_ms: 0.5413
   type: 'test'
   ...
 # Subtest: rejects duplicate identifiers within an activity list
 ok 7 - rejects duplicate identifiers within an activity list
   ---
-  duration_ms: 0.6203
+  duration_ms: 0.3345
   type: 'test'
   ...
 # Subtest: preview serves the three screens and their assets
 ok 8 - preview serves the three screens and their assets
   ---
-  duration_ms: 1238.6058
+  duration_ms: 694.8307
   type: 'test'
   ...
 # Subtest: draft fixture links a unique answer and distinct teaching sample
 ok 9 - draft fixture links a unique answer and distinct teaching sample
   ---
-  duration_ms: 10.3107
+  duration_ms: 8.9219
   type: 'test'
   ...
-# (node:13456) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:34276) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
-# (node:13456) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/apps/web/src/modules/study/session.ts is not specified and it doesn't parse as CommonJS.
+# (node:34276) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/apps/web/src/modules/study/session.ts is not specified and it doesn't parse as CommonJS.
 # Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
 # To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\apps\\web\\package.json.
 # Subtest: ten-minute plan and vocabulary review use deterministic rules
 ok 10 - ten-minute plan and vocabulary review use deterministic rules
   ---
-  duration_ms: 4.7035
+  duration_ms: 6.5266
   type: 'test'
   ...
 # Subtest: writing feedback accepts common variants and checks order of old and new dishes
 ok 11 - writing feedback accepts common variants and checks order of old and new dishes
   ---
-  duration_ms: 1.2999
+  duration_ms: 1.5308
   type: 'test'
   ...
 # Subtest: revision 1 events remain valid after upgrading to revision 2
 ok 12 - revision 1 events remain valid after upgrading to revision 2
   ---
-  duration_ms: 10.4532
+  duration_ms: 10.4252
   type: 'test'
   ...
 # Subtest: offline WAV matches version, checksum and cue positions
 ok 13 - offline WAV matches version, checksum and cue positions
   ---
-  duration_ms: 28.3565
+  duration_ms: 62.7193
   type: 'test'
   ...
-# (node:22428) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:30492) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
-# (node:22428) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/apps/web/src/modules/home/greeting.ts is not specified and it doesn't parse as CommonJS.
+# (node:30492) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/apps/web/src/modules/home/greeting.ts is not specified and it doesn't parse as CommonJS.
 # Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
 # To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\apps\\web\\package.json.
 # Subtest: chooses morning, daytime and evening greetings by local hour
 ok 14 - chooses morning, daytime and evening greetings by local hour
   ---
-  duration_ms: 3.6127
+  duration_ms: 3.0536
   type: 'test'
   ...
 # Subtest: a returning visit takes priority over the time of day
 ok 15 - a returning visit takes priority over the time of day
   ---
-  duration_ms: 0.3524
+  duration_ms: 0.3221
   type: 'test'
   ...
 # Subtest: rejects invalid hours and return flags
 ok 16 - rejects invalid hours and return flags
   ---
-  duration_ms: 1.3465
+  duration_ms: 1.2048
   type: 'test'
   ...
-# (node:16192) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:34256) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: profile preserves supported name scripts and stores the declared address style
 ok 17 - profile preserves supported name scripts and stores the declared address style
   ---
-  duration_ms: 18.1315
+  duration_ms: 19.7803
   type: 'test'
   ...
 # Subtest: profile rejects a forged style and unusable display names
 ok 18 - profile rejects a forged style and unusable display names
   ---
-  duration_ms: 3.3027
+  duration_ms: 5.4865
   type: 'test'
   ...
-# (node:12628) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:12712) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: lesson starts at intro and copies ordered interactions
 ok 19 - lesson starts at intro and copies ordered interactions
   ---
-  duration_ms: 3.2545
+  duration_ms: 3.3682
   type: 'test'
   ...
 # Subtest: lesson validates identifiers, interaction count, uniqueness and stage order
 ok 20 - lesson validates identifiers, interaction count, uniqueness and stage order
   ---
-  duration_ms: 0.6824
+  duration_ms: 0.7594
   type: 'test'
   ...
 # Subtest: correct answers move through recognition, recall, use and summary
 ok 21 - correct answers move through recognition, recall, use and summary
   ---
-  duration_ms: 1.0042
+  duration_ms: 1.0368
   type: 'test'
   ...
 # Subtest: wrong cards return at consolidation and stop after two retries
 ok 22 - wrong cards return at consolidation and stop after two retries
   ---
-  duration_ms: 0.593
+  duration_ms: 0.8323
   type: 'test'
   ...
 # Subtest: missed items cycle behind the other consolidation items
 ok 23 - missed items cycle behind the other consolidation items
   ---
-  duration_ms: 0.4885
+  duration_ms: 0.5016
   type: 'test'
   ...
 # Subtest: invalid transitions return typed errors
 ok 24 - invalid transitions return typed errors
   ---
-  duration_ms: 0.3809
+  duration_ms: 0.5407
   type: 'test'
   ...
-# (node:33416) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:33156) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: the catalog accepts the explicit missing-audio flag and refuses claimed review levels
 ok 25 - the catalog accepts the explicit missing-audio flag and refuses claimed review levels
   ---
-  duration_ms: 66.6234
+  duration_ms: 63.5265
   type: 'test'
   ...
 # Subtest: catalog validation identifies pinyin, character scope, distractors, level references and broken answers
 ok 26 - catalog validation identifies pinyin, character scope, distractors, level references and broken answers
   ---
-  duration_ms: 10.8542
+  duration_ms: 17.9298
   type: 'test'
   ...
-# (node:20828) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:27560) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: pinyin matches diacritics and numbered keyboard input without erasing tone or umlaut
 ok 27 - pinyin matches diacritics and numbered keyboard input without erasing tone or umlaut
   ---
-  duration_ms: 7.259
+  duration_ms: 5.1576
   type: 'test'
   ...
 # Subtest: basic phrase tones retain the stored syllables
 ok 28 - basic phrase tones retain the stored syllables
   ---
-  duration_ms: 1.9324
+  duration_ms: 0.8887
   type: 'test'
   ...
-# (node:25420) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:36068) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
-# (node:25420) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/apps/web/src/platform/rate-limit.ts is not specified and it doesn't parse as CommonJS.
+# (node:36068) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/apps/web/src/platform/rate-limit.ts is not specified and it doesn't parse as CommonJS.
 # Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
 # To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\apps\\web\\package.json.
 # Subtest: rate windows cap repeated requests and reset after expiration
 ok 29 - rate windows cap repeated requests and reset after expiration
   ---
-  duration_ms: 28.0453
+  duration_ms: 2.1008
   type: 'test'
   ...
 # Subtest: three SDLC palettes pass contrast in light and dark
 ok 30 - three SDLC palettes pass contrast in light and dark
   ---
-  duration_ms: 50.5415
+  duration_ms: 15.8701
   type: 'test'
   ...
 # Subtest: SDLC prototype has four flows and loads design assets
 ok 31 - SDLC prototype has four flows and loads design assets
   ---
-  duration_ms: 722.0051
+  duration_ms: 574.9598
   type: 'test'
   ...
-(node:32220) ExperimentalWarning: glob is an experimental feature and might change at any time
-(Use `node --trace-warnings ...` to show where the warning was created)
-# (node:24356) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:19196) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: the same seed creates identical integer and fractional streams
 ok 32 - the same seed creates identical integer and fractional streams
   ---
-  duration_ms: 5.2439
+  duration_ms: 6.9844
   type: 'test'
   ...
 # Subtest: outputs stay inside unsigned 32-bit and [0, 1) ranges
 ok 33 - outputs stay inside unsigned 32-bit and [0, 1) ranges
   ---
-  duration_ms: 0.873
+  duration_ms: 0.8223
   type: 'test'
   ...
 # Subtest: invalid seeds return an explicit error
 ok 34 - invalid seeds return an explicit error
   ---
-  duration_ms: 0.4161
+  duration_ms: 0.3912
   type: 'test'
   ...
-# (node:33272) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:35692) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: new cards are created at the supplied time
 ok 35 - new cards are created at the supplied time
   ---
-  duration_ms: 3.5972
+  duration_ms: 4.1024
   type: 'test'
   ...
 # Subtest: FSRS schedules all four review ratings without mutating the input card
 ok 36 - FSRS schedules all four review ratings without mutating the input card
   ---
-  duration_ms: 4.7675
+  duration_ms: 10.7335
   type: 'test'
   ...
 # Subtest: fixed inputs produce the same schedule
 ok 37 - fixed inputs produce the same schedule
   ---
-  duration_ms: 2.082
+  duration_ms: 0.6063
   type: 'test'
   ...
 # Subtest: invalid dates, cards and ratings return explicit errors
 ok 38 - invalid dates, cards and ratings return explicit errors
   ---
-  duration_ms: 0.6365
+  duration_ms: 0.3823
   type: 'test'
   ...
-1..38
-# tests 38
+# Mascot, 8 rendered states: 771 bytes gzip.
+# Subtest: mascot covers eight states under the asset budget
+ok 39 - mascot covers eight states under the asset budget
+  ---
+  duration_ms: 25.2993
+  type: 'test'
+  ...
+# Subtest: exercise and map components expose the corresponding state
+ok 40 - exercise and map components expose the corresponding state
+  ---
+  duration_ms: 8.027
+  type: 'test'
+  ...
+# Subtest: status and navigation components render their content and accessible roles
+ok 41 - status and navigation components render their content and accessible roles
+  ---
+  duration_ms: 7.9404
+  type: 'test'
+  ...
+(node:19180) ExperimentalWarning: glob is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+1..41
+# tests 41
 # suites 0
-# pass 38
+# pass 41
 # fail 0
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 3268.2152
+# duration_ms 4418.1104
 # start of coverage report
 # ------------------------------------------------------------------------
 # file                    | line % | branch % | funcs % | uncovered lines
