@@ -34,8 +34,8 @@
     "src/**/*.tsx",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
-    ".next/phase1-auth/types/**/*.ts",
-    ".next/phase1-auth/dev/types/**/*.ts"
+    ".jiayou-preview/phase1-auth/types/**/*.ts",
+    ".jiayou-preview/phase1-auth/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"

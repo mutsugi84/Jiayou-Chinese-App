@@ -156,6 +156,9 @@
 
 # Tiếp quản Phase 1 · 01/12/2026
 
+- Nhánh `feat/p1-g1`: xem [audit A–L](g1-audit.md) và [kế hoạch](g1-plan.md). Form hồ sơ có năm cách xưng hô và Bỏ qua. Lời chào Tớ – Cậu khớp văn bản mẫu §5.2. Bằng chứng riêng theo phạm vi trong audit.
+- RLS đã qua trên schema `public` sau migration tương thích. Ca Edge trước đó có magic link và mốc hoàn thành nháp được xác minh trực tiếp trong PostgreSQL. [Báo cáo hiện trạng](evidence/p1-030-g1.md)
+
 - Đọc Master Prompt v3.0 đã sao chép từ checkout chính. G1 còn mở, xem [báo cáo P1-030](evidence/p1-030-g1.md).
 - P1-003–005/012: [lộ trình nháp](reviews/p1-curriculum-draft.md), phiếu duyệt bài chữ 人 và route chỉ dùng trong `next dev` tại `/dev/p1-lesson`. [Edge dev](evidence/p1-012-draft-browser.log) đã đi qua tám câu, làm lại một câu sai và thấy tóm tắt. Học liệu đầy đủ, âm thanh, lưu tiến độ và review thật vẫn chờ.
 - P1-022: [test RLS bảy bảng](evidence/p1-022-rls-local.log) qua trong schema tạm trên container Jiayou, rollback toàn bộ fixture. Cần xác minh bản triển khai ở schema `public`.

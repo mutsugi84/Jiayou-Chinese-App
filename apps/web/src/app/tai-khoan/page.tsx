@@ -17,7 +17,7 @@ export default async function Account({ searchParams }: {
   const client = await supabaseServer();
   const user = client ? (await client.auth.getUser()).data.user : null;
   const profile = client && user
-    ? (await client.from("profiles").select("display_name,goal,level,minutes_per_session").eq("user_id", user.id).maybeSingle()).data
+    ? (await client.from("profiles").select("display_name,address_style,goal,level,minutes_per_session").eq("user_id", user.id).maybeSingle()).data
     : null;
   const isPassword = mode === "password" && !!user;
   const isRecover = mode === "recover";
@@ -38,6 +38,10 @@ export default async function Account({ searchParams }: {
               <p>{user.email}</p>
               <form action={accountAction}>
                 <label>{text.nameQuestion}<input name="displayName" autoComplete="nickname" maxLength={24} defaultValue={profile?.display_name ?? ""} required /></label>
+                <p>{text.nameHint}</p>
+                <label>{text.addressStyleLabel}<select name="addressStyle" defaultValue={profile?.address_style ?? "to_cau"}>
+                  {Object.entries(text.addressStyles).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+                </select></label>
                 <label>{text.goalLabel}<select name="goal" defaultValue={profile?.goal ?? ""}>
                   <option value="">{text.skipProfileField}</option>
                   {Object.entries(text.goals).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
@@ -49,6 +53,7 @@ export default async function Account({ searchParams }: {
                   {[5, 10, 15, 20].map((value) => <option key={value} value={value}>{value}</option>)}
                 </select></label>
                 <Button type="submit" name="intent" value="profile">{text.saveName}</Button>
+                {!profile?.display_name && <Link href="/">{text.skipOnboarding}</Link>}
               </form>
               <p>{text.syncMessage}</p>
               {process.env.NODE_ENV === "development" && <DraftImport scope={user.id} />}

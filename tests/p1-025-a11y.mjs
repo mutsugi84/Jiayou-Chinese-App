@@ -172,7 +172,7 @@ try {
         console.log("Phase 1 local: guest lesson, delivered magic link, authenticated account and saved milestone passed");
         await evaluate("document.querySelector('input[name=\"displayName\"]').value = 'Mutsugi'");
         await clickButton("Lưu tên gọi");
-        await until(() => evaluate("location.pathname === '/' && document.querySelector('#home-title')?.textContent.includes('Mutsugi')"), "saved name in greeting");
+        await until(() => evaluate("location.pathname === '/' && document.querySelector('#home-title')?.textContent === 'Chào Mutsugi! Tớ chúc cậu thuận buồm xuôi gió. Good luck with your studies, Jiayou! 加油!'"), "exact named greeting");
         console.log("Phase 1 local: onboarding name persisted and appeared in home greeting");
       }
     }

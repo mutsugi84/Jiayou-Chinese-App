@@ -15,6 +15,7 @@ export async function accountAction(form: FormData) {
       const { data: { user } } = await client.auth.getUser();
       if (!user) redirect("/tai-khoan?status=unavailable");
       const parsed = learnerProfileSchema.safeParse({
+        address_style: form.get("addressStyle"),
         display_name: form.get("displayName"),
         goal: form.get("goal") || null,
         level: form.get("level"),

@@ -25,7 +25,13 @@
     "writeError": "Không lưu được tùy chọn. Thay đổi sẽ mất khi tải lại trang."
   },
   "home": {
-    "namedGreeting": "Chào {name}! Jiayou! 加油!",
+    "namedGreetings": {
+      "to_cau": "Chào {name}! Tớ chúc cậu thuận buồm xuôi gió. Good luck with your studies, Jiayou! 加油!",
+      "minh_ban": "Chào {name}! Mình chúc bạn thuận buồm xuôi gió. Good luck with your studies, Jiayou! 加油!",
+      "em_anh_chi": "Chào {name}! Em chúc anh/chị thuận buồm xuôi gió. Good luck with your studies, Jiayou! 加油!",
+      "toi_ban": "Chào {name}! Tôi chúc bạn thuận buồm xuôi gió. Good luck with your studies, Jiayou! 加油!",
+      "tu_nhien": "Chào {name}! Chúc buổi học thuận buồm xuôi gió. Good luck with your studies, Jiayou! 加油!"
+    },
     "eyebrow": "Hôm nay",
     "greetings": {
       "morning": "Chào buổi sáng, mình học tiếp một bước nhé.",
@@ -90,6 +96,16 @@
     "localMessage": "Bạn có thể học thử ngay. Tài khoản mở khi Supabase local sẵn sàng.",
     "magicLink": "Gửi liên kết đăng nhập",
     "nameQuestion": "Tớ nên gọi cậu là gì nhỉ?",
+    "nameHint": "Tên thật, biệt danh hay gì cũng được nhé.",
+    "addressStyleLabel": "Cách xưng hô",
+    "addressStyles": {
+      "to_cau": "Tớ – Cậu",
+      "minh_ban": "Mình – Bạn",
+      "em_anh_chi": "Em – Anh/Chị",
+      "toi_ban": "Tôi – Bạn",
+      "tu_nhien": "Tự nhiên"
+    },
+    "skipOnboarding": "Bỏ qua",
     "saveName": "Lưu tên gọi",
     "goalLabel": "Cậu học để làm gì?",
     "levelLabel": "Cậu đang học ở mức nào?",

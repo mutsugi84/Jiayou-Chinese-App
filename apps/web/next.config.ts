@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const config: NextConfig = {
   distDir: process.env.NODE_ENV === "development" && process.env.JIAYOU_TEST_MAGIC_LINK === "1"
-    ? ".next/phase1-auth" : ".next",
+    ? ".jiayou-preview/phase1-auth" : ".next",
   transpilePackages: ["@jiayou/core", "@jiayou/lang-zh", "@jiayou/content-schema", "@jiayou/ui"],
   pageExtensions: [
     ...(process.env.NODE_ENV === "development" ? ["draft.tsx"] : []),

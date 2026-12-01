@@ -8,13 +8,13 @@ export async function Home() {
   const client = await supabaseServer();
   const user = client && (await client.auth.getUser()).data.user;
   const profile = client && user
-    ? (await client.from("profiles").select("display_name").eq("user_id", user.id).maybeSingle()).data
+    ? (await client.from("profiles").select("display_name,address_style").eq("user_id", user.id).maybeSingle()).data
     : null;
 
   return (
     <section className="home" aria-labelledby="home-title">
       <p className="eyebrow">{text.eyebrow}</p>
-      <HomeGreeting headingId="home-title" displayName={profile?.display_name} />
+      <HomeGreeting headingId="home-title" displayName={profile?.display_name} addressStyle={profile?.address_style} />
       <p>{text.description}</p>
       <nav className="home-actions" aria-label={text.eyebrow}>
         <Link className="home-action home-action-primary" href="/lesson">
