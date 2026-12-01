@@ -12,9 +12,9 @@ Lighthouse output: C:\Users\LENOVO\Desktop\Jiayou Chinese\.jiayou-preview\ai2-p1
   Finished TypeScript in 4.9s ...
   Collecting page data using 7 workers ...
   Generating static pages using 7 workers (0/13) ...
-  Generating static pages using 7 workers (3/13) 
-  Generating static pages using 7 workers (6/13) 
-  Generating static pages using 7 workers (9/13) 
+  Generating static pages using 7 workers (3/13)
+  Generating static pages using 7 workers (6/13)
+  Generating static pages using 7 workers (9/13)
 ✓ Generating static pages using 7 workers (13/13) in 1464ms
   Finalizing page optimization ...
 
@@ -84,7 +84,7 @@ At line:2 char:37
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (Checking assert...21 total run(s):String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
- 
+
 
 All results processed!
 
