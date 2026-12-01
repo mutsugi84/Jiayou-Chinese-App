@@ -128,6 +128,12 @@
 - **BLOCKED:** thiếu Master Prompt v3.0/mục 12.4 nên không biết chính xác 8 hành trình; app Phase 1 hiện không có luồng bài/ôn/tra tương tác. Baseline chưa khai báo Playwright; E2E hiện có kiểm G2 bằng Edge DevTools.
 - AI runtime không tồn tại trong route Phase 1 đang hoạt động, nên chưa có integration để giả lập tắt. Bằng chứng: [p1-024-e2e-blocker.md](./evidence/p1-024-e2e-blocker.md).
 
+## AI2 · P1-025
+
+- **PARTIAL:** axe-core 4.14.1 quét 8 route đang hoạt động ở theme sáng/tối; không có vi phạm impact serious/moderate. Script: [p1-025-a11y.mjs](../tests/p1-025-a11y.mjs), kết quả: [p1-025-axe.log](./evidence/p1-025-axe.log).
+- Kiểm bàn phím qua skip link, focus vào main, thứ tự tab navigation, mở Preferences và focus select: pass. Reflow viewport 640/320px không tràn ngang; chưa xác minh trực tiếp browser zoom slider 200%/400% trong tích hợp browser. Bằng chứng: [p1-025-browser-check.md](./evidence/p1-025-browser-check.md).
+- Lint, typecheck, test (31/31) và build pass. Bằng chứng: [p1-025-lint.log](./evidence/p1-025-lint.log), [p1-025-typecheck.log](./evidence/p1-025-typecheck.log), [p1-025-tests.log](./evidence/p1-025-tests.log), [p1-025-build.log](./evidence/p1-025-build.log).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.
@@ -140,3 +146,4 @@
 - **P1-022:** chỉ có một bảng trong baseline; cần owner cung cấp đủ bảy bảng cùng contract thao tác/role để kiểm thử đúng RLS.
 - **P1-023:** cần danh sách tính năng chưa hoàn tất và rollout policy để gắn flag mặc định tắt ở đúng điểm hiển thị.
 - **P1-024:** cần 8 journey chuẩn mục 12.4 và định nghĩa AI-off; sau đó đánh giá/ghi ADR cho Playwright theo project rule.
+- **P1-025:** cần direct browser zoom 200%/400% verification; reflow viewport hiện tại chỉ là mô phỏng tương đương.
