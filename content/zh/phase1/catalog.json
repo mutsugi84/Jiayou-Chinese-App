@@ -1,0 +1,2679 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "jiayou",
+      "citation": "Jiayou Chinese, văn bản tự soạn cho Phase 1, 01/12/2026",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "id": "cti-reference",
+      "citation": "中文水平考试 HSK 考试大纲, 中外语言交流合作中心. Bản tham chiếu local SHA-256 D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD, trang PDF 80–86.",
+      "license": "Chỉ tham chiếu các mục từ và cách đọc; không phân phối tài liệu gốc"
+    }
+  ],
+  "words": [
+    {
+      "id": "person",
+      "hanzi": "人",
+      "pinyin": "rén",
+      "meaning": "người",
+      "hanViet": "nhân",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "self",
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "meaning": "tôi",
+      "hanViet": "ngã",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "eight",
+      "hanzi": "八",
+      "pinyin": "bā",
+      "meaning": "tám",
+      "hanViet": "bát",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "big",
+      "hanzi": "大",
+      "pinyin": "dà",
+      "meaning": "to",
+      "hanViet": "đại",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "tea",
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "meaning": "trà",
+      "hanViet": "trà",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "water",
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "meaning": "nước",
+      "hanViet": "thủy",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "small",
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "meaning": "nhỏ",
+      "hanViet": "tiểu",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "nine",
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "meaning": "chín",
+      "hanViet": "cửu",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "mom",
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "meaning": "mẹ",
+      "hanViet": "ma ma",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "dad",
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "meaning": "bố",
+      "hanViet": "ba ba",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "university",
+      "hanzi": "大学",
+      "pinyin": "dàxué",
+      "meaning": "đại học",
+      "hanViet": "đại học",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "student",
+      "hanzi": "学生",
+      "pinyin": "xuéshēng",
+      "meaning": "học sinh",
+      "hanViet": "học sinh",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "you",
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "meaning": "cậu",
+      "hanViet": "nhĩ",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "hello",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "meaning": "xin chào",
+      "hanViet": "nhĩ hảo",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "name-word",
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "meaning": "tên",
+      "hanViet": "danh tự",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "called",
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "meaning": "gọi là",
+      "hanViet": "khiếu",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "thanks-word",
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "meaning": "cảm ơn",
+      "hanViet": "tạ tạ",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "welcome",
+      "hanzi": "不客气",
+      "pinyin": "bú kèqi",
+      "meaning": "không có gì",
+      "hanViet": "bất khách khí",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "one",
+      "hanzi": "一",
+      "pinyin": "yī",
+      "meaning": "một",
+      "hanViet": "nhất",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "two",
+      "hanzi": "二",
+      "pinyin": "èr",
+      "meaning": "hai",
+      "hanViet": "nhị",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "teacher",
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "meaning": "thầy cô giáo",
+      "hanViet": "lão sư",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "classmate",
+      "hanzi": "同学",
+      "pinyin": "tóngxué",
+      "meaning": "bạn cùng lớp",
+      "hanViet": "đồng học",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "drink-word",
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "meaning": "uống",
+      "hanViet": "hát",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "milk",
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "meaning": "sữa bò",
+      "hanViet": "ngưu nãi",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "home",
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "meaning": "nhà",
+      "hanViet": "gia",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "school",
+      "hanzi": "学校",
+      "pinyin": "xuéxiào",
+      "meaning": "trường học",
+      "hanViet": "học hiệu",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "today",
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "meaning": "hôm nay",
+      "hanViet": "kim thiên",
+      "sourceId": "jiayou"
+    },
+    {
+      "id": "tomorrow",
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "meaning": "ngày mai",
+      "hanViet": "minh thiên",
+      "sourceId": "jiayou"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "hanzi-pinyin",
+      "title": "Nối chữ với âm",
+      "intro": "Chữ Hán, pinyin và nghĩa là ba thông tin khác nhau. Cậu có thể đọc âm trước, rồi kiểm nghĩa.",
+      "track": "pinyin",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Âm Hán–Việt là một cách nhớ mặt chữ. Khi giao tiếp bằng tiếng Trung, hãy dùng cách đọc pinyin của bài.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "person",
+        "self"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-person",
+          "wordId": "person",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “người”.",
+          "answerId": "person",
+          "choices": [
+            {
+              "id": "self",
+              "text": "我",
+              "meaningId": "self"
+            },
+            {
+              "id": "person",
+              "text": "人",
+              "meaningId": "person"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-self",
+          "wordId": "self",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “tôi”.",
+          "answerId": "self",
+          "choices": [
+            {
+              "id": "self",
+              "text": "我",
+              "meaningId": "self"
+            },
+            {
+              "id": "person",
+              "text": "人",
+              "meaningId": "person"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-person",
+          "wordId": "person",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 人.",
+          "answerId": "person",
+          "choices": [
+            {
+              "id": "self",
+              "text": "wǒ",
+              "meaningId": "self"
+            },
+            {
+              "id": "person",
+              "text": "rén",
+              "meaningId": "person"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-self",
+          "wordId": "self",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 我.",
+          "answerId": "self",
+          "choices": [
+            {
+              "id": "self",
+              "text": "wǒ",
+              "meaningId": "self"
+            },
+            {
+              "id": "person",
+              "text": "rén",
+              "meaningId": "person"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-person",
+          "wordId": "person",
+          "type": "recall",
+          "prompt": "人 nghĩa là gì?",
+          "answerId": "person",
+          "choices": [
+            {
+              "id": "self",
+              "text": "tôi",
+              "meaningId": "self"
+            },
+            {
+              "id": "person",
+              "text": "người",
+              "meaningId": "person"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-self",
+          "wordId": "self",
+          "type": "recall",
+          "prompt": "我 nghĩa là gì?",
+          "answerId": "self",
+          "choices": [
+            {
+              "id": "self",
+              "text": "tôi",
+              "meaningId": "self"
+            },
+            {
+              "id": "person",
+              "text": "người",
+              "meaningId": "person"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-person",
+          "wordId": "person",
+          "type": "use",
+          "prompt": "Cậu muốn ghi nhãn cho hình một người. Chọn chữ phù hợp.",
+          "answerId": "person",
+          "choices": [
+            {
+              "id": "self",
+              "text": "我",
+              "meaningId": "self"
+            },
+            {
+              "id": "person",
+              "text": "人",
+              "meaningId": "person"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-self",
+          "wordId": "self",
+          "type": "use",
+          "prompt": "Cậu đang nói về chính mình. Chọn chữ phù hợp.",
+          "answerId": "self",
+          "choices": [
+            {
+              "id": "self",
+              "text": "我",
+              "meaningId": "self"
+            },
+            {
+              "id": "person",
+              "text": "人",
+              "meaningId": "person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-fourth-tone",
+      "title": "Thanh ngang và thanh xuống",
+      "intro": "Trong bā, dấu ngang nằm trên a. Trong dà, dấu huyền cho biết âm đi xuống.",
+      "track": "pinyin",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Khi bạn học đọc hai âm liên tiếp, hãy nghe hết cả cặp rồi hỏi lại âm nào chưa rõ.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "eight",
+        "big"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-eight",
+          "wordId": "eight",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “tám”.",
+          "answerId": "eight",
+          "choices": [
+            {
+              "id": "big",
+              "text": "大",
+              "meaningId": "big"
+            },
+            {
+              "id": "eight",
+              "text": "八",
+              "meaningId": "eight"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-big",
+          "wordId": "big",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “to”.",
+          "answerId": "big",
+          "choices": [
+            {
+              "id": "big",
+              "text": "大",
+              "meaningId": "big"
+            },
+            {
+              "id": "eight",
+              "text": "八",
+              "meaningId": "eight"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-eight",
+          "wordId": "eight",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 八.",
+          "answerId": "eight",
+          "choices": [
+            {
+              "id": "big",
+              "text": "dà",
+              "meaningId": "big"
+            },
+            {
+              "id": "eight",
+              "text": "bā",
+              "meaningId": "eight"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-big",
+          "wordId": "big",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 大.",
+          "answerId": "big",
+          "choices": [
+            {
+              "id": "big",
+              "text": "dà",
+              "meaningId": "big"
+            },
+            {
+              "id": "eight",
+              "text": "bā",
+              "meaningId": "eight"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-eight",
+          "wordId": "eight",
+          "type": "recall",
+          "prompt": "八 nghĩa là gì?",
+          "answerId": "eight",
+          "choices": [
+            {
+              "id": "big",
+              "text": "to",
+              "meaningId": "big"
+            },
+            {
+              "id": "eight",
+              "text": "tám",
+              "meaningId": "eight"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-big",
+          "wordId": "big",
+          "type": "recall",
+          "prompt": "大 nghĩa là gì?",
+          "answerId": "big",
+          "choices": [
+            {
+              "id": "big",
+              "text": "to",
+              "meaningId": "big"
+            },
+            {
+              "id": "eight",
+              "text": "tám",
+              "meaningId": "eight"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-eight",
+          "wordId": "eight",
+          "type": "use",
+          "prompt": "Cậu cần ghi số 8. Chọn chữ phù hợp.",
+          "answerId": "eight",
+          "choices": [
+            {
+              "id": "big",
+              "text": "大",
+              "meaningId": "big"
+            },
+            {
+              "id": "eight",
+              "text": "八",
+              "meaningId": "eight"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-big",
+          "wordId": "big",
+          "type": "use",
+          "prompt": "Cậu muốn chỉ chiếc hộp có kích thước to. Chọn chữ phù hợp.",
+          "answerId": "big",
+          "choices": [
+            {
+              "id": "big",
+              "text": "大",
+              "meaningId": "big"
+            },
+            {
+              "id": "eight",
+              "text": "八",
+              "meaningId": "eight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "second-third-tone",
+      "title": "Dấu sắc và dấu móc",
+      "intro": "chá có dấu sắc trong pinyin. shuǐ có dấu móc trên i. Tập nhận ra dấu và cả âm tiết.",
+      "track": "pinyin",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Khi hai người cùng luyện các từ chỉ đồ uống, một người có thể chỉ vào đồ vật để người kia chọn từ.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "tea",
+        "water"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-tea",
+          "wordId": "tea",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “trà”.",
+          "answerId": "tea",
+          "choices": [
+            {
+              "id": "water",
+              "text": "水",
+              "meaningId": "water"
+            },
+            {
+              "id": "tea",
+              "text": "茶",
+              "meaningId": "tea"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-water",
+          "wordId": "water",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “nước”.",
+          "answerId": "water",
+          "choices": [
+            {
+              "id": "water",
+              "text": "水",
+              "meaningId": "water"
+            },
+            {
+              "id": "tea",
+              "text": "茶",
+              "meaningId": "tea"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-tea",
+          "wordId": "tea",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 茶.",
+          "answerId": "tea",
+          "choices": [
+            {
+              "id": "water",
+              "text": "shuǐ",
+              "meaningId": "water"
+            },
+            {
+              "id": "tea",
+              "text": "chá",
+              "meaningId": "tea"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-water",
+          "wordId": "water",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 水.",
+          "answerId": "water",
+          "choices": [
+            {
+              "id": "water",
+              "text": "shuǐ",
+              "meaningId": "water"
+            },
+            {
+              "id": "tea",
+              "text": "chá",
+              "meaningId": "tea"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-tea",
+          "wordId": "tea",
+          "type": "recall",
+          "prompt": "茶 nghĩa là gì?",
+          "answerId": "tea",
+          "choices": [
+            {
+              "id": "water",
+              "text": "nước",
+              "meaningId": "water"
+            },
+            {
+              "id": "tea",
+              "text": "trà",
+              "meaningId": "tea"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-water",
+          "wordId": "water",
+          "type": "recall",
+          "prompt": "水 nghĩa là gì?",
+          "answerId": "water",
+          "choices": [
+            {
+              "id": "water",
+              "text": "nước",
+              "meaningId": "water"
+            },
+            {
+              "id": "tea",
+              "text": "trà",
+              "meaningId": "tea"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-tea",
+          "wordId": "tea",
+          "type": "use",
+          "prompt": "Cậu nhìn thấy một cốc trà. Chọn chữ phù hợp.",
+          "answerId": "tea",
+          "choices": [
+            {
+              "id": "water",
+              "text": "水",
+              "meaningId": "water"
+            },
+            {
+              "id": "tea",
+              "text": "茶",
+              "meaningId": "tea"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-water",
+          "wordId": "water",
+          "type": "use",
+          "prompt": "Cậu muốn đánh dấu chai nước. Chọn chữ phù hợp.",
+          "answerId": "water",
+          "choices": [
+            {
+              "id": "water",
+              "text": "水",
+              "meaningId": "water"
+            },
+            {
+              "id": "tea",
+              "text": "茶",
+              "meaningId": "tea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tone-mark-position",
+      "title": "Vị trí dấu thanh",
+      "intro": "Cả xiǎo và jiǔ có thanh 3. Quan sát dấu móc trên a trong xiǎo và trên u trong jiǔ.",
+      "track": "pinyin",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Khi ghi chú cách đọc tên hay từ mới, hãy giữ nguyên dấu trên đúng chữ của pinyin.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "small",
+        "nine"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-small",
+          "wordId": "small",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “nhỏ”.",
+          "answerId": "small",
+          "choices": [
+            {
+              "id": "nine",
+              "text": "九",
+              "meaningId": "nine"
+            },
+            {
+              "id": "small",
+              "text": "小",
+              "meaningId": "small"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-nine",
+          "wordId": "nine",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “chín”.",
+          "answerId": "nine",
+          "choices": [
+            {
+              "id": "nine",
+              "text": "九",
+              "meaningId": "nine"
+            },
+            {
+              "id": "small",
+              "text": "小",
+              "meaningId": "small"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-small",
+          "wordId": "small",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 小.",
+          "answerId": "small",
+          "choices": [
+            {
+              "id": "nine",
+              "text": "jiǔ",
+              "meaningId": "nine"
+            },
+            {
+              "id": "small",
+              "text": "xiǎo",
+              "meaningId": "small"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-nine",
+          "wordId": "nine",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 九.",
+          "answerId": "nine",
+          "choices": [
+            {
+              "id": "nine",
+              "text": "jiǔ",
+              "meaningId": "nine"
+            },
+            {
+              "id": "small",
+              "text": "xiǎo",
+              "meaningId": "small"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-small",
+          "wordId": "small",
+          "type": "recall",
+          "prompt": "小 nghĩa là gì?",
+          "answerId": "small",
+          "choices": [
+            {
+              "id": "nine",
+              "text": "chín",
+              "meaningId": "nine"
+            },
+            {
+              "id": "small",
+              "text": "nhỏ",
+              "meaningId": "small"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-nine",
+          "wordId": "nine",
+          "type": "recall",
+          "prompt": "九 nghĩa là gì?",
+          "answerId": "nine",
+          "choices": [
+            {
+              "id": "nine",
+              "text": "chín",
+              "meaningId": "nine"
+            },
+            {
+              "id": "small",
+              "text": "nhỏ",
+              "meaningId": "small"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-small",
+          "wordId": "small",
+          "type": "use",
+          "prompt": "Cậu muốn mô tả một vật có kích thước nhỏ. Chọn chữ phù hợp.",
+          "answerId": "small",
+          "choices": [
+            {
+              "id": "nine",
+              "text": "九",
+              "meaningId": "nine"
+            },
+            {
+              "id": "small",
+              "text": "小",
+              "meaningId": "small"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-nine",
+          "wordId": "nine",
+          "type": "use",
+          "prompt": "Cậu cần ghi số 9. Chọn chữ phù hợp.",
+          "answerId": "nine",
+          "choices": [
+            {
+              "id": "nine",
+              "text": "九",
+              "meaningId": "nine"
+            },
+            {
+              "id": "small",
+              "text": "小",
+              "meaningId": "small"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neutral-tone",
+      "title": "Âm tiết nhẹ",
+      "intro": "māma và bàba có âm tiết thứ hai không mang dấu thanh. Đọc cả từ rồi chú ý chỗ có dấu.",
+      "track": "pinyin",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Cách gọi cha mẹ trong nhà có thể khác nhau. Khi giới thiệu gia đình, chọn cách gọi phù hợp với mình.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "mom",
+        "dad"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-mom",
+          "wordId": "mom",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “mẹ”.",
+          "answerId": "mom",
+          "choices": [
+            {
+              "id": "dad",
+              "text": "爸爸",
+              "meaningId": "dad"
+            },
+            {
+              "id": "mom",
+              "text": "妈妈",
+              "meaningId": "mom"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-dad",
+          "wordId": "dad",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “bố”.",
+          "answerId": "dad",
+          "choices": [
+            {
+              "id": "dad",
+              "text": "爸爸",
+              "meaningId": "dad"
+            },
+            {
+              "id": "mom",
+              "text": "妈妈",
+              "meaningId": "mom"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-mom",
+          "wordId": "mom",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 妈妈.",
+          "answerId": "mom",
+          "choices": [
+            {
+              "id": "dad",
+              "text": "bàba",
+              "meaningId": "dad"
+            },
+            {
+              "id": "mom",
+              "text": "māma",
+              "meaningId": "mom"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-dad",
+          "wordId": "dad",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 爸爸.",
+          "answerId": "dad",
+          "choices": [
+            {
+              "id": "dad",
+              "text": "bàba",
+              "meaningId": "dad"
+            },
+            {
+              "id": "mom",
+              "text": "māma",
+              "meaningId": "mom"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-mom",
+          "wordId": "mom",
+          "type": "recall",
+          "prompt": "妈妈 nghĩa là gì?",
+          "answerId": "mom",
+          "choices": [
+            {
+              "id": "dad",
+              "text": "bố",
+              "meaningId": "dad"
+            },
+            {
+              "id": "mom",
+              "text": "mẹ",
+              "meaningId": "mom"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-dad",
+          "wordId": "dad",
+          "type": "recall",
+          "prompt": "爸爸 nghĩa là gì?",
+          "answerId": "dad",
+          "choices": [
+            {
+              "id": "dad",
+              "text": "bố",
+              "meaningId": "dad"
+            },
+            {
+              "id": "mom",
+              "text": "mẹ",
+              "meaningId": "mom"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-mom",
+          "wordId": "mom",
+          "type": "use",
+          "prompt": "Cậu muốn ghi nhãn ảnh của mẹ. Chọn chữ phù hợp.",
+          "answerId": "mom",
+          "choices": [
+            {
+              "id": "dad",
+              "text": "爸爸",
+              "meaningId": "dad"
+            },
+            {
+              "id": "mom",
+              "text": "妈妈",
+              "meaningId": "mom"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-dad",
+          "wordId": "dad",
+          "type": "use",
+          "prompt": "Cậu muốn ghi nhãn ảnh của bố. Chọn chữ phù hợp.",
+          "answerId": "dad",
+          "choices": [
+            {
+              "id": "dad",
+              "text": "爸爸",
+              "meaningId": "dad"
+            },
+            {
+              "id": "mom",
+              "text": "妈妈",
+              "meaningId": "mom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-and-three-syllables",
+      "title": "Đọc từ nhiều âm tiết",
+      "intro": "dàxué có hai âm tiết. xuéshēng cũng có hai âm tiết, với hai dấu thanh khác nhau. Đọc từng âm rồi ghép lại.",
+      "track": "pinyin",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Trong lời giới thiệu ở trường, tên nơi học và vai trò người học là hai thông tin khác nhau.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "university",
+        "student"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-university",
+          "wordId": "university",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “đại học”.",
+          "answerId": "university",
+          "choices": [
+            {
+              "id": "student",
+              "text": "学生",
+              "meaningId": "student"
+            },
+            {
+              "id": "university",
+              "text": "大学",
+              "meaningId": "university"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-student",
+          "wordId": "student",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “học sinh”.",
+          "answerId": "student",
+          "choices": [
+            {
+              "id": "student",
+              "text": "学生",
+              "meaningId": "student"
+            },
+            {
+              "id": "university",
+              "text": "大学",
+              "meaningId": "university"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-university",
+          "wordId": "university",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 大学.",
+          "answerId": "university",
+          "choices": [
+            {
+              "id": "student",
+              "text": "xuéshēng",
+              "meaningId": "student"
+            },
+            {
+              "id": "university",
+              "text": "dàxué",
+              "meaningId": "university"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-student",
+          "wordId": "student",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 学生.",
+          "answerId": "student",
+          "choices": [
+            {
+              "id": "student",
+              "text": "xuéshēng",
+              "meaningId": "student"
+            },
+            {
+              "id": "university",
+              "text": "dàxué",
+              "meaningId": "university"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-university",
+          "wordId": "university",
+          "type": "recall",
+          "prompt": "大学 nghĩa là gì?",
+          "answerId": "university",
+          "choices": [
+            {
+              "id": "student",
+              "text": "học sinh",
+              "meaningId": "student"
+            },
+            {
+              "id": "university",
+              "text": "đại học",
+              "meaningId": "university"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-student",
+          "wordId": "student",
+          "type": "recall",
+          "prompt": "学生 nghĩa là gì?",
+          "answerId": "student",
+          "choices": [
+            {
+              "id": "student",
+              "text": "học sinh",
+              "meaningId": "student"
+            },
+            {
+              "id": "university",
+              "text": "đại học",
+              "meaningId": "university"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-university",
+          "wordId": "university",
+          "type": "use",
+          "prompt": "Cậu muốn ghi nhãn cho một trường đại học. Chọn chữ phù hợp.",
+          "answerId": "university",
+          "choices": [
+            {
+              "id": "student",
+              "text": "学生",
+              "meaningId": "student"
+            },
+            {
+              "id": "university",
+              "text": "大学",
+              "meaningId": "university"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-student",
+          "wordId": "student",
+          "type": "use",
+          "prompt": "Cậu muốn mô tả người đang đi học. Chọn chữ phù hợp.",
+          "answerId": "student",
+          "choices": [
+            {
+              "id": "student",
+              "text": "学生",
+              "meaningId": "student"
+            },
+            {
+              "id": "university",
+              "text": "大学",
+              "meaningId": "university"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "greet",
+      "title": "Chào một người",
+      "intro": "你好 là lời chào. 你 dùng để gọi người đang nghe.",
+      "track": "hsk1",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Khi tập đối thoại, hãy đổi vai để cả hai đều thử làm người chào trước.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "you",
+        "hello"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-you",
+          "wordId": "you",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “cậu”.",
+          "answerId": "you",
+          "choices": [
+            {
+              "id": "hello",
+              "text": "你好",
+              "meaningId": "hello"
+            },
+            {
+              "id": "you",
+              "text": "你",
+              "meaningId": "you"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-hello",
+          "wordId": "hello",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “xin chào”.",
+          "answerId": "hello",
+          "choices": [
+            {
+              "id": "hello",
+              "text": "你好",
+              "meaningId": "hello"
+            },
+            {
+              "id": "you",
+              "text": "你",
+              "meaningId": "you"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-you",
+          "wordId": "you",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 你.",
+          "answerId": "you",
+          "choices": [
+            {
+              "id": "hello",
+              "text": "nǐ hǎo",
+              "meaningId": "hello"
+            },
+            {
+              "id": "you",
+              "text": "nǐ",
+              "meaningId": "you"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-hello",
+          "wordId": "hello",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 你好.",
+          "answerId": "hello",
+          "choices": [
+            {
+              "id": "hello",
+              "text": "nǐ hǎo",
+              "meaningId": "hello"
+            },
+            {
+              "id": "you",
+              "text": "nǐ",
+              "meaningId": "you"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-you",
+          "wordId": "you",
+          "type": "recall",
+          "prompt": "你 nghĩa là gì?",
+          "answerId": "you",
+          "choices": [
+            {
+              "id": "hello",
+              "text": "xin chào",
+              "meaningId": "hello"
+            },
+            {
+              "id": "you",
+              "text": "cậu",
+              "meaningId": "you"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-hello",
+          "wordId": "hello",
+          "type": "recall",
+          "prompt": "你好 nghĩa là gì?",
+          "answerId": "hello",
+          "choices": [
+            {
+              "id": "hello",
+              "text": "xin chào",
+              "meaningId": "hello"
+            },
+            {
+              "id": "you",
+              "text": "cậu",
+              "meaningId": "you"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-you",
+          "wordId": "you",
+          "type": "use",
+          "prompt": "Cậu cần từ chỉ người đang nghe. Chọn chữ phù hợp.",
+          "answerId": "you",
+          "choices": [
+            {
+              "id": "hello",
+              "text": "你好",
+              "meaningId": "hello"
+            },
+            {
+              "id": "you",
+              "text": "你",
+              "meaningId": "you"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-hello",
+          "wordId": "hello",
+          "type": "use",
+          "prompt": "Cậu vừa gặp một người và muốn chào họ. Chọn chữ phù hợp.",
+          "answerId": "hello",
+          "choices": [
+            {
+              "id": "hello",
+              "text": "你好",
+              "meaningId": "hello"
+            },
+            {
+              "id": "you",
+              "text": "你",
+              "meaningId": "you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "title": "Nói tên của mình",
+      "intro": "名字 là tên. 叫 có thể diễn tả cách gọi hoặc tên gọi. Trong lời giới thiệu, có thể dùng 我叫 rồi nói tên của mình.",
+      "track": "hsk1",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Dùng tên mà người đối diện tự giới thiệu. Khi chưa nghe rõ, hãy nhờ họ nhắc lại.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "name-word",
+        "called"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-name-word",
+          "wordId": "name-word",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “tên”.",
+          "answerId": "name-word",
+          "choices": [
+            {
+              "id": "called",
+              "text": "叫",
+              "meaningId": "called"
+            },
+            {
+              "id": "name-word",
+              "text": "名字",
+              "meaningId": "name-word"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-called",
+          "wordId": "called",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “gọi là”.",
+          "answerId": "called",
+          "choices": [
+            {
+              "id": "called",
+              "text": "叫",
+              "meaningId": "called"
+            },
+            {
+              "id": "name-word",
+              "text": "名字",
+              "meaningId": "name-word"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-name-word",
+          "wordId": "name-word",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 名字.",
+          "answerId": "name-word",
+          "choices": [
+            {
+              "id": "called",
+              "text": "jiào",
+              "meaningId": "called"
+            },
+            {
+              "id": "name-word",
+              "text": "míngzi",
+              "meaningId": "name-word"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-called",
+          "wordId": "called",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 叫.",
+          "answerId": "called",
+          "choices": [
+            {
+              "id": "called",
+              "text": "jiào",
+              "meaningId": "called"
+            },
+            {
+              "id": "name-word",
+              "text": "míngzi",
+              "meaningId": "name-word"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-name-word",
+          "wordId": "name-word",
+          "type": "recall",
+          "prompt": "名字 nghĩa là gì?",
+          "answerId": "name-word",
+          "choices": [
+            {
+              "id": "called",
+              "text": "gọi là",
+              "meaningId": "called"
+            },
+            {
+              "id": "name-word",
+              "text": "tên",
+              "meaningId": "name-word"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-called",
+          "wordId": "called",
+          "type": "recall",
+          "prompt": "叫 nghĩa là gì?",
+          "answerId": "called",
+          "choices": [
+            {
+              "id": "called",
+              "text": "gọi là",
+              "meaningId": "called"
+            },
+            {
+              "id": "name-word",
+              "text": "tên",
+              "meaningId": "name-word"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-name-word",
+          "wordId": "name-word",
+          "type": "use",
+          "prompt": "Cậu cần ghi nhãn cho ô điền tên. Chọn chữ phù hợp.",
+          "answerId": "name-word",
+          "choices": [
+            {
+              "id": "called",
+              "text": "叫",
+              "meaningId": "called"
+            },
+            {
+              "id": "name-word",
+              "text": "名字",
+              "meaningId": "name-word"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-called",
+          "wordId": "called",
+          "type": "use",
+          "prompt": "Cậu cần từ nối giữa người và cách gọi trong lời giới thiệu. Chọn chữ phù hợp.",
+          "answerId": "called",
+          "choices": [
+            {
+              "id": "called",
+              "text": "叫",
+              "meaningId": "called"
+            },
+            {
+              "id": "name-word",
+              "text": "名字",
+              "meaningId": "name-word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thanks",
+      "title": "Cảm ơn và đáp lời",
+      "intro": "谢谢 dùng để cảm ơn. 不客气 dùng để đáp khi được cảm ơn.",
+      "track": "hsk1",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Sau khi nhận giúp đỡ, dành một lượt cho lời cảm ơn và một lượt cho người kia đáp lại.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "thanks-word",
+        "welcome"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-thanks-word",
+          "wordId": "thanks-word",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “cảm ơn”.",
+          "answerId": "thanks-word",
+          "choices": [
+            {
+              "id": "welcome",
+              "text": "不客气",
+              "meaningId": "welcome"
+            },
+            {
+              "id": "thanks-word",
+              "text": "谢谢",
+              "meaningId": "thanks-word"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-welcome",
+          "wordId": "welcome",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “không có gì”.",
+          "answerId": "welcome",
+          "choices": [
+            {
+              "id": "welcome",
+              "text": "不客气",
+              "meaningId": "welcome"
+            },
+            {
+              "id": "thanks-word",
+              "text": "谢谢",
+              "meaningId": "thanks-word"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-thanks-word",
+          "wordId": "thanks-word",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 谢谢.",
+          "answerId": "thanks-word",
+          "choices": [
+            {
+              "id": "welcome",
+              "text": "bú kèqi",
+              "meaningId": "welcome"
+            },
+            {
+              "id": "thanks-word",
+              "text": "xièxie",
+              "meaningId": "thanks-word"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-welcome",
+          "wordId": "welcome",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 不客气.",
+          "answerId": "welcome",
+          "choices": [
+            {
+              "id": "welcome",
+              "text": "bú kèqi",
+              "meaningId": "welcome"
+            },
+            {
+              "id": "thanks-word",
+              "text": "xièxie",
+              "meaningId": "thanks-word"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-thanks-word",
+          "wordId": "thanks-word",
+          "type": "recall",
+          "prompt": "谢谢 nghĩa là gì?",
+          "answerId": "thanks-word",
+          "choices": [
+            {
+              "id": "welcome",
+              "text": "không có gì",
+              "meaningId": "welcome"
+            },
+            {
+              "id": "thanks-word",
+              "text": "cảm ơn",
+              "meaningId": "thanks-word"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-welcome",
+          "wordId": "welcome",
+          "type": "recall",
+          "prompt": "不客气 nghĩa là gì?",
+          "answerId": "welcome",
+          "choices": [
+            {
+              "id": "welcome",
+              "text": "không có gì",
+              "meaningId": "welcome"
+            },
+            {
+              "id": "thanks-word",
+              "text": "cảm ơn",
+              "meaningId": "thanks-word"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-thanks-word",
+          "wordId": "thanks-word",
+          "type": "use",
+          "prompt": "Bạn vừa nhặt giúp cậu chiếc bút. Chọn chữ phù hợp.",
+          "answerId": "thanks-word",
+          "choices": [
+            {
+              "id": "welcome",
+              "text": "不客气",
+              "meaningId": "welcome"
+            },
+            {
+              "id": "thanks-word",
+              "text": "谢谢",
+              "meaningId": "thanks-word"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-welcome",
+          "wordId": "welcome",
+          "type": "use",
+          "prompt": "Bạn vừa cảm ơn vì cậu đã nhặt giúp bút. Chọn chữ phù hợp.",
+          "answerId": "welcome",
+          "choices": [
+            {
+              "id": "welcome",
+              "text": "不客气",
+              "meaningId": "welcome"
+            },
+            {
+              "id": "thanks-word",
+              "text": "谢谢",
+              "meaningId": "thanks-word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "title": "Đếm một và hai",
+      "intro": "一 là số một khi đọc riêng. 二 là số hai. Bài này tập nhận ra hai số đứng riêng.",
+      "track": "hsk1",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Khi luyện các số với một người bạn, hãy đổi vai người nói số và người chỉ vào thẻ.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "one",
+        "two"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-one",
+          "wordId": "one",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “một”.",
+          "answerId": "one",
+          "choices": [
+            {
+              "id": "two",
+              "text": "二",
+              "meaningId": "two"
+            },
+            {
+              "id": "one",
+              "text": "一",
+              "meaningId": "one"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-two",
+          "wordId": "two",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “hai”.",
+          "answerId": "two",
+          "choices": [
+            {
+              "id": "two",
+              "text": "二",
+              "meaningId": "two"
+            },
+            {
+              "id": "one",
+              "text": "一",
+              "meaningId": "one"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-one",
+          "wordId": "one",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 一.",
+          "answerId": "one",
+          "choices": [
+            {
+              "id": "two",
+              "text": "èr",
+              "meaningId": "two"
+            },
+            {
+              "id": "one",
+              "text": "yī",
+              "meaningId": "one"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-two",
+          "wordId": "two",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 二.",
+          "answerId": "two",
+          "choices": [
+            {
+              "id": "two",
+              "text": "èr",
+              "meaningId": "two"
+            },
+            {
+              "id": "one",
+              "text": "yī",
+              "meaningId": "one"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-one",
+          "wordId": "one",
+          "type": "recall",
+          "prompt": "一 nghĩa là gì?",
+          "answerId": "one",
+          "choices": [
+            {
+              "id": "two",
+              "text": "hai",
+              "meaningId": "two"
+            },
+            {
+              "id": "one",
+              "text": "một",
+              "meaningId": "one"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-two",
+          "wordId": "two",
+          "type": "recall",
+          "prompt": "二 nghĩa là gì?",
+          "answerId": "two",
+          "choices": [
+            {
+              "id": "two",
+              "text": "hai",
+              "meaningId": "two"
+            },
+            {
+              "id": "one",
+              "text": "một",
+              "meaningId": "one"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-one",
+          "wordId": "one",
+          "type": "use",
+          "prompt": "Cậu cần ghi số 1. Chọn chữ phù hợp.",
+          "answerId": "one",
+          "choices": [
+            {
+              "id": "two",
+              "text": "二",
+              "meaningId": "two"
+            },
+            {
+              "id": "one",
+              "text": "一",
+              "meaningId": "one"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-two",
+          "wordId": "two",
+          "type": "use",
+          "prompt": "Cậu cần ghi số 2. Chọn chữ phù hợp.",
+          "answerId": "two",
+          "choices": [
+            {
+              "id": "two",
+              "text": "二",
+              "meaningId": "two"
+            },
+            {
+              "id": "one",
+              "text": "一",
+              "meaningId": "one"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classroom",
+      "title": "Thầy cô và bạn cùng lớp",
+      "intro": "老师 chỉ thầy hoặc cô giáo. 同学 chỉ bạn cùng lớp trong tình huống của bài.",
+      "track": "hsk1",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Khi giới thiệu ai đó trong lớp, có thể nêu họ là thầy cô hay bạn cùng lớp để người nghe dễ theo dõi.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "teacher",
+        "classmate"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-teacher",
+          "wordId": "teacher",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “thầy cô giáo”.",
+          "answerId": "teacher",
+          "choices": [
+            {
+              "id": "classmate",
+              "text": "同学",
+              "meaningId": "classmate"
+            },
+            {
+              "id": "teacher",
+              "text": "老师",
+              "meaningId": "teacher"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-classmate",
+          "wordId": "classmate",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “bạn cùng lớp”.",
+          "answerId": "classmate",
+          "choices": [
+            {
+              "id": "classmate",
+              "text": "同学",
+              "meaningId": "classmate"
+            },
+            {
+              "id": "teacher",
+              "text": "老师",
+              "meaningId": "teacher"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-teacher",
+          "wordId": "teacher",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 老师.",
+          "answerId": "teacher",
+          "choices": [
+            {
+              "id": "classmate",
+              "text": "tóngxué",
+              "meaningId": "classmate"
+            },
+            {
+              "id": "teacher",
+              "text": "lǎoshī",
+              "meaningId": "teacher"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-classmate",
+          "wordId": "classmate",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 同学.",
+          "answerId": "classmate",
+          "choices": [
+            {
+              "id": "classmate",
+              "text": "tóngxué",
+              "meaningId": "classmate"
+            },
+            {
+              "id": "teacher",
+              "text": "lǎoshī",
+              "meaningId": "teacher"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-teacher",
+          "wordId": "teacher",
+          "type": "recall",
+          "prompt": "老师 nghĩa là gì?",
+          "answerId": "teacher",
+          "choices": [
+            {
+              "id": "classmate",
+              "text": "bạn cùng lớp",
+              "meaningId": "classmate"
+            },
+            {
+              "id": "teacher",
+              "text": "thầy cô giáo",
+              "meaningId": "teacher"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-classmate",
+          "wordId": "classmate",
+          "type": "recall",
+          "prompt": "同学 nghĩa là gì?",
+          "answerId": "classmate",
+          "choices": [
+            {
+              "id": "classmate",
+              "text": "bạn cùng lớp",
+              "meaningId": "classmate"
+            },
+            {
+              "id": "teacher",
+              "text": "thầy cô giáo",
+              "meaningId": "teacher"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-teacher",
+          "wordId": "teacher",
+          "type": "use",
+          "prompt": "Cậu muốn ghi nhãn cho người đang dạy lớp. Chọn chữ phù hợp.",
+          "answerId": "teacher",
+          "choices": [
+            {
+              "id": "classmate",
+              "text": "同学",
+              "meaningId": "classmate"
+            },
+            {
+              "id": "teacher",
+              "text": "老师",
+              "meaningId": "teacher"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-classmate",
+          "wordId": "classmate",
+          "type": "use",
+          "prompt": "Cậu giới thiệu một người học cùng lớp. Chọn chữ phù hợp.",
+          "answerId": "classmate",
+          "choices": [
+            {
+              "id": "classmate",
+              "text": "同学",
+              "meaningId": "classmate"
+            },
+            {
+              "id": "teacher",
+              "text": "老师",
+              "meaningId": "teacher"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drink",
+      "title": "Đồ uống",
+      "intro": "喝 là hành động uống. 牛奶 là sữa bò. Hai từ cho biết hành động và đồ uống khác nhau.",
+      "track": "hsk1",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Trong lúc thực hành gọi đồ uống, có thể chỉ vào hình và lặp lại tên để người nghe xác nhận.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "drink-word",
+        "milk"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-drink-word",
+          "wordId": "drink-word",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “uống”.",
+          "answerId": "drink-word",
+          "choices": [
+            {
+              "id": "milk",
+              "text": "牛奶",
+              "meaningId": "milk"
+            },
+            {
+              "id": "drink-word",
+              "text": "喝",
+              "meaningId": "drink-word"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-milk",
+          "wordId": "milk",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “sữa bò”.",
+          "answerId": "milk",
+          "choices": [
+            {
+              "id": "milk",
+              "text": "牛奶",
+              "meaningId": "milk"
+            },
+            {
+              "id": "drink-word",
+              "text": "喝",
+              "meaningId": "drink-word"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-drink-word",
+          "wordId": "drink-word",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 喝.",
+          "answerId": "drink-word",
+          "choices": [
+            {
+              "id": "milk",
+              "text": "niúnǎi",
+              "meaningId": "milk"
+            },
+            {
+              "id": "drink-word",
+              "text": "hē",
+              "meaningId": "drink-word"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-milk",
+          "wordId": "milk",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 牛奶.",
+          "answerId": "milk",
+          "choices": [
+            {
+              "id": "milk",
+              "text": "niúnǎi",
+              "meaningId": "milk"
+            },
+            {
+              "id": "drink-word",
+              "text": "hē",
+              "meaningId": "drink-word"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-drink-word",
+          "wordId": "drink-word",
+          "type": "recall",
+          "prompt": "喝 nghĩa là gì?",
+          "answerId": "drink-word",
+          "choices": [
+            {
+              "id": "milk",
+              "text": "sữa bò",
+              "meaningId": "milk"
+            },
+            {
+              "id": "drink-word",
+              "text": "uống",
+              "meaningId": "drink-word"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-milk",
+          "wordId": "milk",
+          "type": "recall",
+          "prompt": "牛奶 nghĩa là gì?",
+          "answerId": "milk",
+          "choices": [
+            {
+              "id": "milk",
+              "text": "sữa bò",
+              "meaningId": "milk"
+            },
+            {
+              "id": "drink-word",
+              "text": "uống",
+              "meaningId": "drink-word"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-drink-word",
+          "wordId": "drink-word",
+          "type": "use",
+          "prompt": "Cậu muốn diễn tả hành động đưa cốc lên miệng để uống. Chọn chữ phù hợp.",
+          "answerId": "drink-word",
+          "choices": [
+            {
+              "id": "milk",
+              "text": "牛奶",
+              "meaningId": "milk"
+            },
+            {
+              "id": "drink-word",
+              "text": "喝",
+              "meaningId": "drink-word"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-milk",
+          "wordId": "milk",
+          "type": "use",
+          "prompt": "Cậu muốn ghi nhãn hộp sữa bò. Chọn chữ phù hợp.",
+          "answerId": "milk",
+          "choices": [
+            {
+              "id": "milk",
+              "text": "牛奶",
+              "meaningId": "milk"
+            },
+            {
+              "id": "drink-word",
+              "text": "喝",
+              "meaningId": "drink-word"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "title": "Nhà và trường",
+      "intro": "家 có nghĩa là nhà trong bài này. 学校 là trường học.",
+      "track": "hsk1",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Khi kể lịch một ngày, nói rõ địa điểm giúp người nghe phân biệt việc ở nhà với việc ở trường.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "home",
+        "school"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-home",
+          "wordId": "home",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “nhà”.",
+          "answerId": "home",
+          "choices": [
+            {
+              "id": "school",
+              "text": "学校",
+              "meaningId": "school"
+            },
+            {
+              "id": "home",
+              "text": "家",
+              "meaningId": "home"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-school",
+          "wordId": "school",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “trường học”.",
+          "answerId": "school",
+          "choices": [
+            {
+              "id": "school",
+              "text": "学校",
+              "meaningId": "school"
+            },
+            {
+              "id": "home",
+              "text": "家",
+              "meaningId": "home"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-home",
+          "wordId": "home",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 家.",
+          "answerId": "home",
+          "choices": [
+            {
+              "id": "school",
+              "text": "xuéxiào",
+              "meaningId": "school"
+            },
+            {
+              "id": "home",
+              "text": "jiā",
+              "meaningId": "home"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-school",
+          "wordId": "school",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 学校.",
+          "answerId": "school",
+          "choices": [
+            {
+              "id": "school",
+              "text": "xuéxiào",
+              "meaningId": "school"
+            },
+            {
+              "id": "home",
+              "text": "jiā",
+              "meaningId": "home"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-home",
+          "wordId": "home",
+          "type": "recall",
+          "prompt": "家 nghĩa là gì?",
+          "answerId": "home",
+          "choices": [
+            {
+              "id": "school",
+              "text": "trường học",
+              "meaningId": "school"
+            },
+            {
+              "id": "home",
+              "text": "nhà",
+              "meaningId": "home"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-school",
+          "wordId": "school",
+          "type": "recall",
+          "prompt": "学校 nghĩa là gì?",
+          "answerId": "school",
+          "choices": [
+            {
+              "id": "school",
+              "text": "trường học",
+              "meaningId": "school"
+            },
+            {
+              "id": "home",
+              "text": "nhà",
+              "meaningId": "home"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-home",
+          "wordId": "home",
+          "type": "use",
+          "prompt": "Cậu muốn chỉ nơi gia đình mình sống. Chọn chữ phù hợp.",
+          "answerId": "home",
+          "choices": [
+            {
+              "id": "school",
+              "text": "学校",
+              "meaningId": "school"
+            },
+            {
+              "id": "home",
+              "text": "家",
+              "meaningId": "home"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-school",
+          "wordId": "school",
+          "type": "use",
+          "prompt": "Cậu muốn chỉ nơi có lớp học. Chọn chữ phù hợp.",
+          "answerId": "school",
+          "choices": [
+            {
+              "id": "school",
+              "text": "学校",
+              "meaningId": "school"
+            },
+            {
+              "id": "home",
+              "text": "家",
+              "meaningId": "home"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dates",
+      "title": "Hôm nay và ngày mai",
+      "intro": "今天 chỉ hôm nay. 明天 chỉ ngày mai. Hãy đối chiếu từng từ với ngày trên lịch.",
+      "track": "hsk1",
+      "minutes": 5,
+      "status": "auto-checked",
+      "sourceId": "jiayou",
+      "culture": {
+        "text": "Khi hẹn gặp, nhắc lại ngày trước khi kết thúc cuộc trò chuyện để hai bên hiểu cùng một ngày.",
+        "sourceId": "jiayou"
+      },
+      "introduces": [
+        "today",
+        "tomorrow"
+      ],
+      "audio": {
+        "status": "missing"
+      },
+      "questions": [
+        {
+          "id": "recognition-hanzi-today",
+          "wordId": "today",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “hôm nay”.",
+          "answerId": "today",
+          "choices": [
+            {
+              "id": "tomorrow",
+              "text": "明天",
+              "meaningId": "tomorrow"
+            },
+            {
+              "id": "today",
+              "text": "今天",
+              "meaningId": "today"
+            }
+          ]
+        },
+        {
+          "id": "recognition-hanzi-tomorrow",
+          "wordId": "tomorrow",
+          "type": "recognition",
+          "prompt": "Chọn chữ có nghĩa là “ngày mai”.",
+          "answerId": "tomorrow",
+          "choices": [
+            {
+              "id": "tomorrow",
+              "text": "明天",
+              "meaningId": "tomorrow"
+            },
+            {
+              "id": "today",
+              "text": "今天",
+              "meaningId": "today"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-today",
+          "wordId": "today",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 今天.",
+          "answerId": "today",
+          "choices": [
+            {
+              "id": "tomorrow",
+              "text": "míngtiān",
+              "meaningId": "tomorrow"
+            },
+            {
+              "id": "today",
+              "text": "jīntiān",
+              "meaningId": "today"
+            }
+          ]
+        },
+        {
+          "id": "recognition-pinyin-tomorrow",
+          "wordId": "tomorrow",
+          "type": "recognition",
+          "prompt": "Chọn pinyin của 明天.",
+          "answerId": "tomorrow",
+          "choices": [
+            {
+              "id": "tomorrow",
+              "text": "míngtiān",
+              "meaningId": "tomorrow"
+            },
+            {
+              "id": "today",
+              "text": "jīntiān",
+              "meaningId": "today"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-today",
+          "wordId": "today",
+          "type": "recall",
+          "prompt": "今天 nghĩa là gì?",
+          "answerId": "today",
+          "choices": [
+            {
+              "id": "tomorrow",
+              "text": "ngày mai",
+              "meaningId": "tomorrow"
+            },
+            {
+              "id": "today",
+              "text": "hôm nay",
+              "meaningId": "today"
+            }
+          ]
+        },
+        {
+          "id": "recall-meaning-tomorrow",
+          "wordId": "tomorrow",
+          "type": "recall",
+          "prompt": "明天 nghĩa là gì?",
+          "answerId": "tomorrow",
+          "choices": [
+            {
+              "id": "tomorrow",
+              "text": "ngày mai",
+              "meaningId": "tomorrow"
+            },
+            {
+              "id": "today",
+              "text": "hôm nay",
+              "meaningId": "today"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-today",
+          "wordId": "today",
+          "type": "use",
+          "prompt": "Cậu nói về ngày hiện tại. Chọn chữ phù hợp.",
+          "answerId": "today",
+          "choices": [
+            {
+              "id": "tomorrow",
+              "text": "明天",
+              "meaningId": "tomorrow"
+            },
+            {
+              "id": "today",
+              "text": "今天",
+              "meaningId": "today"
+            }
+          ]
+        },
+        {
+          "id": "use-hanzi-tomorrow",
+          "wordId": "tomorrow",
+          "type": "use",
+          "prompt": "Cậu nói về ngày ngay sau hôm nay. Chọn chữ phù hợp.",
+          "answerId": "tomorrow",
+          "choices": [
+            {
+              "id": "tomorrow",
+              "text": "明天",
+              "meaningId": "tomorrow"
+            },
+            {
+              "id": "today",
+              "text": "今天",
+              "meaningId": "today"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
