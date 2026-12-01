@@ -29,6 +29,6 @@ export function CatalogReport({ lessonId, cardId }: { lessonId: string; cardId: 
     </form>
     {state === "done" && <p role="status">{labels.reportSent}</p>}
     {state === "error" && <p role="alert">{labels.reportError}</p>}
-    {state === "auth" && <Link href="/tai-khoan">{labels.reportLogin}</Link>}
+    {state === "auth" && <Link prefetch={false} href="/tai-khoan">{labels.reportLogin}</Link>}
   </details>;
 }

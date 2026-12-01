@@ -1,6 +1,6 @@
-﻿import { answerInteraction, beginPractice, startLesson, type LessonSession } from "@jiayou/core/lesson-engine";
+import { answerInteraction, beginPractice, startLesson, type LessonSession } from "@jiayou/core/lesson-engine";
 import { createReviewCard, reviewCard, type SrsRating } from "@jiayou/core/srs";
-import { studyEventSchema, type StudyEvent } from "@jiayou/content-schema/study";
+import type { StudyEvent } from "@jiayou/content-schema/study";
 import { changePhase1, readPhase1 } from "@/platform/study-store";
 import { catalogEvent, decodeCatalogEvent, type CatalogLesson } from "./catalog";
 
@@ -103,6 +103,14 @@ export function flushCatalog(scope: string): Promise<void> {
   return task;
 }
 
+async function validateServerEvents(events: unknown[]) {
+  const { studyEventSchema } = await import("@jiayou/content-schema/study");
+  return events.flatMap((event) => {
+    const item = studyEventSchema.safeParse(event);
+    return item.success && decodeCatalogEvent(item.data) ? [item.data] : [];
+  });
+}
+
 async function discoverScope() {
   const response = await fetch("/api/study?phase1=1", {
     cache: "no-store", signal: AbortSignal.timeout(2500),
@@ -111,10 +119,8 @@ async function discoverScope() {
   const value: { scope?: unknown; events?: unknown } = await response.json();
   if (typeof value.scope !== "string" || !/^[a-f\d-]{36}$/i.test(value.scope)) return "guest";
   const scope = value.scope;
-  const server = Array.isArray(value.events) ? value.events.flatMap((event: unknown) => {
-    const item = studyEventSchema.safeParse(event);
-    return item.success && decodeCatalogEvent(item.data) ? [item.data] : [];
-  }) : [];
+  const events: unknown[] = Array.isArray(value.events) ? value.events : [];
+  const server = events.length ? await validateServerEvents(events) : [];
   await merge(scope, server, server.map(({ id }) => id));
   const guest = await readLog("guest");
   if (guest.events.length) {

@@ -22,6 +22,7 @@ export function CatalogLearner({ view }: { view: "lesson" | "review" | "progress
   const [pending, setPending] = useState(false);
   const [query, setQuery] = useState("");
   useEffect(() => {
+    if (view === "lookup") return;
     let active = true;
     let scope: string | undefined;
     readCatalogProgress().then((value) => {
@@ -33,7 +34,7 @@ export function CatalogLearner({ view }: { view: "lesson" | "review" | "progress
     const onOnline = () => { if (scope) void flushCatalog(scope); };
     window.addEventListener("online", onOnline);
     return () => { active = false; window.removeEventListener("online", onOnline); };
-  }, []);
+  }, [view]);
 
   const lesson = catalog.lessons.find(({ id }) => id === lessonId) ??
     catalog.lessons.find(({ id }) => !progress?.completed.includes(id)) ?? catalog.lessons[0];
@@ -70,17 +71,17 @@ export function CatalogLearner({ view }: { view: "lesson" | "review" | "progress
     <p className="eyebrow">{labels.experimental}</p>
     <h1>{view === "lesson" ? lesson.title : vi[view].heading}</h1>
     {error && <p role="alert">{copy.storageError}</p>}
-    {!progress && !error && <p role="status">{copy.loading}</p>}
-    {progress && view === "lesson" && <>
+    {view !== "lookup" && !progress && !error && <p role="status">{copy.loading}</p>}
+    {view === "lesson" && <>
       <details><summary>{labels.curriculum}</summary>
         <ol>{catalog.lessons.map((item) => <li key={item.id}>
-          <button type="button" disabled={pending} onClick={() => {
+          <button type="button" disabled={!progress || pending} onClick={() => {
             setLessonId(item.id); setChoice(undefined);
           }}>{item.title}</button>
         </li>)}</ol>
       </details>
       {lesson.audio.status === "missing" && <p>{labels.audioMissing}</p>}
-      {!session && <><p>{lesson.intro}</p><button type="button" disabled={pending} onClick={start}>{copy.start}</button></>}
+      {!session && <><p>{lesson.intro}</p><button type="button" disabled={!progress || pending} onClick={start}>{copy.start}</button></>}
       {lesson.introduces.map((id) => {
         const word = catalogWords.get(id);
         return word && <div key={id}>
@@ -91,7 +92,7 @@ export function CatalogLearner({ view }: { view: "lesson" | "review" | "progress
           <CatalogReport lessonId={lesson.id} cardId={word.id} />
         </div>;
       })}
-      {session && question && <>
+      {progress && session && question && <>
         <h2>{question.prompt}</h2>
         <div className="lesson-actions">{question.choices.map((item) => <button
           type="button" key={item.id} lang={hanzi.test(item.text) ? "zh-Hans" : undefined}
@@ -108,7 +109,7 @@ export function CatalogLearner({ view }: { view: "lesson" | "review" | "progress
         <h2>{labels.culture}</h2>
         <p>{lesson.culture.text}</p>
         <button type="button" disabled={pending} onClick={start}>{copy.restart}</button>
-        <Link href="/review">{vi.review.heading}</Link>
+        <Link prefetch={false} href="/review">{vi.review.heading}</Link>
       </>}
     </>}
     {progress && view === "review" && (reviewWord && reviewLesson ? <>
@@ -133,6 +134,6 @@ export function CatalogLearner({ view }: { view: "lesson" | "review" | "progress
         <span lang="zh-Hans">{word.hanzi}</span> · {word.pinyin} · {word.meaning} · {word.hanViet}
       </li>)}</ul>
     </>}
-    <Link className="home-action" href="/">{copy.exit}</Link>
+    <Link prefetch={false} className="home-action" href="/">{copy.exit}</Link>
   </section>;
 }

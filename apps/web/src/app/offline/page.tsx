@@ -10,7 +10,7 @@ export default function OfflinePage() {
       <h1>{copy.states.offlinePageHeading}</h1>
       <p>{copy.states.offlinePageDescription}</p>
       <Button onClick={() => window.location.reload()}>{copy.states.offlineRetry}</Button>
-      <p><Link href="/">{copy.states.offlineHome}</Link></p>
+      <p><Link prefetch={false} href="/">{copy.states.offlineHome}</Link></p>
     </section>
   );
 }

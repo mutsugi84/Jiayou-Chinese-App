@@ -17,16 +17,16 @@ export async function Home() {
       <HomeGreeting headingId="home-title" displayName={profile?.display_name} addressStyle={profile?.address_style} />
       <p>{text.description}</p>
       <nav className="home-actions" aria-label={text.eyebrow}>
-        <Link className="home-action home-action-primary" href="/lesson">
+        <Link prefetch={false} className="home-action home-action-primary" href="/lesson">
           <strong>{text.continueLabel}</strong>
           <span>{text.continueDescription}</span>
         </Link>
-        <Link className="home-action" href="/review">
+        <Link prefetch={false} className="home-action" href="/review">
           <strong>{text.reviewLabel}</strong>
           <span>{text.reviewDescription}</span>
         </Link>
       </nav>
-      <Link href="/lookup">{copy.lookup.heading}</Link>
+      <Link prefetch={false} href="/lookup">{copy.lookup.heading}</Link>
       <p className="home-source">{copy.phase1.experimental}</p>
     </section>
   );

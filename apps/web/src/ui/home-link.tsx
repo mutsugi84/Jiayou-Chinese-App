@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 
 export function HomeLink({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <Link href="/#hom-nay" className={className} onNavigate={(event) => {
+    <Link prefetch={false} href="/#hom-nay" className={className} onNavigate={(event) => {
       if (location.pathname !== "/" && location.pathname !== "/today") return;
       event.preventDefault();
       location.hash = "hom-nay";

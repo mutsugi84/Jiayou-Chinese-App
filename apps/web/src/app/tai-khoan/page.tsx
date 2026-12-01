@@ -54,7 +54,7 @@ export default async function Account({ searchParams }: {
                   {[5, 10, 15, 20].map((value) => <option key={value} value={value}>{value}</option>)}
                 </select></label>
                 <Button type="submit" name="intent" value="profile">{text.saveName}</Button>
-                {!profile?.display_name && <Link href="/">{text.skipOnboarding}</Link>}
+                {!profile?.display_name && <Link prefetch={false} href="/">{text.skipOnboarding}</Link>}
               </form>
               <p>{text.syncMessage}</p>
               <a href="/api/account/export" download>{text.exportData}</a>
@@ -92,11 +92,11 @@ export default async function Account({ searchParams }: {
             </form>
           )}
         <p className="account-actions">
-          {client && !user && <><Link href="/tai-khoan">{text.link.login}</Link>
-            <Link href="/tai-khoan?mode=password-login">{text.passwordLogin}</Link>
-            <Link href="/tai-khoan?mode=register">{text.link.register}</Link>
-            <Link href="/tai-khoan?mode=recover">{text.link.recover}</Link></>}
-          <Link href="/">{text.link.today}</Link>
+          {client && !user && <><Link prefetch={false} href="/tai-khoan">{text.link.login}</Link>
+            <Link prefetch={false} href="/tai-khoan?mode=password-login">{text.passwordLogin}</Link>
+            <Link prefetch={false} href="/tai-khoan?mode=register">{text.link.register}</Link>
+            <Link prefetch={false} href="/tai-khoan?mode=recover">{text.link.recover}</Link></>}
+          <Link prefetch={false} href="/">{text.link.today}</Link>
         </p>
       </div>
     </section>

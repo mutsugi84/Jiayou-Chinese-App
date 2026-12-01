@@ -22,9 +22,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <HomeLink className="brand"><span lang="zh-Hans">加油</span> Jiayou Chinese</HomeLink>
           <nav aria-label={copy.navigation.main}>
             <HomeLink>{copy.navigation.today}</HomeLink>
-            <Link href="/progress">{copy.navigation.progress}</Link>
-            <Link href="/tai-khoan">{copy.navigation.account}</Link>
-            <Link href="/cai-dat">{copy.phase1.settings}</Link>
+            <Link prefetch={false} href="/progress">{copy.navigation.progress}</Link>
+            <Link prefetch={false} href="/tai-khoan">{copy.navigation.account}</Link>
+            <Link prefetch={false} href="/cai-dat">{copy.phase1.settings}</Link>
           </nav>
           <Preferences />
         </header>
