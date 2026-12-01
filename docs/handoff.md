@@ -42,3 +42,10 @@
 - Test mục tiêu và coverage log: [p1-010-continue-selector-tests.log](./evidence/p1-010-continue-selector-tests.log).
 - Kiểm tra workspace: `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd test` đều pass; full suite 28/28. Log: [p1-010-workspace-tests.log](./evidence/p1-010-workspace-tests.log).
 - Không chạm UI, Auth, migration hay RLS.
+
+## AI2 · P1-011
+
+- **DONE (màn chủ):** thay trang chủ bằng lời chào và hai liên kết một lần chạm tới bài học (`/lesson`) và ôn tập (`/review`). Nội dung giao diện lấy từ JSON tiếng Việt; dùng design tokens hiện có, không khai báo palette mới. Nhãn hiện trạng ghi rõ đây là bản thử local và học liệu chưa được duyệt.
+- Các route đích sẽ được triển khai lần lượt ở P1-012 và P1-013; kiểm tra đủ trạng thái UI trên toàn bộ trang còn lại thuộc P1-019.
+- `npm.cmd run lint`, `npm.cmd run typecheck`, `npm.cmd test` (28/28) và `npm.cmd run build` pass. Bằng chứng: [p1-011-lint.log](./evidence/p1-011-lint.log), [p1-011-typecheck.log](./evidence/p1-011-typecheck.log), [p1-011-workspace-tests.log](./evidence/p1-011-workspace-tests.log), [p1-011-build.log](./evidence/p1-011-build.log).
+- Không sửa Auth, migration hay RLS.

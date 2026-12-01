@@ -66,3 +66,12 @@ audio { max-width: 100%; min-height: var(--tap); }
 .stroke-pad { display: block; width: min(100%, 240px); height: auto; border: 1px solid var(--line); background: var(--paper); touch-action: none; }
 .field { display: grid; gap: .5rem; margin-bottom: var(--gap); }
 textarea { font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: .5rem; padding: .75rem; resize: vertical; }
+
+.home { max-width: var(--reading); margin: clamp(1rem, 8vh, 5rem) auto; }
+.home h1 { max-width: 12ch; }
+.home-actions { display: grid; gap: var(--gap); margin-block: var(--section-gap); }
+.home-action { display: grid; align-content: center; gap: .5rem; min-height: 7rem; padding: 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--primary); text-decoration: none; }
+.home-action strong { font-size: 1.125rem; }
+.home-action:hover { text-decoration: underline; border-color: var(--primary); }
+.home-action-primary { background: var(--primary); color: var(--on-primary); }
+.home-source { color: var(--muted); font-size: .875rem; }

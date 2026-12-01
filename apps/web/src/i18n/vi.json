@@ -1,0 +1,12 @@
+{
+  "home": {
+    "eyebrow": "Hôm nay",
+    "heading": "Học tiếp một bước.",
+    "description": "Tiếp tục bài đang học hoặc mở một lượt ôn tập, mỗi việc chỉ cần một lần chạm.",
+    "continueLabel": "Tiếp tục học",
+    "continueDescription": "Mở bài học và tiếp tục từ điểm đang dở.",
+    "reviewLabel": "Ôn tập",
+    "reviewDescription": "Mở danh sách nội dung đến hạn ôn.",
+    "sourceLabel": "Bản thử local · học liệu chưa được duyệt"
+  }
+}

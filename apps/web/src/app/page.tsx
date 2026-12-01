@@ -1,5 +1,5 @@
-import { Study } from "@/modules/study/study";
+import { Home as HomePage } from "@/modules/home/home";
 
 export default function Home() {
-  return <Study />;
+  return <HomePage />;
 }
