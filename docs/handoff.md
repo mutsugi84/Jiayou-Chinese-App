@@ -100,6 +100,12 @@
 - Ma trận trạng thái theo route: [p1-019-page-state-matrix.md](./evidence/p1-019-page-state-matrix.md). Browser check xác nhận notice xuất hiện ngoại tuyến và biến mất khi online: [p1-019-browser-check.md](./evidence/p1-019-browser-check.md). Đây không phải bằng chứng rằng dữ liệu học hoạt động offline hoặc P1-021/G1 đã qua.
 - Lint, typecheck, test (31/31) và build pass. Bằng chứng: [p1-019-lint.log](./evidence/p1-019-lint.log), [p1-019-typecheck.log](./evidence/p1-019-typecheck.log), [p1-019-tests.log](./evidence/p1-019-tests.log), [p1-019-build.log](./evidence/p1-019-build.log).
 
+## AI2 · P1-020
+
+- **BLOCKED:** các route Phase 1 hiện không tạo `StudyEvent`; `/lesson` và `/review` là empty state. Màn `Study` có import khách thuộc luồng G2 và không được mount trong app Phase 1.
+- Đã kiểm tra API `study_events` có upsert theo user/event ID và migration RLS, nhưng chỉ luồng G2 hiện có dữ liệu/producer. Không nối importer G2 vào app Phase 1, không tự đặt event contract/merge policy hoặc sửa Auth/IndexedDB/migration/RLS.
+- Bằng chứng phạm vi và điều kiện unblock: [p1-020-blocker.md](./evidence/p1-020-blocker.md).
+
 ## Blocked
 
 - **P1-003/P1-004:** baseline được phê duyệt không có validator nội dung Phase 1 hoặc học liệu nguồn đã xác minh; không thể tạo bài/audioclip hay tự gắn nhãn HSK.
@@ -108,3 +114,4 @@
 - **P1-014:** dictionary CC-CEDICT/Hán-Việt không có trên baseline; tra cứu đầy đủ và attribution cần nguồn được xác minh.
 - **P1-015:** thiếu reports schema/API contract và card học hợp lệ; chưa tạo migration hoặc route ghi dữ liệu.
 - **P1-019:** đã có fallback loading/error/offline dùng chung, nhưng chưa thể xác nhận success state cho lesson/review/lookup khi thiếu dữ liệu đã xác minh.
+- **P1-020:** chưa có Phase 1 event producer/contract; merge hiện có chỉ thuộc G2 và chưa tự động. Cần contract đã duyệt và quy tắc merge/ownership trước khi nối.
