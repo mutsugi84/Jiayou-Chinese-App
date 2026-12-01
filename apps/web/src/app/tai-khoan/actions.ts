@@ -10,6 +10,22 @@ export async function accountAction(form: FormData) {
   const password = String(form.get("password") ?? "");
 
   switch (form.get("intent")) {
+    case "magic": {
+      if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) redirect("/tai-khoan?status=magic_failed");
+      const { error } = await client.auth.signInWithOtp({
+        email,
+        options: { emailRedirectTo: new URL("/auth/callback", appOrigin()).href },
+      });
+      redirect(error ? "/tai-khoan?status=magic_failed" : "/tai-khoan?status=check_mail");
+    }
+    case "google": {
+      const { data, error } = await client.auth.signInWithOAuth({
+        provider: "google",
+        options: { redirectTo: new URL("/auth/callback", appOrigin()).href },
+      });
+      if (error || !data.url) redirect("/tai-khoan?status=google_failed");
+      redirect(data.url);
+    }
     case "login": {
       const { error } = await client.auth.signInWithPassword({ email, password });
       redirect(error ? "/tai-khoan?status=login_failed" : "/");

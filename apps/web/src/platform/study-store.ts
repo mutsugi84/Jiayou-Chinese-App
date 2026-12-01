@@ -5,17 +5,44 @@ type StoredEvent = { scope: string; event: StudyEvent; pending: boolean };
 
 function openStore(): Promise<IDBDatabase> {
   return new Promise((resolve, reject) => {
-    const request = indexedDB.open("jiayou-study", 2);
+    const request = indexedDB.open("jiayou-study", 3);
     request.onupgradeneeded = ({ oldVersion }) => {
       if (oldVersion < 1) {
         const store = request.result.createObjectStore("events", { keyPath: ["scope", "event.id"] });
         store.createIndex("scope", "scope");
       }
-      request.result.createObjectStore("profiles");
+      if (oldVersion < 2) request.result.createObjectStore("profiles");
+      if (oldVersion < 3) request.result.createObjectStore("phase1");
     };
-    request.onsuccess = () => resolve(request.result);
+    let blocked = false;
+    request.onblocked = () => {
+      blocked = true;
+      reject(new Error("Study database upgrade is blocked by another tab."));
+    };
+    request.onsuccess = () => {
+      const database = request.result;
+      if (blocked) {
+        database.close();
+        return;
+      }
+      database.onversionchange = () => database.close();
+      resolve(database);
+    };
     request.onerror = () => reject(request.error);
   });
+}
+
+export async function readPhase1<T>(key: string): Promise<T | undefined> {
+  const request = await transaction("readonly", (tx) => tx.objectStore("phase1").get(key), ["phase1"]);
+  return request.result;
+}
+
+export async function changePhase1<T>(key: string, change: (current: T | undefined) => T): Promise<void> {
+  await transaction("readwrite", (tx) => {
+    const store = tx.objectStore("phase1");
+    const request = store.get(key);
+    request.onsuccess = () => store.put(change(request.result), key);
+  }, ["phase1"]);
 }
 
 async function transaction<T>(

@@ -96,7 +96,7 @@ try {
       const draft = JSON.parse(await readFile(
         new URL("../apps/web/src/modules/phase1/person-lesson.vi.json", import.meta.url), "utf8",
       ));
-      await call("Page.navigate", { url: origin + "/dev/p1-lesson" });
+      await call("Page.navigate", { url: origin + "/lesson" });
       await until(() => evaluate("Boolean(document.getElementById('p1-person-title'))"), "draft lesson");
       async function clickButton(label) {
         assert.ok(await until(() => evaluate(`(() => {
@@ -115,14 +115,32 @@ try {
         start?.click();
         return false;
       })()`), "draft hydration and start");
+      assert.equal(await evaluate(`(() => {
+        const term = document.querySelector('main details');
+        term.querySelector('summary').click();
+        return term.open && term.textContent.includes('CC-CEDICT') && term.textContent.includes('Unihan');
+      })()`), true);
       for (const [index, question] of [...draft.questions, draft.questions[0]].entries()) {
         await until(() => evaluate(`document.querySelector("main h2")?.textContent === ${JSON.stringify(question.prompt)}`), question.id);
         const choice = index === 0 ? 1 : question.answer;
         await clickButton(question.choices[choice]);
         await clickButton(draft.next);
+        if (index === 0) {
+          await until(() => evaluate(`document.querySelector("main h2")?.textContent === ${JSON.stringify(draft.questions[1].prompt)}`), "second question saved");
+          await call("Page.navigate", { url: origin + "/" });
+          await until(() => evaluate("location.pathname === '/' && Boolean(document.querySelector('nav.home-actions'))"), "home after first answer");
+          await evaluate("document.querySelector('nav.home-actions a[href=\"/lesson\"]').click()");
+        }
       }
       await until(() => evaluate(`document.querySelector("main").textContent.includes(${JSON.stringify(draft.summary)})`), "draft summary");
       console.log("draft lesson: all 8 questions, retry of one missed answer, and summary passed");
+      await call("Page.navigate", { url: origin + "/review" });
+      await clickButton(draft.reveal);
+      await clickButton(draft.good);
+      await until(() => evaluate(`document.querySelector("main").textContent.includes(${JSON.stringify(draft.reviewEmpty)})`), "card scheduled");
+      await call("Page.navigate", { url: origin + "/progress" });
+      await until(() => evaluate("Array.from(document.querySelectorAll('main dd')).map(e => e.textContent).join(',') === '1,1'"), "saved progress");
+      console.log("Phase 1 draft: reload checkpoint, FSRS rating, and persisted progress passed");
     }
 
     const routes = ["/", "/today", "/lesson", "/review", "/lookup", "/progress", "/tai-khoan", "/offline"];

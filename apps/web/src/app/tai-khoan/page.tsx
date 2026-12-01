@@ -19,6 +19,8 @@ export default async function Account({ searchParams }: {
   const isPassword = mode === "password" && !!user;
   const isRecover = mode === "recover";
   const isRegister = mode === "register";
+  const isPasswordLogin = mode === "password-login";
+  const isPasswordless = !user && !isRecover && !isRegister && !isPasswordLogin;
   const title = isPassword ? text.title.password : user ? text.title.account :
     isRecover ? text.title.recover : isRegister ? text.title.register : text.title.login;
 
@@ -36,6 +38,16 @@ export default async function Account({ searchParams }: {
                 <Button type="submit" name="intent" value="logout">{text.submit.logout}</Button>
               </form>
             </>
+          ) : isPasswordless ? (
+            <>
+              <form action={accountAction}>
+                <label>{text.emailLabel}<input type="email" name="email" autoComplete="email" maxLength={254} required /></label>
+                <Button type="submit" name="intent" value="magic">{text.magicLink}</Button>
+              </form>
+              <form action={accountAction}>
+                <Button type="submit" name="intent" value="google">{text.google}</Button>
+              </form>
+            </>
           ) : (
             <form action={accountAction}>
               {!isPassword && <label>{text.emailLabel}<input type="email" name="email" autoComplete="email" maxLength={254} required /></label>}
@@ -49,6 +61,7 @@ export default async function Account({ searchParams }: {
           )}
         <p className="account-actions">
           {client && !user && <><Link href="/tai-khoan">{text.link.login}</Link>
+            <Link href="/tai-khoan?mode=password-login">{text.passwordLogin}</Link>
             <Link href="/tai-khoan?mode=register">{text.link.register}</Link>
             <Link href="/tai-khoan?mode=recover">{text.link.recover}</Link></>}
           <Link href="/">{text.link.today}</Link>
