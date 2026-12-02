@@ -11,6 +11,12 @@ Base: P2 32f508f
 [PASS] Production smoke: /thi-moi 200
 [PASS] Production smoke: /van-hanh 200
 [PASS] Production smoke: /kham-pha 200
+[PASS] Vercel Preview deployed: https://jiayou-chinese-jj6p7397h-tain38502-1455.vercel.app
+[PASS] Preview smoke: / 200
+[PASS] Preview smoke: /thi 200
+[PASS] Preview smoke: /thi-moi 200
+[PASS] Preview smoke: /van-hanh 200
+[PASS] Preview smoke: /kham-pha 200
 
 [SIMULATED] Unit and Playwright-style fixtures replace real learners.
 [NOT-VERIFIED] 5-10 real users
