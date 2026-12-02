@@ -38,3 +38,12 @@ Gói từ chức năng số 6 nằm trong [thư mục nháp](../content/zh/phase
 - **Kiểm tra:** lint, typecheck, test full và build đều pass; production smoke `/nghe` và `/` trả 200 trên cổng 3101.
 - **Còn thiếu:** mic không tham gia P3-1, không có audio tệp; chưa có E2E/axe/ảnh cho route mới, thiết bị thật và giọng thực chưa xác nhận.
 - Bằng chứng: [p3-1-listening.log](evidence/p3/p3-1-listening.log), test [listening.test.mjs](../tests/listening.test.mjs).
+
+## 02/12/2026 · P3-2 RES khung xương
+
+- **AI đã làm P3-2:** thêm `/tai-nguyen` bảng nguồn, cấp, nền tảng, điều khoản, ngày kiểm, trạng thái và hoạt động nội bộ.
+- **Nhúng:** YouTube chỉ được phép trên host YouTube/YouTube embed và chỉ mở sau click; CSP `frame-src` giới hạn đúng nguồn.
+- **Sự thật:** mục chưa xác minh ghi `needs_verification`, không bịa URL, điều khoản, lượt kiểm hoặc nhãn `ok`.
+- **Test:** 2 test logic pass; Zod pack 3 mục pass; lint/typecheck/full test/build pass.
+- **Smoke:** `/tai-nguyen` trả 200 và header CSP có `frame-src` YouTube; thiết bị/chính sách/link thật chưa kiểm.
+- Bằng chứng: [p3-2-resource-hub.log](evidence/p3/p3-2-resource-hub.log).

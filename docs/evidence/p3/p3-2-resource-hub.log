@@ -1,0 +1,22 @@
+P3-2 · Resource Hub khung xương
+Branch: feat/p3-p7
+Date: 2026-12-02
+
+[PASS] node --experimental-strip-types --test tests/resource-hub.test.mjs
+2 tests passed: approved embed hosts and status summary.
+
+[PASS] resource hub Zod parse
+3 resources parsed from content/zh/phase3/resource-hub.json.
+
+[PASS] npm.cmd run lint
+[PASS] npm.cmd run typecheck
+[PASS] npm.cmd test
+[PASS] npm.cmd run build
+
+[PASS] Production smoke
+http://127.0.0.1:3102/tai-nguyen -> 200
+Content-Security-Policy contains frame-src for YouTube hosts.
+
+[UNVERIFIED] External URLs and embedding terms
+[UNVERIFIED] Periodic link checking
+[UNVERIFIED] Live YouTube embed on a real device

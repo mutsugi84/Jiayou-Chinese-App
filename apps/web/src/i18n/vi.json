@@ -88,6 +88,24 @@
     "close": "Về trang chủ",
     "sourceLabel": "Nguồn ôn tập: chưa có dữ liệu thẻ"
   },
+  "resourceHub": {
+    "title": "Trung tâm tài nguyên",
+    "experimental": "Thử nghiệm",
+    "intro": "Chỉ nhúng YouTube sau khi người học bấm mở.",
+    "headers": ["Tiêu đề", "Cấp", "Nền tảng", "Điều khoản", "Ngày kiểm", "Trạng thái"],
+    "status": {
+      "ok": "Đã kiểm",
+      "redirect": "Chuyển hướng",
+      "stale": "Đã cũ",
+      "broken": "Không mở được",
+      "needs_verification": "Needs verification"
+    },
+    "activities": "Hoạt động nội bộ",
+    "keywords": "Từ khóa",
+    "open": "Mở video sau khi xác nhận",
+    "unverifiedEmbed": "Nội dung nhúng chưa được xác minh; dùng hoạt động nội bộ trước.",
+    "external": "Mở nguồn ngoài"
+  },
   "listening": {
     "title": "Nghe tiếng Trung",
     "experimental": "Thử nghiệm",
