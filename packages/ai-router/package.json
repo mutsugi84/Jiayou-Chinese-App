@@ -1,1 +1,1 @@
-{"name":"@jiayou/ai-router","private":true,"type":"module"}
+{"name":"@jiayou/ai-router","private":true,"type":"module","exports":{".":"./src/index.ts","./benchmark":"./src/benchmark.ts"},"scripts":{"test":"node --experimental-strip-types --test tests/*.test.mjs","typecheck":"tsc --noEmit"},"dependencies":{"zod":"4.6.7"}}

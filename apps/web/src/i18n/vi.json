@@ -92,7 +92,14 @@
     "title": "Trung tâm tài nguyên",
     "experimental": "Thử nghiệm",
     "intro": "Chỉ nhúng YouTube sau khi người học bấm mở.",
-    "headers": ["Tiêu đề", "Cấp", "Nền tảng", "Điều khoản", "Ngày kiểm", "Trạng thái"],
+    "headers": [
+      "Tiêu đề",
+      "Cấp",
+      "Nền tảng",
+      "Điều khoản",
+      "Ngày kiểm",
+      "Trạng thái"
+    ],
     "status": {
       "ok": "Đã kiểm",
       "redirect": "Chuyển hướng",
@@ -226,8 +233,21 @@
     "levelLabel": "Cậu đang học ở mức nào?",
     "minutesLabel": "Số phút học mỗi ngày",
     "skipProfileField": "Chọn sau",
-    "goals": {"communication":"Giao tiếp","exam":"Thi HSK","travel":"Du lịch","work":"Công việc","heritage":"Kết nối gia đình","curious":"Tìm hiểu"},
-    "levels": {"zero":"Mới bắt đầu","basic":"Biết vài từ","elementary":"Sơ cấp","intermediate":"Trung cấp","advanced":"Nâng cao"},
+    "goals": {
+      "communication": "Giao tiếp",
+      "exam": "Thi HSK",
+      "travel": "Du lịch",
+      "work": "Công việc",
+      "heritage": "Kết nối gia đình",
+      "curious": "Tìm hiểu"
+    },
+    "levels": {
+      "zero": "Mới bắt đầu",
+      "basic": "Biết vài từ",
+      "elementary": "Sơ cấp",
+      "intermediate": "Trung cấp",
+      "advanced": "Nâng cao"
+    },
     "google": "Đăng nhập bằng Google",
     "passwordLogin": "Dùng mật khẩu",
     "syncMessage": "Nếu vừa học khi mất mạng, hãy đồng bộ ở màn Hôm nay trước khi đăng xuất.",
@@ -260,12 +280,27 @@
     "activityHeading": "Hoạt động",
     "activityReady": "Có · Thử nghiệm",
     "activityNone": "Chưa có",
-    "activities": { "vocab": "Từ vựng", "listen": "Nghe", "read": "Đọc", "practice": "Luyện" },
-    "groups": {
-      "pinyin": { "title": "Pinyin & thanh điệu", "note": "Nền phát âm. Học đúng ngay từ đầu, không đọc bồi bằng tiếng Việt." },
-      "hsk1": { "title": "HSK 1 · bài mở đầu", "note": "Chào hỏi, tên, số, lớp học, đồ uống, nơi chốn, ngày tháng." }
+    "activities": {
+      "vocab": "Từ vựng",
+      "listen": "Nghe",
+      "read": "Đọc",
+      "practice": "Luyện"
     },
-    "steps": ["Chọn một bài", "Làm vài câu", "Ôn lại khi đến hạn"],
+    "groups": {
+      "pinyin": {
+        "title": "Pinyin & thanh điệu",
+        "note": "Nền phát âm. Học đúng ngay từ đầu, không đọc bồi bằng tiếng Việt."
+      },
+      "hsk1": {
+        "title": "HSK 1 · bài mở đầu",
+        "note": "Chào hỏi, tên, số, lớp học, đồ uống, nơi chốn, ngày tháng."
+      }
+    },
+    "steps": [
+      "Chọn một bài",
+      "Làm vài câu",
+      "Ôn lại khi đến hạn"
+    ],
     "stepsHeading": "Học thế nào",
     "sourcesLink": "Nguồn & bản quyền học liệu"
   },
@@ -313,5 +348,30 @@
     "offlinePageDescription": "Nếu không có mạng, một số nội dung chưa thể mở. Hãy thử lại hoặc về trang chính.",
     "offlineHome": "Về trang chính",
     "offlineCacheFailed": "Chưa lưu được trang dùng khi ngoại tuyến. Hãy kết nối mạng rồi thử lại."
+  },
+  "adminAiHealth": {
+    "title": "Sức khỏe AI (nội bộ)",
+    "internal": "Nội bộ",
+    "intro": "Trang chẩn đoán router AI — chỉ chủ dự án. Số liệu thật khi có khóa nhà cung cấp; còn lại là mock.",
+    "aiEnabled": "AI bật",
+    "circuit": "Mạch ngắt",
+    "failures": "Lỗi liên tiếp",
+    "cache": "Cache L2",
+    "providers": "Nhà cung cấp",
+    "on": "Bật",
+    "off": "Tắt",
+    "open": "Mở",
+    "closed": "Đóng",
+    "mock": "Mock",
+    "real": "Thật",
+    "hasKey": "Có khóa",
+    "noKey": "Chưa có khóa",
+    "headers": [
+      "Nhà cung cấp",
+      "Loại",
+      "Trạng thái",
+      "Khóa"
+    ],
+    "footnote": "Không có khóa → router chạy mock, không gọi dịch vụ ngoài. Xem §8.4 để bật khi có khóa."
   }
 }
