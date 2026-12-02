@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang={copy.locale} data-theme="dark" data-text-scale="100">
+    <html lang={copy.locale} data-theme="light" data-text-scale="100">
       <body>
         <a className="skip" href="#main">{copy.navigation.skip}</a>
         <header className="top">

@@ -358,6 +358,26 @@
         "note": "Chào hỏi, tên, số, lớp học, đồ uống, nơi chốn, ngày tháng."
       }
     },
+    "previewLevels": [
+      {
+        "level": "HSK 2–3",
+        "status": "Bản xem trước",
+        "description": "Từ vựng, ngữ pháp, đọc và nghe mẫu",
+        "href": "/hsk23"
+      },
+      {
+        "level": "HSK 4–6",
+        "status": "Bản xem trước",
+        "description": "Track ứng dụng, viết/dịch và văn hóa",
+        "href": "/hsk46"
+      },
+      {
+        "level": "HSK 7–9",
+        "status": "Bản xem trước",
+        "description": "Outcome cao cấp và form chung 5 phần",
+        "href": "/hsk79"
+      }
+    ],
     "steps": [
       "Chọn một bài",
       "Làm vài câu",

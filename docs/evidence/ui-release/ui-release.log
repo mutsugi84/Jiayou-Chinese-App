@@ -1,0 +1,20 @@
+Jiayou UI release validation
+Branch: feat/ui-release
+Date: 2026-12-02
+
+[PASS] npm.cmd run lint
+[PASS] npm.cmd run typecheck
+[PASS] npm.cmd test
+[PASS] npm.cmd run build
+
+[PASS] Reflow
+/, /lesson, /tai-khoan at 360, 768, 1280 px in light and dark
+All 18 viewport checks reported horizontal overflow = 0.
+
+[PASS] Axe
+0 serious/moderate/critical violations across:
+- / at 360 and 1280 px, light and dark
+- /lesson at 360 and 1280 px, light and dark
+- /tai-khoan at 360 and 1280 px, light and dark
+
+[LABEL] Real user and real-device acceptance remain pending.

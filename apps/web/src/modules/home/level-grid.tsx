@@ -31,7 +31,8 @@ export function LevelGrid() {
       .then((value) => { if (active) setProgress(value); }).catch(() => {});
     return () => { active = false; };
   }, []);
-  return <section className="level-section" aria-labelledby="level-heading">
+  return <section className="level-section landing-levels" aria-labelledby="level-heading">
+    <p className="landing-section-kicker">Lộ trình hiện có</p>
     <h2 id="level-heading">{text.gridHeading}</h2>
     <p className="home-source">{text.gridNote}</p>
     <ul className="level-grid">{groups.map(({ key, track }) => {
@@ -52,6 +53,13 @@ export function LevelGrid() {
               <small>{status[activity] ? text.activityReady : text.activityNone}</small>
             </li>)}
         </ul>
+        <div className="landing-preview-grid" aria-label="Các cấp bản xem trước">
+          {text.previewLevels.map((card) => (
+            <Link prefetch={false} href={card.href} className="preview-level-card" key={card.level}>
+              <span>{card.level}</span><strong>{card.status}</strong><small>{card.description}</small>
+            </Link>
+          ))}
+        </div>
         <Link prefetch={false} className="level-open" href="/lesson?map=1">{text.open}</Link>
       </li>;
     })}</ul>
