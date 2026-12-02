@@ -8,7 +8,7 @@ export default function SettingsPage() {
     <h1>{copy.phase1.settings}</h1>
     <Preferences />
     <AnalyticsPreference />
-    <Link href="/tai-khoan#profile">{copy.account.goalLabel}</Link>
+    <a href="/tai-khoan#profile">{copy.account.goalLabel}</a>
     <Link href="/rieng-tu">{copy.phase1.privacy.title}</Link>
   </section>;
 }

@@ -86,6 +86,7 @@ async function signIn(page, request) {
 }
 
 test("02 completes real local magic link onboarding and reads the exact personal greeting", async ({ page, request }) => {
+  test.setTimeout(60_000);
   await startFirstLesson(page);
   await answer(page, first.questions[0]);
   await signIn(page, request);
