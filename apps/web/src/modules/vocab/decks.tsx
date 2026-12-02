@@ -54,7 +54,7 @@ export function Decks() {
     <label>Hiển thị <select value={filter} onChange={(e) => setFilter(e.target.value)}>
       <option value="saved">Đã lưu</option><option value="all">Tất cả thẻ HSK 1 và cá nhân</option><option value="held">Tạm ngưng</option>
     </select></label>
-    {error ? <p role="alert">Chưa đọc được bộ thẻ.</p> : !state ? <p role="status">Đang tải bộ thẻ…</p> : !words.length && <p>Chưa có thẻ phù hợp. Chọn «Tất cả» để tìm và lưu từ.</p>}
+    {error ? <div><p role="alert">Chưa đọc được bộ thẻ.</p><button type="button" onClick={() => void reload()}>Thử lại</button></div> : !state ? <p role="status">Đang tải bộ thẻ…</p> : !words.length && <p>Chưa có thẻ phù hợp. Chọn «Tất cả» để tìm và lưu từ.</p>}
     <ul>{words.map((word) => {
       const item = saved[word.senseId];
       const custom = word.senseId.startsWith("custom-");

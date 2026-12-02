@@ -118,7 +118,8 @@ async function validServerEvents(events: unknown[]) {
 async function mergeServerCustom(scope: string) {
   const response = await fetch("/api/vocab/custom", { cache: "no-store", signal: AbortSignal.timeout(2500) }).catch(() => null);
   if (!response?.ok) return;
-  const value: { cards?: unknown } = await response.json();
+  const value: { cards?: unknown } | null = await response.json().catch(() => null);
+  if (!value) return;
   const cards = (Array.isArray(value.cards) ? value.cards : []).filter((card): card is CustomSense =>
     typeof card === "object" && card !== null && customIdPattern.test(String((card as CustomSense).id)));
   await changePhase1<CustomLog>(customKey(scope), (current = emptyCustom) => ({
@@ -131,7 +132,8 @@ async function mergeServerCustom(scope: string) {
 async function discoverScope() {
   const response = await fetch("/api/study?vocab=1", { cache: "no-store", signal: AbortSignal.timeout(2500) }).catch(() => null);
   if (!response?.ok) return "guest";
-  const value: { scope?: unknown; events?: unknown } = await response.json();
+  const value: { scope?: unknown; events?: unknown } | null = await response.json().catch(() => null);
+  if (!value) return "guest";
   if (typeof value.scope !== "string" || !/^[a-f\d-]{36}$/i.test(value.scope)) return "guest";
   const scope = value.scope;
   const server = Array.isArray(value.events) && value.events.length ? await validServerEvents(value.events) : [];
