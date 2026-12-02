@@ -1,5 +1,7 @@
 # P7 evidence · Preview
 
+Preview: https://jiayou-chinese-khy5mc3yh-tain38502-1455.vercel.app
+
 ## Implemented
 
 - HSK7/8/9 outcome can-do và rubric neo bằng preview data.
