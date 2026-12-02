@@ -1,11 +1,17 @@
 $ node scripts/g1-e2e.mjs --axe
+[WebServer] (node:22408) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:34972) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
 
 Running 3 tests using 1 worker
 
-  ✓  1 tests\e2e\surface.spec.mjs:34:1 › axe motion and 360px guest experience (4.1s)
-  ✓  2 tests\e2e\surface.spec.mjs:58:3 › axe light on all active learner routes (13.8s)
-  ✓  3 tests\e2e\surface.spec.mjs:58:3 › axe dark on all active learner routes (11.9s)
+(node:28340) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests\e2e\surface.spec.mjs:34:1 › axe motion and 360px guest experience (10.2s)
+  ✓  2 tests\e2e\surface.spec.mjs:58:3 › axe light on all active learner routes (27.6s)
+  ✓  3 tests\e2e\surface.spec.mjs:58:3 › axe dark on all active learner routes (30.1s)
 
-  3 passed (36.0s)
+  3 passed (1.4m)
 
 Exit: 0

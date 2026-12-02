@@ -1,43 +1,66 @@
 $ node scripts/web.mjs build
 ▲ Next.js 16.4.6 (Turbopack)
-✓ Running next.config.ts took 60ms
+✓ Running next.config.ts took 58ms
 
   Creating an optimized production build ...
-✓ Compiled successfully in 2.3s
+✓ Compiled successfully in 3.9s
   Running TypeScript ...
-  Finished TypeScript in 3.9s ...
+  Finished TypeScript in 4.6s ...
   Collecting page data using 7 workers ...
-  Generating static pages using 7 workers (0/20) ...
-  Generating static pages using 7 workers (5/20)
-  Generating static pages using 7 workers (10/20)
-  Generating static pages using 7 workers (15/20)
-✓ Generating static pages using 7 workers (20/20) in 1022ms
+  Generating static pages using 7 workers (0/265) ...
+  Generating static pages using 7 workers (66/265)
+  Generating static pages using 7 workers (132/265)
+  Generating static pages using 7 workers (198/265)
+✓ Generating static pages using 7 workers (265/265) in 14.9s
   Finalizing page optimization ...
 
 Route (app)
-┌ ƒ /
+┌ ○ /
 ├ ○ /_not-found
 ├ ƒ /api/account/export
 ├ ƒ /api/phase1/import
 ├ ƒ /api/phase1/report
+├ ƒ /api/strokes
 ├ ƒ /api/study
+├ ƒ /api/vocab/custom
+├ ○ /api/vocab/index
+├ ƒ /api/vocab/senses
 ├ ƒ /auth/callback
 ├ ƒ /auth/confirm
+├ ○ /bo-the
+├ ○ /bo-thu
 ├ ○ /cai-dat
 ├ ƒ /dev/ui
+├ ○ /doc
+├ ƒ /doc/[id]
+├ ○ /go-pinyin
+├ ○ /kham-pha
 ├ ƒ /lesson
 ├ ○ /lookup
 ├ ○ /manifest.webmanifest
+├ ○ /ngu-phap
 ├ ○ /nguon
 ├ ○ /offline
+├ ƒ /on-tap
+├ ○ /phat-am
 ├ ○ /progress
 ├ ○ /review
 ├ ○ /rieng-tu
 ├ ƒ /tai-khoan
-└ ƒ /today
+├ ƒ /thu-vien
+├ ○ /today
+├ ƒ /tra-tu
+├   /tu/[senseId]
+│ ├ ● /tu/hello
+│ ├ ● /tu/goodbye
+│ ├ ● /tu/thanks
+│ └ ● [+227 more paths]
+├ ○ /viet
+└ ƒ /viet/[char]
 
 
 ○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
 ƒ  (Dynamic)  server-rendered on demand
 
 

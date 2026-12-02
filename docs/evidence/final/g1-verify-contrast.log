@@ -1,5 +1,5 @@
 $ node --experimental-strip-types tools/check-contrast.ts
-(node:20236) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(node:16580) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
 light ink/bg: 15.88 (min 4.5)
 light muted/bg: 7.59 (min 4.5)
@@ -39,8 +39,8 @@ dark success/surface-2: 7.83 (min 4.5)
 dark border-strong/surface-2: 3.91 (min 3)
 dark focus/surface-2: 9.55 (min 3)
 dark on-primary/primary: 11.38 (min 4.5)
-(node:20236) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/tools/check-contrast.ts is not specified and it doesn't parse as CommonJS.
+(node:16580) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/p2-closeout/tools/check-contrast.ts is not specified and it doesn't parse as CommonJS.
 Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
-To eliminate this warning, add "type": "module" to C:\Users\LENOVO\Desktop\Jiayou Chinese\package.json.
+To eliminate this warning, add "type": "module" to C:\Users\LENOVO\Desktop\Jiayou Chinese\.jiayou-preview\p2-closeout\package.json.
 
 Exit: 0

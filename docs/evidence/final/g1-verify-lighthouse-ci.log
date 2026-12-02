@@ -1,51 +1,74 @@
 $ node scripts/lighthouse-ci.mjs
-Lighthouse output: C:\Users\LENOVO\Desktop\Jiayou Chinese\.lighthouseci\p1-027-c7iqNX
+Lighthouse output: C:\Users\LENOVO\Desktop\Jiayou Chinese\.jiayou-preview\p2-closeout\.lighthouseci\p1-027-o15DGZ
 ▲ Next.js 16.4.6 (Turbopack)
-✓ Running next.config.ts took 103ms
+✓ Running next.config.ts took 52ms
 
   Creating an optimized production build ...
-✓ Compiled successfully in 6.5s
+✓ Compiled successfully in 4.2s
   Running TypeScript ...
-  Finished TypeScript in 6.4s ...
+  Finished TypeScript in 14.5s ...
   Collecting page data using 7 workers ...
-  Generating static pages using 7 workers (0/20) ...
-  Generating static pages using 7 workers (5/20)
-  Generating static pages using 7 workers (10/20)
-  Generating static pages using 7 workers (15/20)
-✓ Generating static pages using 7 workers (20/20) in 1027ms
+  Generating static pages using 7 workers (0/265) ...
+  Generating static pages using 7 workers (66/265)
+  Generating static pages using 7 workers (132/265)
+  Generating static pages using 7 workers (198/265)
+✓ Generating static pages using 7 workers (265/265) in 17.8s
   Finalizing page optimization ...
 
 Route (app)
-┌ ƒ /
+┌ ○ /
 ├ ○ /_not-found
 ├ ƒ /api/account/export
 ├ ƒ /api/phase1/import
 ├ ƒ /api/phase1/report
+├ ƒ /api/strokes
 ├ ƒ /api/study
+├ ƒ /api/vocab/custom
+├ ○ /api/vocab/index
+├ ƒ /api/vocab/senses
 ├ ƒ /auth/callback
 ├ ƒ /auth/confirm
+├ ○ /bo-the
+├ ○ /bo-thu
 ├ ○ /cai-dat
 ├ ƒ /dev/ui
+├ ○ /doc
+├ ƒ /doc/[id]
+├ ○ /go-pinyin
+├ ○ /kham-pha
 ├ ƒ /lesson
 ├ ○ /lookup
 ├ ○ /manifest.webmanifest
+├ ○ /ngu-phap
 ├ ○ /nguon
 ├ ○ /offline
+├ ƒ /on-tap
+├ ○ /phat-am
 ├ ○ /progress
 ├ ○ /review
 ├ ○ /rieng-tu
 ├ ƒ /tai-khoan
-└ ƒ /today
+├ ƒ /thu-vien
+├ ○ /today
+├ ƒ /tra-tu
+├   /tu/[senseId]
+│ ├ ● /tu/hello
+│ ├ ● /tu/goodbye
+│ ├ ● /tu/thanks
+│ └ ● [+227 more paths]
+├ ○ /viet
+└ ƒ /viet/[char]
 
 
 ○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
 ƒ  (Dynamic)  server-rendered on demand
 
 ▲ Next.js 16.4.6
 - Local:         http://127.0.0.1:3100
 - Network:       http://127.0.0.1:3100
-✓ Ready in 359ms
-✓ Running next.config.ts took 76ms
+✓ Ready in 1047ms
+✓ Running next.config.ts took 213ms
 ✅  .lighthouseci/ directory writable
 ✅  Configuration file found
 ✅  Chrome installation found
@@ -86,10 +109,10 @@ Checking assertions against 7 URL(s), 21 total run(s)
 
 All results processed!
 
-Dumping 21 reports to disk at C:\Users\LENOVO\Desktop\Jiayou Chinese\.lighthouseci\p1-027-c7iqNX\.lighthouseci\reports...
+Dumping 21 reports to disk at C:\Users\LENOVO\Desktop\Jiayou Chinese\.jiayou-preview\p2-closeout\.lighthouseci\p1-027-o15DGZ\.lighthouseci\reports...
 Done writing reports to disk.
 
 Done running autorun.
-Synthetic interaction latency: <=48ms / 200ms (3 observed interactions; not field INP).
+Synthetic interaction latency: <=88ms / 200ms (3 observed interactions; not field INP).
 
 Exit: 0

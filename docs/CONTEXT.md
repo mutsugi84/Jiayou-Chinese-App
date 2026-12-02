@@ -9,7 +9,8 @@
 | P0 nền | Xong (token, quy tắc, quyết định D1–D13, registry chuẩn) |
 | P1 vòng học lõi | Code xong, `pnpm g1:verify` xanh. **Còn nợ chủ dự án:** dùng 7 ngày + [dogfood-log](dogfood-log.md); duyệt 14 bài là tùy chọn ([phiếu](content-review-packet.md)) |
 | P1.5 bản sắc Đèn lồng | B-01 xong: Hôm nay có ô tra từ, ôn nhanh, lưới cấp thật, trang `/nguon` |
-| P2 → P7 | Chưa bắt đầu. Task kế tiếp: P2-VOC (thẻ từ đầy đủ), P2-HAN (nét, phiếu PDF, gõ) |
+| P2 | Các route đã tích hợp và kiểm tra local, G2 còn mở. Xem [bằng chứng](evidence/p2/README.md). |
+| P3 → P7 | Theo dõi riêng theo các nhánh triển khai. |
 
 Việc kế tiếp theo Master Prompt §14.3–14.4: staging (A-01), registry HSK `verified` (D-01), planner (C-01), tự dùng thử đối thủ (F-02 còn mở).
 

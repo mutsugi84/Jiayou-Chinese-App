@@ -1,292 +1,529 @@
 $ node --experimental-strip-types --experimental-test-coverage --test-coverage-include=packages/core/src/*.ts --test-coverage-include=packages/lang-zh/src/pinyin.ts --test-coverage-lines=90 --test-coverage-functions=90 --test-coverage-branches=90 --test tests/*.test.mjs
 TAP version 13
-# (node:19784) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:17168) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: resumes the most recently active lesson before reviews or new lessons
 ok 1 - resumes the most recently active lesson before reviews or new lessons
   ---
-  duration_ms: 4.9183
+  duration_ms: 15.2128
   type: 'test'
   ...
 # Subtest: uses a stable identifier tie-break for equally recent lessons
 ok 2 - uses a stable identifier tie-break for equally recent lessons
   ---
-  duration_ms: 0.4994
+  duration_ms: 0.8974
   type: 'test'
   ...
 # Subtest: reviews the earliest due item before starting the next lesson
 ok 3 - reviews the earliest due item before starting the next lesson
   ---
-  duration_ms: 0.4188
+  duration_ms: 0.4564
   type: 'test'
   ...
 # Subtest: starts available lessons by sequence and stable identifier
 ok 4 - starts available lessons by sequence and stable identifier
   ---
-  duration_ms: 0.3618
+  duration_ms: 0.403
   type: 'test'
   ...
 # Subtest: returns an explicit empty action when there is no available work
 ok 5 - returns an explicit empty action when there is no available work
   ---
-  duration_ms: 0.3334
+  duration_ms: 0.3346
   type: 'test'
   ...
 # Subtest: rejects invalid input and candidate fields with typed errors
 ok 6 - rejects invalid input and candidate fields with typed errors
   ---
-  duration_ms: 0.5413
+  duration_ms: 0.5934
   type: 'test'
   ...
 # Subtest: rejects duplicate identifiers within an activity list
 ok 7 - rejects duplicate identifiers within an activity list
   ---
-  duration_ms: 0.3345
+  duration_ms: 0.3752
   type: 'test'
   ...
 # Subtest: preview serves the three screens and their assets
 ok 8 - preview serves the three screens and their assets
   ---
-  duration_ms: 694.8307
+  duration_ms: 736.7702
   type: 'test'
   ...
 # Subtest: draft fixture links a unique answer and distinct teaching sample
 ok 9 - draft fixture links a unique answer and distinct teaching sample
   ---
-  duration_ms: 8.9219
+  duration_ms: 9.8298
   type: 'test'
   ...
-# (node:34276) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:35956) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
-# (node:34276) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/apps/web/src/modules/study/session.ts is not specified and it doesn't parse as CommonJS.
+# (node:35956) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/p2-closeout/apps/web/src/modules/study/session.ts is not specified and it doesn't parse as CommonJS.
 # Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
-# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\apps\\web\\package.json.
+# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\.jiayou-preview\\p2-closeout\\apps\\web\\package.json.
 # Subtest: ten-minute plan and vocabulary review use deterministic rules
 ok 10 - ten-minute plan and vocabulary review use deterministic rules
   ---
-  duration_ms: 6.5266
+  duration_ms: 9.4963
   type: 'test'
   ...
 # Subtest: writing feedback accepts common variants and checks order of old and new dishes
 ok 11 - writing feedback accepts common variants and checks order of old and new dishes
   ---
-  duration_ms: 1.5308
+  duration_ms: 1.587
   type: 'test'
   ...
 # Subtest: revision 1 events remain valid after upgrading to revision 2
 ok 12 - revision 1 events remain valid after upgrading to revision 2
   ---
-  duration_ms: 10.4252
+  duration_ms: 17.8672
   type: 'test'
   ...
 # Subtest: offline WAV matches version, checksum and cue positions
 ok 13 - offline WAV matches version, checksum and cue positions
   ---
-  duration_ms: 62.7193
+  duration_ms: 45.3429
   type: 'test'
   ...
-# (node:30492) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:30776) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
-# (node:30492) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/apps/web/src/modules/home/greeting.ts is not specified and it doesn't parse as CommonJS.
+# (node:30776) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/p2-closeout/apps/web/src/modules/home/greeting.ts is not specified and it doesn't parse as CommonJS.
 # Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
-# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\apps\\web\\package.json.
+# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\.jiayou-preview\\p2-closeout\\apps\\web\\package.json.
 # Subtest: chooses morning, daytime and evening greetings by local hour
 ok 14 - chooses morning, daytime and evening greetings by local hour
   ---
-  duration_ms: 3.0536
+  duration_ms: 4.836
   type: 'test'
   ...
 # Subtest: a returning visit takes priority over the time of day
 ok 15 - a returning visit takes priority over the time of day
   ---
-  duration_ms: 0.3221
+  duration_ms: 0.3431
   type: 'test'
   ...
 # Subtest: rejects invalid hours and return flags
 ok 16 - rejects invalid hours and return flags
   ---
-  duration_ms: 1.2048
+  duration_ms: 1.5477
   type: 'test'
   ...
-# (node:34256) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:28220) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: profile preserves supported name scripts and stores the declared address style
 ok 17 - profile preserves supported name scripts and stores the declared address style
   ---
-  duration_ms: 19.7803
+  duration_ms: 17.5086
   type: 'test'
   ...
 # Subtest: profile rejects a forged style and unusable display names
 ok 18 - profile rejects a forged style and unusable display names
   ---
-  duration_ms: 5.4865
+  duration_ms: 5.1124
   type: 'test'
   ...
-# (node:12712) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:37040) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: lesson starts at intro and copies ordered interactions
 ok 19 - lesson starts at intro and copies ordered interactions
   ---
-  duration_ms: 3.3682
+  duration_ms: 4.4582
   type: 'test'
   ...
 # Subtest: lesson validates identifiers, interaction count, uniqueness and stage order
 ok 20 - lesson validates identifiers, interaction count, uniqueness and stage order
   ---
-  duration_ms: 0.7594
+  duration_ms: 1.707
   type: 'test'
   ...
 # Subtest: correct answers move through recognition, recall, use and summary
 ok 21 - correct answers move through recognition, recall, use and summary
   ---
-  duration_ms: 1.0368
+  duration_ms: 1.2658
   type: 'test'
   ...
 # Subtest: wrong cards return at consolidation and stop after two retries
 ok 22 - wrong cards return at consolidation and stop after two retries
   ---
-  duration_ms: 0.8323
+  duration_ms: 1.2189
   type: 'test'
   ...
 # Subtest: missed items cycle behind the other consolidation items
 ok 23 - missed items cycle behind the other consolidation items
   ---
-  duration_ms: 0.5016
+  duration_ms: 0.9916
   type: 'test'
   ...
 # Subtest: invalid transitions return typed errors
 ok 24 - invalid transitions return typed errors
   ---
-  duration_ms: 0.5407
+  duration_ms: 0.613
   type: 'test'
   ...
-# (node:33156) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:29360) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: the catalog accepts the explicit missing-audio flag and refuses claimed review levels
 ok 25 - the catalog accepts the explicit missing-audio flag and refuses claimed review levels
   ---
-  duration_ms: 63.5265
+  duration_ms: 131.8316
   type: 'test'
   ...
 # Subtest: catalog validation identifies pinyin, character scope, distractors, level references and broken answers
 ok 26 - catalog validation identifies pinyin, character scope, distractors, level references and broken answers
   ---
-  duration_ms: 17.9298
+  duration_ms: 61.2028
   type: 'test'
   ...
-# (node:27560) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:9788) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: pinyin matches diacritics and numbered keyboard input without erasing tone or umlaut
 ok 27 - pinyin matches diacritics and numbered keyboard input without erasing tone or umlaut
   ---
-  duration_ms: 5.1576
+  duration_ms: 45.6274
   type: 'test'
   ...
 # Subtest: basic phrase tones retain the stored syllables
 ok 28 - basic phrase tones retain the stored syllables
   ---
-  duration_ms: 0.8887
+  duration_ms: 0.8785
   type: 'test'
   ...
-# (node:36068) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:37692) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
-# (node:36068) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/apps/web/src/platform/rate-limit.ts is not specified and it doesn't parse as CommonJS.
+# (node:37692) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/p2-closeout/apps/web/src/modules/radicals/quiz.ts is not specified and it doesn't parse as CommonJS.
 # Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
-# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\apps\\web\\package.json.
-# Subtest: rate windows cap repeated requests and reset after expiration
-ok 29 - rate windows cap repeated requests and reset after expiration
+# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\.jiayou-preview\\p2-closeout\\apps\\web\\package.json.
+# Subtest: seed is a stable uint32
+ok 29 - seed is a stable uint32
   ---
-  duration_ms: 2.1008
+  duration_ms: 2.5929
+  type: 'test'
+  ...
+# Subtest: quiz is deterministic
+ok 30 - quiz is deterministic
+  ---
+  duration_ms: 20.6483
+  type: 'test'
+  ...
+# Subtest: each question has exactly one correct, distinct options
+ok 31 - each question has exactly one correct, distinct options
+  ---
+  duration_ms: 43.9048
+  type: 'test'
+  ...
+# Subtest: a small radical set still yields unique options
+ok 32 - a small radical set still yields unique options
+  ---
+  duration_ms: 0.504
+  type: 'test'
+  ...
+# (node:18328) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:18328) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/p2-closeout/apps/web/src/platform/rate-limit.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\.jiayou-preview\\p2-closeout\\apps\\web\\package.json.
+# Subtest: rate windows cap repeated requests and reset after expiration
+ok 33 - rate windows cap repeated requests and reset after expiration
+  ---
+  duration_ms: 3.0674
   type: 'test'
   ...
 # Subtest: three SDLC palettes pass contrast in light and dark
-ok 30 - three SDLC palettes pass contrast in light and dark
+ok 34 - three SDLC palettes pass contrast in light and dark
   ---
-  duration_ms: 15.8701
+  duration_ms: 39.7721
   type: 'test'
   ...
 # Subtest: SDLC prototype has four flows and loads design assets
-ok 31 - SDLC prototype has four flows and loads design assets
+ok 35 - SDLC prototype has four flows and loads design assets
   ---
-  duration_ms: 574.9598
+  duration_ms: 1202.7018
   type: 'test'
   ...
-# (node:19196) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:24872) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: the same seed creates identical integer and fractional streams
-ok 32 - the same seed creates identical integer and fractional streams
+ok 36 - the same seed creates identical integer and fractional streams
   ---
-  duration_ms: 6.9844
+  duration_ms: 8.4356
   type: 'test'
   ...
 # Subtest: outputs stay inside unsigned 32-bit and [0, 1) ranges
-ok 33 - outputs stay inside unsigned 32-bit and [0, 1) ranges
+ok 37 - outputs stay inside unsigned 32-bit and [0, 1) ranges
   ---
-  duration_ms: 0.8223
+  duration_ms: 0.9738
   type: 'test'
   ...
 # Subtest: invalid seeds return an explicit error
-ok 34 - invalid seeds return an explicit error
+ok 38 - invalid seeds return an explicit error
   ---
-  duration_ms: 0.3912
+  duration_ms: 0.4414
   type: 'test'
   ...
-# (node:35692) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (node:7020) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:7020) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/p2-closeout/apps/web/src/modules/sounds/sounds-logic.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\.jiayou-preview\\p2-closeout\\apps\\web\\package.json.
+# Subtest: gradeDrill returns correctness and the right answer label
+ok 39 - gradeDrill returns correctness and the right answer label
+  ---
+  duration_ms: 29.0637
+  type: 'test'
+  ...
+# Subtest: notebook add is idempotent per item, counts misses, and removes
+ok 40 - notebook add is idempotent per item, counts misses, and removes
+  ---
+  duration_ms: 2.5783
+  type: 'test'
+  ...
+# Subtest: parseNotebook tolerates corrupt storage
+ok 41 - parseNotebook tolerates corrupt storage
+  ---
+  duration_ms: 0.8296
+  type: 'test'
+  ...
+# Subtest: relatedPairs points at the matching confusable group
+ok 42 - relatedPairs points at the matching confusable group
+  ---
+  duration_ms: 1.5425
+  type: 'test'
+  ...
+# Subtest: slugId makes valid kebab-case ids
+ok 43 - slugId makes valid kebab-case ids
+  ---
+  duration_ms: 0.7002
+  type: 'test'
+  ...
+# Subtest: contourPoints puts higher levels higher on the page
+ok 44 - contourPoints puts higher levels higher on the page
+  ---
+  duration_ms: 4.2659
+  type: 'test'
+  ...
+# (node:16448) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: new cards are created at the supplied time
-ok 35 - new cards are created at the supplied time
+ok 45 - new cards are created at the supplied time
   ---
-  duration_ms: 4.1024
+  duration_ms: 29.7855
   type: 'test'
   ...
 # Subtest: FSRS schedules all four review ratings without mutating the input card
-ok 36 - FSRS schedules all four review ratings without mutating the input card
+ok 46 - FSRS schedules all four review ratings without mutating the input card
   ---
-  duration_ms: 10.7335
+  duration_ms: 9.025
   type: 'test'
   ...
 # Subtest: fixed inputs produce the same schedule
-ok 37 - fixed inputs produce the same schedule
+ok 47 - fixed inputs produce the same schedule
   ---
-  duration_ms: 0.6063
+  duration_ms: 2.5109
   type: 'test'
   ...
 # Subtest: invalid dates, cards and ratings return explicit errors
-ok 38 - invalid dates, cards and ratings return explicit errors
+ok 48 - invalid dates, cards and ratings return explicit errors
   ---
-  duration_ms: 0.3823
+  duration_ms: 0.4708
+  type: 'test'
+  ...
+# (node:16204) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:16204) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/p2-closeout/apps/web/src/modules/writing/grade.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\.jiayou-preview\\p2-closeout\\apps\\web\\package.json.
+# Subtest: grades a stroke by position, direction and shape
+ok 49 - grades a stroke by position, direction and shape
+  ---
+  duration_ms: 8.6018
   type: 'test'
   ...
 # Mascot, 8 rendered states: 771 bytes gzip.
 # Subtest: mascot covers eight states under the asset budget
-ok 39 - mascot covers eight states under the asset budget
+ok 50 - mascot covers eight states under the asset budget
   ---
-  duration_ms: 25.2993
+  duration_ms: 39.8581
   type: 'test'
   ...
 # Subtest: exercise and map components expose the corresponding state
-ok 40 - exercise and map components expose the corresponding state
+ok 51 - exercise and map components expose the corresponding state
   ---
-  duration_ms: 8.027
+  duration_ms: 9.6652
   type: 'test'
   ...
 # Subtest: status and navigation components render their content and accessible roles
-ok 41 - status and navigation components render their content and accessible roles
+ok 52 - status and navigation components render their content and accessible roles
   ---
-  duration_ms: 7.9404
+  duration_ms: 6.441
   type: 'test'
   ...
-(node:19180) ExperimentalWarning: glob is an experimental feature and might change at any time
+(node:25156) ExperimentalWarning: glob is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-1..41
-# tests 41
+# (node:33812) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:33812) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/p2-closeout/apps/web/src/modules/vocab/csv.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\.jiayou-preview\\p2-closeout\\apps\\web\\package.json.
+# Subtest: export then import round-trips hanzi, pinyin, meaning, example and note
+ok 53 - export then import round-trips hanzi, pinyin, meaning, example and note
+  ---
+  duration_ms: 12.9247
+  type: 'test'
+  ...
+# Subtest: tab separated export also parses and quoting survives embedded delimiters
+ok 54 - tab separated export also parses and quoting survives embedded delimiters
+  ---
+  duration_ms: 0.966
+  type: 'test'
+  ...
+# Subtest: spreadsheet formula cells are neutralised on export and restored on import
+ok 55 - spreadsheet formula cells are neutralised on export and restored on import
+  ---
+  duration_ms: 0.591
+  type: 'test'
+  ...
+# Subtest: invalid rows are skipped with a reason and valid rows still import
+ok 56 - invalid rows are skipped with a reason and valid rows still import
+  ---
+  duration_ms: 22.3682
+  type: 'test'
+  ...
+# Subtest: duplicates of existing cards and within the file are not imported twice
+ok 57 - duplicates of existing cards and within the file are not imported twice
+  ---
+  duration_ms: 0.6174
+  type: 'test'
+  ...
+# Subtest: size and row limits stop oversized files before parsing
+ok 58 - size and row limits stop oversized files before parsing
+  ---
+  duration_ms: 6.8033
+  type: 'test'
+  ...
+# Subtest: control characters are stripped and over-long fields rejected
+ok 59 - control characters are stripped and over-long fields rejected
+  ---
+  duration_ms: 0.8906
+  type: 'test'
+  ...
+# (node:21444) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:21444) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/LENOVO/Desktop/Jiayou%20Chinese/.jiayou-preview/p2-closeout/apps/web/src/modules/vocab/events.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\LENOVO\\Desktop\\Jiayou Chinese\\.jiayou-preview\\p2-closeout\\apps\\web\\package.json.
+# Subtest: every vocab action round-trips through its encoded event
+ok 60 - every vocab action round-trips through its encoded event
+  ---
+  duration_ms: 90.0516
+  type: 'test'
+  ...
+# Subtest: choiceId stays within the 64 character database limit for the longest sense id
+ok 61 - choiceId stays within the 64 character database limit for the longest sense id
+  ---
+  duration_ms: 0.5888
+  type: 'test'
+  ...
+# Subtest: decoding rejects malformed or foreign events
+ok 62 - decoding rejects malformed or foreign events
+  ---
+  duration_ms: 0.703
+  type: 'test'
+  ...
+# Subtest: replay saves, rates and counts new versus review cards per study day
+ok 63 - replay saves, rates and counts new versus review cards per study day
+  ---
+  duration_ms: 44.4495
+  type: 'test'
+  ...
+# Subtest: double submitting the same card before it is due changes it only once
+ok 64 - double submitting the same card before it is due changes it only once
+  ---
+  duration_ms: 4.6494
+  type: 'test'
+  ...
+# Subtest: undo restores the exact previous state and replay is order independent
+ok 65 - undo restores the exact previous state and replay is order independent
+  ---
+  duration_ms: 2.3576
+  type: 'test'
+  ...
+# Subtest: dropping removes a sense from the queue but keeps its card history
+ok 66 - dropping removes a sense from the queue but keeps its card history
+  ---
+  duration_ms: 1.8279
+  type: 'test'
+  ...
+# Subtest: ratings for senses that are not saved are ignored and hold flags suspension
+ok 67 - ratings for senses that are not saved are ignored and hold flags suspension
+  ---
+  duration_ms: 0.5968
+  type: 'test'
+  ...
+# Subtest: tokenize matches the longest headword and always reassembles the sentence
+ok 68 - tokenize matches the longest headword and always reassembles the sentence
+  ---
+  duration_ms: 2.1765
+  type: 'test'
+  ...
+# Subtest: cloze blanks out the headword and reports sentences without it
+ok 69 - cloze blanks out the headword and reports sentences without it
+  ---
+  duration_ms: 0.5045
+  type: 'test'
+  ...
+# (node:9800) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: card keys round-trip and reject unknown kinds
+ok 70 - card keys round-trip and reject unknown kinds
+  ---
+  duration_ms: 9.0699
+  type: 'test'
+  ...
+# Subtest: new cards respect the daily limit and bury sibling cards of the same sense
+ok 71 - new cards respect the daily limit and bury sibling cards of the same sense
+  ---
+  duration_ms: 37.7357
+  type: 'test'
+  ...
+# Subtest: due reviews come first, oldest first, and the review limit leaves a split note
+ok 72 - due reviews come first, oldest first, and the review limit leaves a split note
+  ---
+  duration_ms: 1.8243
+  type: 'test'
+  ...
+# Subtest: suspended senses are skipped and counts already done today reduce the slots
+ok 73 - suspended senses are skipped and counts already done today reduce the slots
+  ---
+  duration_ms: 0.5565
+  type: 'test'
+  ...
+# Subtest: the queue is deterministic for the same input
+ok 74 - the queue is deterministic for the same input
+  ---
+  duration_ms: 0.5606
+  type: 'test'
+  ...
+# Subtest: study day follows the learner's timezone offset
+ok 75 - study day follows the learner's timezone offset
+  ---
+  duration_ms: 0.4582
+  type: 'test'
+  ...
+# Subtest: previewIntervals orders the four ratings and never mutates the card
+ok 76 - previewIntervals orders the four ratings and never mutates the card
+  ---
+  duration_ms: 34.536
+  type: 'test'
+  ...
+1..76
+# tests 76
 # suites 0
-# pass 41
+# pass 76
 # fail 0
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 4418.1104
+# duration_ms 6305.0269
 # start of coverage report
 # ------------------------------------------------------------------------
 # file                    | line % | branch % | funcs % | uncovered lines
@@ -298,12 +535,13 @@ ok 41 - status and navigation components render their content and accessible rol
 #    lesson-engine.ts     | 100.00 |    96.36 |  100.00 |
 #    plan.ts              | 100.00 |   100.00 |  100.00 |
 #    seeded-rng.ts        | 100.00 |   100.00 |  100.00 |
-#    srs.ts               | 100.00 |   100.00 |  100.00 |
+#    srs.ts               |  96.61 |    95.83 |  100.00 | 36-37
+#    vocab-review.ts      | 100.00 |    88.89 |  100.00 |
 #  lang-zh                |        |          |         |
 #   src                   |        |          |         |
 #    pinyin.ts            | 100.00 |   100.00 |  100.00 |
 # ------------------------------------------------------------------------
-# all files               | 100.00 |    97.74 |  100.00 |
+# all files               |  99.62 |    96.21 |  100.00 |
 # ------------------------------------------------------------------------
 # end of coverage report
 
