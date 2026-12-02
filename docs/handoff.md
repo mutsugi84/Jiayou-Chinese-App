@@ -47,3 +47,10 @@ Gói từ chức năng số 6 nằm trong [thư mục nháp](../content/zh/phase
 - **Test:** 2 test logic pass; Zod pack 3 mục pass; lint/typecheck/full test/build pass.
 - **Smoke:** `/tai-nguyen` trả 200 và header CSP có `frame-src` YouTube; thiết bị/chính sách/link thật chưa kiểm.
 - Bằng chứng: [p3-2-resource-hub.log](evidence/p3/p3-2-resource-hub.log).
+
+## P3-7 · Gia sư nguồn
+
+- Thêm `/gia-su` từ nội dung có `sourceId=P1-greet`; một câu kiểm lại và hạ cấp FAQ/kịch bản khi AI bận hoặc tắt.
+- Không gửi tên/email/PII vào context; prompt/transport chỉ giữ sourceId, summary và số lượt.
+- Test Tutor 3/3 pass.
+- Thiết bị thật, STT người thật, provider key, benchmark/latency và audio 2–5 phút vẫn ghi not verified.
