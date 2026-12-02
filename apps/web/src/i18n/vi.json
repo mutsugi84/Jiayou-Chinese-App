@@ -75,6 +75,44 @@
     "emptyMessage": "Chưa có nội dung bài học hoặc thẻ ôn nào được duyệt.",
     "sourceLabel": "Bản thử local · học liệu chưa được duyệt"
   },
+  "exam": {
+    "title": "Trung tâm thi",
+    "modesTitle": "Bốn chế độ",
+    "modes": [
+      {"title":"Luyện theo dạng","description":"Luyện câu hỏi theo nghe, đọc và viết."},
+      {"title":"Luyện trọn bộ đề","description":"Làm các phần trong form HSK1 mô phỏng."},
+      {"title":"Thi thử toàn bộ","description":"Chạy form mô phỏng có đồng hồ và nộp bài."},
+      {"title":"Placement/định kỳ","description":"Đặt khung xác định mức hiện tại; chưa tính HSK dự đoán."}
+    ],
+    "preflight": "Đây là bản luyện tập mô phỏng. Không chạy thật, không có điểm HSK dự đoán.",
+    "formTitle": "Form HSK 1 tự soạn",
+    "duration": "Thời lượng mô phỏng: {minutes} phút",
+    "source": "Nguồn: {source} · Quyền: {rights}",
+    "begin": "Bắt đầu",
+    "submit": "Nộp bài",
+    "timeRemaining": "Thời gian còn",
+    "expired": "Phiên đã hết giờ. Câu đã lưu được giữ riêng.",
+    "retry": "Làm lại form",
+    "report": "Báo cáo luyện tập",
+    "score": "Khách quan: {correct}/{total} câu đúng",
+    "noPrediction": "Không hiển thị điểm HSK dự đoán.",
+    "next": "Gợi ý: ôn lại các câu sai, sau đó làm lại form.",
+    "storageError": "Không lưu được lượt thi trên thiết bị này. Kết quả vẫn có thể xem trong phiên hiện tại."
+  },
+  "launch": {
+    "title": "Tài liệu ra mắt theo đợt",
+    "label": "Mô phỏng staging",
+    "cohorts": "Nhóm mời",
+    "cohortA": "Nhóm A: học trang thi mới",
+    "cohortB": "Nhóm B: giữ luồng cũ",
+    "simulatedUsers": "5–10 hồ sơ mô phỏng",
+    "realUsers": "Chưa có người thật",
+    "status": "Đặt tên phiên bản và ghi bằng chứng trước khi mời.",
+    "runbook": "Runbook vận hành",
+    "quotaWarning": "Cảnh báo khi người dùng còn 70% hạn mức.",
+    "export": "Xuất dữ liệu",
+    "delete": "Yêu cầu xóa tài khoản"
+  },
   "lesson": {
     "heading": "Chưa có bài học được duyệt",
     "description": "Bài học sẽ xuất hiện sau khi nội dung Phase 1 được xác minh. Tiến độ hiện có không bị thay đổi.",
