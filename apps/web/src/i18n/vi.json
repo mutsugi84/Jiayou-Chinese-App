@@ -373,5 +373,33 @@
       "Khóa"
     ],
     "footnote": "Không có khóa → router chạy mock, không gọi dịch vụ ngoài. Xem §8.4 để bật khi có khóa."
+  },
+  "speaking": {
+    "title": "Phòng nói",
+    "experimental": "Thử nghiệm",
+    "deviceVoice": "Giọng máy · giọng thiết bị",
+    "shadowing": "Shadowing (nghe–nhại)",
+    "shadowingIntro": "Nghe mẫu → ghi âm → nghe A/B. So đường cao độ + độ dài (Đo được: gần/xa mẫu, không phải điểm phát âm).",
+    "reflex": "Phản xạ",
+    "reflexIntro": "Cue tiếng Trung → tự nói → gợi ý sau khi thử → nói lại câu khác.",
+    "record": "Ghi âm",
+    "stop": "Dừng",
+    "playRef": "Nghe mẫu",
+    "playMine": "Nghe bản của tôi",
+    "compare": "So sánh",
+    "refLabel": "Đo được",
+    "refFar": "Chưa đo được",
+    "noMic": "Thiết bị chưa cho phép micro. Bạn vẫn có thể nghe mẫu và nói theo.",
+    "noSpeech": "Thiết bị chưa có giọng tiếng Trung. Mở transcript để tiếp tục.",
+    "attempted": "Đã thử",
+    "notAttempted": "Chưa thử",
+    "hint": "Gợi ý",
+    "lifeline": "Xem gợi ý (phao)",
+    "next": "Câu tiếp",
+    "done": "Hoàn thành",
+    "source": "Nguồn: nội dung tự soạn · Thử nghiệm",
+    "recordings": "Bản ghi cục bộ (riêng tư)",
+    "delete": "Xóa",
+    "empty": "Chưa có bản ghi nào."
   }
 }
