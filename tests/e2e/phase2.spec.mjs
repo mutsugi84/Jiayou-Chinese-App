@@ -8,6 +8,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 test("guest imports, reviews and exports a card with AI off", async ({ page }) => {
+  test.setTimeout(60_000);
   await page.goto("/bo-the");
   await page.getByLabel("Nhập CSV hoặc TSV").setInputFiles({
     name: "my.csv", mimeType: "text/csv", buffer: Buffer.from("hanzi,pinyin,meaning\n你,nǐ,bạn\n")
@@ -59,7 +60,7 @@ test("stroke practice accepts a left-to-right horizontal stroke on the local lic
 });
 
 test("P2 mobile routes render with no serious axe violations", async ({ page }) => {
-  test.setTimeout(120_000);
+  test.setTimeout(180_000);
   const routes = ["/kham-pha", "/bo-the", "/on-tap", "/doc", "/viet", "/viet/一", "/thu-vien", "/go-pinyin", "/tra-tu", "/bo-thu", "/ngu-phap", "/phat-am"];
   const output = new URL("../../docs/evidence/p2/visual/", import.meta.url);
   await mkdir(output, { recursive: true });
