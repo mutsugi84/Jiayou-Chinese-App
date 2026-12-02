@@ -440,5 +440,23 @@
     "thisWeek": "Tuần này",
     "noMic": "Thiết bị chưa cho phép micro.",
     "source": "Bản ghi cục bộ · riêng tư"
+  },
+  "aiRoom": {
+    "title": "Phòng nói AI",
+    "experimental": "Thử nghiệm",
+    "intro": "Hội thoại theo lượt (15–60s/lượt): nói → STT → AI đáp ngắn đúng cấp. Hết phút nói AI → tự chuyển kịch bản, không chặn học.",
+    "aiLabel": "AI nhận xét, có thể sai",
+    "record": "Nói",
+    "stop": "Dừng",
+    "send": "Gửi",
+    "budget": "Phút nói AI còn lại hôm nay",
+    "budgetUnit": "phút",
+    "fallback": "Hết ngân sách/AI lỗi — chuyển sang kịch bản nhánh (không AI).",
+    "noMic": "Thiết bị chưa cho phép micro. Bạn vẫn có thể gõ câu trả lời.",
+    "noSpeech": "Thiết bị chưa hỗ trợ nhận dạng giọng nói. Hãy gõ câu trả lời.",
+    "turn": "Lượt",
+    "thinking": "AI đang trả lời…",
+    "retry": "Thử lại",
+    "source": "AI qua router (mock khi chưa có khóa) · Thử nghiệm"
   }
 }
