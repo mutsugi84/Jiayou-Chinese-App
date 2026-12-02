@@ -41,6 +41,9 @@
   },
   "preferences": {
     "summary": "Giao diện",
+    "languageLabel": "Ngôn ngữ",
+    "vietnamese": "Tiếng Việt",
+    "english": "English",
     "themeLabel": "Màu sắc",
     "light": "Sáng",
     "dark": "Tối",
@@ -74,6 +77,27 @@
     "reviewDescription": "Mở danh sách nội dung đến hạn ôn.",
     "emptyMessage": "Chưa có nội dung bài học hoặc thẻ ôn nào được duyệt.",
     "sourceLabel": "Bản thử local · học liệu chưa được duyệt"
+  },
+  "hskPlan": {
+    "title": "Lộ trình theo cấp",
+    "goal": "Mục tiêu phút/ngày",
+    "examDate": "Ngày thi",
+    "timezone": "Múi giờ",
+    "offDay": "Ngày nghỉ",
+    "generate": "Tạo lộ trình",
+    "policy": "Policy",
+    "total": "Tổng"
+  },
+  "kids": {
+    "title": "Chế độ Nhí",
+    "status": "Tắt",
+    "guardian": "Phụ huynh xác nhận giám sát",
+    "ageBand": "Xác nhận độ tuổi",
+    "minimumData": "Thu thập dữ liệu tối thiểu",
+    "submit": "Lưu khung đồng ý",
+    "noFreeAI": "Không có hội thoại AI tự do",
+    "noAds": "Không quảng cáo hoặc liên kết ngoài",
+    "notCollecting": "Trang này không thu dữ liệu trẻ."
   },
   "exam": {
     "title": "Trung tâm thi",

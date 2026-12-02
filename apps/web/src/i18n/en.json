@@ -1,0 +1,9 @@
+{
+  "locale":"en",
+  "metadata":{"title":"Jiayou Chinese","shortName":"Jiayou","description":"Learn Chinese through familiar situations."},
+  "navigation":{"skip":"Skip to content","main":"Main navigation","today":"Today","progress":"Progress","account":"Me","learning":"Learning","explore":"Explore"},
+  "hsk23":{"title":"HSK 2–3 preview","hsk2":"HSK 2","hsk3":"HSK 3","preview":"Preview","vocabulary":"Vocabulary","grammar":"Grammar","reading":"Reading","listening":"Listening","plan":"Four-activity plan","minutes":"Minutes","timezone":"Timezone","examDate":"Exam date","offDays":"Off days","buildPlan":"Build plan","disabledKids":"Kids mode is off until legal approval."},
+  "kids":{"title":"Kids mode","status":"Off","guardian":"Guardian confirms supervision","ageBand":"Age band is confirmed","minimumData":"Use minimum necessary data","submit":"Save consent framework","noFreeAI":"No free AI chat","noAds":"No ads or external links","notCollecting":"This page does not collect child data."},
+  "preferences":{"summary":"Interface","themeLabel":"Theme","light":"Light","dark":"Dark","scaleLabel":"Text size","scale100":"100% — default","scale125":"125%","scale150":"150%","languageLabel":"Language","vietnamese":"Vietnamese","english":"English","readError":"Saved preferences could not be read.","writeError":"Preferences could not be saved."},
+  "hskPlan":{"title":"Level planner","goal":"Daily goal","examDate":"Exam date","timezone":"Timezone","offDay":"Off day","generate":"Generate plan","policy":"Policy","total":"Total"}
+}

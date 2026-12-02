@@ -13,6 +13,7 @@ function isTextScale(value: number): value is TextScale {
 export function Preferences() {
   const [theme, setTheme] = useState<Theme>("dark");
   const [scale, setScale] = useState<TextScale>(100);
+  const [language, setLanguage] = useState<"vi" | "en">("vi");
   const [reduced, setReduced] = useState(false);
   const [sound, setSound] = useState(false);
   const [status, setStatus] = useState("");
@@ -31,6 +32,8 @@ export function Preferences() {
         setSound(localStorage.getItem("jiayou-sound") === "1");
         const savedTheme = localStorage.getItem("jiayou-theme");
         const savedScale = localStorage.getItem("jiayou-text-scale");
+        const savedLanguage = localStorage.getItem("jiayou-language");
+        if (savedLanguage === "en") setLanguage("en");
         if (savedTheme === "light" || savedTheme === "dark") nextTheme = savedTheme;
         else if (savedTheme !== null) invalidPreference = true;
         if (savedScale !== null) {
@@ -51,7 +54,7 @@ export function Preferences() {
     return () => { active = false; };
   }, []);
 
-  function persist(key: "jiayou-theme" | "jiayou-text-scale" | "jiayou-reduce-motion" | "jiayou-sound", value: string) {
+  function persist(key: "jiayou-theme" | "jiayou-text-scale" | "jiayou-reduce-motion" | "jiayou-sound" | "jiayou-language", value: string) {
     try {
       localStorage.setItem(key, value);
       setStatus("");
@@ -99,6 +102,18 @@ export function Preferences() {
             <option value={100}>{copy.preferences.scale100}</option>
             <option value={125}>{copy.preferences.scale125}</option>
             <option value={150}>{copy.preferences.scale150}</option>
+          </select>
+        </label>
+        <label>
+          {copy.preferences.languageLabel}
+          <select value={language} onChange={(event) => {
+            const value = event.currentTarget.value === "en" ? "en" : "vi";
+            setLanguage(value);
+            document.documentElement.lang = value;
+            persist("jiayou-language", value);
+          }}>
+            <option value="vi">{copy.preferences.vietnamese}</option>
+            <option value="en">{copy.preferences.english}</option>
           </select>
         </label>
         <label className="inline-option"><input type="checkbox" checked={reduced} onChange={(event) => {
