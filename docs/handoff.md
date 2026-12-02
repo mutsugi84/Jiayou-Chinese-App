@@ -29,6 +29,14 @@ Tích hợp Bộ thẻ, Ôn từ vựng, bài đọc chạm tra, Ngữ pháp, B�
 
 Gói từ chức năng số 6 nằm trong [thư mục nháp](../content/zh/phase2/drafts/) để sửa lỗi xác thực. Duyệt dữ liệu nét theo [ADR-005](adr/ADR-005-stroke-data.md) trước phát hành. Chưa có bản ghi giọng người hoặc triển khai P2 trên staging.
 
+## 02/12/2026 · P7 · HSK7–9 và ADM
+
+- P7 chạy trong worktree riêng `feat/p7` từ P6.
+- Outcome HSK7/8/9 là bản xem trước; form chung có 5 phần: nghe, đọc, viết, dịch, nói.
+- Core ADM khóa publish khi validator, rights hoặc review chưa đạt; có rollback/audit trong memory.
+- Không hiển thị điểm HSK dự đoán hoặc tự gán review cao cấp.
+- Còn block: review người thật, thiết bị, staging regression, RLS thật và official HSK7–9 facts.
+
 ## 02/12/2026 · P6 · HSK4–6, track, viết/dịch, văn hóa, cộng đồng khung
 
 - P6 chạy trong worktree riêng `feat/p6` từ P5.

@@ -12,6 +12,6 @@ Trạng thái kỹ thuật: `todo` · `in_progress` · `implemented` · `verifie
 | P4 | Trung tâm thi, ra mắt rộng theo đợt | implemented | [P4 evidence](evidence/p4/README.md) | Người thật/thiết bị thật/staging/runbook thực vẫn chờ chủ dự án |
 | P5 | HSK 2–3, chế độ Nhí, giao diện tiếng Anh | implemented-preview | [P5 evidence](evidence/p5/README.md) | Dữ liệu HSK2/3 là bản xem trước auto-checked; chế độ Nhí chờ R-04/owner; thiết bị/người thật chưa xác minh |
 | P6 | HSK 4–6, du học/công việc, cộng đồng có điều phối | implemented-preview | [P6 evidence](evidence/p6/README.md) | Học liệu/track/rubric là bản xem trước; cộng đồng vẫn tắt; review người thật và moderation thật chưa có |
-| P7 | HSK 7–9, dịch, form chung | todo | | |
+| P7 | HSK 7–9, dịch, form chung | implemented-preview | [P7 evidence](evidence/p7/README.md) | Review cao cấp, thiết bị thật, staging regression và official facts chưa verified |
 
 Việc song song: **A-01 staging** đã tạo (Supabase + Vercel riêng của Jiayou, xem [staging](staging.md); còn SMTP thật, test A/B trên bản thật, mở công khai). Chưa đóng: F-02 ([competitors](research/competitors.md)), C-01 (planner), D-01 (registry HSK).
