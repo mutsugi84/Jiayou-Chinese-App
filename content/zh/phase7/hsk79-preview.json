@@ -1,0 +1,5 @@
+[
+  {"outcomeVersion":1,"level":"HSK7","label":"Bản xem trước","source":"Outcome tự soạn, chưa đối chiếu bản chính thức","rights":"Bản quyền nội bộ Jiayou","canDo":[{"id":"hsk7-summary","title":"Tóm tắt nhiều nguồn chuyên môn","rubric":["Giữ ý chính","Phân biệt nguồn","Cấu trúc rõ"]}]},
+  {"outcomeVersion":1,"level":"HSK8","label":"Bản xem trước","source":"Outcome tự soạn, chưa đối chiếu bản chính thức","rights":"Bản quyền nội bộ Jiayou","canDo":[{"id":"hsk8-defense","title":"Bảo vệ lập luận bằng bằng chứng","rubric":["Đặt luận điểm","Trích dẫn bằng chứng","Trả lời phản biện"]}]},
+  {"outcomeVersion":1,"level":"HSK9","label":"Bản xem trước","source":"Outcome tự soạn, chưa đối chiếu bản chính thức","rights":"Bản quyền nội bộ Jiayou","canDo":[{"id":"hsk9-synthesis","title":"Tổng hợp và dịch chuyên môn","rubric":["Bảo toàn nghĩa","Giữ giọng","Thuật ngữ nhất quán"]}]}
+]
