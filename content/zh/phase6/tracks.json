@@ -1,0 +1,8 @@
+{
+  "tracks":[
+    {"id":"it","title":"Công nghệ thông tin","terms":["接口","项目","用户","数据"]},
+    {"id":"logistics","title":"Logistics","terms":["运输","仓库","货物","时效"]},
+    {"id":"trade","title":"Xuất nhập khẩu","terms":["合同","报关","海关","付款"]},
+    {"id":"health","title":"Y tế","terms":["症状","检查","处方","护理"]}
+  ]
+}

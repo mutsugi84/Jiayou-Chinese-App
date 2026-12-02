@@ -1,0 +1,7 @@
+{
+  "levels":[
+    {"level":"HSK4","label":"Bản xem trước","topics":["công việc","du lịch","ý kiến"],"vocabulary":[{"hanzi":"建议","pinyin":"jiànyì","meaning":"đề nghị"}],"reading":"公司通知：会议从下午两点改到三点。","listening":"明天上午九点有会议。"},
+    {"level":"HSK5","label":"Bản xem trước","topics":["báo cáo","lập luận","ứng dụng"],"vocabulary":[{"hanzi":"影响","pinyin":"yǐngxiǎng","meaning":"ảnh hưởng"}],"reading":"提高效率需要合理安排时间和资源。","listening":"本周的重点是检查项目进度。"},
+    {"level":"HSK6","label":"Bản xem trước","topics":["chuyên môn","tổng hợp","bảo vệ quan điểm"],"vocabulary":[{"hanzi":"评估","pinyin":"pínggū","meaning":"đánh giá"}],"reading":"这份报告比较了两种方案的成本和长期效果。","listening":"专家建议在实施前进行风险评估。"}
+  ]
+}
