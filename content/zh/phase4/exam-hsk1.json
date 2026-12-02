@@ -1,0 +1,49 @@
+{
+  "blueprint": {
+    "id": "hsk1-mock",
+    "version": 1,
+    "label": "Luyện tập mô phỏng, không phải đề thi chính thức",
+    "level": "HSK1",
+    "durationMs": 600000,
+    "source": "Tự soạn trong Jiayou",
+    "rights": "Bản quyền nội bộ Jiayou",
+    "status": "auto-checked"
+  },
+  "forms": [
+    {
+      "id": "hsk1-mock-1",
+      "blueprintId": "hsk1-mock",
+      "revision": 1,
+      "durationMs": 600000,
+      "label": "Luyện tập mô phỏng, không phải đề thi chính thức",
+      "source": "Tự soạn trong Jiayou",
+      "rights": "Bản quyền nội bộ Jiayou",
+      "hash": "p4-hsk1-mock-form-v1",
+      "sections": [
+        {
+          "id": "listening",
+          "title": "Nghe",
+          "questions": [
+            { "id": "l1", "prompt": "Người nói đang chào ai?", "choices": [{"id":"a","text":"Một người bạn"},{"id":"b","text":"Một giáo viên"},{"id":"c","text":"Một bác sĩ"}], "answerId":"a" },
+            { "id": "l2", "prompt": "Hai người đang hỏi về việc gì?", "choices": [{"id":"a","text":"Giờ ăn"},{"id":"b","text":"Địa điểm"},{"id":"c","text":"Thời tiết"}], "answerId":"b" }
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "Đọc",
+          "questions": [
+            { "id": "r1", "prompt": "你好 nghĩa là gì?", "choices": [{"id":"a","text":"Xin chào"},{"id":"b","text":"Cảm ơn"},{"id":"c","text":"Tạm biệt"}], "answerId":"a" },
+            { "id": "r2", "prompt": "谢谢 nghĩa là gì?", "choices": [{"id":"a","text":"Cảm ơn"},{"id":"b","text":"Không có chi"},{"id":"c","text":"Xin lỗi"}], "answerId":"a" }
+          ]
+        },
+        {
+          "id": "writing",
+          "title": "Viết",
+          "questions": [
+            { "id": "w1", "prompt": "Viết 2 câu giới thiệu tên và quê quán của bạn.", "choices": [{"id":"a","text":"Bài viết đã hoàn thành"},{"id":"b","text":"Chưa có bài viết"}], "answerId":"a" }
+          ]
+        }
+      ]
+    }
+  ]
+}
