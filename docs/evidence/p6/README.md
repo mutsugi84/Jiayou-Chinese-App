@@ -1,5 +1,7 @@
 # P6 evidence · Preview
 
+Preview: https://jiayou-chinese-fepnm6fn2-tain38502-1455.vercel.app
+
 ## Hệ quả
 
 - HSK4–6 có khung 1 chặng mỗi cấp, nhãn Bản xem trước, auto-checked.
