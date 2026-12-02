@@ -28,3 +28,13 @@ CI từ xa, thiết bị thật, âm thanh thật, review người thật, stagi
 Tích hợp Bộ thẻ, Ôn từ vựng, bài đọc chạm tra, Ngữ pháp, Bộ thủ, Phát âm, luyện viết và gõ, phiếu PDF, điều hướng Khám phá và lịch học 90 ngày. Hạ tầng ôn và dữ liệu từ Claude được giữ lại. Migration thẻ cá nhân đã áp local và qua SQL RLS hai tài khoản. Xem [bằng chứng P2](evidence/p2/README.md).
 
 Gói từ chức năng số 6 nằm trong [thư mục nháp](../content/zh/phase2/drafts/) để sửa lỗi xác thực. Duyệt dữ liệu nét theo [ADR-005](adr/ADR-005-stroke-data.md) trước phát hành. Chưa có bản ghi giọng người hoặc triển khai P2 trên staging.
+
+## 02/12/2026 · P3-1 LIS khung xương
+
+- **AI đang làm P3-1:** thêm `/nghe` cho hội thoại HSK 1 tự soạn, transcript theo cue, tốc độ 0.75/1/1.25, vòng lặp, câu hỏi và nghe chép bằng chuẩn hóa đáp án.
+- **Giọng âm:** chỉ dùng `SpeechSynthesis` của thiết bị và nhãn rõ `Giọng máy · giọng thiết bị`; không khai báo có audio người hoặc giọng người thật.
+- **Dữ liệu:** gói 3 hội thoại `auto-checked`, tự soạn, giữ giấy phép D8; không thêm đề hoặc điểm HSK.
+- **Logic:** [listening.ts](../packages/core/src/listening.ts) cho chuẩn hóa, chấm đáp án hợp lệ và chọn cue; test 3/3 pass.
+- **Kiểm tra:** lint, typecheck, test full và build đều pass; production smoke `/nghe` và `/` trả 200 trên cổng 3101.
+- **Còn thiếu:** mic không tham gia P3-1, không có audio tệp; chưa có E2E/axe/ảnh cho route mới, thiết bị thật và giọng thực chưa xác nhận.
+- Bằng chứng: [p3-1-listening.log](evidence/p3/p3-1-listening.log), test [listening.test.mjs](../tests/listening.test.mjs).

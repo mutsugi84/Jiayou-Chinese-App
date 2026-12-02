@@ -8,7 +8,7 @@ Trạng thái kỹ thuật: `todo` · `in_progress` · `implemented` · `verifie
 | P1 | Vòng học lõi: onboarding, lesson, FSRS, tra từ, báo lỗi, đồng bộ, RLS | verified_local | [G1-STATE](G1-STATE.md), [evidence/final](evidence/final/) | Chủ dùng 7 ngày + [dogfood-log](dogfood-log.md); staging; thiết bị thật; âm thanh; duyệt người thật |
 | P1.5 | Đèn lồng, Tiểu Long, Hôm nay (ô tra, ôn nhanh, lưới cấp, trang nguồn) | verified_local | [evidence/final](evidence/final/) | Thử 5 giây ([five-second-test](design/five-second-test.md)) với người thật |
 | P2 | Từ vựng sâu, chữ Hán (nét, phiếu PDF, gõ), đọc, ngữ pháp, phát âm | implemented | [bằng chứng P2 local](evidence/p2/README.md) | Gói từ chức năng chưa qua kiểm; phát hành nét, âm thanh và staging còn chờ |
-| P3 | Nghe, video/podcast, Speaking Gym, router AI | todo | | |
+| P3 | Nghe, video/podcast, Speaking Gym, router AI | in_progress | [P3-1 LIS khung xương](handoff.md) | P3-1 cần E2E/axe/ảnh/thiết bị thật; P3-2→P3-7 |
 | P4 | Trung tâm thi, ra mắt rộng theo đợt | todo | | |
 | P5 | HSK 2–3, chế độ Nhí, giao diện tiếng Anh | todo | | |
 | P6 | HSK 4–6, du học/công việc, cộng đồng có điều phối | todo | | |
