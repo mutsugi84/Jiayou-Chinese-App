@@ -25,7 +25,7 @@ export async function Home() {
       </div>
       <FirstLook prompt={demo.prompt} options={demo.choices.map(({ text }) => text)} answer={demo.choices.find(({ id }) => id === demo.answerId)!.text}/>
       <div className="guest-actions">
-        <Link prefetch={false} className="primary-cta" href="/lesson" aria-label="Học thử 1 phút">Học thử 1 phút</Link>
+        <a className="primary-cta" href="/lesson">Học thử 1 phút</a>
         <Link prefetch={false} href="/tai-khoan">Đăng nhập</Link>
       </div>
       <HomeSearch/>
