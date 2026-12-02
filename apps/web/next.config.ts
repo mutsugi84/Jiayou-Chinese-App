@@ -35,6 +35,10 @@ const config: NextConfig = {
         { key: "Referrer-Policy", value: "no-referrer" },
         { key: "X-Frame-Options", value: "DENY" },
       ],
+    }, {
+      // Preserve the browser Origin on same-origin native Server Action form submissions.
+      source: "/tai-khoan",
+      headers: [{ key: "Referrer-Policy", value: "same-origin" }],
     }];
   },
   async rewrites() {
