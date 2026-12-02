@@ -14,3 +14,14 @@
 | Trước công bố học liệu | Mời giáo viên Việt, biên tập bản xứ và reviewer khảo thí phù hợp. Xác nhận quyền nguồn/audio, ký theo revision. | Chuẩn bị phiếu review, validator, fixture nội bộ. |
 | Trước mở beta/cộng đồng | Chốt độ tuổi, consent, retention, moderation và cohort; hỗ trợ iPhone/Android thật. | Kiểm quyền, thử nhiệm vụ riêng tư, chuẩn bị kịch bản thiết bị. |
 | AI/native nếu chọn | Cấp key qua env và quyết ngân sách, thiết bị và quyền store. | AI-off, PWA và benchmark fixture. |
+
+## P4 · mô phỏng đến staging thật
+
+- [ ] Chọn 5–10 người thật để đóng vai thi thử HSK1 trên staging.
+- [ ] Cung cấp thiết bị iOS/Android/desktop để thử preflight loa/mic.
+- [ ] Cấu hình SMTP thật nếu cần magic link cho cohort.
+- [ ] Xác nhận phép chạy A/B hai cohort trên staging.
+- [ ] Thử export và xóa tài khoản bằng hai tài khoản staging.
+- [ ] Chạy Lighthouse trên Preview thật.
+- [ ] Diễn tập runbook AI hỏng, quota và secret.
+- [ ] Duyệt form HSK1 trước khi công bố là đề chính thức; hiện tại chỉ mô phỏng.

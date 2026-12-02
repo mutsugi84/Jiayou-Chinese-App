@@ -9,7 +9,7 @@ Trạng thái kỹ thuật: `todo` · `in_progress` · `implemented` · `verifie
 | P1.5 | Đèn lồng, Tiểu Long, Hôm nay (ô tra, ôn nhanh, lưới cấp, trang nguồn) | verified_local | [evidence/final](evidence/final/) | Thử 5 giây ([five-second-test](design/five-second-test.md)) với người thật |
 | P2 | Từ vựng sâu, chữ Hán (nét, phiếu PDF, gõ), đọc, ngữ pháp, phát âm | implemented | [bằng chứng P2 local](evidence/p2/README.md) | Gói từ chức năng chưa qua kiểm; phát hành nét, âm thanh và staging còn chờ |
 | P3 | Nghe, video/podcast, Speaking Gym, router AI | todo | | |
-| P4 | Trung tâm thi, ra mắt rộng theo đợt | todo | | |
+| P4 | Trung tâm thi, ra mắt rộng theo đợt | implemented | [P4 evidence](evidence/p4/README.md) | Người thật/thiết bị thật/staging/runbook thực vẫn chờ chủ dự án |
 | P5 | HSK 2–3, chế độ Nhí, giao diện tiếng Anh | todo | | |
 | P6 | HSK 4–6, du học/công việc, cộng đồng có điều phối | todo | | |
 | P7 | HSK 7–9, dịch, form chung | todo | | |

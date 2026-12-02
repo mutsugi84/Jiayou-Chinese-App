@@ -1,0 +1,20 @@
+P4 validation log
+Branch: feat/p4
+Date: 2026-12-02
+Base: P2 32f508f
+
+[PASS] npm.cmd run lint
+[PASS] npm.cmd run typecheck
+[PASS] npm.cmd test
+[PASS] npm.cmd run build
+[PASS] Production smoke: /thi 200
+[PASS] Production smoke: /thi-moi 200
+[PASS] Production smoke: /van-hanh 200
+[PASS] Production smoke: /kham-pha 200
+
+[SIMULATED] Unit and Playwright-style fixtures replace real learners.
+[NOT-VERIFIED] 5-10 real users
+[NOT-VERIFIED] physical devices
+[NOT-VERIFIED] staging RLS/A-B
+[NOT-VERIFIED] Lighthouse on real Preview
+[NOT-VERIFIED] real runbook drill

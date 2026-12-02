@@ -28,3 +28,12 @@ CI từ xa, thiết bị thật, âm thanh thật, review người thật, stagi
 Tích hợp Bộ thẻ, Ôn từ vựng, bài đọc chạm tra, Ngữ pháp, Bộ thủ, Phát âm, luyện viết và gõ, phiếu PDF, điều hướng Khám phá và lịch học 90 ngày. Hạ tầng ôn và dữ liệu từ Claude được giữ lại. Migration thẻ cá nhân đã áp local và qua SQL RLS hai tài khoản. Xem [bằng chứng P2](evidence/p2/README.md).
 
 Gói từ chức năng số 6 nằm trong [thư mục nháp](../content/zh/phase2/drafts/) để sửa lỗi xác thực. Duyệt dữ liệu nét theo [ADR-005](adr/ADR-005-stroke-data.md) trước phát hành. Chưa có bản ghi giọng người hoặc triển khai P2 trên staging.
+
+## 02/12/2026 · P4 · khung thi và ra mắt
+
+- P4 đã chuyển sang nhánh riêng `feat/p4` từ commit P2 `32f508f`; P2 được xem DONE theo yêu cầu chủ dự án.
+- Lớp EXAM: form HSK1 mô phỏng bất biến, state machine, lưu câu idempotent, hết giờ, nộp lặp và báo cáo tự chấm. Không hiển thị điểm HSK dự đoán.
+- Trung tâm thi có 4 chế độ trong catalog và một form tự soạn chạy trọn. Âm thanh/mic chưa có dữ liệu người thật.
+- Vận hành: runbook, ngưỡng quota 70/90%, A/B deterministic và luồng xuất/xóa dữ liệu staging.
+- Giả lập người dùng/thiết bị: 5–10 hồ sơ mô phỏng và Playwright; không ghi bằng chứng người thật/thiết bị thật.
+- Còn chờ: 5–10 người thật, thiết bị thật, staging RLS/A/B, Lighthouse bản Preview và diễn tập runbook thật.
