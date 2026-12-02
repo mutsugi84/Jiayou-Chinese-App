@@ -1,5 +1,7 @@
 # P3 evidence · implementation preview
 
+Preview: https://jiayou-chinese-gfeyqbbys-tain38502-1455.vercel.app
+
 ## Implemented
 
 - P3-1 Listening with transcript/cue/dictation.
