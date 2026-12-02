@@ -18,3 +18,7 @@ All 18 viewport checks reported horizontal overflow = 0.
 - /tai-khoan at 360 and 1280 px, light and dark
 
 [LABEL] Real user and real-device acceptance remain pending.
+
+[PASS] Public production
+https://jiayou-chinese-kappa.vercel.app
+Deployment route smoke: /, /lesson, /tai-khoan, /hsk23, /hsk46, /hsk79, /nghe, /shadowing, /phong-noi, /gia-su, /kham-pha returned 200.
