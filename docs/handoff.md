@@ -29,6 +29,16 @@ Tích hợp Bộ thẻ, Ôn từ vựng, bài đọc chạm tra, Ngữ pháp, B�
 
 Gói từ chức năng số 6 nằm trong [thư mục nháp](../content/zh/phase2/drafts/) để sửa lỗi xác thực. Duyệt dữ liệu nét theo [ADR-005](adr/ADR-005-stroke-data.md) trước phát hành. Chưa có bản ghi giọng người hoặc triển khai P2 trên staging.
 
+## 02/12/2026 · P5 · khung HSK2/3, Nhí và EN
+
+- P5 dùng nhánh riêng `feat/p5` từ P4 Preview.
+- HSK2/3 có gói `auto-checked` Bản xem trước, route `/hsk23`, từ vựng/đọc/nghe/ngữ pháp tối thiểu và Planner bốn kỹ năng.
+- Planner hỗ trợ 10/30/180/720 phút, timezone, ngày thi/ngày nghỉ và `policyVersion`.
+- Chế độ Nhí có route khung `/che-do-nhi`, consent UI tối thiểu, không thu dữ liệu trẻ; `kids_mode` và `community` mặc định tắt trong migration.
+- EN JSON được thêm và selector Ngôn ngữ ở Preferences; chưa tuyên bố toàn bộ app đã dịch 100%.
+- Build/lint/typecheck/test và smoke `/hsk23`, `/che-do-nhi`, `/cai-dat`, `/kham-pha` pass.
+- Chưa duyệt dữ liệu chuẩn HSK/giáo viên, chưa có tư vấn pháp lý R-04, người/thiet bị thật hoặc staging.
+
 ## 02/12/2026 · P4 · khung thi và ra mắt
 
 - P4 đã chuyển sang nhánh riêng `feat/p4` từ commit P2 `32f508f`; P2 được xem DONE theo yêu cầu chủ dự án.

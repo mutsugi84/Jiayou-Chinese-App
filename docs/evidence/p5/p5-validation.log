@@ -1,0 +1,17 @@
+P5 validation log
+Branch: feat/p5
+Date: 2026-12-02
+
+[PASS] npm.cmd run lint
+[PASS] npm.cmd run typecheck
+[PASS] npm.cmd test
+[PASS] npm.cmd run build
+[PASS] Production smoke /hsk23 200
+[PASS] Production smoke /che-do-nhi 200
+[PASS] Production smoke /cai-dat 200
+[PASS] Production smoke /kham-pha 200
+
+[NOT-VERIFIED] Official HSK2/3 fact registry
+[NOT-VERIFIED] Owner/expert review
+[NOT-VERIFIED] R-04 legal approval
+[NOT-VERIFIED] Real devices and users
