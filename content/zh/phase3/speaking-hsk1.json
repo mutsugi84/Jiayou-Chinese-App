@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "status": "auto-checked",
+  "source": "Nội dung tự soạn (D8) · Thử nghiệm",
+  "license": "Dự án Jiayou · bản xem trước",
+  "shadowing": [
+    { "id": "sh-1", "hanzi": "你好", "pinyin": "nǐ hǎo", "vietnamese": "xin chào" },
+    { "id": "sh-2", "hanzi": "谢谢", "pinyin": "xiè xie", "vietnamese": "cảm ơn" },
+    { "id": "sh-3", "hanzi": "再见", "pinyin": "zài jiàn", "vietnamese": "tạm biệt" }
+  ],
+  "reflex": [
+    { "id": "rx-1", "hanzi": "你叫什么名字?", "pinyin": "nǐ jiào shén me míng zi?", "vietnamese": "Bạn tên gì?", "hint": "Chú ý thanh 4 ở 叫 (jiào)." },
+    { "id": "rx-2", "hanzi": "你是哪国人?", "pinyin": "nǐ shì nǎ guó rén?", "vietnamese": "Bạn là người nước nào?", "hint": "哪 (nǎ) thanh 3, 国 (guó) thanh 2." },
+    { "id": "rx-3", "hanzi": "今天天气怎么样?", "pinyin": "jīn tiān tiān qì zěn me yàng?", "vietnamese": "Thời tiết hôm nay thế nào?", "hint": "怎么样 (zěn me yàng) — 怎 thanh 3." }
+  ]
+}

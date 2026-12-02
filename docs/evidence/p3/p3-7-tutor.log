@@ -1,0 +1,11 @@
+P3-7 Tutor validation
+Branch: feat/p3-complete
+Date: 2026-12-02
+
+[PASS] node --experimental-strip-types --test tests/tutor.test.mjs
+3 tests passed.
+[PASS] /gia-su production build and smoke 200
+
+[NOT-VERIFIED] Real AI provider
+[NOT-VERIFIED] Physical devices
+[NOT-VERIFIED] Real STT/microphone

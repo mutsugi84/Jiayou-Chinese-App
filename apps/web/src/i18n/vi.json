@@ -36,6 +36,7 @@
     "skip": "Đến nội dung",
     "main": "Điều hướng chính",
     "today": "Hôm nay",
+    "listening": "Nghe",
     "progress": "Tiến độ",
     "account": "Tài khoản"
   },
@@ -149,6 +150,57 @@
     "close": "Về trang chủ",
     "sourceLabel": "Nguồn ôn tập: chưa có dữ liệu thẻ"
   },
+  "resourceHub": {
+    "title": "Trung tâm tài nguyên",
+    "experimental": "Thử nghiệm",
+    "intro": "Chỉ nhúng YouTube sau khi người học bấm mở.",
+    "headers": [
+      "Tiêu đề",
+      "Cấp",
+      "Nền tảng",
+      "Điều khoản",
+      "Ngày kiểm",
+      "Trạng thái"
+    ],
+    "status": {
+      "ok": "Đã kiểm",
+      "redirect": "Chuyển hướng",
+      "stale": "Đã cũ",
+      "broken": "Không mở được",
+      "needs_verification": "Needs verification"
+    },
+    "activities": "Hoạt động nội bộ",
+    "keywords": "Từ khóa",
+    "open": "Mở video sau khi xác nhận",
+    "unverifiedEmbed": "Nội dung nhúng chưa được xác minh; dùng hoạt động nội bộ trước.",
+    "external": "Mở nguồn ngoài"
+  },
+  "listening": {
+    "title": "Nghe tiếng Trung",
+    "experimental": "Thử nghiệm",
+    "deviceVoice": "Giọng máy · giọng thiết bị",
+    "noVoice": "Thiết bị chưa có giọng tiếng Trung. Mở transcript để tiếp tục.",
+    "play": "Nghe",
+    "playCue": "Nghe câu",
+    "loop": "Vòng lặp",
+    "stop": "Dừng",
+    "transcript": "Mở transcript",
+    "hideTranscript": "Đóng transcript",
+    "pinyin": "Hiện pinyin",
+    "questions": "Trả lời câu hỏi",
+    "dictation": "Nghe chép",
+    "dictationPlaceholder": "Viết lại câu bạn nghe được",
+    "check": "Kiểm tra",
+    "matched": "Hợp lệ. Câu trả lời đã khớp.",
+    "missed": "Chưa khớp. Nghe lại câu và thử cách viết khác.",
+    "correct": "Đúng rồi.",
+    "wrong": "Chưa đúng. Nghe lại đoạn sai rồi thử tiếp.",
+    "source": "Nguồn: hội thoại tự soạn · giấy phép giữ toàn bộ bản quyền",
+    "cueMissing": "Câu hiện tại chưa có trong transcript.",
+    "noTranscript": "Bản transcript chưa được cung cấp.",
+    "restart": "Nghe lại",
+    "answerLabel": "Trả lời"
+  },
   "vocab": {
     "experimental": "Thử nghiệm",
     "notFound": "Không tìm thấy từ này.",
@@ -243,8 +295,21 @@
     "levelLabel": "Cậu đang học ở mức nào?",
     "minutesLabel": "Số phút học mỗi ngày",
     "skipProfileField": "Chọn sau",
-    "goals": {"communication":"Giao tiếp","exam":"Thi HSK","travel":"Du lịch","work":"Công việc","heritage":"Kết nối gia đình","curious":"Tìm hiểu"},
-    "levels": {"zero":"Mới bắt đầu","basic":"Biết vài từ","elementary":"Sơ cấp","intermediate":"Trung cấp","advanced":"Nâng cao"},
+    "goals": {
+      "communication": "Giao tiếp",
+      "exam": "Thi HSK",
+      "travel": "Du lịch",
+      "work": "Công việc",
+      "heritage": "Kết nối gia đình",
+      "curious": "Tìm hiểu"
+    },
+    "levels": {
+      "zero": "Mới bắt đầu",
+      "basic": "Biết vài từ",
+      "elementary": "Sơ cấp",
+      "intermediate": "Trung cấp",
+      "advanced": "Nâng cao"
+    },
     "google": "Đăng nhập bằng Google",
     "passwordLogin": "Dùng mật khẩu",
     "syncMessage": "Nếu vừa học khi mất mạng, hãy đồng bộ ở màn Hôm nay trước khi đăng xuất.",
@@ -277,12 +342,27 @@
     "activityHeading": "Hoạt động",
     "activityReady": "Có · Thử nghiệm",
     "activityNone": "Chưa có",
-    "activities": { "vocab": "Từ vựng", "listen": "Nghe", "read": "Đọc", "practice": "Luyện" },
-    "groups": {
-      "pinyin": { "title": "Pinyin & thanh điệu", "note": "Nền phát âm. Học đúng ngay từ đầu, không đọc bồi bằng tiếng Việt." },
-      "hsk1": { "title": "HSK 1 · bài mở đầu", "note": "Chào hỏi, tên, số, lớp học, đồ uống, nơi chốn, ngày tháng." }
+    "activities": {
+      "vocab": "Từ vựng",
+      "listen": "Nghe",
+      "read": "Đọc",
+      "practice": "Luyện"
     },
-    "steps": ["Chọn một bài", "Làm vài câu", "Ôn lại khi đến hạn"],
+    "groups": {
+      "pinyin": {
+        "title": "Pinyin & thanh điệu",
+        "note": "Nền phát âm. Học đúng ngay từ đầu, không đọc bồi bằng tiếng Việt."
+      },
+      "hsk1": {
+        "title": "HSK 1 · bài mở đầu",
+        "note": "Chào hỏi, tên, số, lớp học, đồ uống, nơi chốn, ngày tháng."
+      }
+    },
+    "steps": [
+      "Chọn một bài",
+      "Làm vài câu",
+      "Ôn lại khi đến hạn"
+    ],
     "stepsHeading": "Học thế nào",
     "sourcesLink": "Nguồn & bản quyền học liệu"
   },
@@ -330,5 +410,115 @@
     "offlinePageDescription": "Nếu không có mạng, một số nội dung chưa thể mở. Hãy thử lại hoặc về trang chính.",
     "offlineHome": "Về trang chính",
     "offlineCacheFailed": "Chưa lưu được trang dùng khi ngoại tuyến. Hãy kết nối mạng rồi thử lại."
+  },
+  "adminAiHealth": {
+    "title": "Sức khỏe AI (nội bộ)",
+    "internal": "Nội bộ",
+    "intro": "Trang chẩn đoán router AI — chỉ chủ dự án. Số liệu thật khi có khóa nhà cung cấp; còn lại là mock.",
+    "aiEnabled": "AI bật",
+    "circuit": "Mạch ngắt",
+    "failures": "Lỗi liên tiếp",
+    "cache": "Cache L2",
+    "providers": "Nhà cung cấp",
+    "on": "Bật",
+    "off": "Tắt",
+    "open": "Mở",
+    "closed": "Đóng",
+    "mock": "Mock",
+    "real": "Thật",
+    "hasKey": "Có khóa",
+    "noKey": "Chưa có khóa",
+    "headers": [
+      "Nhà cung cấp",
+      "Loại",
+      "Trạng thái",
+      "Khóa"
+    ],
+    "footnote": "Không có khóa → router chạy mock, không gọi dịch vụ ngoài. Xem §8.4 để bật khi có khóa."
+  },
+  "speaking": {
+    "title": "Phòng nói",
+    "experimental": "Thử nghiệm",
+    "deviceVoice": "Giọng máy · giọng thiết bị",
+    "shadowing": "Shadowing (nghe–nhại)",
+    "shadowingIntro": "Nghe mẫu → ghi âm → nghe A/B. So đường cao độ + độ dài (Đo được: gần/xa mẫu, không phải điểm phát âm).",
+    "reflex": "Phản xạ",
+    "reflexIntro": "Cue tiếng Trung → tự nói → gợi ý sau khi thử → nói lại câu khác.",
+    "record": "Ghi âm",
+    "stop": "Dừng",
+    "playRef": "Nghe mẫu",
+    "playMine": "Nghe bản của tôi",
+    "compare": "So sánh",
+    "refLabel": "Đo được",
+    "refFar": "Chưa đo được",
+    "noMic": "Thiết bị chưa cho phép micro. Bạn vẫn có thể nghe mẫu và nói theo.",
+    "noSpeech": "Thiết bị chưa có giọng tiếng Trung. Mở transcript để tiếp tục.",
+    "attempted": "Đã thử",
+    "notAttempted": "Chưa thử",
+    "hint": "Gợi ý",
+    "lifeline": "Xem gợi ý (phao)",
+    "next": "Câu tiếp",
+    "done": "Hoàn thành",
+    "source": "Nguồn: nội dung tự soạn · Thử nghiệm",
+    "recordings": "Bản ghi cục bộ (riêng tư)",
+    "delete": "Xóa",
+    "empty": "Chưa có bản ghi nào."
+  },
+  "retell": {
+    "title": "Kể lại 3 câu",
+    "experimental": "Thử nghiệm",
+    "intro": "Sau bài nghe/đọc: tự nói 3 câu về điều vừa xem → nghe lại → tự tick rubric.",
+    "spoken": "Đã nói",
+    "record": "Ghi âm",
+    "stop": "Dừng",
+    "play": "Nghe lại",
+    "rubric": "Tự đánh giá",
+    "done": "Hoàn thành",
+    "noMic": "Thiết bị chưa cho phép micro. Bạn vẫn có thể tự đọc và tick rubric.",
+    "source": "Nội dung tự soạn · Thử nghiệm"
+  },
+  "branch": {
+    "title": "Kịch bản nhánh",
+    "experimental": "Thử nghiệm",
+    "intro": "Mục tiêu + vai + lựa chọn có hệ quả. Không AI.",
+    "goal": "Mục tiêu",
+    "role": "Vai",
+    "choose": "Chọn",
+    "summary": "Đường đi",
+    "restart": "Chơi lại",
+    "source": "Nội dung tự soạn · Thử nghiệm"
+  },
+  "journal": {
+    "title": "Nhật ký nói",
+    "experimental": "Thử nghiệm",
+    "intro": "Ghi âm riêng tư, nghe lại theo tuần, so 1 tiêu chí. Xóa từng bản. Không upload ngầm.",
+    "record": "Ghi âm",
+    "stop": "Dừng",
+    "criterion": "Tiêu chí",
+    "note": "Ghi chú",
+    "save": "Lưu",
+    "delete": "Xóa",
+    "empty": "Chưa có bản ghi nào.",
+    "thisWeek": "Tuần này",
+    "noMic": "Thiết bị chưa cho phép micro.",
+    "source": "Bản ghi cục bộ · riêng tư"
+  },
+  "aiRoom": {
+    "title": "Phòng nói AI",
+    "experimental": "Thử nghiệm",
+    "intro": "Hội thoại theo lượt (15–60s/lượt): nói → STT → AI đáp ngắn đúng cấp. Hết phút nói AI → tự chuyển kịch bản, không chặn học.",
+    "aiLabel": "AI nhận xét, có thể sai",
+    "record": "Nói",
+    "stop": "Dừng",
+    "send": "Gửi",
+    "budget": "Phút nói AI còn lại hôm nay",
+    "budgetUnit": "phút",
+    "fallback": "Hết ngân sách/AI lỗi — chuyển sang kịch bản nhánh (không AI).",
+    "noMic": "Thiết bị chưa cho phép micro. Bạn vẫn có thể gõ câu trả lời.",
+    "noSpeech": "Thiết bị chưa hỗ trợ nhận dạng giọng nói. Hãy gõ câu trả lời.",
+    "turn": "Lượt",
+    "thinking": "AI đang trả lời…",
+    "retry": "Thử lại",
+    "source": "AI qua router (mock khi chưa có khóa) · Thử nghiệm"
   }
 }

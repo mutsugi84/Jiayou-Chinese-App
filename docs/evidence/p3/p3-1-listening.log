@@ -1,0 +1,22 @@
+P3-1 · LIS khung xương
+Branch: feat/p3-p7
+Date: 2026-12-02
+
+[PASS] node --experimental-strip-types --test tests/listening.test.mjs
+3 tests passed: normalizeDictation, scoreDictation, selectListeningCue.
+
+[PASS] listening pack Zod parse
+3 items parsed from content/zh/phase3/listening-hsk1.json.
+
+[PASS] npm.cmd run lint
+[PASS] npm.cmd run typecheck
+[PASS] npm.cmd test
+[PASS] npm.cmd run build
+
+[PASS] Production smoke
+http://127.0.0.1:3101/nghe -> 200
+http://127.0.0.1:3101/ -> 200
+
+[UNVERIFIED] SpeechSynthesis voice quality and device support
+[UNVERIFIED] E2E, axe and visual regression for /nghe
+[UNVERIFIED] Real-device audio or human voice

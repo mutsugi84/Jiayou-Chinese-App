@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "status": "auto-checked",
+  "source": "Jiayou · hội thoại tự soạn",
+  "license": "Giữ toàn bộ bản quyền theo quyết định D8",
+  "items": [
+    {
+      "id": "giao-ban-sang",
+      "level": "HSK1",
+      "titleVi": "Chào buổi sáng",
+      "transcriptLabel": "Hai người chào nhau ở buổi sáng",
+      "cues": [
+        {"id":"s1","startMs":0,"endMs":2200,"hanzi":"你好！","pinyin":"Nǐ hǎo!","vietnamese":"Xin chào!"},
+        {"id":"s2","startMs":2200,"endMs":4500,"hanzi":"你好吗？","pinyin":"Nǐ hǎo ma?","vietnamese":"Bạn có khỏe không?"},
+        {"id":"s3","startMs":4500,"endMs":7000,"hanzi":"我很好，谢谢！","pinyin":"Wǒ hěn hǎo, xièxie!","vietnamese":"Tôi rất khỏe, cảm ơn!"}
+      ],
+      "questions": [
+        {
+          "id":"q1",
+          "prompt":"Người thứ hai nói thế nào?",
+          "choices":[
+            {"id":"a","text":"Rất khỏe"},
+            {"id":"b","text":"Rất bận"},
+            {"id":"c","text":"Chưa ăn cơm"}
+          ],
+          "answerId":"a"
+        }
+      ]
+    },
+    {
+      "id": "tiec-tra",
+      "level": "HSK1",
+      "titleVi": "Muốn uống trà",
+      "transcriptLabel": "Một người hỏi bạn có muốn uống trà không",
+      "cues": [
+        {"id":"t1","startMs":0,"endMs":2200,"hanzi":"你想喝茶吗？","pinyin":"Nǐ xiǎng hē chá ma?","vietnamese":"Bạn có muốn uống trà không?"},
+        {"id":"t2","startMs":2200,"endMs":4300,"hanzi":"想，我喜欢茶。","pinyin":"Xiǎng, wǒ xǐhuan chá.","vietnamese":"Có, tôi thích trà."}
+      ],
+      "questions": [
+        {
+          "id":"q1",
+          "prompt":"Người trả lời thích uống gì?",
+          "choices":[
+            {"id":"a","text":"Trà"},
+            {"id":"b","text":"Nước"},
+            {"id":"c","text":"Cà phê"}
+          ],
+          "answerId":"a"
+        }
+      ]
+    },
+    {
+      "id":"sap-xep-sach",
+      "level":"HSK1",
+      "titleVi":"Sách ở đâu",
+      "transcriptLabel":"Hai người tìm một cuốn sách",
+      "cues":[
+        {"id":"b1","startMs":0,"endMs":2300,"hanzi":"我的书在哪里？","pinyin":"Wǒ de shū zài nǎlǐ?","vietnamese":"Cuốn sách của tôi ở đâu?"},
+        {"id":"b2","startMs":2300,"endMs":4800,"hanzi":"在桌子上。","pinyin":"Zài zhuōzi shàng.","vietnamese":"Ở trên bàn."}
+      ],
+      "questions":[
+        {
+          "id":"q1",
+          "prompt":"Cuốn sách ở đâu?",
+          "choices":[
+            {"id":"a","text":"Trên bàn"},
+            {"id":"b","text":"Trong tủ"},
+            {"id":"c","text":"Dưới ghế"}
+          ],
+          "answerId":"a"
+        }
+      ]
+    }
+  ]
+}

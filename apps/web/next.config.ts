@@ -9,6 +9,7 @@ const csp = [
   "img-src 'self' data:",
   "connect-src 'self'" + (process.env.NODE_ENV === "development" ? " ws:" : ""),
   "media-src 'self'",
+  "frame-src 'self' https://www.youtube.com https://youtube.com https://youtu.be",
   "worker-src 'self'",
   "frame-ancestors 'none'",
   "object-src 'none'",

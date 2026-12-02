@@ -29,38 +29,11 @@ Tích hợp Bộ thẻ, Ôn từ vựng, bài đọc chạm tra, Ngữ pháp, B�
 
 Gói từ chức năng số 6 nằm trong [thư mục nháp](../content/zh/phase2/drafts/) để sửa lỗi xác thực. Duyệt dữ liệu nét theo [ADR-005](adr/ADR-005-stroke-data.md) trước phát hành. Chưa có bản ghi giọng người hoặc triển khai P2 trên staging.
 
-## 02/12/2026 · P7 · HSK7–9 và ADM
+## P3–P7 · release integration
 
-- P7 chạy trong worktree riêng `feat/p7` từ P6.
-- Outcome HSK7/8/9 là bản xem trước; form chung có 5 phần: nghe, đọc, viết, dịch, nói.
-- Core ADM khóa publish khi validator, rights hoặc review chưa đạt; có rollback/audit trong memory.
-- Không hiển thị điểm HSK dự đoán hoặc tự gán review cao cấp.
-- Còn block: review người thật, thiết bị, staging regression, RLS thật và official HSK7–9 facts.
-
-## 02/12/2026 · P6 · HSK4–6, track, viết/dịch, văn hóa, cộng đồng khung
-
-- P6 chạy trong worktree riêng `feat/p6` từ P5.
-- HSK4/5/6 mỗi cấp có chặng từ vựng, ngữ pháp chủ đề, đọc/nghe bản xem trước; track IT, logistics, xuất nhập khẩu, y tế.
-- Viết tin nhắn/email/đoạn lập luận có checklist tự chấm; dịch có rubric nghĩa/giọng/thuật ngữ/bỏ sót.
-- Văn hóa có nhiều phương án lịch sự và điều kiện dùng; cộng đồng mặc định private, không ghép trẻ–người lớn, flag community tắt.
-- Validation: lint/typecheck/test/build pass; route P6 smoke 200.
-- Chưa có review người thật, moderation thật, HSK4–6 registry đã verified hoặc staging RLS.
-
-## 02/12/2026 · P5 · khung HSK2/3, Nhí và EN
-
-- P5 dùng nhánh riêng `feat/p5` từ P4 Preview.
-- HSK2/3 có gói `auto-checked` Bản xem trước, route `/hsk23`, từ vựng/đọc/nghe/ngữ pháp tối thiểu và Planner bốn kỹ năng.
-- Planner hỗ trợ 10/30/180/720 phút, timezone, ngày thi/ngày nghỉ và `policyVersion`.
-- Chế độ Nhí có route khung `/che-do-nhi`, consent UI tối thiểu, không thu dữ liệu trẻ; `kids_mode` và `community` mặc định tắt trong migration.
-- EN JSON được thêm và selector Ngôn ngữ ở Preferences; chưa tuyên bố toàn bộ app đã dịch 100%.
-- Build/lint/typecheck/test và smoke `/hsk23`, `/che-do-nhi`, `/cai-dat`, `/kham-pha` pass.
-- Chưa duyệt dữ liệu chuẩn HSK/giáo viên, chưa có tư vấn pháp lý R-04, người/thiet bị thật hoặc staging.
-
-## 02/12/2026 · P4 · khung thi và ra mắt
-
-- P4 đã chuyển sang nhánh riêng `feat/p4` từ commit P2 `32f508f`; P2 được xem DONE theo yêu cầu chủ dự án.
-- Lớp EXAM: form HSK1 mô phỏng bất biến, state machine, lưu câu idempotent, hết giờ, nộp lặp và báo cáo tự chấm. Không hiển thị điểm HSK dự đoán.
-- Trung tâm thi có 4 chế độ trong catalog và một form tự soạn chạy trọn. Âm thanh/mic chưa có dữ liệu người thật.
-- Vận hành: runbook, ngưỡng quota 70/90%, A/B deterministic và luồng xuất/xóa dữ liệu staging.
-- Giả lập người dùng/thiết bị: 5–10 hồ sơ mô phỏng và Playwright; không ghi bằng chứng người thật/thiết bị thật.
-- Còn chờ: 5–10 người thật, thiết bị thật, staging RLS/A/B, Lighthouse bản Preview và diễn tập runbook thật.
+- P3: nghe, tài nguyên, speaking gym, router mock/benchmark, phòng nói và gia sư nguồn có route Preview.
+- P4: form thi mô phỏng, state machine, báo cáo và runbook có route Preview.
+- P5: HSK2/3 bản xem trước, Planner, khung Nhí và locale EN.
+- P6: HSK4/6 preview, track ngành, viết/dịch, văn hóa và community flag off.
+- P7: HSK7/9 outcome preview, form chung 5 phần và ADM publish guard.
+- Người thật, thiết bị thật, provider thật, review cao cấp, staging rollback thật và HSK verified còn là blocker, không được coi là pass.

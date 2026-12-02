@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "status": "auto-checked",
+  "resources": [
+    {
+      "id": "hsk1-sentence-list",
+      "title": "Danh sách câu HSK 1 tự soạn",
+      "level": "HSK1",
+      "platform": "Jiayou",
+      "terms": "Giữ toàn bộ bản quyền theo quyết định D8",
+      "checkedAt": "2026-12-02",
+      "status": "ok",
+      "activity": "Đọc câu, tìm nghĩa chính, nói lại ba câu.",
+      "keywords": ["chào hỏi", "gia đình", "ăn uống"]
+    },
+    {
+      "id": "public-chinese-listening",
+      "title": "Nguồn nghe công khai cần kiểm điều khoản",
+      "level": "HSK1",
+      "platform": "Chưa xác minh",
+      "terms": "Chưa kiểm giấy phép nhúng",
+      "checkedAt": "needs-verification",
+      "status": "needs_verification",
+      "activity": "Nghe ý chính, viết lại ba cụm từ, kể lại hai câu.",
+      "keywords": ["hội thoại", "thông báo"]
+    },
+    {
+      "id": "public-podcast-sample",
+      "title": "Podcast trích cẩn thận dành cho người mới",
+      "level": "HSK2",
+      "platform": "Chưa xác minh",
+      "terms": "Chưa kiểm quyền trích dẫn hoặc nhúng",
+      "checkedAt": "needs-verification",
+      "status": "needs_verification",
+      "activity": "Nghe đoạn ngắn, ghi hai chi tiết, tra ba từ.",
+      "keywords": ["podcast", "đời sống"]
+    }
+  ]
+}

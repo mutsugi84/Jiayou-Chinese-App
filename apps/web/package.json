@@ -10,6 +10,8 @@
     "@jiayou/core": "workspace:*",
     "@jiayou/lang-zh": "workspace:*",
     "@jiayou/content-schema": "workspace:*",
-    "@jiayou/ui": "workspace:*"
+    "@jiayou/ui": "workspace:*",
+    "@jiayou/speaking-gym": "workspace:*",
+    "@jiayou/ai-router": "workspace:*"
   }
 }
