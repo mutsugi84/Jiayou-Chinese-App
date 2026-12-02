@@ -1,0 +1,19 @@
+P6 validation log
+Branch: feat/p6
+Date: 2026-12-02
+
+[PASS] npm.cmd run lint
+[PASS] npm.cmd run typecheck
+[PASS] npm.cmd test
+[PASS] npm.cmd run build
+[PASS] /hsk46 200
+[PASS] /track-nganh 200
+[PASS] /viet-hoc-cao 200
+[PASS] /dich 200
+[PASS] /van-hoa-hoc 200
+[PASS] /cong-dong 200
+[PASS] /kham-pha 200
+
+[NOT-VERIFIED] HSK4-6 official facts review
+[NOT-VERIFIED] real moderators
+[NOT-VERIFIED] real staging RLS/A-B

@@ -29,6 +29,15 @@ Tích hợp Bộ thẻ, Ôn từ vựng, bài đọc chạm tra, Ngữ pháp, B�
 
 Gói từ chức năng số 6 nằm trong [thư mục nháp](../content/zh/phase2/drafts/) để sửa lỗi xác thực. Duyệt dữ liệu nét theo [ADR-005](adr/ADR-005-stroke-data.md) trước phát hành. Chưa có bản ghi giọng người hoặc triển khai P2 trên staging.
 
+## 02/12/2026 · P6 · HSK4–6, track, viết/dịch, văn hóa, cộng đồng khung
+
+- P6 chạy trong worktree riêng `feat/p6` từ P5.
+- HSK4/5/6 mỗi cấp có chặng từ vựng, ngữ pháp chủ đề, đọc/nghe bản xem trước; track IT, logistics, xuất nhập khẩu, y tế.
+- Viết tin nhắn/email/đoạn lập luận có checklist tự chấm; dịch có rubric nghĩa/giọng/thuật ngữ/bỏ sót.
+- Văn hóa có nhiều phương án lịch sự và điều kiện dùng; cộng đồng mặc định private, không ghép trẻ–người lớn, flag community tắt.
+- Validation: lint/typecheck/test/build pass; route P6 smoke 200.
+- Chưa có review người thật, moderation thật, HSK4–6 registry đã verified hoặc staging RLS.
+
 ## 02/12/2026 · P5 · khung HSK2/3, Nhí và EN
 
 - P5 dùng nhánh riêng `feat/p5` từ P4 Preview.
