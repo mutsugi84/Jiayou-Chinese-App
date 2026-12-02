@@ -10,6 +10,11 @@ Date: 2026-12-02
 [PASS] Production smoke /che-do-nhi 200
 [PASS] Production smoke /cai-dat 200
 [PASS] Production smoke /kham-pha 200
+[PASS] Vercel Preview https://jiayou-chinese-84p5xf2mz-tain38502-1455.vercel.app
+[PASS] Preview smoke / 200
+[PASS] Preview smoke /hsk23 200
+[PASS] Preview smoke /che-do-nhi 200
+[PASS] Preview smoke /cai-dat 200
 
 [NOT-VERIFIED] Official HSK2/3 fact registry
 [NOT-VERIFIED] Owner/expert review
