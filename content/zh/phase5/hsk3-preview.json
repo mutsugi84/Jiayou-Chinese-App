@@ -1,0 +1,11 @@
+{
+  "version":1,"status":"auto-checked","level":"HSK3","label":"Bản xem trước","source":"Nội dung tự soạn theo chủ đề giao tiếp HSK3","license":"Giữ toàn bộ bản quyền theo quyết định D8",
+  "vocabulary":[
+    {"id":"hsk3-yijian","hanzi":"意见","pinyin":"yìjiàn","meaningVi":"ý kiến","example":"他有一个好意见。"},
+    {"id":"hsk3-jihua","hanzi":"计划","pinyin":"jìhuà","meaningVi":"kế hoạch","example":"明天的计划是去公园。"},
+    {"id":"hsk3-jiejue","hanzi":"解决","pinyin":"jiějué","meaningVi":"giải quyết","example":"我们一起解决这个问题。"}
+  ],
+  "grammar":[{"id":"hsk3-resultative","title":"Bổ ngữ kết quả","correct":"我把问题解决了。","commonError":"我解决把问题了。","explanationVi":"Câu mẫu chậm, dùng 把 để nêu sự ảnh hưởng đến đối tượng."}],
+  "reading":[{"id":"hsk3-read-1","titleVi":"Kế hoạch cuối tuần","passage":"小王下周要参加比赛，所以每天练习一个小时。","question":"小王为什么每天练习？","answer":"因为下周要参加比赛"}],
+  "listening":[{"id":"hsk3-listen-1","cue":"你为什么不去？","transcript":"A：你为什么不去？ B：我有别的事情。","question":"Người B không đi vì sao?","answer":"Có việc khác"}]
+}

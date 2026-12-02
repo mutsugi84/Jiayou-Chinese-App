@@ -1,0 +1,13 @@
+{
+  "version":1,"status":"auto-checked","level":"HSK2","label":"Bản xem trước","source":"Nội dung tự soạn theo chủ đề giao tiếp HSK2","license":"Giữ toàn bộ bản quyền theo quyết định D8",
+  "vocabulary":[
+    {"id":"hsk2-xila","hanzi":"洗衣服","pinyin":"xǐ yīfu","meaningVi":"giặt quần áo","example":"我周末洗衣服。"},
+    {"id":"hsk2-hui","hanzi":"会","pinyin":"huì","meaningVi":"biết làm","example":"我会说一点儿汉语。"},
+    {"id":"hsk2-shijian","hanzi":"时间","pinyin":"shíjiān","meaningVi":"thời gian","example":"我们没有时间。"}
+  ],
+  "grammar":[
+    {"id":"hsk2-paired-action","title":"Động từ trùng lặp","correct":"我去去那家商店。","commonError":"我那家商店去。","explanationVi":"Mở rộng trong HSK2, dùng hành động ngắn để hỏi làm việc."}
+  ],
+  "reading":[{"id":"hsk2-read-1","titleVi":"Đi mua trái cây","passage":"小明去市场买苹果和香蕉。","question":"小明买什么？","answer":"苹果和香蕉"}],
+  "listening":[{"id":"hsk2-listen-1","cue":"你几点去？","transcript":"A：你几点去？ B：我下午三点去。","question":"Người B đi lúc mấy giờ?","answer":"3 giờ chiều"}]
+}
