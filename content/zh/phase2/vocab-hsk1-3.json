@@ -26,17 +26,41 @@
       "meaningVi": "Bán",
       "meaningViShort": "Bán",
       "hanViet": "mại",
-      "hanVietNote": "Hán-Việt: mại",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: mại (như trong 'mại dâm', 'thương mại').",
       "level": "HSK 1",
       "topics": [
-        "money"
+        "shopping",
+        "verbs-daily"
       ],
       "collocations": [
         {
-          "hanzi": "卖",
-          "pinyin": "mài",
-          "vietnamese": "Bán",
+          "hanzi": "卖水果",
+          "pinyin": "mài shuǐ guǒ",
+          "vietnamese": "bán trái cây",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "卖书",
+          "pinyin": "mài shū",
+          "vietnamese": "bán sách",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "卖票",
+          "pinyin": "mài piào",
+          "vietnamese": "bán vé",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "卖车",
+          "pinyin": "mài chē",
+          "vietnamese": "bán xe",
           "audio": {
             "status": "missing"
           }
@@ -44,9 +68,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "我卖",
-          "pinyin": "wǒ mài",
-          "vietnamese": "Tôi bán",
+          "hanzi": "我不卖。",
+          "pinyin": "wǒ bú mài.",
+          "vietnamese": "Tôi không bán.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这个卖多少钱？",
+          "pinyin": "zhè ge mài duō shǎo qián?",
+          "vietnamese": "Cái này bán bao nhiêu tiền?",
           "audio": {
             "status": "missing"
           }
@@ -54,9 +86,9 @@
       ],
       "examples": [
         {
-          "hanzi": "卖",
-          "pinyin": "mài",
-          "vietnamese": "Bán",
+          "hanzi": "卖面包",
+          "pinyin": "mài miàn bāo",
+          "vietnamese": "bán bánh mì",
           "audio": {
             "status": "missing"
           },
@@ -65,9 +97,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是卖。",
-          "pinyin": "zhè shì mài.",
-          "vietnamese": "Đây là bán.",
+          "hanzi": "那家店卖牛奶。",
+          "pinyin": "nà jiā diàn mài niú nǎi.",
+          "vietnamese": "Cửa hàng đó bán sữa.",
           "audio": {
             "status": "missing"
           },
@@ -76,9 +108,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学卖。",
-          "pinyin": "wǒ xiǎng xué mài.",
-          "vietnamese": "Tôi muốn học bán.",
+          "hanzi": "这家饭店不卖啤酒，卖红酒和茶。",
+          "pinyin": "zhè jiā fàn diàn bú mài pí jiǔ, mài hóng jiǔ hé chá.",
+          "vietnamese": "Nhà hàng này không bán bia, chỉ bán rượu vang đỏ và trà.",
           "audio": {
             "status": "missing"
           },
@@ -88,12 +120,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "mài = Bán",
+      "mnemonicVi": "Dễ lẫn với 买 (mǎi, mua): chữ 卖 (mài, bán) có thêm nét 十 ở phía trên.",
       "components": [
         "卖"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "buy",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -114,20 +151,42 @@
         }
       },
       "posTag": "verb",
-      "meaningVi": "Trả tiền",
-      "meaningViShort": "Trả ti…",
-      "hanViet": "phù tiền",
-      "hanVietNote": "Hán-Việt: phù tiền",
-      "register": "colloquial",
+      "meaningVi": "Trả tiền; thanh toán",
+      "meaningViShort": "Trả tiền",
       "level": "HSK 1",
       "topics": [
-        "money"
+        "shopping",
+        "verbs-daily"
       ],
       "collocations": [
         {
-          "hanzi": "付钱",
-          "pinyin": "fù qián",
-          "vietnamese": "Trả tiền",
+          "hanzi": "不用付钱",
+          "pinyin": "bú yòng fù qián",
+          "vietnamese": "không cần trả tiền",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "现在付钱",
+          "pinyin": "xiàn zài fù qián",
+          "vietnamese": "trả tiền bây giờ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "谁付钱",
+          "pinyin": "shuí fù qián",
+          "vietnamese": "ai trả tiền",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "付钱买书",
+          "pinyin": "fù qián mǎi shū",
+          "vietnamese": "trả tiền mua sách",
           "audio": {
             "status": "missing"
           }
@@ -135,9 +194,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "我付钱",
-          "pinyin": "wǒ fù qián",
-          "vietnamese": "Tôi trả tiền",
+          "hanzi": "我来付钱。",
+          "pinyin": "wǒ lái fù qián.",
+          "vietnamese": "Để tôi trả tiền.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我们一起付钱。",
+          "pinyin": "wǒ men yì qǐ fù qián.",
+          "vietnamese": "Chúng ta cùng trả tiền.",
           "audio": {
             "status": "missing"
           }
@@ -145,9 +212,9 @@
       ],
       "examples": [
         {
-          "hanzi": "付钱",
-          "pinyin": "fù qián",
-          "vietnamese": "Trả tiền",
+          "hanzi": "谁来付钱",
+          "pinyin": "shuí lái fù qián",
+          "vietnamese": "ai sẽ trả tiền",
           "audio": {
             "status": "missing"
           },
@@ -156,9 +223,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是付钱。",
-          "pinyin": "zhè shì fù qián.",
-          "vietnamese": "Đây là trả tiền.",
+          "hanzi": "爸爸想付钱。",
+          "pinyin": "bà ba xiǎng fù qián.",
+          "vietnamese": "Bố muốn trả tiền.",
           "audio": {
             "status": "missing"
           },
@@ -167,9 +234,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学付钱。",
-          "pinyin": "wǒ xiǎng xué fù qián.",
-          "vietnamese": "Tôi muốn học trả tiền.",
+          "hanzi": "弟弟没有钱，哥哥帮他付钱。",
+          "pinyin": "dì di méi yǒu qián, gē ge bāng tā fù qián.",
+          "vietnamese": "Em trai không có tiền, anh trai trả giúp em.",
           "audio": {
             "status": "missing"
           },
@@ -179,13 +246,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "fù = Trả tiền",
       "components": [
         "付",
         "钱"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "buy",
+          "relation": "confusable"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -208,18 +279,40 @@
       "posTag": "verb",
       "meaningVi": "Ăn",
       "meaningViShort": "Ăn",
-      "hanViet": "khí",
-      "hanVietNote": "Hán-Việt: khí",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
-        "food"
+        "food-drink",
+        "verbs-daily"
       ],
       "collocations": [
         {
-          "hanzi": "吃",
-          "pinyin": "chī",
-          "vietnamese": "Ăn",
+          "hanzi": "吃饭",
+          "pinyin": "chī fàn",
+          "vietnamese": "ăn cơm; ăn bữa",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "吃面条",
+          "pinyin": "chī miàn tiáo",
+          "vietnamese": "ăn mì",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "吃苹果",
+          "pinyin": "chī píng guǒ",
+          "vietnamese": "ăn táo",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "吃肉",
+          "pinyin": "chī ròu",
+          "vietnamese": "ăn thịt",
           "audio": {
             "status": "missing"
           }
@@ -227,9 +320,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "我吃",
-          "pinyin": "wǒ chī",
-          "vietnamese": "Tôi ăn",
+          "hanzi": "我想吃面条。",
+          "pinyin": "wǒ xiǎng chī miàn tiáo.",
+          "vietnamese": "Tôi muốn ăn mì.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你想吃什么？",
+          "pinyin": "nǐ xiǎng chī shén me?",
+          "vietnamese": "Bạn muốn ăn gì?",
           "audio": {
             "status": "missing"
           }
@@ -237,9 +338,9 @@
       ],
       "examples": [
         {
-          "hanzi": "吃",
-          "pinyin": "chī",
-          "vietnamese": "Ăn",
+          "hanzi": "吃早饭",
+          "pinyin": "chī zǎo fàn",
+          "vietnamese": "ăn sáng",
           "audio": {
             "status": "missing"
           },
@@ -248,9 +349,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是吃。",
-          "pinyin": "zhè shì chī.",
-          "vietnamese": "Đây là ăn.",
+          "hanzi": "我们一起吃饭。",
+          "pinyin": "wǒ men yì qǐ chī fàn.",
+          "vietnamese": "Chúng ta cùng ăn cơm nhé.",
           "audio": {
             "status": "missing"
           },
@@ -259,9 +360,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学吃。",
-          "pinyin": "wǒ xiǎng xué chī.",
-          "vietnamese": "Tôi muốn học ăn.",
+          "hanzi": "我们中午去饭店吃面条，晚上回家吃米饭。",
+          "pinyin": "wǒ men zhōng wǔ qù fàn diàn chī miàn tiáo, wǎn shàng huí jiā chī mǐ fàn.",
+          "vietnamese": "Trưa chúng tôi đi nhà hàng ăn mì, tối về nhà ăn cơm.",
           "audio": {
             "status": "missing"
           },
@@ -271,12 +372,19 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "chī = Ăn",
+      "mnemonicVi": "Chữ 吃 có bộ 口 (miệng): ăn là việc của cái miệng.",
       "components": [
         "吃"
       ],
-      "radicals": [],
-      "relatedWords": [],
+      "radicals": [
+        "口"
+      ],
+      "relatedWords": [
+        {
+          "senseId": "drink",
+          "relation": "confusable"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -299,18 +407,40 @@
       "posTag": "verb",
       "meaningVi": "Uống",
       "meaningViShort": "Uống",
-      "hanViet": "háp",
-      "hanVietNote": "Hán-Việt: háp",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
-        "food"
+        "food-drink",
+        "verbs-daily"
       ],
       "collocations": [
         {
-          "hanzi": "喝",
-          "pinyin": "hē",
-          "vietnamese": "Uống",
+          "hanzi": "喝水",
+          "pinyin": "hē shuǐ",
+          "vietnamese": "uống nước",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "喝茶",
+          "pinyin": "hē chá",
+          "vietnamese": "uống trà",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "喝咖啡",
+          "pinyin": "hē kā fēi",
+          "vietnamese": "uống cà phê",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "喝牛奶",
+          "pinyin": "hē niú nǎi",
+          "vietnamese": "uống sữa",
           "audio": {
             "status": "missing"
           }
@@ -318,9 +448,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "我喝",
-          "pinyin": "wǒ hē",
-          "vietnamese": "Tôi uống",
+          "hanzi": "你想喝什么？",
+          "pinyin": "nǐ xiǎng hē shén me?",
+          "vietnamese": "Bạn muốn uống gì?",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我不喝啤酒。",
+          "pinyin": "wǒ bù hē pí jiǔ.",
+          "vietnamese": "Tôi không uống bia.",
           "audio": {
             "status": "missing"
           }
@@ -328,9 +466,9 @@
       ],
       "examples": [
         {
-          "hanzi": "喝",
-          "pinyin": "hē",
-          "vietnamese": "Uống",
+          "hanzi": "喝热茶",
+          "pinyin": "hē rè chá",
+          "vietnamese": "uống trà nóng",
           "audio": {
             "status": "missing"
           },
@@ -339,9 +477,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是喝。",
-          "pinyin": "zhè shì hē.",
-          "vietnamese": "Đây là uống.",
+          "hanzi": "爸爸早上喝咖啡。",
+          "pinyin": "bà ba zǎo shàng hē kā fēi.",
+          "vietnamese": "Buổi sáng bố uống cà phê.",
           "audio": {
             "status": "missing"
           },
@@ -350,9 +488,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学喝。",
-          "pinyin": "wǒ xiǎng xué hē.",
-          "vietnamese": "Tôi muốn học uống.",
+          "hanzi": "今天天气冷，我们去喝热茶。",
+          "pinyin": "jīn tiān tiān qì lěng, wǒ men qù hē rè chá.",
+          "vietnamese": "Hôm nay trời lạnh, chúng ta đi uống trà nóng đi.",
           "audio": {
             "status": "missing"
           },
@@ -362,12 +500,19 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "hē = Uống",
+      "mnemonicVi": "Chữ 喝 cũng có bộ 口 (miệng), giống 吃: ăn uống đều đi qua miệng.",
       "components": [
         "喝"
       ],
-      "radicals": [],
-      "relatedWords": [],
+      "radicals": [
+        "口"
+      ],
+      "relatedWords": [
+        {
+          "senseId": "eat",
+          "relation": "confusable"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -391,17 +536,40 @@
       "meaningVi": "Cơm",
       "meaningViShort": "Cơm",
       "hanViet": "mễ phạn",
-      "hanVietNote": "Hán-Việt: mễ phạn",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: mễ phạn (ít dùng; tiếng Việt hiện đại nói 'cơm').",
       "level": "HSK 1",
       "topics": [
-        "food"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "米饭",
-          "pinyin": "mǐ fàn",
-          "vietnamese": "Cơm",
+          "hanzi": "吃米饭",
+          "pinyin": "chī mǐ fàn",
+          "vietnamese": "ăn cơm",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "做米饭",
+          "pinyin": "zuò mǐ fàn",
+          "vietnamese": "nấu cơm",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "米饭和菜",
+          "pinyin": "mǐ fàn hé cài",
+          "vietnamese": "cơm và thức ăn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "米饭和肉",
+          "pinyin": "mǐ fàn hé ròu",
+          "vietnamese": "cơm và thịt",
           "audio": {
             "status": "missing"
           }
@@ -409,9 +577,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "我米饭",
-          "pinyin": "wǒ mǐ fàn",
-          "vietnamese": "Tôi cơm",
+          "hanzi": "我想吃米饭。",
+          "pinyin": "wǒ xiǎng chī mǐ fàn.",
+          "vietnamese": "Tôi muốn ăn cơm.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "米饭不多。",
+          "pinyin": "mǐ fàn bù duō.",
+          "vietnamese": "Cơm không còn nhiều.",
           "audio": {
             "status": "missing"
           }
@@ -419,9 +595,9 @@
       ],
       "examples": [
         {
-          "hanzi": "米饭",
-          "pinyin": "mǐ fàn",
-          "vietnamese": "Cơm",
+          "hanzi": "热米饭",
+          "pinyin": "rè mǐ fàn",
+          "vietnamese": "cơm nóng",
           "audio": {
             "status": "missing"
           },
@@ -430,9 +606,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是米饭。",
-          "pinyin": "zhè shì mǐ fàn.",
-          "vietnamese": "Đây là cơm.",
+          "hanzi": "晚上我们吃米饭。",
+          "pinyin": "wǎn shàng wǒ men chī mǐ fàn.",
+          "vietnamese": "Tối nay chúng ta ăn cơm.",
           "audio": {
             "status": "missing"
           },
@@ -441,9 +617,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学米饭。",
-          "pinyin": "wǒ xiǎng xué mǐ fàn.",
-          "vietnamese": "Tôi muốn học cơm.",
+          "hanzi": "妹妹不爱吃面条，爱吃米饭和肉。",
+          "pinyin": "mèi mei bú ài chī miàn tiáo, ài chī mǐ fàn hé ròu.",
+          "vietnamese": "Em gái không thích ăn mì, thích ăn cơm với thịt.",
           "audio": {
             "status": "missing"
           },
@@ -453,18 +629,21 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "mǐ = Cơm",
       "components": [
         "米",
         "饭"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "noodle",
+          "relation": "confusable"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "碗"
+      "version": 1
     },
     {
       "senseId": "noodle",
@@ -481,20 +660,41 @@
         }
       },
       "posTag": "noun",
-      "meaningVi": "Mì / Bún",
-      "meaningViShort": "Mì / B…",
-      "hanViet": "miên điều",
-      "hanVietNote": "Hán-Việt: miên điều",
-      "register": "colloquial",
+      "meaningVi": "Mì sợi; mì",
+      "meaningViShort": "Mì sợi",
       "level": "HSK 1",
       "topics": [
-        "food"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "面条",
-          "pinyin": "miàn tiáo",
-          "vietnamese": "Mì / Bún",
+          "hanzi": "吃面条",
+          "pinyin": "chī miàn tiáo",
+          "vietnamese": "ăn mì",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "做面条",
+          "pinyin": "zuò miàn tiáo",
+          "vietnamese": "nấu mì",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "买面条",
+          "pinyin": "mǎi miàn tiáo",
+          "vietnamese": "mua mì",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "热面条",
+          "pinyin": "rè miàn tiáo",
+          "vietnamese": "mì nóng",
           "audio": {
             "status": "missing"
           }
@@ -502,9 +702,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "我面条",
-          "pinyin": "wǒ miàn tiáo",
-          "vietnamese": "Tôi mì / bún",
+          "hanzi": "我要面条。",
+          "pinyin": "wǒ yào miàn tiáo.",
+          "vietnamese": "Cho tôi mì.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "面条多少钱？",
+          "pinyin": "miàn tiáo duō shǎo qián?",
+          "vietnamese": "Mì bao nhiêu tiền?",
           "audio": {
             "status": "missing"
           }
@@ -512,9 +720,9 @@
       ],
       "examples": [
         {
-          "hanzi": "面条",
-          "pinyin": "miàn tiáo",
-          "vietnamese": "Mì / Bún",
+          "hanzi": "长面条",
+          "pinyin": "cháng miàn tiáo",
+          "vietnamese": "mì sợi dài",
           "audio": {
             "status": "missing"
           },
@@ -523,9 +731,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是面条。",
-          "pinyin": "zhè shì miàn tiáo.",
-          "vietnamese": "Đây là mì / bún.",
+          "hanzi": "弟弟早上爱吃面条。",
+          "pinyin": "dì di zǎo shàng ài chī miàn tiáo.",
+          "vietnamese": "Em trai buổi sáng thích ăn mì.",
           "audio": {
             "status": "missing"
           },
@@ -534,9 +742,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学面条。",
-          "pinyin": "wǒ xiǎng xué miàn tiáo.",
-          "vietnamese": "Tôi muốn học mì / bún.",
+          "hanzi": "妈妈做面条，我去买菜。",
+          "pinyin": "mā ma zuò miàn tiáo, wǒ qù mǎi cài.",
+          "vietnamese": "Mẹ nấu mì, tôi đi mua rau.",
           "audio": {
             "status": "missing"
           },
@@ -546,18 +754,21 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "miàn = Mì / Bún",
       "components": [
         "面",
         "条"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "rice",
+          "relation": "confusable"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "碗"
+      "version": 1
     },
     {
       "senseId": "bread",
@@ -575,19 +786,41 @@
       },
       "posTag": "noun",
       "meaningVi": "Bánh mì",
-      "meaningViShort": "Bánh m…",
-      "hanViet": "miên bao",
-      "hanVietNote": "Hán-Việt: miên bao",
-      "register": "colloquial",
+      "meaningViShort": "Bánh mì",
+      "falseFriendWarning": "Trong tiếng Việt, 'bánh mì' thường nghĩa là ổ bánh mì kẹp; 面包 là cách gọi chung cho các loại bánh mì, bánh ngọt nướng kiểu phương Tây.",
       "level": "HSK 1",
       "topics": [
-        "food"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "面包",
-          "pinyin": "miàn bāo",
-          "vietnamese": "Bánh mì",
+          "hanzi": "买面包",
+          "pinyin": "mǎi miàn bāo",
+          "vietnamese": "mua bánh mì",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "吃面包",
+          "pinyin": "chī miàn bāo",
+          "vietnamese": "ăn bánh mì",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "面包店",
+          "pinyin": "miàn bāo diàn",
+          "vietnamese": "tiệm bánh mì",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "面包和牛奶",
+          "pinyin": "miàn bāo hé niú nǎi",
+          "vietnamese": "bánh mì và sữa",
           "audio": {
             "status": "missing"
           }
@@ -595,9 +828,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我面包",
-          "pinyin": "wǒ miàn bāo",
-          "vietnamese": "Tôi bánh mì",
+          "hanzi": "我早上吃面包。",
+          "pinyin": "wǒ zǎo shàng chī miàn bāo.",
+          "vietnamese": "Buổi sáng tôi ăn bánh mì.",
           "audio": {
             "status": "missing"
           }
@@ -605,9 +838,9 @@
       ],
       "examples": [
         {
-          "hanzi": "面包",
-          "pinyin": "miàn bāo",
-          "vietnamese": "Bánh mì",
+          "hanzi": "新面包",
+          "pinyin": "xīn miàn bāo",
+          "vietnamese": "bánh mì mới ra lò",
           "audio": {
             "status": "missing"
           },
@@ -616,9 +849,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是面包。",
-          "pinyin": "zhè shì miàn bāo.",
-          "vietnamese": "Đây là bánh mì.",
+          "hanzi": "这个面包大，那个面包小。",
+          "pinyin": "zhè ge miàn bāo dà, nà ge miàn bāo xiǎo.",
+          "vietnamese": "Ổ bánh mì này to, ổ kia nhỏ.",
           "audio": {
             "status": "missing"
           },
@@ -627,9 +860,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学面包。",
-          "pinyin": "wǒ xiǎng xué miàn bāo.",
-          "vietnamese": "Tôi muốn học bánh mì.",
+          "hanzi": "早上我吃面包，喝牛奶，再去学校。",
+          "pinyin": "zǎo shàng wǒ chī miàn bāo, hē niú nǎi, zài qù xué xiào.",
+          "vietnamese": "Buổi sáng tôi ăn bánh mì, uống sữa rồi mới đến trường.",
           "audio": {
             "status": "missing"
           },
@@ -639,18 +872,15 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "miàn = Bánh mì",
       "components": [
         "面",
         "包"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "个"
+      "version": 1
     },
     {
       "senseId": "meat",
@@ -670,17 +900,40 @@
       "meaningVi": "Thịt",
       "meaningViShort": "Thịt",
       "hanViet": "nhục",
-      "hanVietNote": "Hán-Việt: nhục",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: nhục (như trong 'cốt nhục', 'nhục thể').",
       "level": "HSK 1",
       "topics": [
-        "food"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "肉",
-          "pinyin": "ròu",
-          "vietnamese": "Thịt",
+          "hanzi": "吃肉",
+          "pinyin": "chī ròu",
+          "vietnamese": "ăn thịt",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "买肉",
+          "pinyin": "mǎi ròu",
+          "vietnamese": "mua thịt",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "牛肉",
+          "pinyin": "niú ròu",
+          "vietnamese": "thịt bò",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "肉和菜",
+          "pinyin": "ròu hé cài",
+          "vietnamese": "thịt và rau",
           "audio": {
             "status": "missing"
           }
@@ -688,9 +941,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我肉",
-          "pinyin": "wǒ ròu",
-          "vietnamese": "Tôi thịt",
+          "hanzi": "我不吃肉。",
+          "pinyin": "wǒ bù chī ròu.",
+          "vietnamese": "Tôi không ăn thịt.",
           "audio": {
             "status": "missing"
           }
@@ -698,9 +951,9 @@
       ],
       "examples": [
         {
-          "hanzi": "肉",
-          "pinyin": "ròu",
-          "vietnamese": "Thịt",
+          "hanzi": "没有肉",
+          "pinyin": "méi yǒu ròu",
+          "vietnamese": "không có thịt",
           "audio": {
             "status": "missing"
           },
@@ -709,9 +962,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是肉。",
-          "pinyin": "zhè shì ròu.",
-          "vietnamese": "Đây là thịt.",
+          "hanzi": "哥哥爱吃肉，不爱吃菜。",
+          "pinyin": "gē ge ài chī ròu, bú ài chī cài.",
+          "vietnamese": "Anh trai thích ăn thịt, không thích ăn rau.",
           "audio": {
             "status": "missing"
           },
@@ -720,9 +973,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学肉。",
-          "pinyin": "wǒ xiǎng xué ròu.",
-          "vietnamese": "Tôi muốn học thịt.",
+          "hanzi": "商店里有肉、菜、水果和牛奶。",
+          "pinyin": "shāng diàn lǐ yǒu ròu, cài, shuǐ guǒ hé niú nǎi.",
+          "vietnamese": "Trong cửa hàng có thịt, rau, trái cây và sữa.",
           "audio": {
             "status": "missing"
           },
@@ -732,17 +985,14 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "ròu = Thịt",
       "components": [
         "肉"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "块"
+      "version": 1
     },
     {
       "senseId": "vegetable",
@@ -759,20 +1009,41 @@
         }
       },
       "posTag": "noun",
-      "meaningVi": "Rau / Món ăn",
-      "meaningViShort": "Rau / …",
-      "hanViet": "thái",
-      "hanVietNote": "Hán-Việt: thái",
-      "register": "colloquial",
+      "meaningVi": "Rau; món ăn",
+      "meaningViShort": "Rau",
       "level": "HSK 1",
       "topics": [
-        "food"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "菜",
-          "pinyin": "cài",
-          "vietnamese": "Rau / Món ăn",
+          "hanzi": "买菜",
+          "pinyin": "mǎi cài",
+          "vietnamese": "đi chợ mua thức ăn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "做菜",
+          "pinyin": "zuò cài",
+          "vietnamese": "nấu ăn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "吃菜",
+          "pinyin": "chī cài",
+          "vietnamese": "ăn thức ăn; ăn rau",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "菜和肉",
+          "pinyin": "cài hé ròu",
+          "vietnamese": "rau và thịt",
           "audio": {
             "status": "missing"
           }
@@ -780,9 +1051,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我菜",
-          "pinyin": "wǒ cài",
-          "vietnamese": "Tôi rau / món ăn",
+          "hanzi": "我去买菜。",
+          "pinyin": "wǒ qù mǎi cài.",
+          "vietnamese": "Tôi đi mua thức ăn.",
           "audio": {
             "status": "missing"
           }
@@ -790,9 +1061,9 @@
       ],
       "examples": [
         {
-          "hanzi": "菜",
-          "pinyin": "cài",
-          "vietnamese": "Rau / Món ăn",
+          "hanzi": "那个菜",
+          "pinyin": "nà ge cài",
+          "vietnamese": "món đó",
           "audio": {
             "status": "missing"
           },
@@ -801,9 +1072,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是菜。",
-          "pinyin": "zhè shì cài.",
-          "vietnamese": "Đây là rau / món ăn.",
+          "hanzi": "妈妈去商店买菜。",
+          "pinyin": "mā ma qù shāng diàn mǎi cài.",
+          "vietnamese": "Mẹ ra cửa hàng mua rau.",
           "audio": {
             "status": "missing"
           },
@@ -812,9 +1083,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学菜。",
-          "pinyin": "wǒ xiǎng xué cài.",
-          "vietnamese": "Tôi muốn học rau / món ăn.",
+          "hanzi": "哥哥爱做菜，我爱吃菜。",
+          "pinyin": "gē ge ài zuò cài, wǒ ài chī cài.",
+          "vietnamese": "Anh trai thích nấu ăn, còn tôi thích ăn.",
           "audio": {
             "status": "missing"
           },
@@ -824,17 +1095,14 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "cài = Rau / Món ăn",
       "components": [
         "菜"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "盘"
+      "version": 1
     },
     {
       "senseId": "fruit",
@@ -851,20 +1119,43 @@
         }
       },
       "posTag": "noun",
-      "meaningVi": "Trái cây",
-      "meaningViShort": "Trái c…",
+      "meaningVi": "Trái cây; hoa quả",
+      "meaningViShort": "Trái cây",
       "hanViet": "thủy quả",
-      "hanVietNote": "Hán-Việt: thủy quả",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: thủy quả (ít dùng; thường nói 'trái cây', 'hoa quả').",
       "level": "HSK 1",
       "topics": [
-        "food"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "水果",
-          "pinyin": "shuǐ guǒ",
-          "vietnamese": "Trái cây",
+          "hanzi": "买水果",
+          "pinyin": "mǎi shuǐ guǒ",
+          "vietnamese": "mua trái cây",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "吃水果",
+          "pinyin": "chī shuǐ guǒ",
+          "vietnamese": "ăn trái cây",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "水果店",
+          "pinyin": "shuǐ guǒ diàn",
+          "vietnamese": "cửa hàng trái cây",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "水果和牛奶",
+          "pinyin": "shuǐ guǒ hé niú nǎi",
+          "vietnamese": "trái cây và sữa",
           "audio": {
             "status": "missing"
           }
@@ -872,9 +1163,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我水果",
-          "pinyin": "wǒ shuǐ guǒ",
-          "vietnamese": "Tôi trái cây",
+          "hanzi": "我爱吃水果。",
+          "pinyin": "wǒ ài chī shuǐ guǒ.",
+          "vietnamese": "Tôi thích ăn trái cây.",
           "audio": {
             "status": "missing"
           }
@@ -882,9 +1173,9 @@
       ],
       "examples": [
         {
-          "hanzi": "水果",
-          "pinyin": "shuǐ guǒ",
-          "vietnamese": "Trái cây",
+          "hanzi": "多吃水果",
+          "pinyin": "duō chī shuǐ guǒ",
+          "vietnamese": "ăn nhiều trái cây",
           "audio": {
             "status": "missing"
           },
@@ -893,9 +1184,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是水果。",
-          "pinyin": "zhè shì shuǐ guǒ.",
-          "vietnamese": "Đây là trái cây.",
+          "hanzi": "苹果和香蕉是水果。",
+          "pinyin": "píng guǒ hé xiāng jiāo shì shuǐ guǒ.",
+          "vietnamese": "Táo và chuối đều là trái cây.",
           "audio": {
             "status": "missing"
           },
@@ -904,9 +1195,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学水果。",
-          "pinyin": "wǒ xiǎng xué shuǐ guǒ.",
-          "vietnamese": "Tôi muốn học trái cây.",
+          "hanzi": "我家有苹果和香蕉，你想吃什么水果？",
+          "pinyin": "wǒ jiā yǒu píng guǒ hé xiāng jiāo, nǐ xiǎng chī shén me shuǐ guǒ?",
+          "vietnamese": "Nhà tôi có táo và chuối, bạn muốn ăn loại trái cây nào?",
           "audio": {
             "status": "missing"
           },
@@ -916,18 +1207,15 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "shuǐ = Trái cây",
       "components": [
         "水",
         "果"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "个"
+      "version": 1
     },
     {
       "senseId": "apple",
@@ -944,20 +1232,42 @@
         }
       },
       "posTag": "noun",
-      "meaningVi": "Táo",
-      "meaningViShort": "Táo",
-      "hanViet": "bình quả",
-      "hanVietNote": "Hán-Việt: bình quả",
-      "register": "colloquial",
+      "measureWord": "个",
+      "meaningVi": "Táo tây; quả táo",
+      "meaningViShort": "Quả táo",
       "level": "HSK 1",
       "topics": [
-        "food"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "苹果",
-          "pinyin": "píng guǒ",
-          "vietnamese": "Táo",
+          "hanzi": "吃苹果",
+          "pinyin": "chī píng guǒ",
+          "vietnamese": "ăn táo",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "买苹果",
+          "pinyin": "mǎi píng guǒ",
+          "vietnamese": "mua táo",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "红苹果",
+          "pinyin": "hóng píng guǒ",
+          "vietnamese": "táo đỏ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "一个苹果",
+          "pinyin": "yí gè píng guǒ",
+          "vietnamese": "một quả táo",
           "audio": {
             "status": "missing"
           }
@@ -965,9 +1275,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我苹果",
-          "pinyin": "wǒ píng guǒ",
-          "vietnamese": "Tôi táo",
+          "hanzi": "我想买苹果。",
+          "pinyin": "wǒ xiǎng mǎi píng guǒ.",
+          "vietnamese": "Tôi muốn mua táo.",
           "audio": {
             "status": "missing"
           }
@@ -975,9 +1285,9 @@
       ],
       "examples": [
         {
-          "hanzi": "苹果",
-          "pinyin": "píng guǒ",
-          "vietnamese": "Táo",
+          "hanzi": "大苹果",
+          "pinyin": "dà píng guǒ",
+          "vietnamese": "quả táo to",
           "audio": {
             "status": "missing"
           },
@@ -986,9 +1296,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是苹果。",
-          "pinyin": "zhè shì píng guǒ.",
-          "vietnamese": "Đây là táo.",
+          "hanzi": "我想买一个苹果。",
+          "pinyin": "wǒ xiǎng mǎi yí gè píng guǒ.",
+          "vietnamese": "Tôi muốn mua một quả táo.",
           "audio": {
             "status": "missing"
           },
@@ -997,9 +1307,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学苹果。",
-          "pinyin": "wǒ xiǎng xué píng guǒ.",
-          "vietnamese": "Tôi muốn học táo.",
+          "hanzi": "桌子上有苹果和香蕉，你想吃哪个？",
+          "pinyin": "zhuō zi shàng yǒu píng guǒ hé xiāng jiāo, nǐ xiǎng chī nǎ gè?",
+          "vietnamese": "Trên bàn có táo và chuối, bạn muốn ăn quả nào?",
           "audio": {
             "status": "missing"
           },
@@ -1009,18 +1319,15 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "píng = Táo",
       "components": [
         "苹",
         "果"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "个"
+      "version": 1
     },
     {
       "senseId": "banana",
@@ -1037,20 +1344,42 @@
         }
       },
       "posTag": "noun",
+      "measureWord": "个",
       "meaningVi": "Chuối",
       "meaningViShort": "Chuối",
-      "hanViet": "hương tiêu",
-      "hanVietNote": "Hán-Việt: hương tiêu",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
-        "food"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "香蕉",
-          "pinyin": "xiāng jiāo",
-          "vietnamese": "Chuối",
+          "hanzi": "吃香蕉",
+          "pinyin": "chī xiāng jiāo",
+          "vietnamese": "ăn chuối",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "买香蕉",
+          "pinyin": "mǎi xiāng jiāo",
+          "vietnamese": "mua chuối",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "香蕉和苹果",
+          "pinyin": "xiāng jiāo hé píng guǒ",
+          "vietnamese": "chuối và táo",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "一个香蕉",
+          "pinyin": "yí gè xiāng jiāo",
+          "vietnamese": "một quả chuối",
           "audio": {
             "status": "missing"
           }
@@ -1058,9 +1387,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我香蕉",
-          "pinyin": "wǒ xiāng jiāo",
-          "vietnamese": "Tôi chuối",
+          "hanzi": "我爱吃香蕉。",
+          "pinyin": "wǒ ài chī xiāng jiāo.",
+          "vietnamese": "Tôi thích ăn chuối.",
           "audio": {
             "status": "missing"
           }
@@ -1068,9 +1397,9 @@
       ],
       "examples": [
         {
-          "hanzi": "香蕉",
-          "pinyin": "xiāng jiāo",
-          "vietnamese": "Chuối",
+          "hanzi": "那个香蕉",
+          "pinyin": "nà ge xiāng jiāo",
+          "vietnamese": "quả chuối kia",
           "audio": {
             "status": "missing"
           },
@@ -1079,9 +1408,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是香蕉。",
-          "pinyin": "zhè shì xiāng jiāo.",
-          "vietnamese": "Đây là chuối.",
+          "hanzi": "妹妹爱吃香蕉。",
+          "pinyin": "mèi mei ài chī xiāng jiāo.",
+          "vietnamese": "Em gái thích ăn chuối.",
           "audio": {
             "status": "missing"
           },
@@ -1090,9 +1419,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学香蕉。",
-          "pinyin": "wǒ xiǎng xué xiāng jiāo.",
-          "vietnamese": "Tôi muốn học chuối.",
+          "hanzi": "我家有苹果，没有香蕉，我去商店买。",
+          "pinyin": "wǒ jiā yǒu píng guǒ, méi yǒu xiāng jiāo, wǒ qù shāng diàn mǎi.",
+          "vietnamese": "Nhà tôi có táo mà không có chuối, tôi đi cửa hàng mua.",
           "audio": {
             "status": "missing"
           },
@@ -1102,18 +1431,15 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "xiāng = Chuối",
       "components": [
         "香",
         "蕉"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "根"
+      "version": 1
     },
     {
       "senseId": "water",
@@ -1133,17 +1459,40 @@
       "meaningVi": "Nước",
       "meaningViShort": "Nước",
       "hanViet": "thủy",
-      "hanVietNote": "Hán-Việt: thủy",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: thủy (như trong 'thủy điện', 'thủy triều').",
       "level": "HSK 1",
       "topics": [
-        "drink"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "水",
-          "pinyin": "shuǐ",
-          "vietnamese": "Nước",
+          "hanzi": "喝水",
+          "pinyin": "hē shuǐ",
+          "vietnamese": "uống nước",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "热水",
+          "pinyin": "rè shuǐ",
+          "vietnamese": "nước nóng",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "冷水",
+          "pinyin": "lěng shuǐ",
+          "vietnamese": "nước lạnh",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "买水",
+          "pinyin": "mǎi shuǐ",
+          "vietnamese": "mua nước",
           "audio": {
             "status": "missing"
           }
@@ -1151,9 +1500,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "我水",
-          "pinyin": "wǒ shuǐ",
-          "vietnamese": "Tôi nước",
+          "hanzi": "我想喝水。",
+          "pinyin": "wǒ xiǎng hē shuǐ.",
+          "vietnamese": "Tôi muốn uống nước.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我要冷水。",
+          "pinyin": "wǒ yào lěng shuǐ.",
+          "vietnamese": "Cho tôi nước lạnh.",
           "audio": {
             "status": "missing"
           }
@@ -1161,9 +1518,9 @@
       ],
       "examples": [
         {
-          "hanzi": "水",
-          "pinyin": "shuǐ",
-          "vietnamese": "Nước",
+          "hanzi": "有水",
+          "pinyin": "yǒu shuǐ",
+          "vietnamese": "có nước",
           "audio": {
             "status": "missing"
           },
@@ -1172,9 +1529,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是水。",
-          "pinyin": "zhè shì shuǐ.",
-          "vietnamese": "Đây là nước.",
+          "hanzi": "孩子想喝水。",
+          "pinyin": "hái zi xiǎng hē shuǐ.",
+          "vietnamese": "Đứa trẻ muốn uống nước.",
           "audio": {
             "status": "missing"
           },
@@ -1183,9 +1540,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学水。",
-          "pinyin": "wǒ xiǎng xué shuǐ.",
-          "vietnamese": "Tôi muốn học nước.",
+          "hanzi": "天气热，我们去商店买水。",
+          "pinyin": "tiān qì rè, wǒ men qù shāng diàn mǎi shuǐ.",
+          "vietnamese": "Trời nóng, chúng ta ra cửa hàng mua nước nhé.",
           "audio": {
             "status": "missing"
           },
@@ -1195,17 +1552,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "shuǐ = Nước",
+      "mnemonicVi": "Chữ 水 giống dòng nước đang chảy; khi làm bộ thủ ở bên trái, nó thu gọn thành ba chấm (氵).",
       "components": [
         "水"
       ],
-      "radicals": [],
-      "relatedWords": [],
+      "radicals": [
+        "水"
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "杯"
+      "version": 1
     },
     {
       "senseId": "tea",
@@ -1225,17 +1582,40 @@
       "meaningVi": "Trà",
       "meaningViShort": "Trà",
       "hanViet": "trà",
-      "hanVietNote": "Hán-Việt: trà",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: trà (như trong 'trà đạo').",
       "level": "HSK 1",
       "topics": [
-        "drink"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "茶",
-          "pinyin": "chá",
-          "vietnamese": "Trà",
+          "hanzi": "喝茶",
+          "pinyin": "hē chá",
+          "vietnamese": "uống trà",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "热茶",
+          "pinyin": "rè chá",
+          "vietnamese": "trà nóng",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "红茶",
+          "pinyin": "hóng chá",
+          "vietnamese": "trà đen",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "买茶",
+          "pinyin": "mǎi chá",
+          "vietnamese": "mua trà",
           "audio": {
             "status": "missing"
           }
@@ -1243,9 +1623,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我茶",
-          "pinyin": "wǒ chá",
-          "vietnamese": "Tôi trà",
+          "hanzi": "我想喝茶。",
+          "pinyin": "wǒ xiǎng hē chá.",
+          "vietnamese": "Tôi muốn uống trà.",
           "audio": {
             "status": "missing"
           }
@@ -1253,9 +1633,9 @@
       ],
       "examples": [
         {
-          "hanzi": "茶",
-          "pinyin": "chá",
-          "vietnamese": "Trà",
+          "hanzi": "好茶",
+          "pinyin": "hǎo chá",
+          "vietnamese": "trà ngon",
           "audio": {
             "status": "missing"
           },
@@ -1264,9 +1644,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是茶。",
-          "pinyin": "zhè shì chá.",
-          "vietnamese": "Đây là trà.",
+          "hanzi": "爸爸早上喝茶，不喝咖啡。",
+          "pinyin": "bà ba zǎo shàng hē chá, bù hē kā fēi.",
+          "vietnamese": "Buổi sáng bố uống trà, không uống cà phê.",
           "audio": {
             "status": "missing"
           },
@@ -1275,9 +1655,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学茶。",
-          "pinyin": "wǒ xiǎng xué chá.",
-          "vietnamese": "Tôi muốn học trà.",
+          "hanzi": "朋友来我家，我们一起喝茶。",
+          "pinyin": "péng yǒu lái wǒ jiā, wǒ men yì qǐ hē chá.",
+          "vietnamese": "Bạn đến nhà tôi, chúng tôi cùng uống trà.",
           "audio": {
             "status": "missing"
           },
@@ -1287,17 +1667,15 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "chá = Trà",
+      "mnemonicVi": "Âm đọc chá gần với 'trà' trong tiếng Việt, rất dễ nhớ.",
       "components": [
         "茶"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "杯"
+      "version": 1
     },
     {
       "senseId": "coffee",
@@ -1316,18 +1694,39 @@
       "posTag": "noun",
       "meaningVi": "Cà phê",
       "meaningViShort": "Cà phê",
-      "hanViet": "ca phê",
-      "hanVietNote": "Hán-Việt: ca phê",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
-        "drink"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "咖啡",
-          "pinyin": "kā fēi",
-          "vietnamese": "Cà phê",
+          "hanzi": "喝咖啡",
+          "pinyin": "hē kā fēi",
+          "vietnamese": "uống cà phê",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "热咖啡",
+          "pinyin": "rè kā fēi",
+          "vietnamese": "cà phê nóng",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "买咖啡",
+          "pinyin": "mǎi kā fēi",
+          "vietnamese": "mua cà phê",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "咖啡店",
+          "pinyin": "kā fēi diàn",
+          "vietnamese": "quán cà phê",
           "audio": {
             "status": "missing"
           }
@@ -1335,9 +1734,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我咖啡",
-          "pinyin": "wǒ kā fēi",
-          "vietnamese": "Tôi cà phê",
+          "hanzi": "我想喝咖啡。",
+          "pinyin": "wǒ xiǎng hē kā fēi.",
+          "vietnamese": "Tôi muốn uống cà phê.",
           "audio": {
             "status": "missing"
           }
@@ -1345,9 +1744,9 @@
       ],
       "examples": [
         {
-          "hanzi": "咖啡",
-          "pinyin": "kā fēi",
-          "vietnamese": "Cà phê",
+          "hanzi": "冷咖啡",
+          "pinyin": "lěng kā fēi",
+          "vietnamese": "cà phê lạnh",
           "audio": {
             "status": "missing"
           },
@@ -1356,9 +1755,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是咖啡。",
-          "pinyin": "zhè shì kā fēi.",
-          "vietnamese": "Đây là cà phê.",
+          "hanzi": "我晚上不喝咖啡。",
+          "pinyin": "wǒ wǎn shàng bù hē kā fēi.",
+          "vietnamese": "Buổi tối tôi không uống cà phê.",
           "audio": {
             "status": "missing"
           },
@@ -1367,9 +1766,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学咖啡。",
-          "pinyin": "wǒ xiǎng xué kā fēi.",
-          "vietnamese": "Tôi muốn học cà phê.",
+          "hanzi": "学校里有一家咖啡店，我们去那里喝咖啡。",
+          "pinyin": "xué xiào lǐ yǒu yì jiā kā fēi diàn, wǒ men qù nà lǐ hē kā fēi.",
+          "vietnamese": "Trong trường có một quán cà phê, chúng ta đến đó uống cà phê nhé.",
           "audio": {
             "status": "missing"
           },
@@ -1379,18 +1778,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "kā = Cà phê",
+      "mnemonicVi": "kā fēi đọc gần giống 'cà phê' vì cả hai đều mượn từ chữ coffee/café của phương Tây.",
       "components": [
         "咖",
         "啡"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "杯"
+      "version": 1
     },
     {
       "senseId": "milk",
@@ -1407,20 +1804,41 @@
         }
       },
       "posTag": "noun",
-      "meaningVi": "Sữa",
+      "meaningVi": "Sữa bò; sữa",
       "meaningViShort": "Sữa",
-      "hanViet": "ngưu nhứ",
-      "hanVietNote": "Hán-Việt: ngưu nhứ",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
-        "drink"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "牛奶",
-          "pinyin": "niú nǎi",
-          "vietnamese": "Sữa",
+          "hanzi": "喝牛奶",
+          "pinyin": "hē niú nǎi",
+          "vietnamese": "uống sữa",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "买牛奶",
+          "pinyin": "mǎi niú nǎi",
+          "vietnamese": "mua sữa",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "热牛奶",
+          "pinyin": "rè niú nǎi",
+          "vietnamese": "sữa nóng",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "牛奶和面包",
+          "pinyin": "niú nǎi hé miàn bāo",
+          "vietnamese": "sữa và bánh mì",
           "audio": {
             "status": "missing"
           }
@@ -1428,9 +1846,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我牛奶",
-          "pinyin": "wǒ niú nǎi",
-          "vietnamese": "Tôi sữa",
+          "hanzi": "我早上喝牛奶。",
+          "pinyin": "wǒ zǎo shàng hē niú nǎi.",
+          "vietnamese": "Buổi sáng tôi uống sữa.",
           "audio": {
             "status": "missing"
           }
@@ -1438,9 +1856,9 @@
       ],
       "examples": [
         {
-          "hanzi": "牛奶",
-          "pinyin": "niú nǎi",
-          "vietnamese": "Sữa",
+          "hanzi": "热牛奶",
+          "pinyin": "rè niú nǎi",
+          "vietnamese": "sữa nóng",
           "audio": {
             "status": "missing"
           },
@@ -1449,9 +1867,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是牛奶。",
-          "pinyin": "zhè shì niú nǎi.",
-          "vietnamese": "Đây là sữa.",
+          "hanzi": "孩子早上喝牛奶。",
+          "pinyin": "hái zi zǎo shàng hē niú nǎi.",
+          "vietnamese": "Trẻ con buổi sáng uống sữa.",
           "audio": {
             "status": "missing"
           },
@@ -1460,9 +1878,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学牛奶。",
-          "pinyin": "wǒ xiǎng xué niú nǎi.",
-          "vietnamese": "Tôi muốn học sữa.",
+          "hanzi": "家里没有牛奶，我去商店买。",
+          "pinyin": "jiā lǐ méi yǒu niú nǎi, wǒ qù shāng diàn mǎi.",
+          "vietnamese": "Trong nhà hết sữa, tôi đi cửa hàng mua.",
           "audio": {
             "status": "missing"
           },
@@ -1472,18 +1890,15 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "niú = Sữa",
       "components": [
         "牛",
         "奶"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "瓶"
+      "version": 1
     },
     {
       "senseId": "beer",
@@ -1502,18 +1917,39 @@
       "posTag": "noun",
       "meaningVi": "Bia",
       "meaningViShort": "Bia",
-      "hanViet": "bê rượu",
-      "hanVietNote": "Hán-Việt: bê rượu",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
-        "drink"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "啤酒",
-          "pinyin": "pí jiǔ",
-          "vietnamese": "Bia",
+          "hanzi": "喝啤酒",
+          "pinyin": "hē pí jiǔ",
+          "vietnamese": "uống bia",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "买啤酒",
+          "pinyin": "mǎi pí jiǔ",
+          "vietnamese": "mua bia",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "冷啤酒",
+          "pinyin": "lěng pí jiǔ",
+          "vietnamese": "bia lạnh",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "红酒和啤酒",
+          "pinyin": "hóng jiǔ hé pí jiǔ",
+          "vietnamese": "rượu vang đỏ và bia",
           "audio": {
             "status": "missing"
           }
@@ -1521,9 +1957,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我啤酒",
-          "pinyin": "wǒ pí jiǔ",
-          "vietnamese": "Tôi bia",
+          "hanzi": "我不喝啤酒。",
+          "pinyin": "wǒ bù hē pí jiǔ.",
+          "vietnamese": "Tôi không uống bia.",
           "audio": {
             "status": "missing"
           }
@@ -1531,9 +1967,9 @@
       ],
       "examples": [
         {
-          "hanzi": "啤酒",
-          "pinyin": "pí jiǔ",
-          "vietnamese": "Bia",
+          "hanzi": "冷啤酒",
+          "pinyin": "lěng pí jiǔ",
+          "vietnamese": "bia lạnh",
           "audio": {
             "status": "missing"
           },
@@ -1542,9 +1978,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是啤酒。",
-          "pinyin": "zhè shì pí jiǔ.",
-          "vietnamese": "Đây là bia.",
+          "hanzi": "爸爸晚上爱喝啤酒。",
+          "pinyin": "bà ba wǎn shàng ài hē pí jiǔ.",
+          "vietnamese": "Buổi tối bố thích uống bia.",
           "audio": {
             "status": "missing"
           },
@@ -1553,9 +1989,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学啤酒。",
-          "pinyin": "wǒ xiǎng xué pí jiǔ.",
-          "vietnamese": "Tôi muốn học bia.",
+          "hanzi": "这家饭店有啤酒，没有红酒。",
+          "pinyin": "zhè jiā fàn diàn yǒu pí jiǔ, méi yǒu hóng jiǔ.",
+          "vietnamese": "Nhà hàng này có bia nhưng không có rượu vang đỏ.",
           "audio": {
             "status": "missing"
           },
@@ -1565,18 +2001,15 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "pí = Bia",
       "components": [
         "啤",
         "酒"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "瓶"
+      "version": 1
     },
     {
       "senseId": "wine",
@@ -1593,20 +2026,35 @@
         }
       },
       "posTag": "noun",
-      "meaningVi": "Rượu vang",
-      "meaningViShort": "Rượu v…",
-      "hanViet": "hồng rượu",
-      "hanVietNote": "Hán-Việt: hồng rượu",
-      "register": "colloquial",
+      "meaningVi": "Rượu vang đỏ",
+      "meaningViShort": "Rượu vang",
+      "hanViet": "hồng tửu",
+      "hanVietNote": "Hán-Việt: hồng tửu (ít dùng; thường nói 'rượu vang đỏ').",
       "level": "HSK 1",
       "topics": [
-        "drink"
+        "food-drink"
       ],
       "collocations": [
         {
-          "hanzi": "红酒",
-          "pinyin": "hóng jiǔ",
-          "vietnamese": "Rượu vang",
+          "hanzi": "喝红酒",
+          "pinyin": "hē hóng jiǔ",
+          "vietnamese": "uống rượu vang đỏ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "买红酒",
+          "pinyin": "mǎi hóng jiǔ",
+          "vietnamese": "mua rượu vang đỏ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "牛肉和红酒",
+          "pinyin": "niú ròu hé hóng jiǔ",
+          "vietnamese": "thịt bò và rượu vang đỏ",
           "audio": {
             "status": "missing"
           }
@@ -1614,9 +2062,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我红酒",
-          "pinyin": "wǒ hóng jiǔ",
-          "vietnamese": "Tôi rượu vang",
+          "hanzi": "我想喝红酒。",
+          "pinyin": "wǒ xiǎng hē hóng jiǔ.",
+          "vietnamese": "Tôi muốn uống rượu vang đỏ.",
           "audio": {
             "status": "missing"
           }
@@ -1624,9 +2072,9 @@
       ],
       "examples": [
         {
-          "hanzi": "红酒",
-          "pinyin": "hóng jiǔ",
-          "vietnamese": "Rượu vang",
+          "hanzi": "好红酒",
+          "pinyin": "hǎo hóng jiǔ",
+          "vietnamese": "rượu vang đỏ ngon",
           "audio": {
             "status": "missing"
           },
@@ -1635,9 +2083,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是红酒。",
-          "pinyin": "zhè shì hóng jiǔ.",
-          "vietnamese": "Đây là rượu vang.",
+          "hanzi": "哥哥不喝啤酒，爱喝红酒。",
+          "pinyin": "gē ge bù hē pí jiǔ, ài hē hóng jiǔ.",
+          "vietnamese": "Anh trai không uống bia, thích uống rượu vang đỏ.",
           "audio": {
             "status": "missing"
           },
@@ -1646,9 +2094,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学红酒。",
-          "pinyin": "wǒ xiǎng xué hóng jiǔ.",
-          "vietnamese": "Tôi muốn học rượu vang.",
+          "hanzi": "爸爸说红酒贵，我们喝茶。",
+          "pinyin": "bà ba shuō hóng jiǔ guì, wǒ men hē chá.",
+          "vietnamese": "Bố bảo rượu vang đỏ đắt, chúng ta uống trà thôi.",
           "audio": {
             "status": "missing"
           },
@@ -1658,18 +2106,15 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "hóng = Rượu vang",
       "components": [
         "红",
         "酒"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
-      "version": 1,
-      "measureWord": "瓶"
+      "version": 1
     },
     {
       "senseId": "hot",
@@ -1685,21 +2130,45 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Nóng",
+      "posTag": "adjective",
+      "meaningVi": "Nóng; nóng bức",
       "meaningViShort": "Nóng",
       "hanViet": "nhiệt",
-      "hanVietNote": "Hán-Việt: nhiệt",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: nhiệt (như trong 'nhiệt độ', 'nhiệt đới').",
       "level": "HSK 1",
       "topics": [
-        "weather"
+        "weather",
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "热",
-          "pinyin": "rè",
-          "vietnamese": "Nóng",
+          "hanzi": "天气热",
+          "pinyin": "tiān qì rè",
+          "vietnamese": "trời nóng",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "热水",
+          "pinyin": "rè shuǐ",
+          "vietnamese": "nước nóng",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "热茶",
+          "pinyin": "rè chá",
+          "vietnamese": "trà nóng",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "热饭",
+          "pinyin": "rè fàn",
+          "vietnamese": "cơm nóng",
           "audio": {
             "status": "missing"
           }
@@ -1707,9 +2176,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "我热",
-          "pinyin": "wǒ rè",
-          "vietnamese": "Tôi nóng",
+          "hanzi": "我热，想喝冷水。",
+          "pinyin": "wǒ rè, xiǎng hē lěng shuǐ.",
+          "vietnamese": "Tôi nóng, muốn uống nước lạnh.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "水太热。",
+          "pinyin": "shuǐ tài rè.",
+          "vietnamese": "Nước nóng quá.",
           "audio": {
             "status": "missing"
           }
@@ -1717,9 +2194,9 @@
       ],
       "examples": [
         {
-          "hanzi": "热",
-          "pinyin": "rè",
-          "vietnamese": "Nóng",
+          "hanzi": "太热",
+          "pinyin": "tài rè",
+          "vietnamese": "nóng quá",
           "audio": {
             "status": "missing"
           },
@@ -1728,9 +2205,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是热。",
-          "pinyin": "zhè shì rè.",
-          "vietnamese": "Đây là nóng.",
+          "hanzi": "今天天气热。",
+          "pinyin": "jīn tiān tiān qì rè.",
+          "vietnamese": "Hôm nay trời nóng.",
           "audio": {
             "status": "missing"
           },
@@ -1739,9 +2216,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学热。",
-          "pinyin": "wǒ xiǎng xué rè.",
-          "vietnamese": "Tôi muốn học nóng.",
+          "hanzi": "孩子说房间里热，我去开窗户。",
+          "pinyin": "hái zi shuō fáng jiān lǐ rè, wǒ qù kāi chuāng hù.",
+          "vietnamese": "Đứa trẻ bảo trong phòng nóng, tôi đi mở cửa sổ.",
           "audio": {
             "status": "missing"
           },
@@ -1751,12 +2228,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "rè = Nóng",
       "components": [
         "热"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "cold",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -1776,21 +2257,45 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Lạnh",
+      "posTag": "adjective",
+      "meaningVi": "Lạnh; rét",
       "meaningViShort": "Lạnh",
       "hanViet": "lãnh",
-      "hanVietNote": "Hán-Việt: lãnh",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: lãnh (như trong 'lãnh đạm').",
       "level": "HSK 1",
       "topics": [
-        "weather"
+        "weather",
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "冷",
-          "pinyin": "lěng",
-          "vietnamese": "Lạnh",
+          "hanzi": "天气冷",
+          "pinyin": "tiān qì lěng",
+          "vietnamese": "trời lạnh",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "冷水",
+          "pinyin": "lěng shuǐ",
+          "vietnamese": "nước lạnh",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "冷风",
+          "pinyin": "lěng fēng",
+          "vietnamese": "gió lạnh",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "太冷",
+          "pinyin": "tài lěng",
+          "vietnamese": "lạnh quá",
           "audio": {
             "status": "missing"
           }
@@ -1798,9 +2303,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我冷",
-          "pinyin": "wǒ lěng",
-          "vietnamese": "Tôi lạnh",
+          "hanzi": "我有点冷。",
+          "pinyin": "wǒ yǒu diǎn lěng.",
+          "vietnamese": "Tôi hơi lạnh.",
           "audio": {
             "status": "missing"
           }
@@ -1808,9 +2313,9 @@
       ],
       "examples": [
         {
-          "hanzi": "冷",
-          "pinyin": "lěng",
-          "vietnamese": "Lạnh",
+          "hanzi": "不冷",
+          "pinyin": "bù lěng",
+          "vietnamese": "không lạnh",
           "audio": {
             "status": "missing"
           },
@@ -1819,9 +2324,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是冷。",
-          "pinyin": "zhè shì lěng.",
-          "vietnamese": "Đây là lạnh.",
+          "hanzi": "昨天不冷，今天冷。",
+          "pinyin": "zuó tiān bù lěng, jīn tiān lěng.",
+          "vietnamese": "Hôm qua không lạnh, hôm nay thì lạnh.",
           "audio": {
             "status": "missing"
           },
@@ -1830,9 +2335,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学冷。",
-          "pinyin": "wǒ xiǎng xué lěng.",
-          "vietnamese": "Tôi muốn học lạnh.",
+          "hanzi": "晚上天气冷，我们早点回家。",
+          "pinyin": "wǎn shàng tiān qì lěng, wǒ men zǎo diǎn huí jiā.",
+          "vietnamese": "Buổi tối trời lạnh, chúng ta về nhà sớm một chút nhé.",
           "audio": {
             "status": "missing"
           },
@@ -1842,12 +2347,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "lěng = Lạnh",
       "components": [
         "冷"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "hot",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -1867,21 +2376,35 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Ấm áp",
+      "posTag": "adjective",
+      "meaningVi": "Ấm; ấm áp",
       "meaningViShort": "Ấm áp",
-      "hanViet": "noan hòa",
-      "hanVietNote": "Hán-Việt: noan hòa",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
-        "weather"
+        "weather",
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "暖和",
-          "pinyin": "nuǎn huo",
-          "vietnamese": "Ấm áp",
+          "hanzi": "天气暖和",
+          "pinyin": "tiān qì nuǎn huo",
+          "vietnamese": "thời tiết ấm",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "房间暖和",
+          "pinyin": "fáng jiān nuǎn huo",
+          "vietnamese": "phòng ấm",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "不暖和",
+          "pinyin": "bù nuǎn huo",
+          "vietnamese": "không ấm",
           "audio": {
             "status": "missing"
           }
@@ -1889,9 +2412,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我暖和",
-          "pinyin": "wǒ nuǎn huo",
-          "vietnamese": "Tôi ấm áp",
+          "hanzi": "这里暖和。",
+          "pinyin": "zhè lǐ nuǎn huo.",
+          "vietnamese": "Ở đây ấm.",
           "audio": {
             "status": "missing"
           }
@@ -1899,9 +2422,9 @@
       ],
       "examples": [
         {
-          "hanzi": "暖和",
-          "pinyin": "nuǎn huo",
-          "vietnamese": "Ấm áp",
+          "hanzi": "不暖和",
+          "pinyin": "bù nuǎn huo",
+          "vietnamese": "không ấm",
           "audio": {
             "status": "missing"
           },
@@ -1910,9 +2433,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是暖和。",
-          "pinyin": "zhè shì nuǎn huo.",
-          "vietnamese": "Đây là ấm áp.",
+          "hanzi": "这个房间暖和。",
+          "pinyin": "zhè ge fáng jiān nuǎn huo.",
+          "vietnamese": "Phòng này ấm.",
           "audio": {
             "status": "missing"
           },
@@ -1921,9 +2444,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学暖和。",
-          "pinyin": "wǒ xiǎng xué nuǎn huo.",
-          "vietnamese": "Tôi muốn học ấm áp.",
+          "hanzi": "昨天冷，今天暖和，我们去走一走。",
+          "pinyin": "zuó tiān lěng, jīn tiān nuǎn huo, wǒ men qù zǒu yi zǒu.",
+          "vietnamese": "Hôm qua lạnh, hôm nay ấm, chúng ta đi dạo một chút nhé.",
           "audio": {
             "status": "missing"
           },
@@ -1933,13 +2456,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "nuǎn = Ấm áp",
       "components": [
         "暖",
         "和"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "cool",
+          "relation": "confusable"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -1950,7 +2477,7 @@
       "headword": "凉快",
       "headwordTrad": "涼快",
       "pinyin": "liáng kuai",
-      "pinyinNumeric": "liang2 kuai4",
+      "pinyinNumeric": "liang2 kuai5",
       "audio": {
         "normal": {
           "status": "missing"
@@ -1959,21 +2486,35 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Mát mẻ",
+      "posTag": "adjective",
+      "meaningVi": "Mát; mát mẻ",
       "meaningViShort": "Mát mẻ",
-      "hanViet": "lương khoái",
-      "hanVietNote": "Hán-Việt: lương khoái",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
-        "weather"
+        "weather",
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "凉快",
-          "pinyin": "liáng kuai",
-          "vietnamese": "Mát mẻ",
+          "hanzi": "天气凉快",
+          "pinyin": "tiān qì liáng kuai",
+          "vietnamese": "thời tiết mát",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "房间凉快",
+          "pinyin": "fáng jiān liáng kuai",
+          "vietnamese": "phòng mát",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "凉快一点",
+          "pinyin": "liáng kuai yì diǎn",
+          "vietnamese": "mát hơn một chút",
           "audio": {
             "status": "missing"
           }
@@ -1981,9 +2522,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我凉快",
-          "pinyin": "wǒ liáng kuai",
-          "vietnamese": "Tôi mát mẻ",
+          "hanzi": "这里凉快。",
+          "pinyin": "zhè lǐ liáng kuai.",
+          "vietnamese": "Ở đây mát.",
           "audio": {
             "status": "missing"
           }
@@ -1991,9 +2532,9 @@
       ],
       "examples": [
         {
-          "hanzi": "凉快",
-          "pinyin": "liáng kuai",
-          "vietnamese": "Mát mẻ",
+          "hanzi": "不凉快",
+          "pinyin": "bù liáng kuai",
+          "vietnamese": "không mát",
           "audio": {
             "status": "missing"
           },
@@ -2002,9 +2543,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是凉快。",
-          "pinyin": "zhè shì liáng kuai.",
-          "vietnamese": "Đây là mát mẻ.",
+          "hanzi": "下雨以后天气凉快。",
+          "pinyin": "xià yǔ yǐ hòu tiān qì liáng kuai.",
+          "vietnamese": "Sau khi mưa thì trời mát.",
           "audio": {
             "status": "missing"
           },
@@ -2013,9 +2554,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学凉快。",
-          "pinyin": "wǒ xiǎng xué liáng kuai.",
-          "vietnamese": "Tôi muốn học mát mẻ.",
+          "hanzi": "窗户开着，房间里有风，坐着凉快。",
+          "pinyin": "chuāng hù kāi zhe, fáng jiān lǐ yǒu fēng, zuò zhe liáng kuai.",
+          "vietnamese": "Cửa sổ mở, trong phòng có gió, ngồi rất mát.",
           "audio": {
             "status": "missing"
           },
@@ -2025,13 +2566,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "liáng = Mát mẻ",
       "components": [
         "凉",
         "快"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "warm",
+          "relation": "confusable"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -2052,20 +2597,41 @@
         }
       },
       "posTag": "verb",
-      "meaningVi": "Mưa",
+      "meaningVi": "Mưa; trời mưa",
       "meaningViShort": "Mưa",
-      "hanViet": "hạ vũ",
-      "hanVietNote": "Hán-Việt: hạ vũ",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
         "weather"
       ],
       "collocations": [
         {
-          "hanzi": "下雨",
-          "pinyin": "xià yǔ",
-          "vietnamese": "Mưa",
+          "hanzi": "下大雨",
+          "pinyin": "xià dà yǔ",
+          "vietnamese": "mưa to",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "下小雨",
+          "pinyin": "xià xiǎo yǔ",
+          "vietnamese": "mưa nhỏ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "不下雨",
+          "pinyin": "bú xià yǔ",
+          "vietnamese": "không mưa",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "下雨天",
+          "pinyin": "xià yǔ tiān",
+          "vietnamese": "ngày mưa",
           "audio": {
             "status": "missing"
           }
@@ -2073,9 +2639,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我下雨",
-          "pinyin": "wǒ xià yǔ",
-          "vietnamese": "Tôi mưa",
+          "hanzi": "天要下雨。",
+          "pinyin": "tiān yào xià yǔ.",
+          "vietnamese": "Trời sắp mưa.",
           "audio": {
             "status": "missing"
           }
@@ -2083,9 +2649,9 @@
       ],
       "examples": [
         {
-          "hanzi": "下雨",
-          "pinyin": "xià yǔ",
-          "vietnamese": "Mưa",
+          "hanzi": "快下雨",
+          "pinyin": "kuài xià yǔ",
+          "vietnamese": "sắp mưa",
           "audio": {
             "status": "missing"
           },
@@ -2094,9 +2660,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是下雨。",
-          "pinyin": "zhè shì xià yǔ.",
-          "vietnamese": "Đây là mưa.",
+          "hanzi": "昨天下雨，今天不下。",
+          "pinyin": "zuó tiān xià yǔ, jīn tiān bú xià.",
+          "vietnamese": "Hôm qua mưa, hôm nay không mưa.",
           "audio": {
             "status": "missing"
           },
@@ -2105,9 +2671,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学下雨。",
-          "pinyin": "wǒ xiǎng xué xià yǔ.",
-          "vietnamese": "Tôi muốn học mưa.",
+          "hanzi": "明天要下雨，我们坐车去学校。",
+          "pinyin": "míng tiān yào xià yǔ, wǒ men zuò chē qù xué xiào.",
+          "vietnamese": "Ngày mai trời sẽ mưa, chúng ta đi xe đến trường.",
           "audio": {
             "status": "missing"
           },
@@ -2117,13 +2683,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "xià = Mưa",
       "components": [
         "下",
         "雨"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "snow",
+          "relation": "confusable"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -2144,20 +2714,33 @@
         }
       },
       "posTag": "verb",
-      "meaningVi": "Tuyết rơi",
-      "meaningViShort": "Tuyết …",
-      "hanViet": "hạ tuyết",
-      "hanVietNote": "Hán-Việt: hạ tuyết",
-      "register": "colloquial",
+      "meaningVi": "Có tuyết rơi; tuyết rơi",
+      "meaningViShort": "Tuyết rơi",
       "level": "HSK 1",
       "topics": [
         "weather"
       ],
       "collocations": [
         {
-          "hanzi": "下雪",
-          "pinyin": "xià xuě",
-          "vietnamese": "Tuyết rơi",
+          "hanzi": "下大雪",
+          "pinyin": "xià dà xuě",
+          "vietnamese": "tuyết rơi dày",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "下雪天",
+          "pinyin": "xià xuě tiān",
+          "vietnamese": "ngày có tuyết",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "不下雪",
+          "pinyin": "bú xià xuě",
+          "vietnamese": "không có tuyết",
           "audio": {
             "status": "missing"
           }
@@ -2165,9 +2748,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我下雪",
-          "pinyin": "wǒ xià xuě",
-          "vietnamese": "Tôi tuyết rơi",
+          "hanzi": "今天下雪。",
+          "pinyin": "jīn tiān xià xuě.",
+          "vietnamese": "Hôm nay có tuyết.",
           "audio": {
             "status": "missing"
           }
@@ -2175,9 +2758,9 @@
       ],
       "examples": [
         {
-          "hanzi": "下雪",
-          "pinyin": "xià xuě",
-          "vietnamese": "Tuyết rơi",
+          "hanzi": "要下雪",
+          "pinyin": "yào xià xuě",
+          "vietnamese": "sắp có tuyết",
           "audio": {
             "status": "missing"
           },
@@ -2186,9 +2769,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是下雪。",
-          "pinyin": "zhè shì xià xuě.",
-          "vietnamese": "Đây là tuyết rơi.",
+          "hanzi": "越南不下雪。",
+          "pinyin": "yuè nán bú xià xuě.",
+          "vietnamese": "Việt Nam không có tuyết.",
           "audio": {
             "status": "missing"
           },
@@ -2197,9 +2780,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学下雪。",
-          "pinyin": "wǒ xiǎng xué xià xuě.",
-          "vietnamese": "Tôi muốn học tuyết rơi.",
+          "hanzi": "昨天晚上下雪，今天早上冷，我不想起床。",
+          "pinyin": "zuó tiān wǎn shàng xià xuě, jīn tiān zǎo shàng lěng, wǒ bù xiǎng qǐ chuáng.",
+          "vietnamese": "Tối qua có tuyết, sáng nay lạnh, tôi không muốn dậy.",
           "audio": {
             "status": "missing"
           },
@@ -2209,13 +2792,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "xià = Tuyết rơi",
       "components": [
         "下",
         "雪"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "rain",
+          "relation": "confusable"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -2239,17 +2826,40 @@
       "meaningVi": "Gió",
       "meaningViShort": "Gió",
       "hanViet": "phong",
-      "hanVietNote": "Hán-Việt: phong",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: phong (như trong 'phong cảnh', 'cuồng phong').",
       "level": "HSK 1",
       "topics": [
         "weather"
       ],
       "collocations": [
         {
-          "hanzi": "风",
-          "pinyin": "fēng",
-          "vietnamese": "Gió",
+          "hanzi": "大风",
+          "pinyin": "dà fēng",
+          "vietnamese": "gió lớn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "冷风",
+          "pinyin": "lěng fēng",
+          "vietnamese": "gió lạnh",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "有风",
+          "pinyin": "yǒu fēng",
+          "vietnamese": "có gió",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "风大",
+          "pinyin": "fēng dà",
+          "vietnamese": "gió mạnh",
           "audio": {
             "status": "missing"
           }
@@ -2257,9 +2867,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我风",
-          "pinyin": "wǒ fēng",
-          "vietnamese": "Tôi gió",
+          "hanzi": "今天风大。",
+          "pinyin": "jīn tiān fēng dà.",
+          "vietnamese": "Hôm nay gió mạnh.",
           "audio": {
             "status": "missing"
           }
@@ -2267,9 +2877,9 @@
       ],
       "examples": [
         {
-          "hanzi": "风",
-          "pinyin": "fēng",
-          "vietnamese": "Gió",
+          "hanzi": "有风",
+          "pinyin": "yǒu fēng",
+          "vietnamese": "có gió",
           "audio": {
             "status": "missing"
           },
@@ -2278,9 +2888,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是风。",
-          "pinyin": "zhè shì fēng.",
-          "vietnamese": "Đây là gió.",
+          "hanzi": "今天没有风。",
+          "pinyin": "jīn tiān méi yǒu fēng.",
+          "vietnamese": "Hôm nay không có gió.",
           "audio": {
             "status": "missing"
           },
@@ -2289,9 +2899,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学风。",
-          "pinyin": "wǒ xiǎng xué fēng.",
-          "vietnamese": "Tôi muốn học gió.",
+          "hanzi": "窗户开着，风大，我想关窗户。",
+          "pinyin": "chuāng hù kāi zhe, fēng dà, wǒ xiǎng guān chuāng hù.",
+          "vietnamese": "Cửa sổ đang mở, gió mạnh, tôi muốn đóng cửa sổ lại.",
           "audio": {
             "status": "missing"
           },
@@ -2301,12 +2911,10 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "fēng = Gió",
       "components": [
         "风"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -2327,20 +2935,35 @@
         }
       },
       "posTag": "noun",
-      "meaningVi": "Mặt trời",
-      "meaningViShort": "Mặt tr…",
+      "meaningVi": "Mặt trời; nắng",
+      "meaningViShort": "Mặt trời",
       "hanViet": "thái dương",
-      "hanVietNote": "Hán-Việt: thái dương",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: thái dương (như trong 'thái dương hệ').",
       "level": "HSK 1",
       "topics": [
         "weather"
       ],
       "collocations": [
         {
-          "hanzi": "太阳",
-          "pinyin": "tài yáng",
-          "vietnamese": "Mặt trời",
+          "hanzi": "太阳大",
+          "pinyin": "tài yáng dà",
+          "vietnamese": "nắng to",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "有太阳",
+          "pinyin": "yǒu tài yáng",
+          "vietnamese": "có nắng",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "没有太阳",
+          "pinyin": "méi yǒu tài yáng",
+          "vietnamese": "không có nắng",
           "audio": {
             "status": "missing"
           }
@@ -2348,9 +2971,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我太阳",
-          "pinyin": "wǒ tài yáng",
-          "vietnamese": "Tôi mặt trời",
+          "hanzi": "今天太阳大。",
+          "pinyin": "jīn tiān tài yáng dà.",
+          "vietnamese": "Hôm nay nắng to.",
           "audio": {
             "status": "missing"
           }
@@ -2358,9 +2981,9 @@
       ],
       "examples": [
         {
-          "hanzi": "太阳",
-          "pinyin": "tài yáng",
-          "vietnamese": "Mặt trời",
+          "hanzi": "太阳高",
+          "pinyin": "tài yáng gāo",
+          "vietnamese": "mặt trời lên cao",
           "audio": {
             "status": "missing"
           },
@@ -2369,9 +2992,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是太阳。",
-          "pinyin": "zhè shì tài yáng.",
-          "vietnamese": "Đây là mặt trời.",
+          "hanzi": "今天有太阳，天气暖和。",
+          "pinyin": "jīn tiān yǒu tài yáng, tiān qì nuǎn huo.",
+          "vietnamese": "Hôm nay có nắng, trời ấm.",
           "audio": {
             "status": "missing"
           },
@@ -2380,9 +3003,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学太阳。",
-          "pinyin": "wǒ xiǎng xué tài yáng.",
-          "vietnamese": "Tôi muốn học mặt trời.",
+          "hanzi": "太阳高，天气热，我想回家睡觉。",
+          "pinyin": "tài yáng gāo, tiān qì rè, wǒ xiǎng huí jiā shuì jiào.",
+          "vietnamese": "Mặt trời lên cao, trời nóng, tôi muốn về nhà ngủ.",
           "audio": {
             "status": "missing"
           },
@@ -2392,13 +3015,11 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "tài = Mặt trời",
       "components": [
         "太",
         "阳"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -2422,17 +3043,32 @@
       "meaningVi": "Mây",
       "meaningViShort": "Mây",
       "hanViet": "vân",
-      "hanVietNote": "Hán-Việt: vân",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: vân (như trong 'vân du', 'phong vân').",
       "level": "HSK 1",
       "topics": [
         "weather"
       ],
       "collocations": [
         {
-          "hanzi": "云",
-          "pinyin": "yún",
-          "vietnamese": "Mây",
+          "hanzi": "云多",
+          "pinyin": "yún duō",
+          "vietnamese": "nhiều mây",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "天上有云",
+          "pinyin": "tiān shàng yǒu yún",
+          "vietnamese": "trên trời có mây",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "没有云",
+          "pinyin": "méi yǒu yún",
+          "vietnamese": "không có mây",
           "audio": {
             "status": "missing"
           }
@@ -2440,9 +3076,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我云",
-          "pinyin": "wǒ yún",
-          "vietnamese": "Tôi mây",
+          "hanzi": "天上没有云。",
+          "pinyin": "tiān shàng méi yǒu yún.",
+          "vietnamese": "Trên trời không có mây.",
           "audio": {
             "status": "missing"
           }
@@ -2450,9 +3086,9 @@
       ],
       "examples": [
         {
-          "hanzi": "云",
-          "pinyin": "yún",
-          "vietnamese": "Mây",
+          "hanzi": "有云",
+          "pinyin": "yǒu yún",
+          "vietnamese": "có mây",
           "audio": {
             "status": "missing"
           },
@@ -2461,9 +3097,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是云。",
-          "pinyin": "zhè shì yún.",
-          "vietnamese": "Đây là mây.",
+          "hanzi": "今天云多，风大。",
+          "pinyin": "jīn tiān yún duō, fēng dà.",
+          "vietnamese": "Hôm nay nhiều mây, gió mạnh.",
           "audio": {
             "status": "missing"
           },
@@ -2472,9 +3108,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学云。",
-          "pinyin": "wǒ xiǎng xué yún.",
-          "vietnamese": "Tôi muốn học mây.",
+          "hanzi": "云越来越多，快要下雨。",
+          "pinyin": "yún yuè lái yuè duō, kuài yào xià yǔ.",
+          "vietnamese": "Mây ngày càng nhiều, sắp mưa rồi.",
           "audio": {
             "status": "missing"
           },
@@ -2484,12 +3120,10 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "yún = Mây",
       "components": [
         "云"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -2510,20 +3144,44 @@
         }
       },
       "posTag": "noun",
-      "meaningVi": "Trời / Thiên",
-      "meaningViShort": "Trời /…",
+      "meaningVi": "Trời; bầu trời; ngày",
+      "meaningViShort": "Bầu trời",
       "hanViet": "thiên",
-      "hanVietNote": "Hán-Việt: thiên",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: thiên (như trong 'thiên nhiên', 'thiên đường').",
       "level": "HSK 1",
       "topics": [
-        "weather"
+        "weather",
+        "time"
       ],
       "collocations": [
         {
-          "hanzi": "天",
-          "pinyin": "tiān",
-          "vietnamese": "Trời / Thiên",
+          "hanzi": "天上",
+          "pinyin": "tiān shàng",
+          "vietnamese": "trên trời",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "天天",
+          "pinyin": "tiān tiān",
+          "vietnamese": "hằng ngày",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "一天",
+          "pinyin": "yì tiān",
+          "vietnamese": "một ngày",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "天要下雨",
+          "pinyin": "tiān yào xià yǔ",
+          "vietnamese": "trời sắp mưa",
           "audio": {
             "status": "missing"
           }
@@ -2531,9 +3189,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我天",
-          "pinyin": "wǒ tiān",
-          "vietnamese": "Tôi trời / thiên",
+          "hanzi": "天上有太阳。",
+          "pinyin": "tiān shàng yǒu tài yáng.",
+          "vietnamese": "Trên trời có mặt trời.",
           "audio": {
             "status": "missing"
           }
@@ -2541,9 +3199,9 @@
       ],
       "examples": [
         {
-          "hanzi": "天",
-          "pinyin": "tiān",
-          "vietnamese": "Trời / Thiên",
+          "hanzi": "天高",
+          "pinyin": "tiān gāo",
+          "vietnamese": "trời cao",
           "audio": {
             "status": "missing"
           },
@@ -2552,9 +3210,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是天。",
-          "pinyin": "zhè shì tiān.",
-          "vietnamese": "Đây là trời / thiên.",
+          "hanzi": "我们天天去学校。",
+          "pinyin": "wǒ men tiān tiān qù xué xiào.",
+          "vietnamese": "Ngày nào chúng tôi cũng đến trường.",
           "audio": {
             "status": "missing"
           },
@@ -2563,9 +3221,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学天。",
-          "pinyin": "wǒ xiǎng xué tiān.",
-          "vietnamese": "Tôi muốn học trời / thiên.",
+          "hanzi": "天要下雨，孩子们快回家。",
+          "pinyin": "tiān yào xià yǔ, hái zi men kuài huí jiā.",
+          "vietnamese": "Trời sắp mưa, các con mau về nhà nhé.",
           "audio": {
             "status": "missing"
           },
@@ -2575,12 +3233,10 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "tiān = Trời / Thiên",
       "components": [
         "天"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -2602,19 +3258,42 @@
       },
       "posTag": "noun",
       "meaningVi": "Thời tiết",
-      "meaningViShort": "Thời t…",
-      "hanViet": "thiên khơi",
-      "hanVietNote": "Hán-Việt: thiên khơi",
-      "register": "colloquial",
+      "meaningViShort": "Thời tiết",
+      "hanViet": "thiên khí",
+      "hanVietNote": "Hán-Việt: thiên khí (ít dùng; thường nói 'thời tiết').",
       "level": "HSK 1",
       "topics": [
         "weather"
       ],
       "collocations": [
         {
-          "hanzi": "天气",
-          "pinyin": "tiān qì",
-          "vietnamese": "Thời tiết",
+          "hanzi": "天气好",
+          "pinyin": "tiān qì hǎo",
+          "vietnamese": "thời tiết tốt",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "天气热",
+          "pinyin": "tiān qì rè",
+          "vietnamese": "trời nóng",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "天气不好",
+          "pinyin": "tiān qì bù hǎo",
+          "vietnamese": "thời tiết xấu",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "好天气",
+          "pinyin": "hǎo tiān qì",
+          "vietnamese": "thời tiết đẹp",
           "audio": {
             "status": "missing"
           }
@@ -2622,9 +3301,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "我天气",
-          "pinyin": "wǒ tiān qì",
-          "vietnamese": "Tôi thời tiết",
+          "hanzi": "今天天气好。",
+          "pinyin": "jīn tiān tiān qì hǎo.",
+          "vietnamese": "Hôm nay thời tiết đẹp.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "明天天气怎么样？",
+          "pinyin": "míng tiān tiān qì zěn me yàng?",
+          "vietnamese": "Ngày mai thời tiết thế nào?",
           "audio": {
             "status": "missing"
           }
@@ -2632,9 +3319,9 @@
       ],
       "examples": [
         {
-          "hanzi": "天气",
-          "pinyin": "tiān qì",
-          "vietnamese": "Thời tiết",
+          "hanzi": "好天气",
+          "pinyin": "hǎo tiān qì",
+          "vietnamese": "thời tiết đẹp",
           "audio": {
             "status": "missing"
           },
@@ -2643,9 +3330,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是天气。",
-          "pinyin": "zhè shì tiān qì.",
-          "vietnamese": "Đây là thời tiết.",
+          "hanzi": "明天天气怎么样？",
+          "pinyin": "míng tiān tiān qì zěn me yàng?",
+          "vietnamese": "Ngày mai thời tiết thế nào?",
           "audio": {
             "status": "missing"
           },
@@ -2654,9 +3341,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学天气。",
-          "pinyin": "wǒ xiǎng xué tiān qì.",
-          "vietnamese": "Tôi muốn học thời tiết.",
+          "hanzi": "昨天天气不好，今天天气好，我们去走走。",
+          "pinyin": "zuó tiān tiān qì bù hǎo, jīn tiān tiān qì hǎo, wǒ men qù zǒu zǒu.",
+          "vietnamese": "Hôm qua thời tiết xấu, hôm nay đẹp, chúng ta đi dạo nhé.",
           "audio": {
             "status": "missing"
           },
@@ -2666,13 +3353,11 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "tiān = Thời tiết",
       "components": [
         "天",
         "气"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -2692,21 +3377,45 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Tốt / Khỏe / Dễ",
-      "meaningViShort": "Tốt / …",
+      "posTag": "adjective",
+      "meaningVi": "Tốt; hay; ổn",
+      "meaningViShort": "Tốt",
       "hanViet": "hảo",
-      "hanVietNote": "Hán-Việt: hảo",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: hảo (như trong 'hảo hán', 'hoàn hảo').",
       "level": "HSK 1",
       "topics": [
-        "eval"
+        "adjectives",
+        "greetings"
       ],
       "collocations": [
         {
-          "hanzi": "好",
-          "pinyin": "hǎo",
-          "vietnamese": "Tốt / Khỏe / Dễ",
+          "hanzi": "好人",
+          "pinyin": "hǎo rén",
+          "vietnamese": "người tốt",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "好朋友",
+          "pinyin": "hǎo péng yǒu",
+          "vietnamese": "bạn tốt",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "好书",
+          "pinyin": "hǎo shū",
+          "vietnamese": "sách hay",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "好吃",
+          "pinyin": "hǎo chī",
+          "vietnamese": "ngon",
           "audio": {
             "status": "missing"
           }
@@ -2714,9 +3423,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我好",
-          "pinyin": "wǒ hǎo",
-          "vietnamese": "Tôi tốt / khỏe / dễ",
+          "hanzi": "好，我们走。",
+          "pinyin": "hǎo, wǒ men zǒu.",
+          "vietnamese": "Được, chúng ta đi thôi.",
           "audio": {
             "status": "missing"
           }
@@ -2724,9 +3433,9 @@
       ],
       "examples": [
         {
-          "hanzi": "好",
-          "pinyin": "hǎo",
-          "vietnamese": "Tốt / Khỏe / Dễ",
+          "hanzi": "好书",
+          "pinyin": "hǎo shū",
+          "vietnamese": "sách hay",
           "audio": {
             "status": "missing"
           },
@@ -2735,9 +3444,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是好。",
-          "pinyin": "zhè shì hǎo.",
-          "vietnamese": "Đây là tốt / khỏe / dễ.",
+          "hanzi": "这个老师好。",
+          "pinyin": "zhè ge lǎo shī hǎo.",
+          "vietnamese": "Thầy giáo này tốt.",
           "audio": {
             "status": "missing"
           },
@@ -2746,9 +3455,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学好。",
-          "pinyin": "wǒ xiǎng xué hǎo.",
-          "vietnamese": "Tôi muốn học tốt / khỏe / dễ.",
+          "hanzi": "这本书好，我想买一本。",
+          "pinyin": "zhè běn shū hǎo, wǒ xiǎng mǎi yì běn.",
+          "vietnamese": "Cuốn sách này hay, tôi muốn mua một cuốn.",
           "audio": {
             "status": "missing"
           },
@@ -2758,12 +3467,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "hǎo = Tốt / Khỏe / Dễ",
+      "mnemonicVi": "Chữ 好 ghép 女 (phụ nữ) và 子 (con): người mẹ bên đứa con là điều tốt đẹp.",
       "components": [
         "好"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "bad",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -2783,21 +3497,36 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Xấu / Hỏng",
-      "meaningViShort": "Xấu / …",
+      "posTag": "adjective",
+      "meaningVi": "Xấu; hỏng",
+      "meaningViShort": "Xấu; hỏng",
       "hanViet": "hoại",
-      "hanVietNote": "Hán-Việt: hoại",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: hoại (như trong 'phá hoại', 'hư hoại').",
       "level": "HSK 1",
       "topics": [
-        "eval"
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "坏",
-          "pinyin": "huài",
-          "vietnamese": "Xấu / Hỏng",
+          "hanzi": "坏人",
+          "pinyin": "huài rén",
+          "vietnamese": "kẻ xấu",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "坏天气",
+          "pinyin": "huài tiān qì",
+          "vietnamese": "thời tiết xấu",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "手机坏",
+          "pinyin": "shǒu jī huài",
+          "vietnamese": "điện thoại hỏng",
           "audio": {
             "status": "missing"
           }
@@ -2805,9 +3534,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我坏",
-          "pinyin": "wǒ huài",
-          "vietnamese": "Tôi xấu / hỏng",
+          "hanzi": "电脑坏，我去找哥哥帮忙。",
+          "pinyin": "diàn nǎo huài, wǒ qù zhǎo gē ge bāng máng.",
+          "vietnamese": "Máy tính hỏng, tôi đi nhờ anh trai giúp.",
           "audio": {
             "status": "missing"
           }
@@ -2815,9 +3544,9 @@
       ],
       "examples": [
         {
-          "hanzi": "坏",
-          "pinyin": "huài",
-          "vietnamese": "Xấu / Hỏng",
+          "hanzi": "坏苹果",
+          "pinyin": "huài píng guǒ",
+          "vietnamese": "quả táo hỏng",
           "audio": {
             "status": "missing"
           },
@@ -2826,9 +3555,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是坏。",
-          "pinyin": "zhè shì huài.",
-          "vietnamese": "Đây là xấu / hỏng.",
+          "hanzi": "那个苹果坏。",
+          "pinyin": "nà ge píng guǒ huài.",
+          "vietnamese": "Quả táo đó hỏng rồi.",
           "audio": {
             "status": "missing"
           },
@@ -2837,9 +3566,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学坏。",
-          "pinyin": "wǒ xiǎng xué huài.",
-          "vietnamese": "Tôi muốn học xấu / hỏng.",
+          "hanzi": "电视坏，我想买新电视。",
+          "pinyin": "diàn shì huài, wǒ xiǎng mǎi xīn diàn shì.",
+          "vietnamese": "Tivi hỏng, tôi muốn mua tivi mới.",
           "audio": {
             "status": "missing"
           },
@@ -2849,12 +3578,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "huài = Xấu / Hỏng",
       "components": [
         "坏"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "good",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -2874,21 +3607,44 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Lớn / To",
-      "meaningViShort": "Lớn / …",
+      "posTag": "adjective",
+      "meaningVi": "To; lớn",
+      "meaningViShort": "To; lớn",
       "hanViet": "đại",
-      "hanVietNote": "Hán-Việt: đại",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: đại (như trong 'đại học', 'vĩ đại').",
       "level": "HSK 1",
       "topics": [
-        "size"
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "大",
-          "pinyin": "dà",
-          "vietnamese": "Lớn / To",
+          "hanzi": "大人",
+          "pinyin": "dà rén",
+          "vietnamese": "người lớn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "大学",
+          "pinyin": "dà xué",
+          "vietnamese": "đại học",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "大小",
+          "pinyin": "dà xiǎo",
+          "vietnamese": "kích cỡ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "大风",
+          "pinyin": "dà fēng",
+          "vietnamese": "gió lớn",
           "audio": {
             "status": "missing"
           }
@@ -2896,9 +3652,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "我大",
-          "pinyin": "wǒ dà",
-          "vietnamese": "Tôi lớn / to",
+          "hanzi": "你多大？",
+          "pinyin": "nǐ duō dà?",
+          "vietnamese": "Bạn bao nhiêu tuổi?",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这个太大。",
+          "pinyin": "zhè ge tài dà.",
+          "vietnamese": "Cái này to quá.",
           "audio": {
             "status": "missing"
           }
@@ -2906,9 +3670,9 @@
       ],
       "examples": [
         {
-          "hanzi": "大",
-          "pinyin": "dà",
-          "vietnamese": "Lớn / To",
+          "hanzi": "大房间",
+          "pinyin": "dà fáng jiān",
+          "vietnamese": "phòng lớn",
           "audio": {
             "status": "missing"
           },
@@ -2917,9 +3681,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是大。",
-          "pinyin": "zhè shì dà.",
-          "vietnamese": "Đây là lớn / to.",
+          "hanzi": "我家房子大。",
+          "pinyin": "wǒ jiā fáng zi dà.",
+          "vietnamese": "Nhà tôi rộng.",
           "audio": {
             "status": "missing"
           },
@@ -2928,9 +3692,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学大。",
-          "pinyin": "wǒ xiǎng xué dà.",
-          "vietnamese": "Tôi muốn học lớn / to.",
+          "hanzi": "这个房间大，那个房间小，我想要大房间。",
+          "pinyin": "zhè ge fáng jiān dà, nà ge fáng jiān xiǎo, wǒ xiǎng yào dà fáng jiān.",
+          "vietnamese": "Phòng này to, phòng kia nhỏ, tôi muốn phòng to.",
           "audio": {
             "status": "missing"
           },
@@ -2940,12 +3704,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "dà = Lớn / To",
+      "mnemonicVi": "Chữ 大 vẽ một người dang rộng hai tay: to lớn.",
       "components": [
         "大"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "small",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -2965,21 +3734,44 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Nhỏ / Bé",
-      "meaningViShort": "Nhỏ / …",
+      "posTag": "adjective",
+      "meaningVi": "Nhỏ; bé",
+      "meaningViShort": "Nhỏ; bé",
       "hanViet": "tiểu",
-      "hanVietNote": "Hán-Việt: tiểu",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: tiểu (như trong 'tiểu học', 'tiểu thuyết').",
       "level": "HSK 1",
       "topics": [
-        "size"
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "小",
-          "pinyin": "xiǎo",
-          "vietnamese": "Nhỏ / Bé",
+          "hanzi": "小孩",
+          "pinyin": "xiǎo hái",
+          "vietnamese": "trẻ nhỏ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "小学",
+          "pinyin": "xiǎo xué",
+          "vietnamese": "tiểu học",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "小朋友",
+          "pinyin": "xiǎo péng yǒu",
+          "vietnamese": "bạn nhỏ; em bé",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "小时",
+          "pinyin": "xiǎo shí",
+          "vietnamese": "giờ đồng hồ",
           "audio": {
             "status": "missing"
           }
@@ -2987,9 +3779,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我小",
-          "pinyin": "wǒ xiǎo",
-          "vietnamese": "Tôi nhỏ / bé",
+          "hanzi": "这个太小。",
+          "pinyin": "zhè ge tài xiǎo.",
+          "vietnamese": "Cái này nhỏ quá.",
           "audio": {
             "status": "missing"
           }
@@ -2997,9 +3789,9 @@
       ],
       "examples": [
         {
-          "hanzi": "小",
-          "pinyin": "xiǎo",
-          "vietnamese": "Nhỏ / Bé",
+          "hanzi": "小苹果",
+          "pinyin": "xiǎo píng guǒ",
+          "vietnamese": "quả táo nhỏ",
           "audio": {
             "status": "missing"
           },
@@ -3008,9 +3800,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是小。",
-          "pinyin": "zhè shì xiǎo.",
-          "vietnamese": "Đây là nhỏ / bé.",
+          "hanzi": "这个手机小。",
+          "pinyin": "zhè ge shǒu jī xiǎo.",
+          "vietnamese": "Chiếc điện thoại này nhỏ.",
           "audio": {
             "status": "missing"
           },
@@ -3019,9 +3811,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学小。",
-          "pinyin": "wǒ xiǎng xué xiǎo.",
-          "vietnamese": "Tôi muốn học nhỏ / bé.",
+          "hanzi": "小朋友爱吃水果，不爱吃菜。",
+          "pinyin": "xiǎo péng yǒu ài chī shuǐ guǒ, bú ài chī cài.",
+          "vietnamese": "Các bạn nhỏ thích ăn trái cây, không thích ăn rau.",
           "audio": {
             "status": "missing"
           },
@@ -3031,12 +3823,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "xiǎo = Nhỏ / Bé",
       "components": [
         "小"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "big",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -3056,21 +3852,45 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
+      "posTag": "adjective",
       "meaningVi": "Nhiều",
       "meaningViShort": "Nhiều",
       "hanViet": "đa",
-      "hanVietNote": "Hán-Việt: đa",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: đa (như trong 'đa số', 'đa dạng').",
       "level": "HSK 1",
       "topics": [
-        "quantity"
+        "adjectives",
+        "numbers"
       ],
       "collocations": [
         {
-          "hanzi": "多",
-          "pinyin": "duō",
-          "vietnamese": "Nhiều",
+          "hanzi": "人多",
+          "pinyin": "rén duō",
+          "vietnamese": "đông người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "太多",
+          "pinyin": "tài duō",
+          "vietnamese": "quá nhiều",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "多吃",
+          "pinyin": "duō chī",
+          "vietnamese": "ăn nhiều",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "多大",
+          "pinyin": "duō dà",
+          "vietnamese": "bao nhiêu tuổi; to cỡ nào",
           "audio": {
             "status": "missing"
           }
@@ -3078,9 +3898,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我多",
-          "pinyin": "wǒ duō",
-          "vietnamese": "Tôi nhiều",
+          "hanzi": "人太多。",
+          "pinyin": "rén tài duō.",
+          "vietnamese": "Đông người quá.",
           "audio": {
             "status": "missing"
           }
@@ -3088,9 +3908,9 @@
       ],
       "examples": [
         {
-          "hanzi": "多",
-          "pinyin": "duō",
-          "vietnamese": "Nhiều",
+          "hanzi": "人多",
+          "pinyin": "rén duō",
+          "vietnamese": "đông người",
           "audio": {
             "status": "missing"
           },
@@ -3099,9 +3919,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是多。",
-          "pinyin": "zhè shì duō.",
-          "vietnamese": "Đây là nhiều.",
+          "hanzi": "书太多，桌子太小。",
+          "pinyin": "shū tài duō, zhuō zi tài xiǎo.",
+          "vietnamese": "Sách nhiều quá mà bàn thì nhỏ quá.",
           "audio": {
             "status": "missing"
           },
@@ -3110,9 +3930,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学多。",
-          "pinyin": "wǒ xiǎng xué duō.",
-          "vietnamese": "Tôi muốn học nhiều.",
+          "hanzi": "你要多喝水，多睡觉。",
+          "pinyin": "nǐ yào duō hē shuǐ, duō shuì jiào.",
+          "vietnamese": "Bạn nên uống nhiều nước, ngủ nhiều vào.",
           "audio": {
             "status": "missing"
           },
@@ -3122,12 +3942,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "duō = Nhiều",
+      "mnemonicVi": "Chữ 多 là hai chữ 夕 (buổi tối) chồng lên nhau: hết đêm này đến đêm khác thì thành nhiều.",
       "components": [
         "多"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "few",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -3147,21 +3972,45 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
+      "posTag": "adjective",
       "meaningVi": "Ít",
       "meaningViShort": "Ít",
       "hanViet": "thiểu",
-      "hanVietNote": "Hán-Việt: thiểu",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: thiểu (như trong 'thiểu số'). Lưu ý: đọc shào thì nghĩa là 'trẻ'.",
       "level": "HSK 1",
       "topics": [
-        "quantity"
+        "adjectives",
+        "numbers"
       ],
       "collocations": [
         {
-          "hanzi": "少",
-          "pinyin": "shǎo",
-          "vietnamese": "Ít",
+          "hanzi": "人少",
+          "pinyin": "rén shǎo",
+          "vietnamese": "ít người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "太少",
+          "pinyin": "tài shǎo",
+          "vietnamese": "quá ít",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "少吃",
+          "pinyin": "shǎo chī",
+          "vietnamese": "ăn ít",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duō shǎo",
+          "vietnamese": "bao nhiêu",
           "audio": {
             "status": "missing"
           }
@@ -3169,9 +4018,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我少",
-          "pinyin": "wǒ shǎo",
-          "vietnamese": "Tôi ít",
+          "hanzi": "钱太少。",
+          "pinyin": "qián tài shǎo.",
+          "vietnamese": "Tiền ít quá.",
           "audio": {
             "status": "missing"
           }
@@ -3179,9 +4028,9 @@
       ],
       "examples": [
         {
-          "hanzi": "少",
-          "pinyin": "shǎo",
-          "vietnamese": "Ít",
+          "hanzi": "人少",
+          "pinyin": "rén shǎo",
+          "vietnamese": "ít người",
           "audio": {
             "status": "missing"
           },
@@ -3190,9 +4039,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是少。",
-          "pinyin": "zhè shì shǎo.",
-          "vietnamese": "Đây là ít.",
+          "hanzi": "水果少，菜多。",
+          "pinyin": "shuǐ guǒ shǎo, cài duō.",
+          "vietnamese": "Trái cây ít, rau thì nhiều.",
           "audio": {
             "status": "missing"
           },
@@ -3201,9 +4050,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学少。",
-          "pinyin": "wǒ xiǎng xué shǎo.",
-          "vietnamese": "Tôi muốn học ít.",
+          "hanzi": "你要少喝咖啡，少吃肉。",
+          "pinyin": "nǐ yào shǎo hē kā fēi, shǎo chī ròu.",
+          "vietnamese": "Bạn nên uống ít cà phê, ăn ít thịt đi.",
           "audio": {
             "status": "missing"
           },
@@ -3213,12 +4062,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "shǎo = Ít",
       "components": [
         "少"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "many",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -3238,21 +4091,44 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Dài / Lâu",
-      "meaningViShort": "Dài / …",
+      "posTag": "adjective",
+      "meaningVi": "Dài",
+      "meaningViShort": "Dài",
       "hanViet": "trường",
-      "hanVietNote": "Hán-Việt: trường",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: trường (như trong 'trường thành'). Lưu ý: đọc zhǎng thì nghĩa là 'lớn lên', 'trưởng'.",
       "level": "HSK 1",
       "topics": [
-        "size"
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "长",
-          "pinyin": "cháng",
-          "vietnamese": "Dài / Lâu",
+          "hanzi": "长时间",
+          "pinyin": "cháng shí jiān",
+          "vietnamese": "thời gian dài",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "长面条",
+          "pinyin": "cháng miàn tiáo",
+          "vietnamese": "mì sợi dài",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "长短",
+          "pinyin": "cháng duǎn",
+          "vietnamese": "dài ngắn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "太长",
+          "pinyin": "tài cháng",
+          "vietnamese": "dài quá",
           "audio": {
             "status": "missing"
           }
@@ -3260,9 +4136,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我长",
-          "pinyin": "wǒ cháng",
-          "vietnamese": "Tôi dài / lâu",
+          "hanzi": "这个太长。",
+          "pinyin": "zhè ge tài cháng.",
+          "vietnamese": "Cái này dài quá.",
           "audio": {
             "status": "missing"
           }
@@ -3270,9 +4146,9 @@
       ],
       "examples": [
         {
-          "hanzi": "长",
-          "pinyin": "cháng",
-          "vietnamese": "Dài / Lâu",
+          "hanzi": "太长",
+          "pinyin": "tài cháng",
+          "vietnamese": "dài quá",
           "audio": {
             "status": "missing"
           },
@@ -3281,9 +4157,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是长。",
-          "pinyin": "zhè shì cháng.",
-          "vietnamese": "Đây là dài / lâu.",
+          "hanzi": "这本书长，那本书短。",
+          "pinyin": "zhè běn shū cháng, nà běn shū duǎn.",
+          "vietnamese": "Cuốn sách này dài, cuốn kia ngắn.",
           "audio": {
             "status": "missing"
           },
@@ -3292,9 +4168,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学长。",
-          "pinyin": "wǒ xiǎng xué cháng.",
-          "vietnamese": "Tôi muốn học dài / lâu.",
+          "hanzi": "他睡觉时间长，我睡觉时间短。",
+          "pinyin": "tā shuì jiào shí jiān cháng, wǒ shuì jiào shí jiān duǎn.",
+          "vietnamese": "Anh ấy ngủ lâu, tôi ngủ ít.",
           "audio": {
             "status": "missing"
           },
@@ -3304,12 +4180,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "cháng = Dài / Lâu",
       "components": [
         "长"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "short",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -3329,21 +4209,36 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Ngắn / Rút",
-      "meaningViShort": "Ngắn /…",
-      "hanViet": "đoạn",
-      "hanVietNote": "Hán-Việt: đoạn",
-      "register": "colloquial",
+      "posTag": "adjective",
+      "meaningVi": "Ngắn",
+      "meaningViShort": "Ngắn",
+      "hanViet": "đoản",
+      "hanVietNote": "Hán-Việt: đoản (như trong 'đoản mệnh').",
       "level": "HSK 1",
       "topics": [
-        "size"
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "短",
-          "pinyin": "duǎn",
-          "vietnamese": "Ngắn / Rút",
+          "hanzi": "短时间",
+          "pinyin": "duǎn shí jiān",
+          "vietnamese": "thời gian ngắn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "太短",
+          "pinyin": "tài duǎn",
+          "vietnamese": "ngắn quá",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "长短",
+          "pinyin": "cháng duǎn",
+          "vietnamese": "dài ngắn",
           "audio": {
             "status": "missing"
           }
@@ -3351,9 +4246,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我短",
-          "pinyin": "wǒ duǎn",
-          "vietnamese": "Tôi ngắn / rút",
+          "hanzi": "这个太短。",
+          "pinyin": "zhè ge tài duǎn.",
+          "vietnamese": "Cái này ngắn quá.",
           "audio": {
             "status": "missing"
           }
@@ -3361,9 +4256,9 @@
       ],
       "examples": [
         {
-          "hanzi": "短",
-          "pinyin": "duǎn",
-          "vietnamese": "Ngắn / Rút",
+          "hanzi": "不短",
+          "pinyin": "bù duǎn",
+          "vietnamese": "không ngắn",
           "audio": {
             "status": "missing"
           },
@@ -3372,9 +4267,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是短。",
-          "pinyin": "zhè shì duǎn.",
-          "vietnamese": "Đây là ngắn / rút.",
+          "hanzi": "这个句子短，那个句子长。",
+          "pinyin": "zhè ge jù zi duǎn, nà ge jù zi cháng.",
+          "vietnamese": "Câu này ngắn, câu kia dài.",
           "audio": {
             "status": "missing"
           },
@@ -3383,9 +4278,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学短。",
-          "pinyin": "wǒ xiǎng xué duǎn.",
-          "vietnamese": "Tôi muốn học ngắn / rút.",
+          "hanzi": "今天时间短，我们明天再学。",
+          "pinyin": "jīn tiān shí jiān duǎn, wǒ men míng tiān zài xué.",
+          "vietnamese": "Hôm nay thời gian ít, mai chúng ta học tiếp.",
           "audio": {
             "status": "missing"
           },
@@ -3395,12 +4290,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "duǎn = Ngắn / Rút",
       "components": [
         "短"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "long",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -3420,21 +4319,36 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
+      "posTag": "adjective",
       "meaningVi": "Cao",
       "meaningViShort": "Cao",
       "hanViet": "cao",
-      "hanVietNote": "Hán-Việt: cao",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: cao (như trong 'cao thấp', 'cao nguyên').",
       "level": "HSK 1",
       "topics": [
-        "size"
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "高",
-          "pinyin": "gāo",
-          "vietnamese": "Cao",
+          "hanzi": "个子高",
+          "pinyin": "gè zi gāo",
+          "vietnamese": "dáng cao",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "高大",
+          "pinyin": "gāo dà",
+          "vietnamese": "cao lớn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "太高",
+          "pinyin": "tài gāo",
+          "vietnamese": "cao quá",
           "audio": {
             "status": "missing"
           }
@@ -3442,9 +4356,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我高",
-          "pinyin": "wǒ gāo",
-          "vietnamese": "Tôi cao",
+          "hanzi": "哥哥个子高。",
+          "pinyin": "gē ge gè zi gāo.",
+          "vietnamese": "Anh trai dáng cao.",
           "audio": {
             "status": "missing"
           }
@@ -3452,9 +4366,9 @@
       ],
       "examples": [
         {
-          "hanzi": "高",
-          "pinyin": "gāo",
-          "vietnamese": "Cao",
+          "hanzi": "不高",
+          "pinyin": "bù gāo",
+          "vietnamese": "không cao",
           "audio": {
             "status": "missing"
           },
@@ -3463,9 +4377,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是高。",
-          "pinyin": "zhè shì gāo.",
-          "vietnamese": "Đây là cao.",
+          "hanzi": "那个孩子个子高。",
+          "pinyin": "nà ge hái zi gè zi gāo.",
+          "vietnamese": "Đứa bé đó dáng cao.",
           "audio": {
             "status": "missing"
           },
@@ -3474,9 +4388,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学高。",
-          "pinyin": "wǒ xiǎng xué gāo.",
-          "vietnamese": "Tôi muốn học cao.",
+          "hanzi": "我姐姐个子高，我弟弟个子小。",
+          "pinyin": "wǒ jiě jie gè zi gāo, wǒ dì di gè zi xiǎo.",
+          "vietnamese": "Chị tôi dáng cao, em trai tôi nhỏ người.",
           "audio": {
             "status": "missing"
           },
@@ -3486,12 +4400,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "gāo = Cao",
       "components": [
         "高"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "low",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -3511,21 +4429,36 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
+      "posTag": "adjective",
       "meaningVi": "Thấp",
       "meaningViShort": "Thấp",
       "hanViet": "đê",
-      "hanVietNote": "Hán-Việt: đê",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: đê (như trong 'đê hèn'; trong tiếng Trung 高低 là 'cao thấp').",
       "level": "HSK 1",
       "topics": [
-        "size"
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "低",
-          "pinyin": "dī",
-          "vietnamese": "Thấp",
+          "hanzi": "太低",
+          "pinyin": "tài dī",
+          "vietnamese": "thấp quá",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "低声",
+          "pinyin": "dī shēng",
+          "vietnamese": "nói nhỏ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "高低",
+          "pinyin": "gāo dī",
+          "vietnamese": "cao thấp",
           "audio": {
             "status": "missing"
           }
@@ -3533,9 +4466,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我低",
-          "pinyin": "wǒ dī",
-          "vietnamese": "Tôi thấp",
+          "hanzi": "椅子太低。",
+          "pinyin": "yǐ zi tài dī.",
+          "vietnamese": "Ghế thấp quá.",
           "audio": {
             "status": "missing"
           }
@@ -3543,9 +4476,9 @@
       ],
       "examples": [
         {
-          "hanzi": "低",
-          "pinyin": "dī",
-          "vietnamese": "Thấp",
+          "hanzi": "太低",
+          "pinyin": "tài dī",
+          "vietnamese": "thấp quá",
           "audio": {
             "status": "missing"
           },
@@ -3554,9 +4487,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是低。",
-          "pinyin": "zhè shì dī.",
-          "vietnamese": "Đây là thấp.",
+          "hanzi": "桌子太高，椅子太低。",
+          "pinyin": "zhuō zi tài gāo, yǐ zi tài dī.",
+          "vietnamese": "Bàn cao quá, ghế lại thấp quá.",
           "audio": {
             "status": "missing"
           },
@@ -3565,9 +4498,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学低。",
-          "pinyin": "wǒ xiǎng xué dī.",
-          "vietnamese": "Tôi muốn học thấp.",
+          "hanzi": "他低声说，他想回家睡觉。",
+          "pinyin": "tā dī shēng shuō, tā xiǎng huí jiā shuì jiào.",
+          "vietnamese": "Anh ấy nói nhỏ rằng muốn về nhà ngủ.",
           "audio": {
             "status": "missing"
           },
@@ -3577,12 +4510,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "dī = Thấp",
       "components": [
         "低"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "high",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -3602,21 +4539,36 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Béo / Mập",
-      "meaningViShort": "Béo / …",
-      "hanViet": "bán",
-      "hanVietNote": "Hán-Việt: bán",
-      "register": "colloquial",
+      "posTag": "adjective",
+      "meaningVi": "Béo; mập",
+      "meaningViShort": "Béo; mập",
+      "falseFriendWarning": "Nói thẳng 胖 về người khác có thể bị coi là bất lịch sự, nên dùng khi nói về mình hoặc người rất thân.",
       "level": "HSK 1",
       "topics": [
-        "size"
+        "adjectives",
+        "body-health"
       ],
       "collocations": [
         {
-          "hanzi": "胖",
-          "pinyin": "pàng",
-          "vietnamese": "Béo / Mập",
+          "hanzi": "太胖",
+          "pinyin": "tài pàng",
+          "vietnamese": "béo quá",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "胖子",
+          "pinyin": "pàng zi",
+          "vietnamese": "người mập",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "孩子胖",
+          "pinyin": "hái zi pàng",
+          "vietnamese": "đứa trẻ mập",
           "audio": {
             "status": "missing"
           }
@@ -3624,9 +4576,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我胖",
-          "pinyin": "wǒ pàng",
-          "vietnamese": "Tôi béo / mập",
+          "hanzi": "我不想胖。",
+          "pinyin": "wǒ bù xiǎng pàng.",
+          "vietnamese": "Tôi không muốn béo.",
           "audio": {
             "status": "missing"
           }
@@ -3634,9 +4586,9 @@
       ],
       "examples": [
         {
-          "hanzi": "胖",
-          "pinyin": "pàng",
-          "vietnamese": "Béo / Mập",
+          "hanzi": "不胖",
+          "pinyin": "bú pàng",
+          "vietnamese": "không béo",
           "audio": {
             "status": "missing"
           },
@@ -3645,9 +4597,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是胖。",
-          "pinyin": "zhè shì pàng.",
-          "vietnamese": "Đây là béo / mập.",
+          "hanzi": "那个孩子胖，这个孩子瘦。",
+          "pinyin": "nà ge hái zi pàng, zhè ge hái zi shòu.",
+          "vietnamese": "Đứa bé kia mập, đứa bé này gầy.",
           "audio": {
             "status": "missing"
           },
@@ -3656,9 +4608,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学胖。",
-          "pinyin": "wǒ xiǎng xué pàng.",
-          "vietnamese": "Tôi muốn học béo / mập.",
+          "hanzi": "我吃肉太多，不想胖。",
+          "pinyin": "wǒ chī ròu tài duō, bù xiǎng pàng.",
+          "vietnamese": "Tôi ăn thịt nhiều quá, không muốn béo.",
           "audio": {
             "status": "missing"
           },
@@ -3668,12 +4620,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "pàng = Béo / Mập",
       "components": [
         "胖"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "thin",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -3693,21 +4649,35 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Gầy",
-      "meaningViShort": "Gầy",
-      "hanViet": "sưu",
-      "hanVietNote": "Hán-Việt: sưu",
-      "register": "colloquial",
+      "posTag": "adjective",
+      "meaningVi": "Gầy; ốm",
+      "meaningViShort": "Gầy; ốm",
       "level": "HSK 1",
       "topics": [
-        "size"
+        "adjectives",
+        "body-health"
       ],
       "collocations": [
         {
-          "hanzi": "瘦",
-          "pinyin": "shòu",
-          "vietnamese": "Gầy",
+          "hanzi": "瘦肉",
+          "pinyin": "shòu ròu",
+          "vietnamese": "thịt nạc",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "太瘦",
+          "pinyin": "tài shòu",
+          "vietnamese": "gầy quá",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "瘦子",
+          "pinyin": "shòu zǐ",
+          "vietnamese": "người gầy",
           "audio": {
             "status": "missing"
           }
@@ -3715,9 +4685,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我瘦",
-          "pinyin": "wǒ shòu",
-          "vietnamese": "Tôi gầy",
+          "hanzi": "我想吃瘦肉。",
+          "pinyin": "wǒ xiǎng chī shòu ròu.",
+          "vietnamese": "Tôi muốn ăn thịt nạc.",
           "audio": {
             "status": "missing"
           }
@@ -3725,9 +4695,9 @@
       ],
       "examples": [
         {
-          "hanzi": "瘦",
-          "pinyin": "shòu",
-          "vietnamese": "Gầy",
+          "hanzi": "太瘦",
+          "pinyin": "tài shòu",
+          "vietnamese": "gầy quá",
           "audio": {
             "status": "missing"
           },
@@ -3736,9 +4706,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是瘦。",
-          "pinyin": "zhè shì shòu.",
-          "vietnamese": "Đây là gầy.",
+          "hanzi": "我弟弟太瘦，要多吃饭。",
+          "pinyin": "wǒ dì di tài shòu, yào duō chī fàn.",
+          "vietnamese": "Em trai tôi gầy quá, cần ăn nhiều cơm hơn.",
           "audio": {
             "status": "missing"
           },
@@ -3747,9 +4717,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学瘦。",
-          "pinyin": "wǒ xiǎng xué shòu.",
-          "vietnamese": "Tôi muốn học gầy.",
+          "hanzi": "我想买瘦肉做菜。",
+          "pinyin": "wǒ xiǎng mǎi shòu ròu zuò cài.",
+          "vietnamese": "Tôi muốn mua thịt nạc để nấu ăn.",
           "audio": {
             "status": "missing"
           },
@@ -3759,12 +4729,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "shòu = Gầy",
       "components": [
         "瘦"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "fat",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -3784,21 +4758,44 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
+      "posTag": "adjective",
       "meaningVi": "Mới",
       "meaningViShort": "Mới",
       "hanViet": "tân",
-      "hanVietNote": "Hán-Việt: tân",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: tân (như trong 'tân thời', 'tân binh').",
       "level": "HSK 1",
       "topics": [
-        "eval"
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "新",
-          "pinyin": "xīn",
-          "vietnamese": "Mới",
+          "hanzi": "新书",
+          "pinyin": "xīn shū",
+          "vietnamese": "sách mới",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "新手机",
+          "pinyin": "xīn shǒu jī",
+          "vietnamese": "điện thoại mới",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "新年",
+          "pinyin": "xīn nián",
+          "vietnamese": "năm mới",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "新朋友",
+          "pinyin": "xīn péng yǒu",
+          "vietnamese": "bạn mới",
           "audio": {
             "status": "missing"
           }
@@ -3806,9 +4803,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我新",
-          "pinyin": "wǒ xīn",
-          "vietnamese": "Tôi mới",
+          "hanzi": "我想买新手机。",
+          "pinyin": "wǒ xiǎng mǎi xīn shǒu jī.",
+          "vietnamese": "Tôi muốn mua điện thoại mới.",
           "audio": {
             "status": "missing"
           }
@@ -3816,9 +4813,9 @@
       ],
       "examples": [
         {
-          "hanzi": "新",
-          "pinyin": "xīn",
-          "vietnamese": "Mới",
+          "hanzi": "新电脑",
+          "pinyin": "xīn diàn nǎo",
+          "vietnamese": "máy tính mới",
           "audio": {
             "status": "missing"
           },
@@ -3827,9 +4824,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是新。",
-          "pinyin": "zhè shì xīn.",
-          "vietnamese": "Đây là mới.",
+          "hanzi": "他有新手机。",
+          "pinyin": "tā yǒu xīn shǒu jī.",
+          "vietnamese": "Anh ấy có điện thoại mới.",
           "audio": {
             "status": "missing"
           },
@@ -3838,9 +4835,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学新。",
-          "pinyin": "wǒ xiǎng xué xīn.",
-          "vietnamese": "Tôi muốn học mới.",
+          "hanzi": "旧电脑坏，我想买新电脑。",
+          "pinyin": "jiù diàn nǎo huài, wǒ xiǎng mǎi xīn diàn nǎo.",
+          "vietnamese": "Máy tính cũ hỏng, tôi muốn mua máy mới.",
           "audio": {
             "status": "missing"
           },
@@ -3850,12 +4847,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "xīn = Mới",
       "components": [
         "新"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "old",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -3875,21 +4876,37 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
+      "posTag": "adjective",
       "meaningVi": "Cũ",
       "meaningViShort": "Cũ",
       "hanViet": "cựu",
-      "hanVietNote": "Hán-Việt: cựu",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: cựu (như trong 'cựu chiến binh', 'cựu sinh viên').",
+      "falseFriendWarning": "旧 dùng cho đồ vật; nói người 'già' thì dùng 老, không dùng 旧.",
       "level": "HSK 1",
       "topics": [
-        "eval"
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "旧",
-          "pinyin": "jiù",
-          "vietnamese": "Cũ",
+          "hanzi": "旧书",
+          "pinyin": "jiù shū",
+          "vietnamese": "sách cũ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "旧车",
+          "pinyin": "jiù chē",
+          "vietnamese": "xe cũ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "旧手机",
+          "pinyin": "jiù shǒu jī",
+          "vietnamese": "điện thoại cũ",
           "audio": {
             "status": "missing"
           }
@@ -3897,9 +4914,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我旧",
-          "pinyin": "wǒ jiù",
-          "vietnamese": "Tôi cũ",
+          "hanzi": "这个车旧。",
+          "pinyin": "zhè ge chē jiù.",
+          "vietnamese": "Chiếc xe này cũ.",
           "audio": {
             "status": "missing"
           }
@@ -3907,9 +4924,9 @@
       ],
       "examples": [
         {
-          "hanzi": "旧",
-          "pinyin": "jiù",
-          "vietnamese": "Cũ",
+          "hanzi": "旧书",
+          "pinyin": "jiù shū",
+          "vietnamese": "sách cũ",
           "audio": {
             "status": "missing"
           },
@@ -3918,9 +4935,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是旧。",
-          "pinyin": "zhè shì jiù.",
-          "vietnamese": "Đây là cũ.",
+          "hanzi": "这个电视旧，那个电视新。",
+          "pinyin": "zhè ge diàn shì jiù, nà ge diàn shì xīn.",
+          "vietnamese": "Chiếc tivi này cũ, chiếc kia mới.",
           "audio": {
             "status": "missing"
           },
@@ -3929,9 +4946,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学旧。",
-          "pinyin": "wǒ xiǎng xué jiù.",
-          "vietnamese": "Tôi muốn học cũ.",
+          "hanzi": "哥哥买新车，爸爸用旧车。",
+          "pinyin": "gē ge mǎi xīn chē, bà ba yòng jiù chē.",
+          "vietnamese": "Anh trai mua xe mới, bố dùng xe cũ.",
           "audio": {
             "status": "missing"
           },
@@ -3941,12 +4958,16 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "jiù = Cũ",
       "components": [
         "旧"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "new",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -3957,7 +4978,7 @@
       "headword": "漂亮",
       "headwordTrad": "漂亮",
       "pinyin": "piào liang",
-      "pinyinNumeric": "piao4 liang4",
+      "pinyinNumeric": "piao4 liang5",
       "audio": {
         "normal": {
           "status": "missing"
@@ -3966,21 +4987,35 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Đẹp",
-      "meaningViShort": "Đẹp",
-      "hanViet": "phiếu lượng",
-      "hanVietNote": "Hán-Việt: phiếu lượng",
-      "register": "colloquial",
+      "posTag": "adjective",
+      "meaningVi": "Đẹp; xinh",
+      "meaningViShort": "Đẹp; xinh",
       "level": "HSK 1",
       "topics": [
-        "eval"
+        "adjectives",
+        "people"
       ],
       "collocations": [
         {
-          "hanzi": "漂亮",
-          "pinyin": "piào liang",
-          "vietnamese": "Đẹp",
+          "hanzi": "漂亮女孩",
+          "pinyin": "piào liang nǚ hái",
+          "vietnamese": "cô gái xinh",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "漂亮房子",
+          "pinyin": "piào liang fáng zi",
+          "vietnamese": "ngôi nhà đẹp",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "太漂亮",
+          "pinyin": "tài piào liang",
+          "vietnamese": "đẹp quá",
           "audio": {
             "status": "missing"
           }
@@ -3988,9 +5023,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我漂亮",
-          "pinyin": "wǒ piào liang",
-          "vietnamese": "Tôi đẹp",
+          "hanzi": "你妈妈漂亮。",
+          "pinyin": "nǐ mā ma piào liang.",
+          "vietnamese": "Mẹ bạn xinh đấy.",
           "audio": {
             "status": "missing"
           }
@@ -3998,9 +5033,9 @@
       ],
       "examples": [
         {
-          "hanzi": "漂亮",
-          "pinyin": "piào liang",
-          "vietnamese": "Đẹp",
+          "hanzi": "太漂亮",
+          "pinyin": "tài piào liang",
+          "vietnamese": "đẹp quá",
           "audio": {
             "status": "missing"
           },
@@ -4009,9 +5044,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是漂亮。",
-          "pinyin": "zhè shì piào liang.",
-          "vietnamese": "Đây là đẹp.",
+          "hanzi": "那个房子漂亮，我想买。",
+          "pinyin": "nà ge fáng zi piào liang, wǒ xiǎng mǎi.",
+          "vietnamese": "Ngôi nhà đó đẹp, tôi muốn mua.",
           "audio": {
             "status": "missing"
           },
@@ -4020,9 +5055,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学漂亮。",
-          "pinyin": "wǒ xiǎng xué piào liang.",
-          "vietnamese": "Tôi muốn học đẹp.",
+          "hanzi": "我家房子不大，不过漂亮。",
+          "pinyin": "wǒ jiā fáng zi bú dà, bú guò piào liang.",
+          "vietnamese": "Nhà tôi không rộng, nhưng đẹp.",
           "audio": {
             "status": "missing"
           },
@@ -4032,13 +5067,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "piào = Đẹp",
       "components": [
         "漂",
         "亮"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "ugly",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -4058,21 +5097,34 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Xấu",
+      "posTag": "adjective",
+      "meaningVi": "Xấu; khó coi",
       "meaningViShort": "Xấu",
-      "hanViet": "nan khan",
-      "hanVietNote": "Hán-Việt: nan khan",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
-        "eval"
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "难看",
-          "pinyin": "nán kàn",
-          "vietnamese": "Xấu",
+          "hanzi": "太难看",
+          "pinyin": "tài nán kàn",
+          "vietnamese": "xấu quá",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "字难看",
+          "pinyin": "zì nán kàn",
+          "vietnamese": "chữ xấu",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "房子难看",
+          "pinyin": "fáng zi nán kàn",
+          "vietnamese": "nhà xấu",
           "audio": {
             "status": "missing"
           }
@@ -4080,9 +5132,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我难看",
-          "pinyin": "wǒ nán kàn",
-          "vietnamese": "Tôi xấu",
+          "hanzi": "这个不难看。",
+          "pinyin": "zhè ge bù nán kàn.",
+          "vietnamese": "Cái này không xấu.",
           "audio": {
             "status": "missing"
           }
@@ -4090,9 +5142,9 @@
       ],
       "examples": [
         {
-          "hanzi": "难看",
-          "pinyin": "nán kàn",
-          "vietnamese": "Xấu",
+          "hanzi": "不难看",
+          "pinyin": "bù nán kàn",
+          "vietnamese": "không xấu",
           "audio": {
             "status": "missing"
           },
@@ -4101,9 +5153,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是难看。",
-          "pinyin": "zhè shì nán kàn.",
-          "vietnamese": "Đây là xấu.",
+          "hanzi": "我写字难看。",
+          "pinyin": "wǒ xiě zì nán kàn.",
+          "vietnamese": "Chữ tôi viết xấu.",
           "audio": {
             "status": "missing"
           },
@@ -4112,9 +5164,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学难看。",
-          "pinyin": "wǒ xiǎng xué nán kàn.",
-          "vietnamese": "Tôi muốn học xấu.",
+          "hanzi": "这个桌子旧，难看，我想买新桌子。",
+          "pinyin": "zhè ge zhuō zi jiù, nán kàn, wǒ xiǎng mǎi xīn zhuō zi.",
+          "vietnamese": "Cái bàn này cũ và xấu, tôi muốn mua bàn mới.",
           "audio": {
             "status": "missing"
           },
@@ -4124,13 +5176,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "nán = Xấu",
       "components": [
         "难",
         "看"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "beautiful",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -4150,21 +5206,37 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Vui",
+      "posTag": "adjective",
+      "meaningVi": "Vui; vui mừng",
       "meaningViShort": "Vui",
       "hanViet": "cao hứng",
-      "hanVietNote": "Hán-Việt: cao hứng",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: cao hứng.",
+      "falseFriendWarning": "Tiếng Việt 'cao hứng' nghĩa là hứng thú dâng cao (thường lúc làm việc gì đó), còn 高兴 chỉ đơn giản là 'vui'.",
       "level": "HSK 1",
       "topics": [
-        "emotion"
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "高兴",
-          "pinyin": "gāo xìng",
-          "vietnamese": "Vui",
+          "hanzi": "不高兴",
+          "pinyin": "bù gāo xìng",
+          "vietnamese": "không vui",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "太高兴",
+          "pinyin": "tài gāo xìng",
+          "vietnamese": "vui quá",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "高兴起来",
+          "pinyin": "gāo xìng qǐ lái",
+          "vietnamese": "vui lên",
           "audio": {
             "status": "missing"
           }
@@ -4172,9 +5244,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我高兴",
-          "pinyin": "wǒ gāo xìng",
-          "vietnamese": "Tôi vui",
+          "hanzi": "今天我高兴。",
+          "pinyin": "jīn tiān wǒ gāo xìng.",
+          "vietnamese": "Hôm nay tôi vui.",
           "audio": {
             "status": "missing"
           }
@@ -4182,9 +5254,9 @@
       ],
       "examples": [
         {
-          "hanzi": "高兴",
-          "pinyin": "gāo xìng",
-          "vietnamese": "Vui",
+          "hanzi": "我高兴",
+          "pinyin": "wǒ gāo xìng",
+          "vietnamese": "tôi vui",
           "audio": {
             "status": "missing"
           },
@@ -4193,9 +5265,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是高兴。",
-          "pinyin": "zhè shì gāo xìng.",
-          "vietnamese": "Đây là vui.",
+          "hanzi": "朋友来我家，我高兴。",
+          "pinyin": "péng yǒu lái wǒ jiā, wǒ gāo xìng.",
+          "vietnamese": "Bạn đến nhà tôi, tôi vui.",
           "audio": {
             "status": "missing"
           },
@@ -4204,9 +5276,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学高兴。",
-          "pinyin": "wǒ xiǎng xué gāo xìng.",
-          "vietnamese": "Tôi muốn học vui.",
+          "hanzi": "今天没有作业，孩子们高兴，想去跑一跑。",
+          "pinyin": "jīn tiān méi yǒu zuò yè, hái zi men gāo xìng, xiǎng qù pǎo yi pǎo.",
+          "vietnamese": "Hôm nay không có bài tập, bọn trẻ vui, muốn đi chạy chơi.",
           "audio": {
             "status": "missing"
           },
@@ -4216,13 +5288,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "gāo = Vui",
       "components": [
         "高",
         "兴"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "sad",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -4242,21 +5318,34 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Buồn",
+      "posTag": "adjective",
+      "meaningVi": "Buồn; khó chịu trong lòng",
       "meaningViShort": "Buồn",
-      "hanViet": "nan quá",
-      "hanVietNote": "Hán-Việt: nan quá",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
-        "emotion"
+        "adjectives"
       ],
       "collocations": [
         {
-          "hanzi": "难过",
-          "pinyin": "nán guò",
-          "vietnamese": "Buồn",
+          "hanzi": "太难过",
+          "pinyin": "tài nán guò",
+          "vietnamese": "buồn quá",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "不难过",
+          "pinyin": "bù nán guò",
+          "vietnamese": "không buồn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "孩子难过",
+          "pinyin": "hái zi nán guò",
+          "vietnamese": "đứa trẻ buồn",
           "audio": {
             "status": "missing"
           }
@@ -4264,9 +5353,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我难过",
-          "pinyin": "wǒ nán guò",
-          "vietnamese": "Tôi buồn",
+          "hanzi": "我有点难过。",
+          "pinyin": "wǒ yǒu diǎn nán guò.",
+          "vietnamese": "Tôi hơi buồn.",
           "audio": {
             "status": "missing"
           }
@@ -4274,9 +5363,9 @@
       ],
       "examples": [
         {
-          "hanzi": "难过",
-          "pinyin": "nán guò",
-          "vietnamese": "Buồn",
+          "hanzi": "我难过",
+          "pinyin": "wǒ nán guò",
+          "vietnamese": "tôi buồn",
           "audio": {
             "status": "missing"
           },
@@ -4285,9 +5374,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是难过。",
-          "pinyin": "zhè shì nán guò.",
-          "vietnamese": "Đây là buồn.",
+          "hanzi": "朋友回家，我难过。",
+          "pinyin": "péng yǒu huí jiā, wǒ nán guò.",
+          "vietnamese": "Bạn về nhà rồi, tôi buồn.",
           "audio": {
             "status": "missing"
           },
@@ -4296,9 +5385,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学难过。",
-          "pinyin": "wǒ xiǎng xué nán guò.",
-          "vietnamese": "Tôi muốn học buồn.",
+          "hanzi": "弟弟想妈妈，难过，不想吃饭。",
+          "pinyin": "dì di xiǎng mā ma, nán guò, bù xiǎng chī fàn.",
+          "vietnamese": "Em trai nhớ mẹ nên buồn, không muốn ăn cơm.",
           "audio": {
             "status": "missing"
           },
@@ -4308,13 +5397,17 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "nán = Buồn",
       "components": [
         "难",
         "过"
       ],
       "radicals": [],
-      "relatedWords": [],
+      "relatedWords": [
+        {
+          "senseId": "happy",
+          "relation": "antonym"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -4334,21 +5427,37 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Giận",
+      "posTag": "verb",
+      "meaningVi": "Tức giận; giận",
       "meaningViShort": "Giận",
       "hanViet": "sinh khí",
-      "hanVietNote": "Hán-Việt: sinh khí",
-      "register": "colloquial",
+      "hanVietNote": "Hán-Việt: sinh khí.",
+      "falseFriendWarning": "Tiếng Việt 'sinh khí' nghĩa là sức sống, sinh lực; còn 生气 trong tiếng Trung là 'tức giận'.",
       "level": "HSK 1",
       "topics": [
-        "emotion"
+        "verbs-daily"
       ],
       "collocations": [
         {
-          "hanzi": "生气",
-          "pinyin": "shēng qì",
-          "vietnamese": "Giận",
+          "hanzi": "不要生气",
+          "pinyin": "bú yào shēng qì",
+          "vietnamese": "đừng giận",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "对他生气",
+          "pinyin": "duì tā shēng qì",
+          "vietnamese": "giận anh ấy",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "太生气",
+          "pinyin": "tài shēng qì",
+          "vietnamese": "giận quá",
           "audio": {
             "status": "missing"
           }
@@ -4356,9 +5465,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我生气",
-          "pinyin": "wǒ shēng qì",
-          "vietnamese": "Tôi giận",
+          "hanzi": "你不要生气。",
+          "pinyin": "nǐ bú yào shēng qì.",
+          "vietnamese": "Bạn đừng giận.",
           "audio": {
             "status": "missing"
           }
@@ -4366,9 +5475,9 @@
       ],
       "examples": [
         {
-          "hanzi": "生气",
-          "pinyin": "shēng qì",
-          "vietnamese": "Giận",
+          "hanzi": "我生气",
+          "pinyin": "wǒ shēng qì",
+          "vietnamese": "tôi giận",
           "audio": {
             "status": "missing"
           },
@@ -4377,9 +5486,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是生气。",
-          "pinyin": "zhè shì shēng qì.",
-          "vietnamese": "Đây là giận.",
+          "hanzi": "妈妈生气，孩子不想吃饭。",
+          "pinyin": "mā ma shēng qì, hái zi bù xiǎng chī fàn.",
+          "vietnamese": "Mẹ giận, đứa trẻ không muốn ăn cơm.",
           "audio": {
             "status": "missing"
           },
@@ -4388,9 +5497,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学生气。",
-          "pinyin": "wǒ xiǎng xué shēng qì.",
-          "vietnamese": "Tôi muốn học giận.",
+          "hanzi": "朋友没有来，我等他，我生气。",
+          "pinyin": "péng yǒu méi yǒu lái, wǒ děng tā, wǒ shēng qì.",
+          "vietnamese": "Bạn không đến, tôi đợi mãi nên giận.",
           "audio": {
             "status": "missing"
           },
@@ -4400,13 +5509,11 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "shēng = Giận",
       "components": [
         "生",
         "气"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -4426,21 +5533,35 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
+      "posTag": "adjective",
       "meaningVi": "Mệt",
       "meaningViShort": "Mệt",
-      "hanViet": "lũy",
-      "hanVietNote": "Hán-Việt: lũy",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
-        "health"
+        "adjectives",
+        "body-health"
       ],
       "collocations": [
         {
-          "hanzi": "累",
-          "pinyin": "lèi",
-          "vietnamese": "Mệt",
+          "hanzi": "太累",
+          "pinyin": "tài lèi",
+          "vietnamese": "mệt quá",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "工作太累",
+          "pinyin": "gōng zuò tài lèi",
+          "vietnamese": "công việc mệt quá",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "累不累",
+          "pinyin": "lèi bu lèi",
+          "vietnamese": "có mệt không",
           "audio": {
             "status": "missing"
           }
@@ -4448,9 +5569,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我累",
-          "pinyin": "wǒ lèi",
-          "vietnamese": "Tôi mệt",
+          "hanzi": "你累不累？",
+          "pinyin": "nǐ lèi bu lèi?",
+          "vietnamese": "Bạn có mệt không?",
           "audio": {
             "status": "missing"
           }
@@ -4458,9 +5579,9 @@
       ],
       "examples": [
         {
-          "hanzi": "累",
-          "pinyin": "lèi",
-          "vietnamese": "Mệt",
+          "hanzi": "我累",
+          "pinyin": "wǒ lèi",
+          "vietnamese": "tôi mệt",
           "audio": {
             "status": "missing"
           },
@@ -4469,9 +5590,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是累。",
-          "pinyin": "zhè shì lèi.",
-          "vietnamese": "Đây là mệt.",
+          "hanzi": "我累，想坐一下。",
+          "pinyin": "wǒ lèi, xiǎng zuò yí xià.",
+          "vietnamese": "Tôi mệt, muốn ngồi một lát.",
           "audio": {
             "status": "missing"
           },
@@ -4480,9 +5601,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学累。",
-          "pinyin": "wǒ xiǎng xué lèi.",
-          "vietnamese": "Tôi muốn học mệt.",
+          "hanzi": "哥哥工作一天，晚上累，想睡觉。",
+          "pinyin": "gē ge gōng zuò yì tiān, wǎn shàng lèi, xiǎng shuì jiào.",
+          "vietnamese": "Anh trai làm việc cả ngày, tối mệt nên muốn đi ngủ.",
           "audio": {
             "status": "missing"
           },
@@ -4492,12 +5613,10 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "lèi = Mệt",
       "components": [
         "累"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",
@@ -4517,21 +5636,43 @@
           "status": "missing"
         }
       },
-      "posTag": "adj",
-      "meaningVi": "Bận",
+      "posTag": "adjective",
+      "meaningVi": "Bận; bận rộn",
       "meaningViShort": "Bận",
-      "hanViet": "mang",
-      "hanVietNote": "Hán-Việt: mang",
-      "register": "colloquial",
       "level": "HSK 1",
       "topics": [
-        "eval"
+        "adjectives",
+        "work"
       ],
       "collocations": [
         {
-          "hanzi": "忙",
-          "pinyin": "máng",
-          "vietnamese": "Bận",
+          "hanzi": "太忙",
+          "pinyin": "tài máng",
+          "vietnamese": "bận quá",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "不忙",
+          "pinyin": "bù máng",
+          "vietnamese": "không bận",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "工作忙",
+          "pinyin": "gōng zuò máng",
+          "vietnamese": "công việc bận",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "忙不忙",
+          "pinyin": "máng bu máng",
+          "vietnamese": "có bận không",
           "audio": {
             "status": "missing"
           }
@@ -4539,9 +5680,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "我忙",
-          "pinyin": "wǒ máng",
-          "vietnamese": "Tôi bận",
+          "hanzi": "你忙不忙？",
+          "pinyin": "nǐ máng bu máng?",
+          "vietnamese": "Bạn có bận không?",
           "audio": {
             "status": "missing"
           }
@@ -4549,9 +5690,9 @@
       ],
       "examples": [
         {
-          "hanzi": "忙",
-          "pinyin": "máng",
-          "vietnamese": "Bận",
+          "hanzi": "我忙",
+          "pinyin": "wǒ máng",
+          "vietnamese": "tôi bận",
           "audio": {
             "status": "missing"
           },
@@ -4560,9 +5701,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这是忙。",
-          "pinyin": "zhè shì máng.",
-          "vietnamese": "Đây là bận.",
+          "hanzi": "老师今天忙，明天有空。",
+          "pinyin": "lǎo shī jīn tiān máng, míng tiān yǒu kōng.",
+          "vietnamese": "Hôm nay thầy bận, mai thầy rảnh.",
           "audio": {
             "status": "missing"
           },
@@ -4571,9 +5712,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想学忙。",
-          "pinyin": "wǒ xiǎng xué máng.",
-          "vietnamese": "Tôi muốn học bận.",
+          "hanzi": "我妈妈要做饭，爸爸要工作，我们家人人忙。",
+          "pinyin": "wǒ mā ma yào zuò fàn, bà ba yào gōng zuò, wǒ men jiā rén rén máng.",
+          "vietnamese": "Mẹ phải nấu cơm, bố phải đi làm, người nào trong nhà cũng bận.",
           "audio": {
             "status": "missing"
           },
@@ -4583,12 +5724,10 @@
         }
       ],
       "images": [],
-      "mnemonicVi": "máng = Bận",
       "components": [
         "忙"
       ],
       "radicals": [],
-      "relatedWords": [],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",

@@ -1,0 +1,127 @@
+{
+  "title": "Phát âm nền",
+  "lead": "Trang tham khảo để học phát âm tiếng Trung ngay từ đầu cho người Việt: thanh mẫu, vận mẫu, bốn thanh và thanh nhẹ.",
+  "nav": {
+    "label": "Các phần của trang phát âm",
+    "start": "Bắt đầu đúng",
+    "initials": "Thanh mẫu",
+    "finals": "Vận mẫu",
+    "tones": "Thanh điệu",
+    "pairs": "Cặp dễ lẫn",
+    "steps": "Luyện theo bậc",
+    "drills": "Bài nhận biết",
+    "notebook": "Sổ âm hay nhầm"
+  },
+  "status": {
+    "badge": "Thử nghiệm",
+    "limits": "Giọng thiết bị có thể đọc chưa chuẩn. Chưa có giọng người thu sẵn. Jiayou chưa chấm điểm phát âm.",
+    "recording": "Ghi âm và nhận xét phát âm sẽ có ở giai đoạn sau.",
+    "noData": "Chưa đủ dữ liệu để góp ý phát âm"
+  },
+  "start": {
+    "heading": "Bắt đầu đúng",
+    "message": "Hãy học phát âm đúng ngay từ đầu, đừng đọc bồi bằng tiếng Việt.",
+    "why": [
+      "Đọc bồi là viết lại tiếng Trung bằng chữ hoặc âm tiếng Việt rồi đọc theo. Cách này nghe quen nhưng sai âm và sai thanh, và càng để lâu càng khó sửa.",
+      "Tiếng Việt và tiếng Trung có nhiều âm gần nhau nhưng không giống hệt. Vì vậy mỗi mục ở đây chỉ so sánh với tiếng Việt như một gợi ý tham chiếu, kèm lời cảnh báo chỗ khác.",
+      "Hãy dựa vào cách tạo âm (lưỡi ở đâu, môi thế nào, hơi ra sao) và nghe mẫu nhiều lần."
+    ],
+    "pinyinNote": "Pinyin là hệ thống chữ cái để ghi âm tiếng Trung, không phải cách đọc theo chữ cái tiếng Việt."
+  },
+  "initials": {
+    "heading": "Thanh mẫu (phụ âm đầu)",
+    "intro": "Có 21 thanh mẫu, xếp theo vị trí tạo âm. Bấm một âm để xem chi tiết.",
+    "groupAria": "Nhóm {group}",
+    "aspirated": "Bật hơi mạnh",
+    "unaspirated": "Không bật hơi",
+    "aspirationNa": "Không xét bật hơi",
+    "spellingHeading": "Chữ y và w"
+  },
+  "finals": {
+    "heading": "Vận mẫu (phần vần)",
+    "intro": "Gồm vận mẫu đơn, kép, mũi, ü, er và hai trường hợp i đặc biệt. Bấm một vận mẫu để xem chi tiết.",
+    "kindAria": "Nhóm {kind}",
+    "noExamples": "Vận mẫu này chỉ đi với b, p, m, f và chưa có ví dụ trong tập chữ hiện tại."
+  },
+  "card": {
+    "close": "Đóng thẻ",
+    "mechanism": "Cách tạo âm",
+    "vietnamese": "So với tiếng Việt (chỉ để tham chiếu)",
+    "commonError": "Lỗi người Việt hay gặp",
+    "examples": "Ví dụ",
+    "group": "Nhóm",
+    "mark": "Đánh dấu âm này khó",
+    "marked": "Đã đánh dấu. Gỡ khỏi sổ",
+    "diagram": "Sơ đồ minh họa",
+    "selectPrompt": "Chọn một mục ở trên để xem chi tiết."
+  },
+  "tones": {
+    "heading": "Bốn thanh và thanh nhẹ",
+    "intro": "Thanh điệu đổi nghĩa của từ. Đường kẻ cho thấy giọng đi lên hay xuống; bậc 5 là cao nhất, bậc 1 là thấp nhất.",
+    "curveAria": "{name}: {description}",
+    "high": "cao",
+    "low": "thấp",
+    "startDot": "điểm bắt đầu",
+    "tips": "Mẹo luyện",
+    "vietnamese": "So với tiếng Việt (chỉ để tham chiếu)",
+    "sandhiHeading": "Biến điệu"
+  },
+  "pairs": {
+    "heading": "Cặp dễ lẫn của người Việt",
+    "intro": "Những nhóm âm người Việt hay nhầm khi nghe và khi nói.",
+    "tip": "Cách phân biệt",
+    "mark": "Đánh dấu nhóm này khó",
+    "marked": "Đã đánh dấu. Gỡ khỏi sổ"
+  },
+  "steps": {
+    "heading": "Luyện theo bậc",
+    "intro": "Đi từ nhỏ đến lớn: một âm tiết, hai âm tiết, rồi từ ngắn.",
+    "one": "Một âm tiết",
+    "two": "Hai âm tiết",
+    "words": "Từ ngắn",
+    "oneHint": "Nghe và nhắc lại từng âm tiết. Mỗi thanh có bốn ví dụ.",
+    "twoHint": "20 tổ hợp hai thanh. Chú ý bước chuyển cao độ giữa hai âm tiết.",
+    "wordsHint": "Từ hai chữ trở lên lấy từ các ví dụ ở trên. Câu ngắn sẽ có trong các bài học.",
+    "tabsAria": "Chọn bậc luyện",
+    "pairLabel": "Thanh {a} rồi thanh {b}",
+    "neutral": "thanh nhẹ"
+  },
+  "drills": {
+    "heading": "Bài nhận biết",
+    "intro": "Chọn pinyin đúng cho chữ được nêu. Bài này không cần âm thanh và không phải điểm số.",
+    "count": "Bài {n} trên {total}",
+    "choose": "Chọn một đáp án",
+    "right": "Đúng rồi.",
+    "wrong": "Chưa trúng lần này. Đáp án là {answer}.",
+    "yourChoice": "Bạn chọn: {choice}",
+    "retry": "Làm lại bài này",
+    "next": "Bài kế tiếp",
+    "prev": "Bài trước",
+    "noted": "Đã ghi vào sổ âm hay nhầm trên máy này."
+  },
+  "notebook": {
+    "heading": "Sổ \"âm tôi hay nhầm\"",
+    "intro": "Sổ này chỉ nằm trên máy của bạn, không gửi đi đâu và không đồng bộ giữa các thiết bị. Xóa dữ liệu trình duyệt sẽ xóa sổ.",
+    "empty": "Chưa có mục nào. Khi bạn chọn chưa đúng một bài nhận biết, hoặc bấm \"Đánh dấu âm này khó\", mục đó sẽ được ghi vào đây.",
+    "remove": "Gỡ",
+    "removeAria": "Gỡ {label} khỏi sổ",
+    "misses": "Chưa đúng {n} lần",
+    "marked": "Đã đánh dấu",
+    "practiceHeading": "Luyện lại nhóm dễ lẫn",
+    "noRelated": "Chưa có gợi ý nhóm cho mục này.",
+    "unavailable": "Không lưu được sổ trên trình duyệt này. Bạn vẫn dùng được trang như bình thường.",
+    "labels": {
+      "initial": "Thanh mẫu {id}",
+      "final": "Vận mẫu {id}",
+      "tone": "{name}",
+      "pair": "Nhóm {label}",
+      "drill": "Bài luyện chữ {hanzi}"
+    }
+  },
+  "report": {
+    "heading": "Báo lỗi nội dung"
+  },
+  "audio": {
+    "note": "Nút nghe dùng giọng thiết bị khi không có giọng thu sẵn, nên có thể đọc chưa chuẩn."
+  }
+}

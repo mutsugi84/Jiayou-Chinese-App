@@ -3,6 +3,7 @@ import { appOrigin, supabaseServer } from "@/platform/supabase";
 import { parseStudyEvent, type StudyEvent } from "@jiayou/lang-zh/lesson";
 import { studyBatchSchema } from "@jiayou/content-schema/study";
 import { decodeCatalogEvent } from "@/modules/phase1/catalog";
+import { isVocabEvent } from "@/modules/vocab/events";
 
 function reply(data: object, status = 200) {
   return NextResponse.json(data, { status, headers: { "Cache-Control": "private, no-store" } });
@@ -14,12 +15,14 @@ export async function GET(request: Request) {
   const { data, error } = await client.auth.getUser();
   if (error && error.name !== "AuthSessionMissingError") return reply({}, 503);
   if (!data.user) return reply({ scope: "guest" });
-  if (new URL(request.url).searchParams.has("phase1")) {
+  const params = new URL(request.url).searchParams;
+  if (params.has("phase1") || params.has("vocab")) {
+    const prefix = params.has("vocab") ? "vocab-%" : "phase1-%";
     const events: StudyEvent[] = [];
     for (let offset = 0;; offset += 500) {
       const result = await client.from("study_events")
         .select("event_id,pack_id,pack_revision,schema_version,choice_id,occurred_at")
-        .eq("user_id", data.user.id).like("pack_id", "phase1-%")
+        .eq("user_id", data.user.id).like("pack_id", prefix)
         .order("occurred_at").order("event_id").range(offset, offset + 499);
       if (result.error) return reply({}, 503);
       for (const row of result.data) {
@@ -67,7 +70,7 @@ export async function POST(request: Request) {
   if (!batch.success) return reply({ error: "Dữ liệu lượt học không hợp lệ." }, 400);
   const events: StudyEvent[] = [];
   for (const input of batch.data.events) {
-    const event = decodeCatalogEvent(input) ? input : parseStudyEvent(input);
+    const event = decodeCatalogEvent(input) || isVocabEvent(input) ? input : parseStudyEvent(input);
     if (!event) return reply({}, 400);
     events.push(event);
   }

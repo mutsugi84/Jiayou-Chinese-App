@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "senseId": "water",
+      "file": "water.svg",
+      "alt": "Một giọt nước màu xanh nhạt",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "tea",
+      "file": "tea.svg",
+      "alt": "Tách trà nóng có hơi bốc lên",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "rice",
+      "file": "rice.svg",
+      "alt": "Bát cơm trắng với đôi đũa",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "bread",
+      "file": "bread.svg",
+      "alt": "Ổ bánh mì nướng vàng",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "apple",
+      "file": "apple.svg",
+      "alt": "Quả táo đỏ có cuống và lá",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "banana",
+      "file": "banana.svg",
+      "alt": "Quả chuối vàng cong",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "milk",
+      "file": "milk.svg",
+      "alt": "Hộp sữa có hình giọt sữa trên nhãn",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "coffee",
+      "file": "coffee.svg",
+      "alt": "Cốc cà phê nóng có hơi bốc lên",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "book",
+      "file": "book.svg",
+      "alt": "Quyển sách bìa đỏ",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "pen",
+      "file": "pen.svg",
+      "alt": "Cây bút chì nằm chéo",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "table",
+      "file": "table.svg",
+      "alt": "Cái bàn gỗ bốn chân",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "chair",
+      "file": "chair.svg",
+      "alt": "Cái ghế có lưng tựa",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "bed",
+      "file": "bed.svg",
+      "alt": "Cái giường có gối và chăn",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "door",
+      "file": "door.svg",
+      "alt": "Cánh cửa đóng có tay nắm",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "window",
+      "file": "window.svg",
+      "alt": "Cửa sổ bốn ô kính",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "home",
+      "file": "home.svg",
+      "alt": "Ngôi nhà mái đỏ có cửa chính",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "school",
+      "file": "school.svg",
+      "alt": "Tòa nhà trường học có cờ trên mái",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "car",
+      "file": "car.svg",
+      "alt": "Chiếc xe hơi đỏ nhìn nghiêng",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "bike",
+      "file": "bike.svg",
+      "alt": "Chiếc xe đạp hai bánh",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "bus",
+      "file": "bus.svg",
+      "alt": "Chiếc xe buýt xanh nhìn nghiêng",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "train",
+      "file": "train.svg",
+      "alt": "Đầu tàu hỏa có ống khói trên đường ray",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "plane",
+      "file": "plane.svg",
+      "alt": "Chiếc máy bay nhìn từ trên xuống",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "phone",
+      "file": "phone.svg",
+      "alt": "Chiếc điện thoại thông minh",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "computer",
+      "file": "computer.svg",
+      "alt": "Máy tính xách tay có màn hình",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "tv",
+      "file": "tv.svg",
+      "alt": "Chiếc ti vi có hai râu",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "money",
+      "file": "money.svg",
+      "alt": "Tờ tiền xanh và đồng xu vàng",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "sun",
+      "file": "sun.svg",
+      "alt": "Mặt trời vàng có tia sáng",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "cloud",
+      "file": "cloud.svg",
+      "alt": "Đám mây trắng",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "rain",
+      "file": "rain.svg",
+      "alt": "Đám mây với những hạt mưa rơi",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "snow",
+      "file": "snow.svg",
+      "alt": "Bông tuyết sáu cánh",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "wind",
+      "file": "wind.svg",
+      "alt": "Những làn gió cuộn tròn",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "doctor",
+      "file": "doctor.svg",
+      "alt": "Bác sĩ mặc áo trắng có chữ thập đỏ",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "store",
+      "file": "store.svg",
+      "alt": "Cửa hàng có mái che sọc đỏ",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "ticket",
+      "file": "ticket.svg",
+      "alt": "Tấm vé có khía hai bên",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    },
+    {
+      "senseId": "fruit",
+      "file": "fruit.svg",
+      "alt": "Quả cam và chùm nho",
+      "width": 120,
+      "height": 120,
+      "source": "Minh họa gốc Jiayou",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    }
+  ]
+}

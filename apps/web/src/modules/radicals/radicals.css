@@ -1,0 +1,53 @@
+.radicals-page { display: grid; gap: 1.25rem; max-width: 64rem; margin-inline: auto; }
+.radicals-page h1, .radicals-page h2, .radicals-page h3 { margin: 0; }
+.radicals-page p { margin: 0; }
+.radicals-muted { color: var(--muted); }
+.radicals-back { display: inline-flex; align-items: center; min-height: var(--tap); color: var(--primary); }
+.radical-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); }
+.radical-tile { display: grid; gap: .25rem; align-content: start; min-height: var(--tap); padding: .75rem; height: 100%; box-sizing: border-box; color: var(--ink); text-decoration: none; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); transition: border-color .15s, background-color .15s; }
+.radical-tile:hover { border-color: var(--border-strong); background: var(--surface-2); }
+.radical-tile:focus-visible, .radicals-back:focus-visible, .radical-link:focus-visible, .radical-option:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.radical-tile:active { border-color: var(--primary); }
+.radical-glyph { font-size: 2.75rem; line-height: 1.1; color: var(--ink); }
+.radical-name { font-weight: 700; }
+.radical-meaning { color: var(--muted); font-size: .9rem; }
+.radical-variants { color: var(--muted); font-size: .85rem; }
+.family-list { display: grid; gap: 1rem; }
+.family-card { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); padding: 1rem; display: grid; gap: .75rem; }
+.family-svg { width: 100%; max-width: 28rem; height: auto; margin-inline: auto; display: block; }
+.family-line { stroke: var(--border-strong); stroke-width: 2; fill: none; }
+.family-root { fill: var(--primary); stroke: var(--primary); }
+.family-root-text { fill: var(--on-primary); }
+.family-node { fill: var(--surface-2); stroke: var(--border-strong); stroke-width: 1.5; }
+.family-text { fill: var(--ink); }
+.family-sub { fill: var(--muted); }
+.family-members { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.family-members li { border-left: 4px solid var(--brand-violet); padding-left: .75rem; }
+.family-warning { border: 1px solid var(--gold); background: var(--surface-2); border-radius: var(--radius); padding: .75rem 1rem; }
+.radical-hero { display: grid; gap: .5rem; justify-items: start; }
+.radical-hero .radical-glyph { font-size: 5rem; }
+.radical-facts { display: grid; gap: .5rem; margin: 0; }
+.radical-facts div { display: flex; gap: .5rem; flex-wrap: wrap; }
+.radical-facts dt { color: var(--muted); }
+.radical-facts dd { margin: 0; font-weight: 600; }
+.example-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.example-item { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem .75rem; border: 1px solid var(--border); border-radius: var(--radius); padding: .5rem .75rem; background: var(--surface); }
+.example-char { font-size: 2rem; min-width: 2.5rem; text-align: center; }
+.example-text { flex: 1 1 8rem; display: grid; }
+.radical-link { display: inline-flex; align-items: center; min-height: var(--tap); padding-inline: .5rem; color: var(--primary); }
+.radical-quiz { display: grid; gap: .75rem; }
+.radical-quiz-char { font-size: 4rem; line-height: 1.1; }
+.radical-options { display: grid; gap: .5rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.radical-option { min-height: var(--tap); display: grid; justify-items: center; gap: .125rem; padding: .5rem; border: 2px solid var(--border); border-radius: var(--radius); background: var(--surface); color: var(--ink); cursor: pointer; font: inherit; transition: border-color .15s, background-color .15s; }
+.radical-option:hover:not(:disabled) { border-color: var(--border-strong); background: var(--surface-2); }
+.radical-option .radical-glyph { font-size: 2rem; }
+.radical-option[data-state="correct"] { border-color: var(--success); background: var(--surface-2); }
+.radical-option[data-state="wrong"] { border-color: var(--danger); background: var(--surface-2); }
+.radical-option:disabled { cursor: default; opacity: 1; }
+.radical-quiz-feedback { border-radius: var(--radius); padding: .75rem 1rem; background: var(--surface-2); border: 1px solid var(--border); }
+.radical-quiz-feedback[data-ok="true"] { border-color: var(--success); }
+.radical-quiz-feedback[data-ok="false"] { border-color: var(--danger); }
+.radical-action { min-height: var(--tap); justify-self: start; }
+.radicals-footer { color: var(--muted); font-size: .9rem; }
+@media (min-width: 40rem) { .radical-options { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .radical-tile, .radical-option { transition: none; } }

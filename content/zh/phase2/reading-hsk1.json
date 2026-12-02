@@ -1,0 +1,2296 @@
+{
+  "version": 1,
+  "passages": [
+    {
+      "id": "tu-gioi-thieu",
+      "title": {
+        "hanzi": "你好！",
+        "pinyin": "nǐ hǎo",
+        "vietnamese": "Chào hỏi và tự giới thiệu"
+      },
+      "level": "HSK 1",
+      "topic": "Tự giới thiệu",
+      "kind": "dialogue",
+      "minutes": 1,
+      "sentences": [
+        {
+          "id": "tu-gioi-thieu-1",
+          "speaker": "A",
+          "hanzi": "你好！",
+          "pinyin": "nǐ hǎo",
+          "vietnamese": "Xin chào!",
+          "tokens": [
+            {
+              "text": "你好",
+              "senseId": "hello"
+            },
+            {
+              "text": "！"
+            }
+          ]
+        },
+        {
+          "id": "tu-gioi-thieu-2",
+          "speaker": "B",
+          "hanzi": "你好！你是学生，是不是？",
+          "pinyin": "nǐ hǎo nǐ shì xué shēng shì bu shì",
+          "vietnamese": "Chào bạn! Bạn là học sinh phải không?",
+          "tokens": [
+            {
+              "text": "你好",
+              "senseId": "hello"
+            },
+            {
+              "text": "！"
+            },
+            {
+              "text": "你是"
+            },
+            {
+              "text": "学生",
+              "senseId": "student"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "不",
+              "senseId": "no"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "tu-gioi-thieu-3",
+          "speaker": "A",
+          "hanzi": "是，我是学生。你是老师，是不是？",
+          "pinyin": "shì wǒ shì xué shēng nǐ shì lǎo shī shì bu shì",
+          "vietnamese": "Đúng, mình là học sinh. Bạn là giáo viên phải không?",
+          "tokens": [
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "学生",
+              "senseId": "student"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "你是"
+            },
+            {
+              "text": "老师",
+              "senseId": "teacher"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "不",
+              "senseId": "no"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "tu-gioi-thieu-4",
+          "speaker": "B",
+          "hanzi": "不是，我是医生。",
+          "pinyin": "bú shì wǒ shì yī shēng",
+          "vietnamese": "Không phải, mình là bác sĩ.",
+          "tokens": [
+            {
+              "text": "不",
+              "senseId": "no"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "医生",
+              "senseId": "doctor"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "tu-gioi-thieu-5",
+          "speaker": "A",
+          "hanzi": "你是哪里人？",
+          "pinyin": "nǐ shì nǎ lǐ rén",
+          "vietnamese": "Bạn là người ở đâu?",
+          "tokens": [
+            {
+              "text": "你",
+              "senseId": "you"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "哪里",
+              "senseId": "where"
+            },
+            {
+              "text": "人",
+              "senseId": "person"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "tu-gioi-thieu-6",
+          "speaker": "B",
+          "hanzi": "我是越南人。我家在这里。",
+          "pinyin": "wǒ shì yuè nán rén wǒ jiā zài zhè lǐ",
+          "vietnamese": "Mình là người Việt Nam. Nhà mình ở đây.",
+          "tokens": [
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "越南"
+            },
+            {
+              "text": "人",
+              "senseId": "person"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "家",
+              "senseId": "home"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "这",
+              "senseId": "this"
+            },
+            {
+              "text": "里"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "tu-gioi-thieu-q1",
+          "prompt": "Hai người bắt đầu cuộc trò chuyện bằng gì?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Chào hỏi"
+            },
+            {
+              "id": "b",
+              "text": "Hỏi giá"
+            },
+            {
+              "id": "c",
+              "text": "Hỏi giờ"
+            }
+          ],
+          "answerId": "a",
+          "explanation": "Cả hai mở đầu bằng 你好."
+        },
+        {
+          "id": "tu-gioi-thieu-q2",
+          "prompt": "Người B làm nghề gì?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Giáo viên"
+            },
+            {
+              "id": "b",
+              "text": "Bác sĩ"
+            },
+            {
+              "id": "c",
+              "text": "Học sinh"
+            }
+          ],
+          "answerId": "b",
+          "explanation": "B nói 我是医生."
+        },
+        {
+          "id": "tu-gioi-thieu-q3",
+          "prompt": "Nhà của B ở đâu?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ở trường"
+            },
+            {
+              "id": "b",
+              "text": "Ở bệnh viện"
+            },
+            {
+              "id": "c",
+              "text": "Ở đây"
+            }
+          ],
+          "answerId": "c",
+          "explanation": "B nói 我家在这里."
+        }
+      ]
+    },
+    {
+      "id": "nha-cua-toi",
+      "title": {
+        "hanzi": "我家",
+        "pinyin": "wǒ jiā",
+        "vietnamese": "Nhà của tôi"
+      },
+      "level": "HSK 1",
+      "topic": "Gia đình",
+      "kind": "monologue",
+      "minutes": 1,
+      "sentences": [
+        {
+          "id": "nha-cua-toi-1",
+          "hanzi": "我家人不多。",
+          "pinyin": "wǒ jiā rén bù duō",
+          "vietnamese": "Nhà mình ít người.",
+          "tokens": [
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "家",
+              "senseId": "home"
+            },
+            {
+              "text": "人",
+              "senseId": "person"
+            },
+            {
+              "text": "不",
+              "senseId": "no"
+            },
+            {
+              "text": "多",
+              "senseId": "many"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "nha-cua-toi-2",
+          "hanzi": "我有爸爸、妈妈和哥哥。",
+          "pinyin": "wǒ yǒu bà ba mā ma hé gē ge",
+          "vietnamese": "Mình có bố, mẹ và anh trai.",
+          "tokens": [
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "有",
+              "senseId": "have"
+            },
+            {
+              "text": "爸爸",
+              "senseId": "father"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "妈妈",
+              "senseId": "mother"
+            },
+            {
+              "text": "和"
+            },
+            {
+              "text": "哥哥",
+              "senseId": "older-brother"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "nha-cua-toi-3",
+          "hanzi": "爸爸是医生。",
+          "pinyin": "bà ba shì yī shēng",
+          "vietnamese": "Bố là bác sĩ.",
+          "tokens": [
+            {
+              "text": "爸爸",
+              "senseId": "father"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "医生",
+              "senseId": "doctor"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "nha-cua-toi-4",
+          "hanzi": "妈妈是老师。",
+          "pinyin": "mā ma shì lǎo shī",
+          "vietnamese": "Mẹ là giáo viên.",
+          "tokens": [
+            {
+              "text": "妈妈",
+              "senseId": "mother"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "老师",
+              "senseId": "teacher"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "nha-cua-toi-5",
+          "hanzi": "哥哥是学生，他在学校学习。",
+          "pinyin": "gē ge shì xué shēng tā zài xué xiào xué xí",
+          "vietnamese": "Anh trai là học sinh, anh học ở trường.",
+          "tokens": [
+            {
+              "text": "哥哥",
+              "senseId": "older-brother"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "学生",
+              "senseId": "student"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "他",
+              "senseId": "he-him"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "学校",
+              "senseId": "school"
+            },
+            {
+              "text": "学习",
+              "senseId": "study"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "nha-cua-toi-6",
+          "hanzi": "我们在家吃饭。",
+          "pinyin": "wǒ men zài jiā chī fàn",
+          "vietnamese": "Cả nhà mình ăn cơm ở nhà.",
+          "tokens": [
+            {
+              "text": "我们",
+              "senseId": "we-us"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "家",
+              "senseId": "home"
+            },
+            {
+              "text": "吃饭"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "nha-cua-toi-q1",
+          "prompt": "Mẹ làm nghề gì?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Bác sĩ"
+            },
+            {
+              "id": "b",
+              "text": "Giáo viên"
+            },
+            {
+              "id": "c",
+              "text": "Học sinh"
+            }
+          ],
+          "answerId": "b",
+          "explanation": "Bài viết nói 妈妈是老师."
+        },
+        {
+          "id": "nha-cua-toi-q2",
+          "prompt": "Ai là học sinh?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Bố"
+            },
+            {
+              "id": "b",
+              "text": "Mẹ"
+            },
+            {
+              "id": "c",
+              "text": "Anh trai"
+            }
+          ],
+          "answerId": "c",
+          "explanation": "Bài viết nói 哥哥是学生."
+        }
+      ]
+    },
+    {
+      "id": "an-uong",
+      "title": {
+        "hanzi": "吃什么，喝什么",
+        "pinyin": "chī shén me hē shén me",
+        "vietnamese": "Ăn gì, uống gì"
+      },
+      "level": "HSK 1",
+      "topic": "Đồ ăn thức uống",
+      "kind": "dialogue",
+      "minutes": 1,
+      "sentences": [
+        {
+          "id": "an-uong-1",
+          "speaker": "A",
+          "hanzi": "你要喝什么？",
+          "pinyin": "nǐ yào hē shén me",
+          "vietnamese": "Bạn muốn uống gì?",
+          "tokens": [
+            {
+              "text": "你要"
+            },
+            {
+              "text": "喝",
+              "senseId": "drink"
+            },
+            {
+              "text": "什么",
+              "senseId": "what"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "an-uong-2",
+          "speaker": "B",
+          "hanzi": "我要喝茶。你喝什么？",
+          "pinyin": "wǒ yào hē chá nǐ hē shén me",
+          "vietnamese": "Mình muốn uống trà. Bạn uống gì?",
+          "tokens": [
+            {
+              "text": "我要"
+            },
+            {
+              "text": "喝",
+              "senseId": "drink"
+            },
+            {
+              "text": "茶",
+              "senseId": "tea"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "你",
+              "senseId": "you"
+            },
+            {
+              "text": "喝",
+              "senseId": "drink"
+            },
+            {
+              "text": "什么",
+              "senseId": "what"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "an-uong-3",
+          "speaker": "A",
+          "hanzi": "我喝咖啡。你吃什么？",
+          "pinyin": "wǒ hē kā fēi nǐ chī shén me",
+          "vietnamese": "Mình uống cà phê. Bạn ăn gì?",
+          "tokens": [
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "喝",
+              "senseId": "drink"
+            },
+            {
+              "text": "咖啡",
+              "senseId": "coffee"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "你",
+              "senseId": "you"
+            },
+            {
+              "text": "吃",
+              "senseId": "eat"
+            },
+            {
+              "text": "什么",
+              "senseId": "what"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "an-uong-4",
+          "speaker": "B",
+          "hanzi": "我要面条。你吃什么？",
+          "pinyin": "wǒ yào miàn tiáo nǐ chī shén me",
+          "vietnamese": "Mình muốn ăn mì. Bạn ăn gì?",
+          "tokens": [
+            {
+              "text": "我要"
+            },
+            {
+              "text": "面条",
+              "senseId": "noodle"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "你",
+              "senseId": "you"
+            },
+            {
+              "text": "吃",
+              "senseId": "eat"
+            },
+            {
+              "text": "什么",
+              "senseId": "what"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "an-uong-5",
+          "speaker": "A",
+          "hanzi": "我要米饭和肉。",
+          "pinyin": "wǒ yào mǐ fàn hé ròu",
+          "vietnamese": "Mình muốn cơm và thịt.",
+          "tokens": [
+            {
+              "text": "我要"
+            },
+            {
+              "text": "米饭",
+              "senseId": "rice"
+            },
+            {
+              "text": "和"
+            },
+            {
+              "text": "肉",
+              "senseId": "meat"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "an-uong-6",
+          "speaker": "B",
+          "hanzi": "好，我们吃饭。",
+          "pinyin": "hǎo wǒ men chī fàn",
+          "vietnamese": "Được, mình ăn cơm thôi.",
+          "tokens": [
+            {
+              "text": "好",
+              "senseId": "good"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "我们",
+              "senseId": "we-us"
+            },
+            {
+              "text": "吃饭"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "an-uong-q1",
+          "prompt": "B muốn uống gì?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Trà"
+            },
+            {
+              "id": "b",
+              "text": "Cà phê"
+            },
+            {
+              "id": "c",
+              "text": "Sữa"
+            }
+          ],
+          "answerId": "a",
+          "explanation": "B nói 我要喝茶."
+        },
+        {
+          "id": "an-uong-q2",
+          "prompt": "A uống gì?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Trà"
+            },
+            {
+              "id": "b",
+              "text": "Bia"
+            },
+            {
+              "id": "c",
+              "text": "Cà phê"
+            }
+          ],
+          "answerId": "c",
+          "explanation": "A nói 我喝咖啡."
+        },
+        {
+          "id": "an-uong-q3",
+          "prompt": "A muốn ăn gì?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Mì"
+            },
+            {
+              "id": "b",
+              "text": "Cơm và thịt"
+            },
+            {
+              "id": "c",
+              "text": "Bánh mì"
+            }
+          ],
+          "answerId": "b",
+          "explanation": "A nói 我要米饭和肉."
+        }
+      ]
+    },
+    {
+      "id": "mua-tao",
+      "title": {
+        "hanzi": "买苹果",
+        "pinyin": "mǎi píng guǒ",
+        "vietnamese": "Mua táo"
+      },
+      "level": "HSK 1",
+      "topic": "Mua sắm",
+      "kind": "dialogue",
+      "minutes": 1,
+      "sentences": [
+        {
+          "id": "mua-tao-1",
+          "speaker": "A",
+          "hanzi": "这个苹果多少钱？",
+          "pinyin": "zhè ge píng guǒ duō shǎo qián",
+          "vietnamese": "Quả táo này bao nhiêu tiền?",
+          "tokens": [
+            {
+              "text": "这",
+              "senseId": "this"
+            },
+            {
+              "text": "个"
+            },
+            {
+              "text": "苹果",
+              "senseId": "apple"
+            },
+            {
+              "text": "多少",
+              "senseId": "how-many"
+            },
+            {
+              "text": "钱",
+              "senseId": "money"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "mua-tao-2",
+          "speaker": "B",
+          "hanzi": "这个苹果一元。",
+          "pinyin": "zhè ge píng guǒ yì yuán",
+          "vietnamese": "Quả táo này một tệ.",
+          "tokens": [
+            {
+              "text": "这",
+              "senseId": "this"
+            },
+            {
+              "text": "个"
+            },
+            {
+              "text": "苹果",
+              "senseId": "apple"
+            },
+            {
+              "text": "一"
+            },
+            {
+              "text": "元",
+              "senseId": "yuan"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "mua-tao-3",
+          "speaker": "A",
+          "hanzi": "太贵，便宜一点，好不好？",
+          "pinyin": "tài guì pián yi yì diǎn hǎo bu hǎo",
+          "vietnamese": "Đắt quá, rẻ hơn một chút được không?",
+          "tokens": [
+            {
+              "text": "太"
+            },
+            {
+              "text": "贵",
+              "senseId": "expensive"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "便宜",
+              "senseId": "cheap"
+            },
+            {
+              "text": "一点"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "好",
+              "senseId": "good"
+            },
+            {
+              "text": "不",
+              "senseId": "no"
+            },
+            {
+              "text": "好",
+              "senseId": "good"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "mua-tao-4",
+          "speaker": "B",
+          "hanzi": "好，这个小苹果便宜。",
+          "pinyin": "hǎo zhè ge xiǎo píng guǒ pián yi",
+          "vietnamese": "Được, quả táo nhỏ này rẻ hơn.",
+          "tokens": [
+            {
+              "text": "好",
+              "senseId": "good"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "这",
+              "senseId": "this"
+            },
+            {
+              "text": "个"
+            },
+            {
+              "text": "小",
+              "senseId": "small"
+            },
+            {
+              "text": "苹果",
+              "senseId": "apple"
+            },
+            {
+              "text": "便宜",
+              "senseId": "cheap"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "mua-tao-5",
+          "speaker": "A",
+          "hanzi": "我买这个。",
+          "pinyin": "wǒ mǎi zhè ge",
+          "vietnamese": "Mình mua quả này.",
+          "tokens": [
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "买",
+              "senseId": "buy"
+            },
+            {
+              "text": "这",
+              "senseId": "this"
+            },
+            {
+              "text": "个"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "mua-tao-6",
+          "speaker": "B",
+          "hanzi": "你要多少？",
+          "pinyin": "nǐ yào duō shǎo",
+          "vietnamese": "Bạn muốn lấy bao nhiêu?",
+          "tokens": [
+            {
+              "text": "你",
+              "senseId": "you"
+            },
+            {
+              "text": "要",
+              "senseId": "want"
+            },
+            {
+              "text": "多少",
+              "senseId": "how-many"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "mua-tao-7",
+          "speaker": "A",
+          "hanzi": "我要一个。",
+          "pinyin": "wǒ yào yí gè",
+          "vietnamese": "Mình lấy một quả.",
+          "tokens": [
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "要",
+              "senseId": "want"
+            },
+            {
+              "text": "一"
+            },
+            {
+              "text": "个"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "mua-tao-q1",
+          "prompt": "Người mua thấy táo thế nào?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quá đắt"
+            },
+            {
+              "id": "b",
+              "text": "Rất rẻ"
+            },
+            {
+              "id": "c",
+              "text": "Quá cũ"
+            }
+          ],
+          "answerId": "a",
+          "explanation": "A nói 太贵."
+        },
+        {
+          "id": "mua-tao-q2",
+          "prompt": "Quả táo nào rẻ hơn?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Quả lớn"
+            },
+            {
+              "id": "b",
+              "text": "Quả nhỏ"
+            },
+            {
+              "id": "c",
+              "text": "Quả cũ"
+            }
+          ],
+          "answerId": "b",
+          "explanation": "B nói 小苹果便宜."
+        },
+        {
+          "id": "mua-tao-q3",
+          "prompt": "A mua mấy quả?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Một quả"
+            },
+            {
+              "id": "b",
+              "text": "Nhiều quả"
+            },
+            {
+              "id": "c",
+              "text": "Không mua"
+            }
+          ],
+          "answerId": "a",
+          "explanation": "A nói 我要一个."
+        }
+      ]
+    },
+    {
+      "id": "mot-ngay",
+      "title": {
+        "hanzi": "早上和晚上",
+        "pinyin": "zǎo shàng hé wǎn shàng",
+        "vietnamese": "Một ngày của tôi"
+      },
+      "level": "HSK 1",
+      "topic": "Thời gian",
+      "kind": "monologue",
+      "minutes": 1,
+      "sentences": [
+        {
+          "id": "mot-ngay-1",
+          "hanzi": "现在是早上。",
+          "pinyin": "xiàn zài shì zǎo shàng",
+          "vietnamese": "Bây giờ là buổi sáng.",
+          "tokens": [
+            {
+              "text": "现在",
+              "senseId": "now"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "早上",
+              "senseId": "morning"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "mot-ngay-2",
+          "hanzi": "我早上起床，学习。",
+          "pinyin": "wǒ zǎo shàng qǐ chuáng xué xí",
+          "vietnamese": "Buổi sáng mình dậy và học bài.",
+          "tokens": [
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "早上",
+              "senseId": "morning"
+            },
+            {
+              "text": "起床",
+              "senseId": "wake"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "学习",
+              "senseId": "study"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "mot-ngay-3",
+          "hanzi": "中午我在学校吃饭。",
+          "pinyin": "zhōng wǔ wǒ zài xué xiào chī fàn",
+          "vietnamese": "Buổi trưa mình ăn cơm ở trường.",
+          "tokens": [
+            {
+              "text": "中午",
+              "senseId": "noon"
+            },
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "学校",
+              "senseId": "school"
+            },
+            {
+              "text": "吃饭"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "mot-ngay-4",
+          "hanzi": "下午我回家。",
+          "pinyin": "xià wǔ wǒ huí jiā",
+          "vietnamese": "Buổi chiều mình về nhà.",
+          "tokens": [
+            {
+              "text": "下午",
+              "senseId": "afternoon"
+            },
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "回",
+              "senseId": "return"
+            },
+            {
+              "text": "家",
+              "senseId": "home"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "mot-ngay-5",
+          "hanzi": "晚上我看书，再睡觉。",
+          "pinyin": "wǎn shàng wǒ kàn shū zài shuì jiào",
+          "vietnamese": "Buổi tối mình đọc sách rồi đi ngủ.",
+          "tokens": [
+            {
+              "text": "晚上",
+              "senseId": "evening"
+            },
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "看",
+              "senseId": "look"
+            },
+            {
+              "text": "书",
+              "senseId": "book"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "再"
+            },
+            {
+              "text": "睡觉",
+              "senseId": "sleep"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "mot-ngay-q1",
+          "prompt": "Buổi trưa người viết ở đâu?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ở nhà"
+            },
+            {
+              "id": "b",
+              "text": "Ở trường"
+            },
+            {
+              "id": "c",
+              "text": "Ở bệnh viện"
+            }
+          ],
+          "answerId": "b",
+          "explanation": "Bài viết nói 中午我在学校吃饭."
+        },
+        {
+          "id": "mot-ngay-q2",
+          "prompt": "Buổi tối người viết làm gì trước khi ngủ?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Xem tivi"
+            },
+            {
+              "id": "b",
+              "text": "Đọc sách"
+            },
+            {
+              "id": "c",
+              "text": "Ăn cơm"
+            }
+          ],
+          "answerId": "b",
+          "explanation": "Bài viết nói 晚上我看书，再睡觉."
+        }
+      ]
+    },
+    {
+      "id": "hoc-tieng-trung",
+      "title": {
+        "hanzi": "学中文",
+        "pinyin": "xué zhōng wén",
+        "vietnamese": "Học tiếng Trung"
+      },
+      "level": "HSK 1",
+      "topic": "Trường lớp",
+      "kind": "dialogue",
+      "minutes": 1,
+      "sentences": [
+        {
+          "id": "hoc-tieng-trung-1",
+          "speaker": "A",
+          "hanzi": "你在哪里学习？",
+          "pinyin": "nǐ zài nǎ lǐ xué xí",
+          "vietnamese": "Bạn học ở đâu?",
+          "tokens": [
+            {
+              "text": "你",
+              "senseId": "you"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "哪里",
+              "senseId": "where"
+            },
+            {
+              "text": "学习",
+              "senseId": "study"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "hoc-tieng-trung-2",
+          "speaker": "B",
+          "hanzi": "我在学校学习。",
+          "pinyin": "wǒ zài xué xiào xué xí",
+          "vietnamese": "Mình học ở trường.",
+          "tokens": [
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "学校",
+              "senseId": "school"
+            },
+            {
+              "text": "学习",
+              "senseId": "study"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "hoc-tieng-trung-3",
+          "speaker": "A",
+          "hanzi": "你学什么？",
+          "pinyin": "nǐ xué shén me",
+          "vietnamese": "Bạn học môn gì?",
+          "tokens": [
+            {
+              "text": "你",
+              "senseId": "you"
+            },
+            {
+              "text": "学"
+            },
+            {
+              "text": "什么",
+              "senseId": "what"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "hoc-tieng-trung-4",
+          "speaker": "B",
+          "hanzi": "我学中文。",
+          "pinyin": "wǒ xué zhōng wén",
+          "vietnamese": "Mình học tiếng Trung.",
+          "tokens": [
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "学"
+            },
+            {
+              "text": "中文",
+              "senseId": "chinese"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "hoc-tieng-trung-5",
+          "speaker": "A",
+          "hanzi": "中文难不难？",
+          "pinyin": "zhōng wén nán bu nán",
+          "vietnamese": "Tiếng Trung có khó không?",
+          "tokens": [
+            {
+              "text": "中文",
+              "senseId": "chinese"
+            },
+            {
+              "text": "难",
+              "senseId": "difficult"
+            },
+            {
+              "text": "不",
+              "senseId": "no"
+            },
+            {
+              "text": "难",
+              "senseId": "difficult"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "hoc-tieng-trung-6",
+          "speaker": "B",
+          "hanzi": "不太难，汉字有一点难。",
+          "pinyin": "bú tài nán hàn zì yǒu yì diǎn nán",
+          "vietnamese": "Không quá khó, chữ Hán hơi khó một chút.",
+          "tokens": [
+            {
+              "text": "不",
+              "senseId": "no"
+            },
+            {
+              "text": "太"
+            },
+            {
+              "text": "难",
+              "senseId": "difficult"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "汉字",
+              "senseId": "character"
+            },
+            {
+              "text": "有",
+              "senseId": "have"
+            },
+            {
+              "text": "一点"
+            },
+            {
+              "text": "难",
+              "senseId": "difficult"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "hoc-tieng-trung-q1",
+          "prompt": "B học môn gì?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tiếng Anh"
+            },
+            {
+              "id": "b",
+              "text": "Tiếng Trung"
+            },
+            {
+              "id": "c",
+              "text": "Tiếng Việt"
+            }
+          ],
+          "answerId": "b",
+          "explanation": "B nói 我学中文."
+        },
+        {
+          "id": "hoc-tieng-trung-q2",
+          "prompt": "Theo B, cái gì hơi khó?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Chữ Hán"
+            },
+            {
+              "id": "b",
+              "text": "Cuốn sách"
+            },
+            {
+              "id": "c",
+              "text": "Thầy cô"
+            }
+          ],
+          "answerId": "a",
+          "explanation": "B nói 汉字有一点难."
+        }
+      ]
+    },
+    {
+      "id": "o-dau",
+      "title": {
+        "hanzi": "在哪里？",
+        "pinyin": "zài nǎ lǐ",
+        "vietnamese": "Ở đâu?"
+      },
+      "level": "HSK 1",
+      "topic": "Nơi chốn",
+      "kind": "dialogue",
+      "minutes": 1,
+      "sentences": [
+        {
+          "id": "o-dau-1",
+          "speaker": "A",
+          "hanzi": "医院在哪里？",
+          "pinyin": "yī yuàn zài nǎ lǐ",
+          "vietnamese": "Bệnh viện ở đâu?",
+          "tokens": [
+            {
+              "text": "医院",
+              "senseId": "hospital"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "哪里",
+              "senseId": "where"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "o-dau-2",
+          "speaker": "B",
+          "hanzi": "医院在学校后面。",
+          "pinyin": "yī yuàn zài xué xiào hòu miàn",
+          "vietnamese": "Bệnh viện ở phía sau trường học.",
+          "tokens": [
+            {
+              "text": "医院",
+              "senseId": "hospital"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "学校",
+              "senseId": "school"
+            },
+            {
+              "text": "后面"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "o-dau-3",
+          "speaker": "A",
+          "hanzi": "商店在哪里？",
+          "pinyin": "shāng diàn zài nǎ lǐ",
+          "vietnamese": "Còn cửa hàng ở đâu?",
+          "tokens": [
+            {
+              "text": "商店",
+              "senseId": "store"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "哪里",
+              "senseId": "where"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "o-dau-4",
+          "speaker": "B",
+          "hanzi": "商店在医院前面。",
+          "pinyin": "shāng diàn zài yī yuàn qián miàn",
+          "vietnamese": "Cửa hàng ở phía trước bệnh viện.",
+          "tokens": [
+            {
+              "text": "商店",
+              "senseId": "store"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "医院",
+              "senseId": "hospital"
+            },
+            {
+              "text": "前面"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "o-dau-5",
+          "speaker": "A",
+          "hanzi": "你去医院看医生，是不是？",
+          "pinyin": "nǐ qù yī yuàn kàn yī shēng shì bu shì",
+          "vietnamese": "Bạn đi bệnh viện khám bác sĩ phải không?",
+          "tokens": [
+            {
+              "text": "你",
+              "senseId": "you"
+            },
+            {
+              "text": "去",
+              "senseId": "go"
+            },
+            {
+              "text": "医院",
+              "senseId": "hospital"
+            },
+            {
+              "text": "看",
+              "senseId": "look"
+            },
+            {
+              "text": "医生",
+              "senseId": "doctor"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "不",
+              "senseId": "no"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "o-dau-6",
+          "speaker": "B",
+          "hanzi": "不是，我去商店买水果。",
+          "pinyin": "bú shì wǒ qù shāng diàn mǎi shuǐ guǒ",
+          "vietnamese": "Không phải, mình đi cửa hàng mua trái cây.",
+          "tokens": [
+            {
+              "text": "不",
+              "senseId": "no"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "去",
+              "senseId": "go"
+            },
+            {
+              "text": "商店",
+              "senseId": "store"
+            },
+            {
+              "text": "买",
+              "senseId": "buy"
+            },
+            {
+              "text": "水果",
+              "senseId": "fruit"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "o-dau-q1",
+          "prompt": "Bệnh viện ở đâu?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Phía trước cửa hàng"
+            },
+            {
+              "id": "b",
+              "text": "Phía sau trường"
+            },
+            {
+              "id": "c",
+              "text": "Trong nhà"
+            }
+          ],
+          "answerId": "b",
+          "explanation": "B nói 医院在学校后面."
+        },
+        {
+          "id": "o-dau-q2",
+          "prompt": "B đi cửa hàng để làm gì?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Khám bệnh"
+            },
+            {
+              "id": "b",
+              "text": "Mua trái cây"
+            },
+            {
+              "id": "c",
+              "text": "Học bài"
+            }
+          ],
+          "answerId": "b",
+          "explanation": "B nói 我去商店买水果."
+        }
+      ]
+    },
+    {
+      "id": "thoi-tiet",
+      "title": {
+        "hanzi": "天气怎么样？",
+        "pinyin": "tiān qì zěn me yàng",
+        "vietnamese": "Thời tiết thế nào?"
+      },
+      "level": "HSK 1",
+      "topic": "Thời tiết",
+      "kind": "dialogue",
+      "minutes": 1,
+      "sentences": [
+        {
+          "id": "thoi-tiet-1",
+          "speaker": "A",
+          "hanzi": "今天天气怎么样？",
+          "pinyin": "jīn tiān tiān qì zěn me yàng",
+          "vietnamese": "Hôm nay thời tiết thế nào?",
+          "tokens": [
+            {
+              "text": "今天",
+              "senseId": "today"
+            },
+            {
+              "text": "天气",
+              "senseId": "weather"
+            },
+            {
+              "text": "怎么样"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "thoi-tiet-2",
+          "speaker": "B",
+          "hanzi": "今天太热，太阳大。",
+          "pinyin": "jīn tiān tài rè tài yáng dà",
+          "vietnamese": "Hôm nay nóng quá, nắng to.",
+          "tokens": [
+            {
+              "text": "今天",
+              "senseId": "today"
+            },
+            {
+              "text": "太"
+            },
+            {
+              "text": "热",
+              "senseId": "hot"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "太阳",
+              "senseId": "sun"
+            },
+            {
+              "text": "大",
+              "senseId": "big"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "thoi-tiet-3",
+          "speaker": "A",
+          "hanzi": "明天天气好不好？",
+          "pinyin": "míng tiān tiān qì hǎo bu hǎo",
+          "vietnamese": "Ngày mai thời tiết có tốt không?",
+          "tokens": [
+            {
+              "text": "明天",
+              "senseId": "tomorrow"
+            },
+            {
+              "text": "天气",
+              "senseId": "weather"
+            },
+            {
+              "text": "好",
+              "senseId": "good"
+            },
+            {
+              "text": "不",
+              "senseId": "no"
+            },
+            {
+              "text": "好",
+              "senseId": "good"
+            },
+            {
+              "text": "？"
+            }
+          ]
+        },
+        {
+          "id": "thoi-tiet-4",
+          "speaker": "B",
+          "hanzi": "明天下雨，有风，冷一点。",
+          "pinyin": "míng tiān xià yǔ yǒu fēng lěng yì diǎn",
+          "vietnamese": "Ngày mai có mưa, có gió, lạnh hơn một chút.",
+          "tokens": [
+            {
+              "text": "明天",
+              "senseId": "tomorrow"
+            },
+            {
+              "text": "下雨",
+              "senseId": "rain"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "有",
+              "senseId": "have"
+            },
+            {
+              "text": "风",
+              "senseId": "wind"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "冷",
+              "senseId": "cold"
+            },
+            {
+              "text": "一点"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "thoi-tiet-5",
+          "speaker": "A",
+          "hanzi": "那我在家看书。",
+          "pinyin": "nà wǒ zài jiā kàn shū",
+          "vietnamese": "Vậy mình ở nhà đọc sách.",
+          "tokens": [
+            {
+              "text": "那",
+              "senseId": "that"
+            },
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "家",
+              "senseId": "home"
+            },
+            {
+              "text": "看",
+              "senseId": "look"
+            },
+            {
+              "text": "书",
+              "senseId": "book"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "thoi-tiet-6",
+          "speaker": "B",
+          "hanzi": "好，我在家睡觉。",
+          "pinyin": "hǎo wǒ zài jiā shuì jiào",
+          "vietnamese": "Ừ, mình ở nhà ngủ.",
+          "tokens": [
+            {
+              "text": "好",
+              "senseId": "good"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "家",
+              "senseId": "home"
+            },
+            {
+              "text": "睡觉",
+              "senseId": "sleep"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "thoi-tiet-q1",
+          "prompt": "Hôm nay thời tiết thế nào?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rất nóng"
+            },
+            {
+              "id": "b",
+              "text": "Đang mưa"
+            },
+            {
+              "id": "c",
+              "text": "Rất lạnh"
+            }
+          ],
+          "answerId": "a",
+          "explanation": "B nói 今天太热."
+        },
+        {
+          "id": "thoi-tiet-q2",
+          "prompt": "Ngày mai thời tiết ra sao?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nắng to"
+            },
+            {
+              "id": "b",
+              "text": "Mưa và gió"
+            },
+            {
+              "id": "c",
+              "text": "Có tuyết"
+            }
+          ],
+          "answerId": "b",
+          "explanation": "B nói 明天下雨，有风."
+        },
+        {
+          "id": "thoi-tiet-q3",
+          "prompt": "A định làm gì ngày mai?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Đi cửa hàng"
+            },
+            {
+              "id": "b",
+              "text": "Ở nhà đọc sách"
+            },
+            {
+              "id": "c",
+              "text": "Đi học"
+            }
+          ],
+          "answerId": "b",
+          "explanation": "A nói 我在家看书."
+        }
+      ]
+    },
+    {
+      "id": "ban-cua-toi",
+      "title": {
+        "hanzi": "他是我朋友",
+        "pinyin": "tā shì wǒ péng yǒu",
+        "vietnamese": "Bạn của tôi"
+      },
+      "level": "HSK 1",
+      "topic": "Bạn bè",
+      "kind": "monologue",
+      "minutes": 1,
+      "sentences": [
+        {
+          "id": "ban-cua-toi-1",
+          "hanzi": "我有一个朋友。",
+          "pinyin": "wǒ yǒu yí gè péng yǒu",
+          "vietnamese": "Mình có một người bạn.",
+          "tokens": [
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "有",
+              "senseId": "have"
+            },
+            {
+              "text": "一"
+            },
+            {
+              "text": "个"
+            },
+            {
+              "text": "朋友",
+              "senseId": "friend"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "ban-cua-toi-2",
+          "hanzi": "他是学生，在学校学习。",
+          "pinyin": "tā shì xué shēng zài xué xiào xué xí",
+          "vietnamese": "Bạn ấy là học sinh, học ở trường.",
+          "tokens": [
+            {
+              "text": "他",
+              "senseId": "he-him"
+            },
+            {
+              "text": "是",
+              "senseId": "yes"
+            },
+            {
+              "text": "学生",
+              "senseId": "student"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "在"
+            },
+            {
+              "text": "学校",
+              "senseId": "school"
+            },
+            {
+              "text": "学习",
+              "senseId": "study"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "ban-cua-toi-3",
+          "hanzi": "他喜欢喝茶，不喜欢喝咖啡。",
+          "pinyin": "tā xǐ huan hē chá bù xǐ huan hē kā fēi",
+          "vietnamese": "Bạn ấy thích uống trà, không thích uống cà phê.",
+          "tokens": [
+            {
+              "text": "他",
+              "senseId": "he-him"
+            },
+            {
+              "text": "喜欢",
+              "senseId": "like"
+            },
+            {
+              "text": "喝",
+              "senseId": "drink"
+            },
+            {
+              "text": "茶",
+              "senseId": "tea"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "不",
+              "senseId": "no"
+            },
+            {
+              "text": "喜欢",
+              "senseId": "like"
+            },
+            {
+              "text": "喝",
+              "senseId": "drink"
+            },
+            {
+              "text": "咖啡",
+              "senseId": "coffee"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "ban-cua-toi-4",
+          "hanzi": "今天他不忙，我们一起去商店。",
+          "pinyin": "jīn tiān tā bù máng wǒ men yì qǐ qù shāng diàn",
+          "vietnamese": "Hôm nay bạn ấy không bận, bọn mình cùng đi cửa hàng.",
+          "tokens": [
+            {
+              "text": "今天",
+              "senseId": "today"
+            },
+            {
+              "text": "他",
+              "senseId": "he-him"
+            },
+            {
+              "text": "不",
+              "senseId": "no"
+            },
+            {
+              "text": "忙",
+              "senseId": "busy"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "我们",
+              "senseId": "we-us"
+            },
+            {
+              "text": "一起"
+            },
+            {
+              "text": "去",
+              "senseId": "go"
+            },
+            {
+              "text": "商店",
+              "senseId": "store"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "ban-cua-toi-5",
+          "hanzi": "他买书，我买水果。",
+          "pinyin": "tā mǎi shū wǒ mǎi shuǐ guǒ",
+          "vietnamese": "Bạn ấy mua sách, mình mua trái cây.",
+          "tokens": [
+            {
+              "text": "他",
+              "senseId": "he-him"
+            },
+            {
+              "text": "买",
+              "senseId": "buy"
+            },
+            {
+              "text": "书",
+              "senseId": "book"
+            },
+            {
+              "text": "，"
+            },
+            {
+              "text": "我",
+              "senseId": "i-me"
+            },
+            {
+              "text": "买",
+              "senseId": "buy"
+            },
+            {
+              "text": "水果",
+              "senseId": "fruit"
+            },
+            {
+              "text": "。"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "ban-cua-toi-q1",
+          "prompt": "Bạn của người viết thích uống gì?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Trà"
+            },
+            {
+              "id": "b",
+              "text": "Cà phê"
+            },
+            {
+              "id": "c",
+              "text": "Bia"
+            }
+          ],
+          "answerId": "a",
+          "explanation": "Bài viết nói 他喜欢喝茶."
+        },
+        {
+          "id": "ban-cua-toi-q2",
+          "prompt": "Hôm nay hai người đi đâu?",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Bệnh viện"
+            },
+            {
+              "id": "b",
+              "text": "Cửa hàng"
+            },
+            {
+              "id": "c",
+              "text": "Trường học"
+            }
+          ],
+          "answerId": "b",
+          "explanation": "Bài viết nói 我们一起去商店."
+        }
+      ]
+    }
+  ]
+}

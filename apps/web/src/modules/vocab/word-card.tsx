@@ -1,289 +1,167 @@
 "use client";
 
-import { Button, Card, Chip } from "@jiayou/ui/experience";
+import { Card, Chip } from "@jiayou/ui/experience";
 import Link from "next/link";
-import { useState, useEffect } from "react";
-import { useRouter } from "next/navigation";
-import vi from "@/i18n/vi.json";
-import { searchVocab, setVocab, getSense, type Sense } from "./catalog.client";
-import type { LexemeSense } from "@jiayou/content-schema/phase2-content";
+import Image from "next/image";
+import { useEffect, useMemo, useState } from "react";
+import { CatalogReport } from "../phase1/catalog-report";
+import { AudioButton } from "./audio-button";
+import { loadIndex } from "./senses-api";
+import { tokenize } from "./tokenize";
+import type { IndexEntry, Sense } from "./types";
+import { useVocab } from "./use-vocab";
+import t from "./vocab.vi.json";
 
-type AudioStatus = LexemeSense["audio"]["normal"];
-type Collocation = LexemeSense["collocations"][number];
-type Chunk = LexemeSense["chunks"][number];
-type Example = LexemeSense["examples"][number];
-type RelatedWord = NonNullable<LexemeSense["relatedWords"]>[number];
+const hideImagesKey = "jiayou-hide-images";
 
-const labels = vi.vocab;
-
-export function WordCard({ senseId, allSenses }: { senseId: string; allSenses: Sense[] }) {
-  const initialSense = getSense(senseId) ?? null;
-  const [sense, setSense] = useState<Sense | null>(initialSense);
-  const [showPinyin, setShowPinyin] = useState(true);
-  const [showVietnamese, setShowVietnamese] = useState(true);
-  const [activeExample, setActiveExample] = useState(0);
-  const [isSaved, setIsSaved] = useState(false);
-  const [toast, setToast] = useState<string | null>(null);
-  const router = useRouter();
-
-  useEffect(() => {
-    setVocab(allSenses);
-  }, [allSenses]);
-
-  function checkIfSaved(senseId: string): boolean {
-    if (typeof window === "undefined") return false;
-    try {
-      const saved = localStorage.getItem("jiayou_saved_words");
-      return saved ? JSON.parse(saved).includes(senseId) : false;
-    } catch { return false; }
-  }
-
-  useEffect(() => {
-    const s = getSense(senseId) ?? null;
-    queueMicrotask(() => { setSense(s); if (s) setIsSaved(checkIfSaved(senseId)); });
-  }, [senseId]);
-
-  function toggleSave() {
-    if (!sense) return;
-    try {
-      const saved = localStorage.getItem("jiayou_saved_words");
-      const arr = saved ? JSON.parse(saved) : [];
-      const idx = arr.indexOf(senseId);
-      if (idx >= 0) {
-        arr.splice(idx, 1);
-        setIsSaved(false);
-        setToast(labels.removedFromDeck);
-      } else {
-        arr.push(senseId);
-        setIsSaved(true);
-        setToast(labels.addedToDeck);
-      }
-      localStorage.setItem("jiayou_saved_words", JSON.stringify(arr));
-      setTimeout(() => setToast(null), 2000);
-    } catch { setToast(labels.saveError); }
-  }
-
-  function reportError() {
-    setToast(labels.reportSent);
-    setTimeout(() => setToast(null), 2000);
-  }
-
-  function getYouGlishUrl(word: string) {
-    return `https://youglish.com/pronounce/${encodeURIComponent(word)}/chinese`;
-  }
-
-  function searchAndNavigate(word: string) {
-    const results = searchVocab(word);
-    if (results.length > 0) {
-      router.push(`/tu/${results[0].senseId}`);
-    }
-  }
-
-  function getForvoUrl(word: string) {
-    return `https://forvo.com/search/${encodeURIComponent(word)}/zh/`;
-  }
-
-  if (!sense) {
-    return (
-      <Card>
-        <p role="status">{labels.notFound}</p>
-        <Link href="/lookup" className="home-action">{vi.lookup.close}</Link>
-      </Card>
-    );
-  }
-
-  return (
-    <Card>
-      <p className="eyebrow">{labels.experimental}</p>
-      <h1 lang="zh-Hans" className="hanzi-large">{sense.headword}</h1>
-      {sense.headwordTrad && sense.headwordTrad !== sense.headword && (
-        <p className="hanzi-trad" lang="zh-Hant">{sense.headwordTrad}</p>
-      )}
-
-      <div className="word-header">
-        <div className="pinyin-row">
-          {showPinyin && <span className="pinyin">{sense.pinyin}</span>}
-          <label className="toggle">
-            <input type="checkbox" checked={showPinyin} onChange={e => setShowPinyin(e.target.checked)} />
-            <span>{labels.showPinyin}</span>
-          </label>
-          <label className="toggle">
-            <input type="checkbox" checked={showVietnamese} onChange={e => setShowVietnamese(e.target.checked)} />
-            <span>{labels.showVietnamese}</span>
-          </label>
-        </div>
-        <div className="audio-row">
-          <AudioButtons audio={sense.audio.normal} slowAudio={sense.audio.slow} />
-        </div>
-      </div>
-
-      {sense.images && sense.images.length > 0 && (
-        <div className="word-image">
-          <img 
-            src={sense.images[0].source} 
-            alt={sense.images[0].alt} 
-            width={sense.images[0].width}
-            height={sense.images[0].height}
-            loading="lazy"
-          />
-          <p className="image-credit">{labels.imageCredit}: {sense.images[0].source} ({sense.images[0].license})</p>
-        </div>
-      )}
-
-      <div className="meaning-section">
-        <h2>{labels.meaning}</h2>
-        {showVietnamese && <p className="meaning-vi">{sense.meaningVi}</p>}
-        {sense.meaningViShort && <p className="meaning-short">{sense.meaningViShort}</p>}
-      </div>
-
-      {sense.hanViet && (
-        <div className="hanviet-section">
-          <h2>{labels.hanViet}</h2>
-          <p lang="zh-Hans">{sense.headword} = {sense.hanViet}</p>
-          {sense.hanVietNote && <p className="note">{sense.hanVietNote}</p>}
-        </div>
-      )}
-
-      <div className="meta-section">
-        <div className="meta-grid">
-          {sense.posTag && <Chip>{labels.posTag}: {sense.posTag}</Chip>}
-          {sense.measureWord && <Chip>{labels.measureWord}: {sense.measureWord}</Chip>}
-          {sense.register && <Chip>{labels.register}: {sense.register}</Chip>}
-          <Chip>{labels.level}: {sense.level}</Chip>
-          {sense.topics.map((t: string) => <Chip key={t}>{t}</Chip>)}
-        </div>
-      </div>
-
-      {sense.falseFriendWarning && (
-        <div className="warning-section" role="alert">
-          <h2>{labels.falseFriend}</h2>
-          <p>{sense.falseFriendWarning}</p>
-        </div>
-      )}
-
-      <div className="collocations-section">
-        <h2>{labels.collocations}</h2>
-        <ul>
-          {sense.collocations.map((col: Collocation, i: number) => (
-            <li key={i}>
-              <span lang="zh-Hans">{col.hanzi}</span> · {col.pinyin} · {col.vietnamese}
-              <AudioButtons audio={col.audio} key={`col-${i}`} />
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <div className="chunks-section">
-        <h2>{labels.chunks}</h2>
-        <ul>
-          {sense.chunks.map((chunk: Chunk, i: number) => (
-            <li key={i}>
-              <span lang="zh-Hans">{chunk.hanzi}</span> · {chunk.pinyin} · {chunk.vietnamese}
-              <AudioButtons audio={chunk.audio} key={`chunk-${i}`} />
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <div className="examples-section">
-        <h2>{labels.examples}</h2>
-        <div className="example-nav">
-          {sense.examples.map((_: Example, i: number) => (
-            <button 
-              key={i} 
-              className={i === activeExample ? "active" : ""}
-              onClick={() => setActiveExample(i)}
-              aria-label={`${labels.example} ${i + 1}`}
-            >
-              {i + 1}
-            </button>
-          ))}
-        </div>
-        {sense.examples.map((ex: Example, i: number) => (
-          <div key={i} className={`example ${i === activeExample ? "active" : ""}`}>
-            <p lang="zh-Hans">
-              {ex.hanzi.split(" ").map((word: string, wi: number) => (
-                <span key={wi} className="word-in-example" onClick={() => searchAndNavigate(word)}>
-                  {word}
-                </span>
-              )).join(" ")}
-            </p>
-            {showPinyin && <p className="example-pinyin">{ex.pinyin}</p>}
-            {showVietnamese && <p className="example-vietnamese">{ex.vietnamese}</p>}
-            <AudioButtons audio={ex.audio} key={`ex-${i}`} />
-            <p className="example-difficulty">{labels.difficulty}: {ex.difficulty}/3</p>
-          </div>
-        ))}
-      </div>
-
-      {sense.mnemonicVi && (
-        <div className="mnemonic-section">
-          <h2>{labels.mnemonic}</h2>
-          <p>{sense.mnemonicVi}</p>
-        </div>
-      )}
-
-      {sense.components && sense.components.length > 0 && (
-        <div className="components-section">
-          <h2>{labels.components}</h2>
-          <p>{sense.components.join(" + ")}</p>
-        </div>
-      )}
-
-      {sense.radicals && sense.radicals.length > 0 && (
-        <div className="radicals-section">
-          <h2>{labels.radicals}</h2>
-          <p>{sense.radicals.join(", ")}</p>
-        </div>
-      )}
-
-      {sense.relatedWords && sense.relatedWords.length > 0 && (
-        <div className="related-section">
-          <h2>{labels.relatedWords}</h2>
-          <ul>
-            {sense.relatedWords.map((rel: RelatedWord, i: number) => (
-              <li key={i}>
-                <Link href={`/tu/${rel.senseId}`}>{rel.senseId}</Link> ({rel.relation})
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-
-      <div className="actions-section">
-        <Button onClick={toggleSave} variant={isSaved ? "secondary" : "primary"} className="save-btn">
-          {isSaved ? labels.saved : labels.saveToDeck}
-        </Button>
-        <Button variant="quiet" onClick={reportError}>{labels.report}</Button>
-        <a href={getYouGlishUrl(sense.headword)} target="_blank" rel="noopener noreferrer" className="external-link">
-          {labels.youglish}
-        </a>
-        <a href={getForvoUrl(sense.headword)} target="_blank" rel="noopener noreferrer" className="external-link">
-          {labels.forvo}
-        </a>
-      </div>
-
-      {toast && <div className="ui-toast" role="status">{toast}</div>}
-
-      <Link href="/lookup" className="home-action">{vi.lookup.close}</Link>
-    </Card>
-  );
+function readHideImages() {
+  try { return localStorage.getItem(hideImagesKey) === "1"; } catch { return false; }
 }
 
-function AudioButtons({ audio, slowAudio }: { audio: AudioStatus; slowAudio?: AudioStatus }) {
-  if (audio.status === "missing") {
-    return <span className="audio-missing">{labels.audioMissing}</span>;
+/** Câu tiếng Trung với từng từ có trong từ vựng bấm được để mở thẻ từ tương ứng. */
+function TappableSentence({ text, entries, selfId }: { text: string; entries: IndexEntry[]; selfId: string }) {
+  const tokens = useMemo(() => tokenize(text, entries), [text, entries]);
+  return <span lang="zh-Hans">{tokens.map((token, index) => token.senseId && token.senseId !== selfId
+    ? <Link key={index} prefetch={false} href={"/tu/" + token.senseId} className="word-in-example">{token.text}</Link>
+    : <span key={index}>{token.text}</span>)}</span>;
+}
+
+export function WordCard({ sense }: { sense: Sense }) {
+  const { state, act } = useVocab();
+  const [entries, setEntries] = useState<IndexEntry[]>([]);
+  const [showPinyin, setShowPinyin] = useState(true);
+  const [showVietnamese, setShowVietnamese] = useState(true);
+  const [hideImages, setHideImages] = useState(false);
+  const [toast, setToast] = useState("");
+
+  useEffect(() => {
+    let active = true;
+    void loadIndex().then((items) => { if (active) setEntries(items); });
+    queueMicrotask(() => setHideImages(readHideImages()));
+    return () => { active = false; };
+  }, []);
+
+  const saved = Boolean(state?.progress.saved[sense.senseId]);
+  const names = useMemo(() => new Map(entries.map((entry) => [entry.senseId, entry])), [entries]);
+  const strokeChars = [...sense.headword].filter((char) => /\p{Script=Han}/u.test(char));
+
+  async function toggleSave() {
+    await act({ kind: saved ? "drop" : "save", senseId: sense.senseId });
+    setToast(saved ? t.card.removed : t.card.added);
+    setTimeout(() => setToast(""), 2500);
   }
-  return (
-    <div className="audio-buttons">
-      <button type="button" className="audio-btn" aria-label={labels.playNormal}>
-        🔊 {labels.normal}
-      </button>
-      {slowAudio && slowAudio.status === "available" && (
-        <button type="button" className="audio-btn" aria-label={labels.playSlow}>
-          🔊 {labels.slow}
+
+  function toggleImages(hidden: boolean) {
+    setHideImages(hidden);
+    try { localStorage.setItem(hideImagesKey, hidden ? "1" : "0"); } catch { /* không lưu được thì chỉ áp dụng cho trang này */ }
+  }
+
+  return <Card>
+    <article className="word-card" aria-labelledby="word-title">
+      <p className="eyebrow">{t.card.experimental}</p>
+      <h1 id="word-title" lang="zh-Hans" className="hanzi-large">{sense.headword}</h1>
+      {sense.headwordTrad && sense.headwordTrad !== sense.headword && <p lang="zh-Hant" className="hanzi-trad">{t.card.traditional}: {sense.headwordTrad}</p>}
+      <div className="word-header">
+        {showPinyin && <p className="pinyin" lang="zh-Latn-pinyin">{sense.pinyin}</p>}
+        <AudioButton audio={sense.audio.normal} text={sense.headword} />
+        <div className="word-toggles">
+          <label className="toggle"><input type="checkbox" checked={showPinyin} onChange={(event) => setShowPinyin(event.target.checked)} /> {t.card.showPinyin}</label>
+          <label className="toggle"><input type="checkbox" checked={showVietnamese} onChange={(event) => setShowVietnamese(event.target.checked)} /> {t.card.showVietnamese}</label>
+        </div>
+      </div>
+
+      {sense.image && !hideImages && <figure className="word-image">
+        <Image unoptimized src={"/img/vocab/" + sense.image.file} alt={sense.image.alt} width={sense.image.width} height={sense.image.height} loading="lazy" decoding="async" />
+        <figcaption>{t.card.imageCredit}: {sense.image.source}</figcaption>
+      </figure>}
+      {sense.image && <button type="button" data-variant="quiet" onClick={() => toggleImages(!hideImages)}>{hideImages ? t.card.showImages : t.card.hideImages}</button>}
+
+      <section aria-labelledby="meaning-heading">
+        <h2 id="meaning-heading">{t.card.meaning}</h2>
+        {showVietnamese ? <p className="meaning-vi">{sense.meaningVi}</p> : <p className="muted">{t.card.hiddenMeaning}</p>}
+        <div className="meta-grid">
+          <Chip>{(t.pos as Record<string, string>)[sense.posTag] ?? sense.posTag}</Chip>
+          {sense.measureWord && <Chip>{t.card.measureWord}: <span lang="zh-Hans">{sense.measureWord}</span></Chip>}
+          {sense.register && <Chip>{t.registers[sense.register]}</Chip>}
+          <Chip>{sense.level}</Chip>
+          {sense.topics.map((topic) => <Chip key={topic}>{(t.topics as Record<string, string>)[topic] ?? topic}</Chip>)}
+        </div>
+      </section>
+
+      {sense.hanViet && <section aria-labelledby="hanviet-heading">
+        <h2 id="hanviet-heading">{t.card.hanViet}</h2>
+        <p><span lang="zh-Hans">{sense.headword}</span> → <strong>{sense.hanViet}</strong></p>
+        {sense.hanVietNote && <p className="note">{sense.hanVietNote}</p>}
+      </section>}
+
+      {sense.falseFriendWarning && <section className="warning-section" aria-labelledby="ff-heading">
+        <h2 id="ff-heading">{t.card.falseFriend}</h2>
+        <p>{sense.falseFriendWarning}</p>
+      </section>}
+
+      <section aria-labelledby="col-heading">
+        <h2 id="col-heading">{t.card.collocations}</h2>
+        <ul className="phrase-list">{sense.collocations.map((item) => <li key={item.hanzi}>
+          <span lang="zh-Hans" className="phrase-hanzi">{item.hanzi}</span>
+          {showPinyin && <span className="phrase-pinyin">{item.pinyin}</span>}
+          {showVietnamese && <span className="phrase-vi">{item.vietnamese}</span>}
+          <AudioButton audio={item.audio} text={item.hanzi} compact />
+        </li>)}</ul>
+      </section>
+
+      <section aria-labelledby="chunk-heading">
+        <h2 id="chunk-heading">{t.card.chunks}</h2>
+        <ul className="phrase-list">{sense.chunks.map((item) => <li key={item.hanzi}>
+          <span lang="zh-Hans" className="phrase-hanzi">{item.hanzi}</span>
+          {showPinyin && <span className="phrase-pinyin">{item.pinyin}</span>}
+          {showVietnamese && <span className="phrase-vi">{item.vietnamese}</span>}
+          <AudioButton audio={item.audio} text={item.hanzi} compact />
+        </li>)}</ul>
+      </section>
+
+      <section aria-labelledby="ex-heading">
+        <h2 id="ex-heading">{t.card.examples}</h2>
+        <ol className="example-list">{sense.examples.map((example) => <li key={example.hanzi}>
+          <p className="example-hanzi"><TappableSentence text={example.hanzi} entries={entries} selfId={sense.senseId} /></p>
+          {showPinyin && <p className="example-pinyin">{example.pinyin}</p>}
+          {showVietnamese && <p className="example-vi">{example.vietnamese}</p>}
+          <AudioButton audio={example.audio} text={example.hanzi} compact />
+        </li>)}</ol>
+        <p className="muted">{t.card.tapHint}</p>
+      </section>
+
+      {sense.mnemonicVi && <section aria-labelledby="mn-heading"><h2 id="mn-heading">{t.card.mnemonic}</h2><p>{sense.mnemonicVi}</p></section>}
+
+      {strokeChars.length > 0 && <section aria-labelledby="write-heading">
+        <h2 id="write-heading">{t.card.writing}</h2>
+        <p>{strokeChars.map((char) => <Link key={char} prefetch={false} className="char-link" lang="zh-Hans" href={"/viet/" + char}>{char}</Link>)}</p>
+      </section>}
+
+      {sense.relatedWords && sense.relatedWords.length > 0 && <section aria-labelledby="rel-heading">
+        <h2 id="rel-heading">{t.card.related}</h2>
+        <ul className="related-list">{sense.relatedWords.map((related) => {
+          const entry = names.get(related.senseId);
+          return <li key={related.senseId}><Link prefetch={false} href={"/tu/" + related.senseId} lang="zh-Hans">{entry?.headword ?? related.senseId}</Link>
+            {" "}<span className="muted">{t.relations[related.relation]}{entry ? " · " + entry.meaning : ""}</span></li>;
+        })}</ul>
+      </section>}
+
+      <div className="actions-section">
+        <button type="button" data-variant={saved ? "secondary" : "primary"} disabled={!state} onClick={toggleSave} aria-pressed={saved}>
+          {saved ? t.card.saved : t.card.save}
         </button>
-      )}
-    </div>
-  );
+        <a className="external-link" href={"https://youglish.com/pronounce/" + encodeURIComponent(sense.headword) + "/chinese"} target="_blank" rel="noopener noreferrer">
+          {t.card.listenMore}<span className="sr-only"> {t.card.externalNote}</span>
+        </a>
+        <a className="external-link" href={"https://forvo.com/search/" + encodeURIComponent(sense.headword) + "/zh/"} target="_blank" rel="noopener noreferrer">
+          {t.card.listenForvo}<span className="sr-only"> {t.card.externalNote}</span>
+        </a>
+      </div>
+      <p className="muted">{t.card.listenMoreHint}</p>
+      <p role="status" className="ui-toast">{toast}</p>
+
+      <CatalogReport lessonId="vocab" cardId={sense.senseId} />
+      <p><Link prefetch={false} href="/bo-the">{t.card.toDecks}</Link> · <Link prefetch={false} href="/lookup">{t.card.toLookup}</Link></p>
+    </article>
+  </Card>;
 }

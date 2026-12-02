@@ -1,0 +1,6486 @@
+{
+  "version": 2,
+  "sources": [
+    {
+      "id": "jiayou",
+      "citation": "Jiayou Chinese, văn bản tự soạn cho Phase 2 HSK 1, 02/12/2026",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    }
+  ],
+  "senses": [
+    {
+      "senseId": "particle-de",
+      "headword": "的",
+      "headwordTrad": "的",
+      "pinyin": "de",
+      "pinyinNumeric": "de5",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "particle",
+      "meaningVi": "Trợ từ sở hữu: đặt giữa người/vật sở hữu và vật được sở hữu, giống chữ \"của\" trong tiếng Việt",
+      "meaningViShort": "Của (trợ từ)",
+      "hanViet": "đích",
+      "falseFriendWarning": "Trong tiếng Việt \"của\" đứng sau danh từ (sách của tôi), còn 的 đứng trước danh từ chính: 我的书 (của tôi + sách).",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "我的书",
+          "pinyin": "wǒ de shū",
+          "vietnamese": "Sách của tôi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "老师的名字",
+          "pinyin": "lǎo shī de míng zì",
+          "vietnamese": "Tên của thầy cô",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "朋友的家",
+          "pinyin": "péng yǒu de jiā",
+          "vietnamese": "Nhà của bạn",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "这是我的手机。",
+          "pinyin": "zhè shì wǒ de shǒu jī。",
+          "vietnamese": "Đây là điện thoại của tôi.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你的电脑在哪里？",
+          "pinyin": "nǐ de diàn nǎo zài nǎ lǐ？",
+          "vietnamese": "Máy tính của bạn ở đâu?",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我的朋友很高。",
+          "pinyin": "wǒ de péng yǒu hěn gāo。",
+          "vietnamese": "Bạn của tôi rất cao.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是老师的书，不是我的。",
+          "pinyin": "zhè shì lǎo shī de shū， bú shì wǒ de。",
+          "vietnamese": "Đây là sách của cô giáo, không phải của tôi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他的新手机很贵，但是我的手机也很好用。",
+          "pinyin": "tā de xīn shǒu jī hěn guì， dàn shì wǒ de shǒu jī yě hěn hǎo yòng。",
+          "vietnamese": "Điện thoại mới của anh ấy rất đắt, nhưng điện thoại của tôi cũng dùng tốt.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "Nhớ: 的 đứng ngay SAU người sở hữu, rồi mới đến vật. Người + 的 + vật.",
+      "components": [
+        "的"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "particle-le",
+      "headword": "了",
+      "headwordTrad": "了",
+      "pinyin": "liǎo",
+      "pinyinNumeric": "liao3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "particle",
+      "meaningVi": "Trợ từ chỉ sự việc đã xảy ra hoặc tình huống mới thay đổi; đặt sau động từ hoặc cuối câu",
+      "meaningViShort": "Rồi, đã (trợ từ)",
+      "hanViet": "liễu",
+      "falseFriendWarning": "Đừng coi 了 là thì quá khứ như tiếng Anh: nó nhấn mạnh việc đã hoàn thành hoặc tình huống đã đổi sang trạng thái mới.",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "吃了",
+          "pinyin": "chī le",
+          "vietnamese": "Đã ăn rồi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "买了一本书",
+          "pinyin": "mǎi le yì běn shū",
+          "vietnamese": "Đã mua một cuốn sách",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "累了",
+          "pinyin": "lèi le",
+          "vietnamese": "Mệt rồi",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我吃了早上的面包。",
+          "pinyin": "wǒ chī le zǎo shàng de miàn bāo。",
+          "vietnamese": "Tôi đã ăn bánh mì buổi sáng.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "天气冷了。",
+          "pinyin": "tiān qì lěng le。",
+          "vietnamese": "Trời lạnh rồi.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我买了一本书。",
+          "pinyin": "wǒ mǎi le yì běn shū。",
+          "vietnamese": "Tôi đã mua một cuốn sách.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他今天没来学校，他生病了。",
+          "pinyin": "tā jīn tiān méi lái xué xiào， tā shēng bìng le。",
+          "vietnamese": "Hôm nay cậu ấy không đến trường, cậu ấy bị ốm rồi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "现在是晚上八点了，我要回家。",
+          "pinyin": "xiàn zài shì wǎn shàng bā diǎn le， wǒ yào huí jiā。",
+          "vietnamese": "Bây giờ đã tám giờ tối rồi, tôi phải về nhà.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "了"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "particle-ma",
+      "headword": "吗",
+      "headwordTrad": "嗎",
+      "pinyin": "ma",
+      "pinyinNumeric": "ma5",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "particle",
+      "meaningVi": "Trợ từ nghi vấn: đặt cuối câu trần thuật để biến thành câu hỏi có/không",
+      "meaningViShort": "Không? (hỏi có/không)",
+      "falseFriendWarning": "Không nói 你好吗 để chào mọi người: 你好吗？ mang nghĩa hỏi thăm sức khỏe của người lâu không gặp.",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "你好吗",
+          "pinyin": "nǐ hǎo ma",
+          "vietnamese": "Bạn khỏe không",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你是学生吗",
+          "pinyin": "nǐ shì xué shēng ma",
+          "vietnamese": "Bạn là học sinh à",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "可以吗",
+          "pinyin": "kě yǐ ma",
+          "vietnamese": "Được không",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "你是老师吗？",
+          "pinyin": "nǐ shì lǎo shī ma？",
+          "vietnamese": "Bạn là giáo viên à?",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你喜欢喝茶吗？",
+          "pinyin": "nǐ xǐ huan hē chá ma？",
+          "vietnamese": "Bạn có thích uống trà không?",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "你是学生吗？",
+          "pinyin": "nǐ shì xué shēng ma？",
+          "vietnamese": "Bạn là học sinh phải không?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你今天忙吗？",
+          "pinyin": "nǐ jīn tiān máng ma？",
+          "vietnamese": "Hôm nay bạn có bận không?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你爸爸妈妈在家吗？",
+          "pinyin": "nǐ bà ba mā ma zài jiā ma？",
+          "vietnamese": "Bố mẹ bạn có ở nhà không?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "Chỉ cần thêm 吗 vào cuối câu trần thuật là thành câu hỏi, không đổi trật tự từ.",
+      "components": [
+        "吗"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "particle-ne",
+      "headword": "呢",
+      "headwordTrad": "呢",
+      "pinyin": "ne",
+      "pinyinNumeric": "ne5",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "particle",
+      "meaningVi": "Trợ từ cuối câu: hỏi lại \"còn ... thì sao\", hoặc hỏi nơi chốn của ai/cái gì",
+      "meaningViShort": "Còn ... thì sao?",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "你呢",
+          "pinyin": "nǐ ne",
+          "vietnamese": "Còn bạn thì sao",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我很好，你呢",
+          "pinyin": "wǒ hěn hǎo， nǐ ne",
+          "vietnamese": "Tôi khỏe, còn bạn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "书呢",
+          "pinyin": "shū ne",
+          "vietnamese": "Sách đâu rồi",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我喜欢喝茶，你呢？",
+          "pinyin": "wǒ xǐ huan hē chá， nǐ ne？",
+          "vietnamese": "Tôi thích uống trà, còn bạn?",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我的手机呢？",
+          "pinyin": "wǒ de shǒu jī ne？",
+          "vietnamese": "Điện thoại của tôi đâu rồi?",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "你呢？",
+          "pinyin": "nǐ ne？",
+          "vietnamese": "Còn bạn thì sao?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我今天很累，你呢？",
+          "pinyin": "wǒ jīn tiān hěn lèi， nǐ ne？",
+          "vietnamese": "Hôm nay tôi rất mệt, còn bạn?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我的笔呢？我找不到它。",
+          "pinyin": "wǒ de bǐ ne？ wǒ zhǎo bú dào tā。",
+          "vietnamese": "Bút của tôi đâu rồi? Tôi không tìm thấy nó.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "呢"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "particle-ba",
+      "headword": "吧",
+      "headwordTrad": "吧",
+      "pinyin": "ba",
+      "pinyinNumeric": "ba5",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "particle",
+      "meaningVi": "Trợ từ cuối câu: đề nghị nhẹ nhàng, rủ rê, hoặc đoán chừng điều gì đó",
+      "meaningViShort": "Nhé, đi (đề nghị)",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "走吧",
+          "pinyin": "zǒu ba",
+          "vietnamese": "Đi thôi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我们吃饭吧",
+          "pinyin": "wǒ men chī fàn ba",
+          "vietnamese": "Chúng ta ăn cơm đi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你是老师吧",
+          "pinyin": "nǐ shì lǎo shī ba",
+          "vietnamese": "Chắc bạn là giáo viên nhỉ",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我们走吧。",
+          "pinyin": "wǒ men zǒu ba。",
+          "vietnamese": "Chúng ta đi thôi.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你累了吧？",
+          "pinyin": "nǐ lèi le ba？",
+          "vietnamese": "Chắc bạn mệt rồi nhỉ?",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我们回家吧。",
+          "pinyin": "wǒ men huí jiā ba。",
+          "vietnamese": "Chúng ta về nhà thôi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "现在是下午三点，我们去商店吧。",
+          "pinyin": "xiàn zài shì xià wǔ sān diǎn， wǒ men qù shāng diàn ba。",
+          "vietnamese": "Bây giờ là ba giờ chiều, chúng ta đi cửa hàng nhé.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你是新学生吧？",
+          "pinyin": "nǐ shì xīn xué shēng ba？",
+          "vietnamese": "Bạn là học sinh mới phải không?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "吧"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "adverb-hen",
+      "headword": "很",
+      "headwordTrad": "很",
+      "pinyin": "hěn",
+      "pinyinNumeric": "hen3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adverb",
+      "meaningVi": "Phó từ chỉ mức độ: rất; thường đứng trước tính từ, và khi đó nghĩa thường nhẹ đi, chỉ để câu tự nhiên",
+      "meaningViShort": "Rất",
+      "hanViet": "ngận",
+      "falseFriendWarning": "Với tính từ làm vị ngữ, tiếng Trung hay thêm 很 mà không nhấn \"rất\": 我很忙 chỉ là \"tôi bận\".",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "很好",
+          "pinyin": "hěn hǎo",
+          "vietnamese": "Rất tốt",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "很高兴",
+          "pinyin": "hěn gāo xìng",
+          "vietnamese": "Rất vui",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "很贵",
+          "pinyin": "hěn guì",
+          "vietnamese": "Rất đắt",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "今天很热。",
+          "pinyin": "jīn tiān hěn rè。",
+          "vietnamese": "Hôm nay rất nóng.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我很喜欢这本书。",
+          "pinyin": "wǒ hěn xǐ huan zhè běn shū。",
+          "vietnamese": "Tôi rất thích cuốn sách này.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "她很漂亮。",
+          "pinyin": "tā hěn piào liang。",
+          "vietnamese": "Cô ấy rất xinh.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这个房间很大，也很新。",
+          "pinyin": "zhè ge fáng jiān hěn dà， yě hěn xīn。",
+          "vietnamese": "Căn phòng này rất lớn và cũng rất mới.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我很想学习汉语，但是我没有时间。",
+          "pinyin": "wǒ hěn xiǎng xué xí hàn yǔ， dàn shì wǒ méi yǒu shí jiān。",
+          "vietnamese": "Tôi rất muốn học tiếng Hán nhưng tôi không có thời gian.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "很"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "verb-zai",
+      "headword": "在",
+      "headwordTrad": "在",
+      "pinyin": "zài",
+      "pinyinNumeric": "zai4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "verb",
+      "meaningVi": "Động từ/giới từ chỉ vị trí: ở, đang ở; trước động từ còn diễn tả hành động đang diễn ra",
+      "meaningViShort": "Ở, đang",
+      "hanViet": "tại",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "在家",
+          "pinyin": "zài jiā",
+          "vietnamese": "Ở nhà",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "在学校",
+          "pinyin": "zài xué xiào",
+          "vietnamese": "Ở trường",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "在公司工作",
+          "pinyin": "zài gōng sī gōng zuò",
+          "vietnamese": "Làm việc ở công ty",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我在家。",
+          "pinyin": "wǒ zài jiā。",
+          "vietnamese": "Tôi ở nhà.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "他在看电视。",
+          "pinyin": "tā zài kàn diàn shì。",
+          "vietnamese": "Anh ấy đang xem tivi.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "妈妈在厨房。",
+          "pinyin": "mā ma zài chú fáng。",
+          "vietnamese": "Mẹ ở trong bếp.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我在学校学习汉语。",
+          "pinyin": "wǒ zài xué xiào xué xí hàn yǔ。",
+          "vietnamese": "Tôi học tiếng Hán ở trường.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你现在在做什么？我在写作业。",
+          "pinyin": "nǐ xiàn zài zài zuò shén me？ wǒ zài xiě zuò yè。",
+          "vietnamese": "Bây giờ bạn đang làm gì? Tôi đang làm bài tập.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "在"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "adverb-ye",
+      "headword": "也",
+      "headwordTrad": "也",
+      "pinyin": "yě",
+      "pinyinNumeric": "ye3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adverb",
+      "meaningVi": "Phó từ: cũng; đặt trước động từ hoặc tính từ, sau chủ ngữ",
+      "meaningViShort": "Cũng",
+      "hanViet": "dã",
+      "falseFriendWarning": "Vị trí của 也 là trước động từ (我也去), không đặt cuối câu như \"cũng\" trong tiếng Việt.",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "我也是",
+          "pinyin": "wǒ yě shì",
+          "vietnamese": "Tôi cũng vậy",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "也很好",
+          "pinyin": "yě hěn hǎo",
+          "vietnamese": "Cũng rất tốt",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "他也来",
+          "pinyin": "tā yě lái",
+          "vietnamese": "Anh ấy cũng đến",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我也是学生。",
+          "pinyin": "wǒ yě shì xué shēng。",
+          "vietnamese": "Tôi cũng là học sinh.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "她也喜欢喝茶。",
+          "pinyin": "tā yě xǐ huan hē chá。",
+          "vietnamese": "Cô ấy cũng thích uống trà.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "你去，我也去。",
+          "pinyin": "nǐ qù， wǒ yě qù。",
+          "vietnamese": "Bạn đi thì tôi cũng đi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他是医生，他妈妈也是医生。",
+          "pinyin": "tā shì yī shēng， tā mā ma yě shì yī shēng。",
+          "vietnamese": "Anh ấy là bác sĩ, mẹ anh ấy cũng là bác sĩ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "今天很冷，明天也不会热。",
+          "pinyin": "jīn tiān hěn lěng， míng tiān yě bú huì rè。",
+          "vietnamese": "Hôm nay rất lạnh, ngày mai cũng sẽ không nóng.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "也"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "adverb-dou",
+      "headword": "都",
+      "headwordTrad": "都",
+      "pinyin": "dōu",
+      "pinyinNumeric": "dou1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adverb",
+      "meaningVi": "Phó từ: đều, tất cả; đứng trước động từ để nói cả nhóm đã nhắc ở trước",
+      "meaningViShort": "Đều, cả",
+      "falseFriendWarning": "都 phải đứng sau chủ ngữ số nhiều và trước động từ, không đứng sau động từ.",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "都是学生",
+          "pinyin": "dōu shì xué shēng",
+          "vietnamese": "Đều là học sinh",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "都很好",
+          "pinyin": "dōu hěn hǎo",
+          "vietnamese": "Đều rất tốt",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我们都去",
+          "pinyin": "wǒ men dōu qù",
+          "vietnamese": "Chúng tôi đều đi",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我们都是学生。",
+          "pinyin": "wǒ men dōu shì xué shēng。",
+          "vietnamese": "Chúng tôi đều là học sinh.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "他们都不在家。",
+          "pinyin": "tā men dōu bú zài jiā。",
+          "vietnamese": "Họ đều không ở nhà.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我和朋友都喜欢吃面条。",
+          "pinyin": "wǒ hé péng yǒu dōu xǐ huan chī miàn tiáo。",
+          "vietnamese": "Tôi và bạn đều thích ăn mì.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这些书都很便宜。",
+          "pinyin": "zhè xiē shū dōu hěn pián yi。",
+          "vietnamese": "Những cuốn sách này đều rất rẻ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "爸爸妈妈每天都很忙。",
+          "pinyin": "bà ba mā ma měi tiān dōu hěn máng。",
+          "vietnamese": "Bố mẹ ngày nào cũng bận.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "都"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "conjunction-he",
+      "headword": "和",
+      "headwordTrad": "和",
+      "pinyin": "hé",
+      "pinyinNumeric": "he2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "conjunction",
+      "meaningVi": "Liên từ: và; nối hai danh từ hoặc đại từ ngang hàng nhau",
+      "meaningViShort": "Và",
+      "hanViet": "hòa",
+      "falseFriendWarning": "和 chỉ nối danh từ/đại từ, không dùng để nối hai câu hay hai động từ như \"và\" trong tiếng Việt.",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "你和我",
+          "pinyin": "nǐ hé wǒ",
+          "vietnamese": "Bạn và tôi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "爸爸和妈妈",
+          "pinyin": "bà ba hé mā ma",
+          "vietnamese": "Bố và mẹ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "苹果和香蕉",
+          "pinyin": "píng guǒ hé xiāng jiāo",
+          "vietnamese": "Táo và chuối",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我和你都是学生。",
+          "pinyin": "wǒ hé nǐ dōu shì xué shēng。",
+          "vietnamese": "Tôi và bạn đều là học sinh.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "桌子和椅子在房间里。",
+          "pinyin": "zhuō zi hé yǐ zi zài fáng jiān lǐ。",
+          "vietnamese": "Bàn và ghế ở trong phòng.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我和哥哥去学校。",
+          "pinyin": "wǒ hé gē ge qù xué xiào。",
+          "vietnamese": "Tôi và anh trai đi đến trường.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "她买了苹果和香蕉。",
+          "pinyin": "tā mǎi le píng guǒ hé xiāng jiāo。",
+          "vietnamese": "Cô ấy đã mua táo và chuối.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "老师和学生们都在中文课上。",
+          "pinyin": "lǎo shī hé xué shēng men dōu zài zhōng wén kè shàng。",
+          "vietnamese": "Thầy cô và các bạn học sinh đều đang ở lớp tiếng Trung.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "和"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "modal-hui",
+      "headword": "会",
+      "headwordTrad": "會",
+      "pinyin": "huì",
+      "pinyinNumeric": "hui4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "modal",
+      "meaningVi": "Động từ năng nguyện: biết (làm gì nhờ đã học), hoặc sẽ (dự đoán điều gì xảy ra)",
+      "meaningViShort": "Biết, sẽ",
+      "hanViet": "hội",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "会说中文",
+          "pinyin": "huì shuō zhōng wén",
+          "vietnamese": "Biết nói tiếng Trung",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "会开车",
+          "pinyin": "huì kāi chē",
+          "vietnamese": "Biết lái xe",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "会下雨",
+          "pinyin": "huì xià yǔ",
+          "vietnamese": "Sẽ mưa",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我会说一点中文。",
+          "pinyin": "wǒ huì shuō yì diǎn zhòng wén。",
+          "vietnamese": "Tôi biết nói một chút tiếng Trung.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "明天会下雨。",
+          "pinyin": "míng tiān huì xià yǔ。",
+          "vietnamese": "Ngày mai sẽ mưa.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我会写这个汉字。",
+          "pinyin": "wǒ huì xiě zhè ge hàn zì。",
+          "vietnamese": "Tôi biết viết chữ Hán này.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你会做饭吗？",
+          "pinyin": "nǐ huì zuò fàn ma？",
+          "vietnamese": "Bạn có biết nấu cơm không?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "今天晚上他不会来，他要工作。",
+          "pinyin": "jīn tiān wǎn shàng tā bú huì lái， tā yào gōng zuò。",
+          "vietnamese": "Tối nay anh ấy sẽ không đến, anh ấy phải làm việc.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "会"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "modal-neng",
+      "headword": "能",
+      "headwordTrad": "能",
+      "pinyin": "néng",
+      "pinyinNumeric": "neng2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "modal",
+      "meaningVi": "Động từ năng nguyện: có thể (có khả năng hoặc được phép trong hoàn cảnh cụ thể)",
+      "meaningViShort": "Có thể",
+      "hanViet": "năng",
+      "falseFriendWarning": "会 là biết nhờ học, 能 là có điều kiện/khả năng lúc này: 我会游泳 (tôi biết bơi) khác 今天我不能游泳 (hôm nay tôi không bơi được).",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "能来",
+          "pinyin": "néng lái",
+          "vietnamese": "Có thể đến",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "不能去",
+          "pinyin": "bù néng qù",
+          "vietnamese": "Không thể đi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "能不能",
+          "pinyin": "néng bu néng",
+          "vietnamese": "Có thể hay không",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "你能来吗？",
+          "pinyin": "nǐ néng lái ma？",
+          "vietnamese": "Bạn đến được không?",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我不能喝咖啡。",
+          "pinyin": "wǒ bù néng hē kā fēi。",
+          "vietnamese": "Tôi không uống được cà phê.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我现在不能说话。",
+          "pinyin": "wǒ xiàn zài bù néng shuō huà。",
+          "vietnamese": "Bây giờ tôi không nói chuyện được.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你能帮我找一下书吗？",
+          "pinyin": "nǐ néng bāng wǒ zhǎo yí xià shū ma？",
+          "vietnamese": "Bạn có thể giúp tôi tìm sách một chút được không?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "明天我有课，不能去你家。",
+          "pinyin": "míng tiān wǒ yǒu kè， bù néng qù nǐ jiā。",
+          "vietnamese": "Ngày mai tôi có tiết học, không thể đến nhà bạn.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "能"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "modal-keyi",
+      "headword": "可以",
+      "headwordTrad": "可以",
+      "pinyin": "kě yǐ",
+      "pinyinNumeric": "ke3 yi3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "modal",
+      "meaningVi": "Động từ năng nguyện: được phép, có thể (xin phép hoặc cho phép)",
+      "meaningViShort": "Được, có thể",
+      "hanViet": "khả dĩ",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "可以吗",
+          "pinyin": "kě yǐ ma",
+          "vietnamese": "Được không",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "可以坐",
+          "pinyin": "kě yǐ zuò",
+          "vietnamese": "Được ngồi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "不可以",
+          "pinyin": "bù kě yǐ",
+          "vietnamese": "Không được",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "这里可以坐吗？",
+          "pinyin": "zhè lǐ kě yǐ zuò ma？",
+          "vietnamese": "Ở đây ngồi được không?",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你可以走了。",
+          "pinyin": "nǐ kě yǐ zǒu le。",
+          "vietnamese": "Bạn có thể đi rồi.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我可以用你的笔吗？",
+          "pinyin": "wǒ kě yǐ yòng nǐ de bǐ ma？",
+          "vietnamese": "Tôi dùng bút của bạn được không?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这里不可以说话。",
+          "pinyin": "zhè lǐ bù kě yǐ shuō huà。",
+          "vietnamese": "Ở đây không được nói chuyện.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你可以明天来找我，也可以今天给我电话。",
+          "pinyin": "nǐ kě yǐ míng tiān lái zhǎo wǒ， yě kě yǐ jīn tiān gěi wǒ diàn huà。",
+          "vietnamese": "Bạn có thể ngày mai đến tìm tôi, hoặc hôm nay gọi điện cho tôi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "可",
+        "以"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "verb-qing",
+      "headword": "请",
+      "headwordTrad": "請",
+      "pinyin": "qǐng",
+      "pinyinNumeric": "qing3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "verb",
+      "meaningVi": "Động từ lịch sự: xin mời, làm ơn; đặt trước động từ để đề nghị hay mời ai",
+      "meaningViShort": "Xin mời, làm ơn",
+      "hanViet": "thỉnh",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "请坐",
+          "pinyin": "qǐng zuò",
+          "vietnamese": "Mời ngồi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "请喝茶",
+          "pinyin": "qǐng hē chá",
+          "vietnamese": "Mời uống trà",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "请等一下",
+          "pinyin": "qǐng děng yí xià",
+          "vietnamese": "Xin chờ một chút",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "请进，请坐。",
+          "pinyin": "qǐng jìn， qǐng zuò。",
+          "vietnamese": "Mời vào, mời ngồi.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "请你说慢一点。",
+          "pinyin": "qǐng nǐ shuō màn yì diǎn。",
+          "vietnamese": "Xin bạn nói chậm một chút.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请喝水。",
+          "pinyin": "qǐng hē shuǐ。",
+          "vietnamese": "Mời uống nước.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "老师请我们看黑板。",
+          "pinyin": "lǎo shī qǐng wǒ men kàn hēi bǎn。",
+          "vietnamese": "Cô giáo mời chúng tôi nhìn lên bảng.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "今天我请你吃饭，你想吃什么？",
+          "pinyin": "jīn tiān wǒ qǐng nǐ chī fàn， nǐ xiǎng chī shén me？",
+          "vietnamese": "Hôm nay tôi mời bạn ăn cơm, bạn muốn ăn gì?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "请"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "question-ji",
+      "headword": "几",
+      "headwordTrad": "幾",
+      "pinyin": "jǐ",
+      "pinyinNumeric": "ji3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "pronoun",
+      "meaningVi": "Đại từ nghi vấn: mấy; hỏi số lượng nhỏ (dưới khoảng mười), thường đứng trước lượng từ",
+      "meaningViShort": "Mấy",
+      "falseFriendWarning": "Dùng 几 khi mong con số nhỏ; số lớn hoặc chưa rõ thì dùng 多少.",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "几个人",
+          "pinyin": "jǐ gè rén",
+          "vietnamese": "Mấy người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "几点",
+          "pinyin": "jǐ diǎn",
+          "vietnamese": "Mấy giờ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "几岁",
+          "pinyin": "jǐ suì",
+          "vietnamese": "Mấy tuổi",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "你有几个朋友？",
+          "pinyin": "nǐ yǒu jǐ gè péng yǒu？",
+          "vietnamese": "Bạn có mấy người bạn?",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "现在几点了？",
+          "pinyin": "xiàn zài jǐ diǎn le？",
+          "vietnamese": "Bây giờ mấy giờ rồi?",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "你家有几个人？",
+          "pinyin": "nǐ jiā yǒu jǐ gè rén？",
+          "vietnamese": "Nhà bạn có mấy người?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "今天星期几？",
+          "pinyin": "jīn tiān xīng qī jǐ？",
+          "vietnamese": "Hôm nay thứ mấy?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你的孩子几岁了？",
+          "pinyin": "nǐ de hái zi jǐ suì le？",
+          "vietnamese": "Con của bạn mấy tuổi rồi?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "几"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-ling",
+      "headword": "零",
+      "headwordTrad": "零",
+      "pinyin": "líng",
+      "pinyinNumeric": "ling2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số không (0)",
+      "meaningViShort": "Số không",
+      "hanViet": "linh",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "零点",
+          "pinyin": "líng diǎn",
+          "vietnamese": "Không giờ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "一百零一",
+          "pinyin": "yì bǎi líng yī",
+          "vietnamese": "Một trăm lẻ một",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "零分",
+          "pinyin": "líng fēn",
+          "vietnamese": "Không điểm",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "今天是零度。",
+          "pinyin": "jīn tiān shì líng dù。",
+          "vietnamese": "Hôm nay là không độ.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "他的电话是一三零。",
+          "pinyin": "tā de diàn huà shì yī sān líng。",
+          "vietnamese": "Số điện thoại của anh ấy là một ba không.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我的作业是零分。",
+          "pinyin": "wǒ de zuò yè shì líng fēn。",
+          "vietnamese": "Bài tập của tôi được không điểm.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "今天是零下三度，很冷。",
+          "pinyin": "jīn tiān shì líng xià sān dù， hěn lěng。",
+          "vietnamese": "Hôm nay âm ba độ, rất lạnh.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他的电话号码有一个零。",
+          "pinyin": "tā de diàn huà hào mǎ yǒu yí gè líng。",
+          "vietnamese": "Số điện thoại của anh ấy có một chữ số không.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "零"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-yi",
+      "headword": "一",
+      "headwordTrad": "一",
+      "pinyin": "yī",
+      "pinyinNumeric": "yi1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số một (1)",
+      "meaningViShort": "Số một",
+      "hanViet": "nhất",
+      "hanVietNote": "Khi đứng trước thanh 4 thì đọc yí (yí gè); trước thanh 1, 2, 3 thì đọc yì (yì tiān).",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "一个人",
+          "pinyin": "yí gè rén",
+          "vietnamese": "Một người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "一本书",
+          "pinyin": "yì běn shū",
+          "vietnamese": "Một cuốn sách",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "一点儿",
+          "pinyin": "yì diǎn ér",
+          "vietnamese": "Một chút",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有一个姐姐。",
+          "pinyin": "wǒ yǒu yí gè jiě jie。",
+          "vietnamese": "Tôi có một chị gái.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "请给我一杯水。",
+          "pinyin": "qǐng gěi wǒ yì bēi shuǐ。",
+          "vietnamese": "Làm ơn cho tôi một cốc nước.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我有一个哥哥。",
+          "pinyin": "wǒ yǒu yí gè gē ge。",
+          "vietnamese": "Tôi có một anh trai.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想买一本新书。",
+          "pinyin": "wǒ xiǎng mǎi yì běn xīn shū。",
+          "vietnamese": "Tôi muốn mua một cuốn sách mới.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他每天早上七点起床，一个人去学校。",
+          "pinyin": "tā měi tiān zǎo shàng qī diǎn qǐ chuáng， yí gè rén qù xué xiào。",
+          "vietnamese": "Mỗi sáng bảy giờ cậu ấy dậy, một mình đến trường.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "Một nét ngang duy nhất, đúng một vạch là số một.",
+      "components": [
+        "一"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-er",
+      "headword": "二",
+      "headwordTrad": "二",
+      "pinyin": "èr",
+      "pinyinNumeric": "er4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số hai (2) khi đếm, đọc số hoặc nói số thứ tự",
+      "meaningViShort": "Số hai",
+      "hanViet": "nhị",
+      "hanVietNote": "Trước lượng từ nói \"hai cái\" thì dùng 两, không dùng 二.",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "二月",
+          "pinyin": "èr yuè",
+          "vietnamese": "Tháng hai",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "二十",
+          "pinyin": "èr shí",
+          "vietnamese": "Hai mươi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "第二",
+          "pinyin": "dì èr",
+          "vietnamese": "Thứ hai",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "今天是二月二号。",
+          "pinyin": "jīn tiān shì èr yuè èr hào。",
+          "vietnamese": "Hôm nay là ngày hai tháng hai.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我的房间是二零二。",
+          "pinyin": "wǒ de fáng jiān shì èr líng èr。",
+          "vietnamese": "Phòng của tôi là hai không hai.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "二加二是四。",
+          "pinyin": "èr jiā èr shì sì。",
+          "vietnamese": "Hai cộng hai là bốn.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他的电话是三二一零。",
+          "pinyin": "tā de diàn huà shì sān èr yī líng。",
+          "vietnamese": "Điện thoại của anh ấy là ba hai một không.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我的生日是二月二十号。",
+          "pinyin": "wǒ de shēng rì shì èr yuè èr shí hào。",
+          "vietnamese": "Sinh nhật của tôi là ngày hai mươi tháng hai.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "Hai nét ngang là số hai.",
+      "components": [
+        "二"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-liang",
+      "headword": "两",
+      "headwordTrad": "兩",
+      "pinyin": "liǎng",
+      "pinyinNumeric": "liang3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số hai dùng trước lượng từ, nói số lượng hai cái, hai người",
+      "meaningViShort": "Hai (trước lượng từ)",
+      "hanViet": "lưỡng",
+      "hanVietNote": "Nói số lượng thì dùng 两个人, không nói 二个人.",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "两个人",
+          "pinyin": "liǎng gè rén",
+          "vietnamese": "Hai người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "两本书",
+          "pinyin": "liǎng běn shū",
+          "vietnamese": "Hai cuốn sách",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "两天",
+          "pinyin": "liǎng tiān",
+          "vietnamese": "Hai ngày",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有两个朋友。",
+          "pinyin": "wǒ yǒu liǎng gè péng yǒu。",
+          "vietnamese": "Tôi có hai người bạn.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我们学了两年中文。",
+          "pinyin": "wǒ men xué le liǎng nián zhōng wén。",
+          "vietnamese": "Chúng tôi đã học tiếng Trung hai năm.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我有两个孩子。",
+          "pinyin": "wǒ yǒu liǎng gè hái zi。",
+          "vietnamese": "Tôi có hai đứa con.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "请给我两杯水。",
+          "pinyin": "qǐng gěi wǒ liǎng bēi shuǐ。",
+          "vietnamese": "Làm ơn cho tôi hai cốc nước.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我家有两个房间，一个大，一个小。",
+          "pinyin": "wǒ jiā yǒu liǎng gè fáng jiān， yí gè dà， yí gè xiǎo。",
+          "vietnamese": "Nhà tôi có hai phòng, một phòng lớn, một phòng nhỏ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "两"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-san",
+      "headword": "三",
+      "headwordTrad": "三",
+      "pinyin": "sān",
+      "pinyinNumeric": "san1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số ba (3)",
+      "meaningViShort": "Số ba",
+      "hanViet": "tam",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "三个人",
+          "pinyin": "sān gè rén",
+          "vietnamese": "Ba người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "三点",
+          "pinyin": "sān diǎn",
+          "vietnamese": "Ba giờ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "三月",
+          "pinyin": "sān yuè",
+          "vietnamese": "Tháng ba",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有三本书。",
+          "pinyin": "wǒ yǒu sān běn shū。",
+          "vietnamese": "Tôi có ba cuốn sách.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "现在是下午三点。",
+          "pinyin": "xiàn zài shì xià wǔ sān diǎn。",
+          "vietnamese": "Bây giờ là ba giờ chiều.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "他家有三个孩子。",
+          "pinyin": "tā jiā yǒu sān gè hái zi。",
+          "vietnamese": "Nhà anh ấy có ba đứa con.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "三月天气很好，不冷也不热。",
+          "pinyin": "sān yuè tiān qì hěn hǎo， bù lěng yě bú rè。",
+          "vietnamese": "Tháng ba thời tiết rất đẹp, không lạnh cũng không nóng.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我星期三下午有中文课。",
+          "pinyin": "wǒ xīng qī sān xià wǔ yǒu zhōng wén kè。",
+          "vietnamese": "Chiều thứ tư tôi có tiết tiếng Trung.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "Ba nét ngang là số ba.",
+      "components": [
+        "三"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-si",
+      "headword": "四",
+      "headwordTrad": "四",
+      "pinyin": "sì",
+      "pinyinNumeric": "si4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số bốn (4)",
+      "meaningViShort": "Số bốn",
+      "hanViet": "tứ",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "四个人",
+          "pinyin": "sì gè rén",
+          "vietnamese": "Bốn người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "四月",
+          "pinyin": "sì yuè",
+          "vietnamese": "Tháng tư",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "四点",
+          "pinyin": "sì diǎn",
+          "vietnamese": "Bốn giờ",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有四个朋友。",
+          "pinyin": "wǒ yǒu sì gè péng yǒu。",
+          "vietnamese": "Tôi có bốn người bạn.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这本书四块钱。",
+          "pinyin": "zhè běn shū sì kuài qián。",
+          "vietnamese": "Cuốn sách này bốn đồng.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我家有四个人。",
+          "pinyin": "wǒ jiā yǒu sì gè rén。",
+          "vietnamese": "Nhà tôi có bốn người.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "四月十号我要去学校。",
+          "pinyin": "sì yuè shí hào wǒ yào qù xué xiào。",
+          "vietnamese": "Ngày mười tháng tư tôi phải đến trường.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他每天下午四点回家。",
+          "pinyin": "tā měi tiān xià wǔ sì diǎn huí jiā。",
+          "vietnamese": "Mỗi chiều bốn giờ anh ấy về nhà.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "四"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-wu",
+      "headword": "五",
+      "headwordTrad": "五",
+      "pinyin": "wǔ",
+      "pinyinNumeric": "wu3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số năm (5)",
+      "meaningViShort": "Số năm",
+      "hanViet": "ngũ",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "五个人",
+          "pinyin": "wǔ gè rén",
+          "vietnamese": "Năm người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "五点",
+          "pinyin": "wǔ diǎn",
+          "vietnamese": "Năm giờ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "五月",
+          "pinyin": "wǔ yuè",
+          "vietnamese": "Tháng năm",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有五个苹果。",
+          "pinyin": "wǒ yǒu wǔ gè píng guǒ。",
+          "vietnamese": "Tôi có năm quả táo.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我五点回家。",
+          "pinyin": "wǒ wǔ diǎn huí jiā。",
+          "vietnamese": "Tôi năm giờ về nhà.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "桌子上有五本书。",
+          "pinyin": "zhuō zi shàng yǒu wǔ běn shū。",
+          "vietnamese": "Trên bàn có năm cuốn sách.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "五月五号是我的生日。",
+          "pinyin": "wǔ yuè wǔ hào shì wǒ de shēng rì。",
+          "vietnamese": "Ngày năm tháng năm là sinh nhật của tôi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他早上五点起床，然后去跑步。",
+          "pinyin": "tā zǎo shàng wǔ diǎn qǐ chuáng， rán hòu qù pǎo bù。",
+          "vietnamese": "Anh ấy dậy lúc năm giờ sáng, rồi đi chạy bộ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "五"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-liu",
+      "headword": "六",
+      "headwordTrad": "六",
+      "pinyin": "liù",
+      "pinyinNumeric": "liu4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số sáu (6)",
+      "meaningViShort": "Số sáu",
+      "hanViet": "lục",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "六个人",
+          "pinyin": "liù gè rén",
+          "vietnamese": "Sáu người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "六点",
+          "pinyin": "liù diǎn",
+          "vietnamese": "Sáu giờ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "六月",
+          "pinyin": "liù yuè",
+          "vietnamese": "Tháng sáu",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有六本书。",
+          "pinyin": "wǒ yǒu liù běn shū。",
+          "vietnamese": "Tôi có sáu cuốn sách.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "现在是早上六点。",
+          "pinyin": "xiàn zài shì zǎo shàng liù diǎn。",
+          "vietnamese": "Bây giờ là sáu giờ sáng.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "这个房间有六把椅子。",
+          "pinyin": "zhè ge fáng jiān yǒu liù bǎ yǐ zi。",
+          "vietnamese": "Căn phòng này có sáu cái ghế.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "六月很热，我想喝冷水。",
+          "pinyin": "liù yuè hěn rè， wǒ xiǎng hē lěng shuǐ。",
+          "vietnamese": "Tháng sáu rất nóng, tôi muốn uống nước lạnh.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我每天晚上六点吃饭。",
+          "pinyin": "wǒ měi tiān wǎn shàng liù diǎn chī fàn。",
+          "vietnamese": "Mỗi tối sáu giờ tôi ăn cơm.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "六"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-qi",
+      "headword": "七",
+      "headwordTrad": "七",
+      "pinyin": "qī",
+      "pinyinNumeric": "qi1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số bảy (7)",
+      "meaningViShort": "Số bảy",
+      "hanViet": "thất",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "七个人",
+          "pinyin": "qī gè rén",
+          "vietnamese": "Bảy người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "七点",
+          "pinyin": "qī diǎn",
+          "vietnamese": "Bảy giờ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "七月",
+          "pinyin": "qī yuè",
+          "vietnamese": "Tháng bảy",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有七个朋友。",
+          "pinyin": "wǒ yǒu qī gè péng yǒu。",
+          "vietnamese": "Tôi có bảy người bạn.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我七点起床。",
+          "pinyin": "wǒ qī diǎn qǐ chuáng。",
+          "vietnamese": "Tôi bảy giờ thức dậy.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "一个星期有七天。",
+          "pinyin": "yí gè xīng qī yǒu qī tiān。",
+          "vietnamese": "Một tuần có bảy ngày.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "七月我想去学校学习汉语。",
+          "pinyin": "qī yuè wǒ xiǎng qù xué xiào xué xí hàn yǔ。",
+          "vietnamese": "Tháng bảy tôi muốn đến trường học tiếng Hán.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他晚上七点在家看电视。",
+          "pinyin": "tā wǎn shàng qī diǎn zài jiā kàn diàn shì。",
+          "vietnamese": "Bảy giờ tối anh ấy ở nhà xem tivi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "七"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-ba",
+      "headword": "八",
+      "headwordTrad": "八",
+      "pinyin": "bā",
+      "pinyinNumeric": "ba1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số tám (8)",
+      "meaningViShort": "Số tám",
+      "hanViet": "bát",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "八个人",
+          "pinyin": "bā gè rén",
+          "vietnamese": "Tám người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "八点",
+          "pinyin": "bā diǎn",
+          "vietnamese": "Tám giờ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "八月",
+          "pinyin": "bā yuè",
+          "vietnamese": "Tháng tám",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有八本书。",
+          "pinyin": "wǒ yǒu bā běn shū。",
+          "vietnamese": "Tôi có tám cuốn sách.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "现在是晚上八点。",
+          "pinyin": "xiàn zài shì wǎn shàng bā diǎn。",
+          "vietnamese": "Bây giờ là tám giờ tối.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我哥哥今年八岁。",
+          "pinyin": "wǒ gē ge jīn nián bā suì。",
+          "vietnamese": "Em trai tôi năm nay tám tuổi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "八月的天气很热，我们都在家。",
+          "pinyin": "bā yuè de tiān qì hěn rè， wǒ men dōu zài jiā。",
+          "vietnamese": "Thời tiết tháng tám rất nóng, chúng tôi đều ở nhà.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他的电话是一三八零。",
+          "pinyin": "tā de diàn huà shì yī sān bā líng。",
+          "vietnamese": "Điện thoại của anh ấy là một ba tám không.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "八"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-jiu",
+      "headword": "九",
+      "headwordTrad": "九",
+      "pinyin": "jiǔ",
+      "pinyinNumeric": "jiu3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số chín (9)",
+      "meaningViShort": "Số chín",
+      "hanViet": "cửu",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "九个人",
+          "pinyin": "jiǔ gè rén",
+          "vietnamese": "Chín người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "九点",
+          "pinyin": "jiǔ diǎn",
+          "vietnamese": "Chín giờ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "九月",
+          "pinyin": "jiǔ yuè",
+          "vietnamese": "Tháng chín",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有九个苹果。",
+          "pinyin": "wǒ yǒu jiǔ gè píng guǒ。",
+          "vietnamese": "Tôi có chín quả táo.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "学校九点上课。",
+          "pinyin": "xué xiào jiǔ diǎn shàng kè。",
+          "vietnamese": "Trường chín giờ vào học.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我弟弟今年九岁。",
+          "pinyin": "wǒ dì di jīn nián jiǔ suì。",
+          "vietnamese": "Em trai tôi năm nay chín tuổi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "九月我们去上学。",
+          "pinyin": "jiǔ yuè wǒ men qù shàng xué。",
+          "vietnamese": "Tháng chín chúng tôi đi học.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他晚上九点睡觉。",
+          "pinyin": "tā wǎn shàng jiǔ diǎn shuì jiào。",
+          "vietnamese": "Chín giờ tối anh ấy đi ngủ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "九"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-shi",
+      "headword": "十",
+      "headwordTrad": "十",
+      "pinyin": "shí",
+      "pinyinNumeric": "shi2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số mười (10)",
+      "meaningViShort": "Số mười",
+      "hanViet": "thập",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "十个人",
+          "pinyin": "shí gè rén",
+          "vietnamese": "Mười người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "十点",
+          "pinyin": "shí diǎn",
+          "vietnamese": "Mười giờ",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "十月",
+          "pinyin": "shí yuè",
+          "vietnamese": "Tháng mười",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有十本书。",
+          "pinyin": "wǒ yǒu shí běn shū。",
+          "vietnamese": "Tôi có mười cuốn sách.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "现在是十点。",
+          "pinyin": "xiàn zài shì shí diǎn。",
+          "vietnamese": "Bây giờ là mười giờ.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我今年二十岁。",
+          "pinyin": "wǒ jīn nián èr shí suì。",
+          "vietnamese": "Năm nay tôi hai mươi tuổi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "十月十号是星期六。",
+          "pinyin": "shí yuè shí hào shì xīng qī liù。",
+          "vietnamese": "Ngày mười tháng mười là thứ bảy.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他买了十个苹果。",
+          "pinyin": "tā mǎi le shí gè píng guǒ。",
+          "vietnamese": "Anh ấy đã mua mười quả táo.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "Chữ thập: một ngang một sổ, giống dấu cộng, nhớ là số mười.",
+      "components": [
+        "十"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "number-bai",
+      "headword": "百",
+      "headwordTrad": "百",
+      "pinyin": "bǎi",
+      "pinyinNumeric": "bai3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "numeral",
+      "meaningVi": "Số một trăm (100)",
+      "meaningViShort": "Trăm",
+      "hanViet": "bách",
+      "level": "HSK 1",
+      "topics": [
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "一百",
+          "pinyin": "yì bǎi",
+          "vietnamese": "Một trăm",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "两百",
+          "pinyin": "liǎng bǎi",
+          "vietnamese": "Hai trăm",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "百分",
+          "pinyin": "bǎi fēn",
+          "vietnamese": "Trăm điểm",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "这本书一百块。",
+          "pinyin": "zhè běn shū yì bǎi kuài。",
+          "vietnamese": "Cuốn sách này một trăm đồng.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我考了一百分。",
+          "pinyin": "wǒ kǎo le yì bǎi fēn。",
+          "vietnamese": "Tôi thi được một trăm điểm.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "这个手机两百块钱。",
+          "pinyin": "zhè ge shǒu jī liǎng bǎi kuài qián。",
+          "vietnamese": "Chiếc điện thoại này hai trăm đồng.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我们学校有五百个学生。",
+          "pinyin": "wǒ men xué xiào yǒu wǔ bǎi gè xué shēng。",
+          "vietnamese": "Trường chúng tôi có năm trăm học sinh.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这个考试他得了九十分，我得了一百分。",
+          "pinyin": "zhè ge kǎo shì tā dé le jiǔ shí fēn， wǒ dé le yì bǎi fēn。",
+          "vietnamese": "Bài thi này anh ấy được chín mươi điểm, tôi được một trăm điểm.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "百"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "measure-ge",
+      "headword": "个",
+      "headwordTrad": "個",
+      "pinyin": "gè",
+      "pinyinNumeric": "ge4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "measure",
+      "meaningVi": "Lượng từ thông dụng nhất, dùng cho người và rất nhiều vật không có lượng từ riêng",
+      "meaningViShort": "Cái, người (lượng từ)",
+      "hanViet": "cá",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "一个人",
+          "pinyin": "yí gè rén",
+          "vietnamese": "Một người",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "三个苹果",
+          "pinyin": "sān gè píng guǒ",
+          "vietnamese": "Ba quả táo",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "几个问题",
+          "pinyin": "jǐ gè wèn tí",
+          "vietnamese": "Mấy câu hỏi",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有两个哥哥。",
+          "pinyin": "wǒ yǒu liǎng gè gē ge。",
+          "vietnamese": "Tôi có hai anh trai.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这个问题很难。",
+          "pinyin": "zhè ge wèn tí hěn nán。",
+          "vietnamese": "Câu hỏi này rất khó.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我想买一个新手机。",
+          "pinyin": "wǒ xiǎng mǎi yí gè xīn shǒu jī。",
+          "vietnamese": "Tôi muốn mua một chiếc điện thoại mới.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这个房间有三个窗户。",
+          "pinyin": "zhè ge fáng jiān yǒu sān gè chuāng hù。",
+          "vietnamese": "Căn phòng này có ba cái cửa sổ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我们班有十个学生，五个是男孩子。",
+          "pinyin": "wǒ men bān yǒu shí gè xué shēng， wǔ gè shì nán hái zi。",
+          "vietnamese": "Lớp chúng tôi có mười học sinh, năm bạn là con trai.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "个"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "noun-hao",
+      "headword": "号",
+      "headwordTrad": "號",
+      "pinyin": "hào",
+      "pinyinNumeric": "hao4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Ngày trong tháng (khi nói chuyện), hoặc số thứ tự của phòng, xe, điện thoại",
+      "meaningViShort": "Ngày (trong tháng); số",
+      "hanViet": "hiệu",
+      "falseFriendWarning": "Nói ngày trong tháng thì 号 thường dùng khi nói chuyện, văn viết hay dùng 日.",
+      "level": "HSK 1",
+      "topics": [
+        "time",
+        "numbers"
+      ],
+      "collocations": [
+        {
+          "hanzi": "三号",
+          "pinyin": "sān hào",
+          "vietnamese": "Ngày mồng ba",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "几号",
+          "pinyin": "jǐ hào",
+          "vietnamese": "Ngày mấy",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "五号房间",
+          "pinyin": "wǔ hào fáng jiān",
+          "vietnamese": "Phòng số năm",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "今天几号？",
+          "pinyin": "jīn tiān jǐ hào？",
+          "vietnamese": "Hôm nay là ngày mấy?",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我住在二号房间。",
+          "pinyin": "wǒ zhù zài èr hào fáng jiān。",
+          "vietnamese": "Tôi ở phòng số hai.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "今天是六月十号。",
+          "pinyin": "jīn tiān shì liù yuè shí hào。",
+          "vietnamese": "Hôm nay là ngày mười tháng sáu.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我的生日是八月八号。",
+          "pinyin": "wǒ de shēng rì shì bā yuè bā hào。",
+          "vietnamese": "Sinh nhật của tôi là ngày tám tháng tám.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "明天几号？我们三号要考试。",
+          "pinyin": "míng tiān jǐ hào？ wǒ men sān hào yào kǎo shì。",
+          "vietnamese": "Ngày mai là mấy? Ngày mồng ba chúng ta phải thi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "号"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "noun-xingqi",
+      "headword": "星期",
+      "headwordTrad": "星期",
+      "pinyin": "xīng qī",
+      "pinyinNumeric": "xing1 qi1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Tuần lễ; kết hợp với số để gọi tên thứ trong tuần",
+      "meaningViShort": "Tuần, thứ",
+      "hanViet": "tinh kỳ",
+      "falseFriendWarning": "Thứ hai là 星期一, thứ ba là 星期二... còn chủ nhật là 星期天 chứ không phải 星期七.",
+      "level": "HSK 1",
+      "topics": [
+        "time"
+      ],
+      "collocations": [
+        {
+          "hanzi": "星期一",
+          "pinyin": "xīng qī yī",
+          "vietnamese": "Thứ hai",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "星期几",
+          "pinyin": "xīng qī jǐ",
+          "vietnamese": "Thứ mấy",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这个星期",
+          "pinyin": "zhè ge xīng qī",
+          "vietnamese": "Tuần này",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "今天星期几？",
+          "pinyin": "jīn tiān xīng qī jǐ？",
+          "vietnamese": "Hôm nay là thứ mấy?",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这个星期我很忙。",
+          "pinyin": "zhè ge xīng qī wǒ hěn máng。",
+          "vietnamese": "Tuần này tôi rất bận.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "今天星期三。",
+          "pinyin": "jīn tiān xīng qī sān。",
+          "vietnamese": "Hôm nay là thứ tư.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我星期六不工作，在家看电视。",
+          "pinyin": "wǒ xīng qī liù bù gōng zuò， zài jiā kàn diàn shì。",
+          "vietnamese": "Thứ bảy tôi không làm việc, ở nhà xem tivi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "下个星期我们有一个考试。",
+          "pinyin": "xià gè xīng qī wǒ men yǒu yí gè kǎo shì。",
+          "vietnamese": "Tuần sau chúng tôi có một bài thi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "星",
+        "期"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "question-na",
+      "headword": "哪",
+      "headwordTrad": "哪",
+      "pinyin": "nǎ",
+      "pinyinNumeric": "na3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "pronoun",
+      "meaningVi": "Đại từ nghi vấn: nào; hỏi chọn một trong vài thứ, đi kèm lượng từ hoặc nơi chốn",
+      "meaningViShort": "Nào",
+      "falseFriendWarning": "Phát âm là nǎ (thanh 3), đừng nhầm với 那 nà (kia, thanh 4).",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "哪本书",
+          "pinyin": "nǎ běn shū",
+          "vietnamese": "Cuốn sách nào",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "哪个人",
+          "pinyin": "nǎ gè rén",
+          "vietnamese": "Người nào",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "哪天",
+          "pinyin": "nǎ tiān",
+          "vietnamese": "Ngày nào",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "你喜欢哪个？",
+          "pinyin": "nǐ xǐ huan nǎ gè？",
+          "vietnamese": "Bạn thích cái nào?",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "哪本书是你的？",
+          "pinyin": "nǎ běn shū shì nǐ de？",
+          "vietnamese": "Cuốn sách nào là của bạn?",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "你想买哪本书？",
+          "pinyin": "nǐ xiǎng mǎi nǎ běn shū？",
+          "vietnamese": "Bạn muốn mua cuốn sách nào?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "哪个人是你的老师？",
+          "pinyin": "nǎ gè rén shì nǐ de lǎo shī？",
+          "vietnamese": "Người nào là giáo viên của bạn?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你哪天有空？我们一起吃饭。",
+          "pinyin": "nǐ nǎ tiān yǒu kōng？ wǒ men yì qǐ chī fàn。",
+          "vietnamese": "Ngày nào bạn rảnh? Chúng ta cùng đi ăn cơm.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "哪"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "place-zheli",
+      "headword": "这里",
+      "headwordTrad": "這裡",
+      "pinyin": "zhè lǐ",
+      "pinyinNumeric": "zhe4 li3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "pronoun",
+      "meaningVi": "Đại từ chỉ nơi chốn: ở đây, chỗ này",
+      "meaningViShort": "Ở đây",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "在这里",
+          "pinyin": "zài zhè lǐ",
+          "vietnamese": "Ở đây",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "来这里",
+          "pinyin": "lái zhè lǐ",
+          "vietnamese": "Đến đây",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这里很安静",
+          "pinyin": "zhè lǐ hěn ān jìng",
+          "vietnamese": "Ở đây rất yên tĩnh",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我在这里等你。",
+          "pinyin": "wǒ zài zhè lǐ děng nǐ。",
+          "vietnamese": "Tôi chờ bạn ở đây.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这里有一个商店。",
+          "pinyin": "zhè lǐ yǒu yí gè shāng diàn。",
+          "vietnamese": "Ở đây có một cửa hàng.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请你坐在这里。",
+          "pinyin": "qǐng nǐ zuò zài zhè lǐ。",
+          "vietnamese": "Mời bạn ngồi ở đây.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这里的水果很便宜。",
+          "pinyin": "zhè lǐ de shuǐ guǒ hěn pián yi。",
+          "vietnamese": "Trái cây ở đây rất rẻ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我家就在这里，你可以明天来。",
+          "pinyin": "wǒ jiā jiù zài zhè lǐ， nǐ kě yǐ míng tiān lái。",
+          "vietnamese": "Nhà tôi ở ngay đây, bạn có thể ngày mai đến.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "这",
+        "里"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "place-nali",
+      "headword": "那里",
+      "headwordTrad": "那裡",
+      "pinyin": "nà lǐ",
+      "pinyinNumeric": "na4 li3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "pronoun",
+      "meaningVi": "Đại từ chỉ nơi chốn: ở đó, chỗ kia",
+      "meaningViShort": "Ở đó, ở kia",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "在那里",
+          "pinyin": "zài nà lǐ",
+          "vietnamese": "Ở đó",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "去那里",
+          "pinyin": "qù nà lǐ",
+          "vietnamese": "Đi đến đó",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "那里很远",
+          "pinyin": "nà lǐ hěn yuǎn",
+          "vietnamese": "Ở đó rất xa",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我的书在那里。",
+          "pinyin": "wǒ de shū zài nà lǐ。",
+          "vietnamese": "Sách của tôi ở đằng kia.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你去那里吗？",
+          "pinyin": "nǐ qù nà lǐ ma？",
+          "vietnamese": "Bạn có đi đến đó không?",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "那里有很多学生。",
+          "pinyin": "nà lǐ yǒu hěn duō xué shēng。",
+          "vietnamese": "Ở đó có rất nhiều học sinh.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你看，医院在那里。",
+          "pinyin": "nǐ kàn， yī yuàn zài nà lǐ。",
+          "vietnamese": "Bạn nhìn kìa, bệnh viện ở đằng kia.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我明天去那里找朋友，你也来吧。",
+          "pinyin": "wǒ míng tiān qù nà lǐ zhǎo péng yǒu， nǐ yě lái ba。",
+          "vietnamese": "Ngày mai tôi đến đó tìm bạn, bạn cũng đến nhé.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "那",
+        "里"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "adverb-tai",
+      "headword": "太",
+      "headwordTrad": "太",
+      "pinyin": "tài",
+      "pinyinNumeric": "tai4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adverb",
+      "meaningVi": "Phó từ chỉ mức độ quá mức: quá, lắm; hay đi với 了 ở cuối để nhấn mạnh",
+      "meaningViShort": "Quá, lắm",
+      "hanViet": "thái",
+      "falseFriendWarning": "太...了 có thể khen (太好了! tuyệt quá) hoặc chê (太贵了 đắt quá).",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "太好了",
+          "pinyin": "tài hǎo le",
+          "vietnamese": "Tốt quá",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "太贵了",
+          "pinyin": "tài guì le",
+          "vietnamese": "Đắt quá",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "太累了",
+          "pinyin": "tài lèi le",
+          "vietnamese": "Mệt quá",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "今天太热了。",
+          "pinyin": "jīn tiān tài rè le。",
+          "vietnamese": "Hôm nay nóng quá.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这个太贵了。",
+          "pinyin": "zhè ge tài guì le。",
+          "vietnamese": "Cái này đắt quá.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "你太好了！",
+          "pinyin": "nǐ tài hǎo le！",
+          "vietnamese": "Bạn tốt quá!",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这个手机太贵了，我不买。",
+          "pinyin": "zhè ge shǒu jī tài guì le， wǒ bù mǎi。",
+          "vietnamese": "Chiếc điện thoại này đắt quá, tôi không mua.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "今天我太累了，不想去学校。",
+          "pinyin": "jīn tiān wǒ tài lèi le， bù xiǎng qù xué xiào。",
+          "vietnamese": "Hôm nay tôi mệt quá, không muốn đến trường.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "太"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "adverb-zui",
+      "headword": "最",
+      "headwordTrad": "最",
+      "pinyin": "zuì",
+      "pinyinNumeric": "zui4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adverb",
+      "meaningVi": "Phó từ chỉ mức cao nhất: nhất; đứng trước tính từ hoặc động từ tâm lý",
+      "meaningViShort": "Nhất",
+      "hanViet": "tối",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "最好",
+          "pinyin": "zuì hǎo",
+          "vietnamese": "Tốt nhất",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "最喜欢",
+          "pinyin": "zuì xǐ huan",
+          "vietnamese": "Thích nhất",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "最大",
+          "pinyin": "zuì dà",
+          "vietnamese": "Lớn nhất",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我最喜欢喝茶。",
+          "pinyin": "wǒ zuì xǐ huan hē chá。",
+          "vietnamese": "Tôi thích uống trà nhất.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "他是我最好的朋友。",
+          "pinyin": "tā shì wǒ zuì hǎo de péng yǒu。",
+          "vietnamese": "Anh ấy là người bạn tốt nhất của tôi.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "这个最便宜。",
+          "pinyin": "zhè ge zuì pián yi。",
+          "vietnamese": "Cái này rẻ nhất.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我们班他最高。",
+          "pinyin": "wǒ men bān tā zuì gāo。",
+          "vietnamese": "Trong lớp chúng tôi anh ấy cao nhất.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我最想去中国学习汉语，但是现在没有钱。",
+          "pinyin": "wǒ zuì xiǎng qù zhōng guó xué xí hàn yǔ， dàn shì xiàn zài méi yǒu qián。",
+          "vietnamese": "Tôi muốn nhất là đến Trung Quốc học tiếng Hán, nhưng bây giờ không có tiền.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "最"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "adverb-mei",
+      "headword": "没",
+      "headwordTrad": "沒",
+      "pinyin": "méi",
+      "pinyinNumeric": "mei2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adverb",
+      "meaningVi": "Phó từ phủ định: không, chưa; dùng với 有 hoặc trước động từ để phủ định việc đã xảy ra",
+      "meaningViShort": "Không, chưa",
+      "falseFriendWarning": "Phủ định việc đã xảy ra hoặc 有 thì dùng 没, còn việc ở hiện tại/tương lai hay thói quen dùng 不.",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "没来",
+          "pinyin": "méi lái",
+          "vietnamese": "Không đến, chưa đến",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "没吃",
+          "pinyin": "méi chī",
+          "vietnamese": "Chưa ăn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "没看见",
+          "pinyin": "méi kàn jiàn",
+          "vietnamese": "Chưa thấy",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我没吃早饭。",
+          "pinyin": "wǒ méi chī zǎo fàn。",
+          "vietnamese": "Tôi chưa ăn sáng.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "他今天没来。",
+          "pinyin": "tā jīn tiān méi lái。",
+          "vietnamese": "Hôm nay anh ấy không đến.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我昨天没去学校。",
+          "pinyin": "wǒ zuó tiān méi qù xué xiào。",
+          "vietnamese": "Hôm qua tôi không đến trường.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我没看见你的手机。",
+          "pinyin": "wǒ méi kàn jiàn nǐ de shǒu jī。",
+          "vietnamese": "Tôi không nhìn thấy điện thoại của bạn.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他没做作业，所以老师很生气。",
+          "pinyin": "tā méi zuò zuò yè， suǒ yǐ lǎo shī hěn shēng qì。",
+          "vietnamese": "Cậu ấy không làm bài tập nên cô giáo rất giận.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "没"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "phrase-duibuqi",
+      "headword": "对不起",
+      "headwordTrad": "對不起",
+      "pinyin": "duì bu qǐ",
+      "pinyinNumeric": "dui4 bu5 qi3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "phrase",
+      "meaningVi": "Câu xin lỗi: xin lỗi, tôi có lỗi",
+      "meaningViShort": "Xin lỗi",
+      "falseFriendWarning": "对不起 dùng khi mình làm sai; còn muốn xin đi qua hay hỏi nhờ nhẹ nhàng thì hay nói 不好意思.",
+      "level": "HSK 1",
+      "topics": [
+        "greetings"
+      ],
+      "collocations": [
+        {
+          "hanzi": "对不起，老师",
+          "pinyin": "duì bù qǐ， lǎo shī",
+          "vietnamese": "Xin lỗi thầy cô",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "说对不起",
+          "pinyin": "shuō duì bù qǐ",
+          "vietnamese": "Nói xin lỗi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "真对不起",
+          "pinyin": "zhēn duì bù qǐ",
+          "vietnamese": "Thành thật xin lỗi",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "对不起，我来晚了。",
+          "pinyin": "duì bù qǐ， wǒ lái wǎn le。",
+          "vietnamese": "Xin lỗi, tôi đến muộn.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "对不起，我不知道。",
+          "pinyin": "duì bù qǐ， wǒ bù zhī dào。",
+          "vietnamese": "Xin lỗi, tôi không biết.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "对不起，老师。",
+          "pinyin": "duì bù qǐ， lǎo shī。",
+          "vietnamese": "Xin lỗi cô ạ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "对不起，我忘了带书。",
+          "pinyin": "duì bù qǐ， wǒ wàng le dài shū。",
+          "vietnamese": "Xin lỗi, tôi quên mang sách.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "对不起，我今天太忙，不能和你一起吃饭。",
+          "pinyin": "duì bù qǐ， wǒ jīn tiān tài máng， bù néng hé nǐ yì qǐ chī fàn。",
+          "vietnamese": "Xin lỗi, hôm nay tôi bận quá, không thể cùng bạn ăn cơm.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "Chữ 对 (đúng) + 不起: \"không đứng nổi trước mặt người ta\", nên xin lỗi.",
+      "components": [
+        "对",
+        "不",
+        "起"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "phrase-meiguanxi",
+      "headword": "没关系",
+      "headwordTrad": "沒關係",
+      "pinyin": "méi guān xi",
+      "pinyinNumeric": "mei2 guan1 xi5",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "phrase",
+      "meaningVi": "Câu đáp lại lời xin lỗi: không sao đâu, không có gì",
+      "meaningViShort": "Không sao",
+      "level": "HSK 1",
+      "topics": [
+        "greetings"
+      ],
+      "collocations": [
+        {
+          "hanzi": "没关系的",
+          "pinyin": "méi guān xì de",
+          "vietnamese": "Không sao đâu",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "说没关系",
+          "pinyin": "shuō méi guān xì",
+          "vietnamese": "Nói không sao",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "真的没关系",
+          "pinyin": "zhēn de méi guān xì",
+          "vietnamese": "Thật sự không sao",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "没关系，我也刚来。",
+          "pinyin": "méi guān xì， wǒ yě gāng lái。",
+          "vietnamese": "Không sao, tôi cũng vừa mới đến.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "没关系，我们再试一次。",
+          "pinyin": "méi guān xì， wǒ men zài shì yí cì。",
+          "vietnamese": "Không sao, chúng ta thử lại lần nữa.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "没关系，请坐。",
+          "pinyin": "méi guān xì， qǐng zuò。",
+          "vietnamese": "Không sao, mời ngồi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "没关系，你下次早点来吧。",
+          "pinyin": "méi guān xì， nǐ xià cì zǎo diǎn lái ba。",
+          "vietnamese": "Không sao, lần sau bạn đến sớm một chút nhé.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他说对不起，我说没关系。",
+          "pinyin": "tā shuō duì bù qǐ， wǒ shuō méi guān xì。",
+          "vietnamese": "Anh ấy nói xin lỗi, tôi nói không sao.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "没",
+        "关",
+        "系"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "phrase-huanying",
+      "headword": "欢迎",
+      "headwordTrad": "歡迎",
+      "pinyin": "huān yíng",
+      "pinyinNumeric": "huan1 ying2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "verb",
+      "meaningVi": "Động từ/lời chào: hoan nghênh, chào đón ai đến",
+      "meaningViShort": "Chào mừng",
+      "hanViet": "hoan nghênh",
+      "level": "HSK 1",
+      "topics": [
+        "greetings"
+      ],
+      "collocations": [
+        {
+          "hanzi": "欢迎你",
+          "pinyin": "huān yíng nǐ",
+          "vietnamese": "Chào mừng bạn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "欢迎光临",
+          "pinyin": "huān yíng guāng lín",
+          "vietnamese": "Kính chào quý khách",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "不欢迎",
+          "pinyin": "bù huān yíng",
+          "vietnamese": "Không chào đón",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "欢迎你来我家。",
+          "pinyin": "huān yíng nǐ lái wǒ jiā。",
+          "vietnamese": "Chào mừng bạn đến nhà tôi.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "欢迎大家来学校。",
+          "pinyin": "huān yíng dà jiā lái xué xiào。",
+          "vietnamese": "Chào mừng mọi người đến trường.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "欢迎你！",
+          "pinyin": "huān yíng nǐ！",
+          "vietnamese": "Chào mừng bạn!",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "欢迎你来我们的公司工作。",
+          "pinyin": "huān yíng nǐ lái wǒ men de gōng sī gōng zuò。",
+          "vietnamese": "Chào mừng bạn đến làm việc ở công ty chúng tôi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "欢迎新同学，请你说一下自己的名字。",
+          "pinyin": "huān yíng xīn tóng xué， qǐng nǐ shuō yí xià zì jǐ de míng zì。",
+          "vietnamese": "Chào mừng bạn học mới, mời bạn nói tên của mình một chút.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "欢",
+        "迎"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "adverb-zai2",
+      "headword": "再",
+      "headwordTrad": "再",
+      "pinyin": "zài",
+      "pinyinNumeric": "zai4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adverb",
+      "meaningVi": "Phó từ chỉ việc lặp lại trong tương lai: lại, nữa (chưa xảy ra); thường đi với 见 (tạm biệt)",
+      "meaningViShort": "Lại, nữa",
+      "hanViet": "tái",
+      "falseFriendWarning": "再 nói việc sẽ lặp lại, còn 又 nói việc đã lặp lại: 明天再来 (mai lại đến) nhưng 他昨天又来了 (hôm qua anh lại đến).",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "再说一次",
+          "pinyin": "zài shuō yí cì",
+          "vietnamese": "Nói lại một lần nữa",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "再来",
+          "pinyin": "zài lái",
+          "vietnamese": "Lại đến",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "再看一下",
+          "pinyin": "zài kàn yí xià",
+          "vietnamese": "Xem lại một chút",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "请你再说一次。",
+          "pinyin": "qǐng nǐ zài shuō yí cì。",
+          "vietnamese": "Xin bạn nói lại một lần nữa.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我明天再来。",
+          "pinyin": "wǒ míng tiān zài lái。",
+          "vietnamese": "Ngày mai tôi lại đến.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请再给我一杯茶。",
+          "pinyin": "qǐng zài gěi wǒ yì bēi chá。",
+          "vietnamese": "Làm ơn cho tôi thêm một tách trà nữa.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想再看一次这本书。",
+          "pinyin": "wǒ xiǎng zài kàn yí cì zhè běn shū。",
+          "vietnamese": "Tôi muốn xem lại cuốn sách này một lần nữa.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "今天太晚了，我们明天再学习吧。",
+          "pinyin": "jīn tiān tài wǎn le， wǒ men míng tiān zài xué xí ba。",
+          "vietnamese": "Hôm nay muộn quá rồi, ngày mai chúng ta học tiếp nhé.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "再"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "adverb-hai",
+      "headword": "还",
+      "headwordTrad": "還",
+      "pinyin": "hái",
+      "pinyinNumeric": "hai2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adverb",
+      "meaningVi": "Phó từ: vẫn còn, còn nữa, thêm; chỉ trạng thái chưa đổi hoặc bổ sung thêm",
+      "meaningViShort": "Vẫn, còn",
+      "hanViet": "hoàn",
+      "falseFriendWarning": "还 đọc hái khi là phó từ \"vẫn, còn\", còn đọc huán khi là động từ \"trả lại\".",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "还有",
+          "pinyin": "hái yǒu",
+          "vietnamese": "Còn có",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "还没",
+          "pinyin": "hái méi",
+          "vietnamese": "Vẫn chưa",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "还很热",
+          "pinyin": "hái hěn rè",
+          "vietnamese": "Vẫn còn nóng",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我还没吃饭。",
+          "pinyin": "wǒ hái méi chī fàn。",
+          "vietnamese": "Tôi vẫn chưa ăn cơm.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你还要喝茶吗？",
+          "pinyin": "nǐ hái yào hē chá ma？",
+          "vietnamese": "Bạn còn muốn uống trà nữa không?",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "他还在睡觉。",
+          "pinyin": "tā hái zài shuì jiào。",
+          "vietnamese": "Anh ấy vẫn đang ngủ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "桌子上有书，还有笔。",
+          "pinyin": "zhuō zi shàng yǒu shū， hái yǒu bǐ。",
+          "vietnamese": "Trên bàn có sách, còn có cả bút.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "现在已经九点了，我还没做作业。",
+          "pinyin": "xiàn zài yǐ jīng jiǔ diǎn le， wǒ hái méi zuò zuò yè。",
+          "vietnamese": "Bây giờ đã chín giờ rồi mà tôi vẫn chưa làm bài tập.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "还"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "adverb-jiu",
+      "headword": "就",
+      "headwordTrad": "就",
+      "pinyin": "jiù",
+      "pinyinNumeric": "jiu4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adverb",
+      "meaningVi": "Phó từ: ngay, liền, chỉ; nhấn mạnh việc xảy ra sớm, nhanh, hoặc hạn chế phạm vi",
+      "meaningViShort": "Ngay, liền; chỉ",
+      "hanViet": "tựu",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "马上就来",
+          "pinyin": "mǎ shàng jiù lái",
+          "vietnamese": "Đến ngay",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "就在这里",
+          "pinyin": "jiù zài zhè lǐ",
+          "vietnamese": "Ngay ở đây",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "就一个",
+          "pinyin": "jiù yí gè",
+          "vietnamese": "Chỉ có một",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我就在这里。",
+          "pinyin": "wǒ jiù zài zhè lǐ。",
+          "vietnamese": "Tôi ở ngay đây.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "他六点就起床了。",
+          "pinyin": "tā liù diǎn jiù qǐ chuáng le。",
+          "vietnamese": "Sáu giờ anh ấy đã dậy rồi.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我家就在学校前面。",
+          "pinyin": "wǒ jiā jiù zài xué xiào qián miàn。",
+          "vietnamese": "Nhà tôi ngay phía trước trường.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他就一个孩子。",
+          "pinyin": "tā jiù yí gè hái zi。",
+          "vietnamese": "Anh ấy chỉ có một đứa con.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你等一下，我马上就来。",
+          "pinyin": "nǐ děng yí xià， wǒ mǎ shàng jiù lái。",
+          "vietnamese": "Bạn chờ chút, tôi sẽ đến ngay.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "就"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "question-zenmeyang",
+      "headword": "怎么样",
+      "headwordTrad": "怎麼樣",
+      "pinyin": "zěn me yàng",
+      "pinyinNumeric": "zen3 me5 yang4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "pronoun",
+      "meaningVi": "Đại từ nghi vấn: thế nào, ra sao; hỏi về tình hình, chất lượng hoặc ý kiến",
+      "meaningViShort": "Thế nào",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "天气怎么样",
+          "pinyin": "tiān qì zěn me yàng",
+          "vietnamese": "Thời tiết thế nào",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你怎么样",
+          "pinyin": "nǐ zěn me yàng",
+          "vietnamese": "Bạn dạo này sao rồi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "怎么样",
+          "pinyin": "zěn me yàng",
+          "vietnamese": "Thế nào",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "你今天怎么样？",
+          "pinyin": "nǐ jīn tiān zěn me yàng？",
+          "vietnamese": "Hôm nay bạn thế nào?",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这本书怎么样？",
+          "pinyin": "zhè běn shū zěn me yàng？",
+          "vietnamese": "Cuốn sách này thế nào?",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "今天天气怎么样？",
+          "pinyin": "jīn tiān tiān qì zěn me yàng？",
+          "vietnamese": "Hôm nay thời tiết thế nào?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你的新工作怎么样？",
+          "pinyin": "nǐ de xīn gōng zuò zěn me yàng？",
+          "vietnamese": "Công việc mới của bạn thế nào?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我们去商店买水果，怎么样？",
+          "pinyin": "wǒ men qù shāng diàn mǎi shuǐ guǒ， zěn me yàng？",
+          "vietnamese": "Chúng ta đi cửa hàng mua trái cây, được không?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "怎",
+        "么",
+        "样"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "preposition-gen",
+      "headword": "跟",
+      "headwordTrad": "跟",
+      "pinyin": "gēn",
+      "pinyinNumeric": "gen1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "preposition",
+      "meaningVi": "Giới từ: cùng với, với; chỉ người cùng làm việc gì hoặc đối tượng để hỏi, nói",
+      "meaningViShort": "Cùng với",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "跟我来",
+          "pinyin": "gēn wǒ lái",
+          "vietnamese": "Đi theo tôi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "跟朋友",
+          "pinyin": "gēn péng yǒu",
+          "vietnamese": "Cùng bạn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "跟老师说",
+          "pinyin": "gēn lǎo shī shuō",
+          "vietnamese": "Nói với thầy cô",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我跟朋友去学校。",
+          "pinyin": "wǒ gēn péng yǒu qù xué xiào。",
+          "vietnamese": "Tôi cùng bạn đến trường.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你跟我来。",
+          "pinyin": "nǐ gēn wǒ lái。",
+          "vietnamese": "Bạn đi theo tôi.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我想跟你说一件事。",
+          "pinyin": "wǒ xiǎng gēn nǐ shuō yí jiàn shì。",
+          "vietnamese": "Tôi muốn nói với bạn một việc.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他跟哥哥一起去商店。",
+          "pinyin": "tā gēn gē ge yì qǐ qù shāng diàn。",
+          "vietnamese": "Cậu ấy cùng anh trai đi cửa hàng.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我每天跟妈妈在家做饭。",
+          "pinyin": "wǒ měi tiān gēn mā ma zài jiā zuò fàn。",
+          "vietnamese": "Hằng ngày tôi cùng mẹ nấu cơm ở nhà.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "跟"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "verb-gei",
+      "headword": "给",
+      "headwordTrad": "給",
+      "pinyin": "gěi",
+      "pinyinNumeric": "gei3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "verb",
+      "meaningVi": "Động từ/giới từ: đưa cho, cho; hoặc chỉ người nhận (làm cho ai)",
+      "meaningViShort": "Cho, đưa",
+      "hanViet": "cấp",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "给我",
+          "pinyin": "gěi wǒ",
+          "vietnamese": "Đưa cho tôi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "给他钱",
+          "pinyin": "gěi tā qián",
+          "vietnamese": "Đưa tiền cho anh ấy",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "给妈妈电话",
+          "pinyin": "gěi mā ma diàn huà",
+          "vietnamese": "Gọi điện cho mẹ",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "请给我一杯水。",
+          "pinyin": "qǐng gěi wǒ yì bēi shuǐ。",
+          "vietnamese": "Làm ơn cho tôi một cốc nước.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "他给我一本书。",
+          "pinyin": "tā gěi wǒ yì běn shū。",
+          "vietnamese": "Anh ấy đưa cho tôi một cuốn sách.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "妈妈给我一个苹果。",
+          "pinyin": "mā ma gěi wǒ yí gè píng guǒ。",
+          "vietnamese": "Mẹ cho tôi một quả táo.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我给老师写了一个字。",
+          "pinyin": "wǒ gěi lǎo shī xiě le yí gè zì。",
+          "vietnamese": "Tôi viết cho thầy cô một chữ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "你明天给我电话，好吗？",
+          "pinyin": "nǐ míng tiān gěi wǒ diàn huà， hǎo ma？",
+          "vietnamese": "Ngày mai bạn gọi điện cho tôi nhé, được không?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "给"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "preposition-cong",
+      "headword": "从",
+      "headwordTrad": "從",
+      "pinyin": "cóng",
+      "pinyinNumeric": "cong2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "preposition",
+      "meaningVi": "Giới từ chỉ điểm bắt đầu: từ (nơi chốn hoặc thời gian)",
+      "meaningViShort": "Từ",
+      "hanViet": "tùng",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "从这里",
+          "pinyin": "cóng zhè lǐ",
+          "vietnamese": "Từ đây",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "从早上",
+          "pinyin": "cóng zǎo shàng",
+          "vietnamese": "Từ buổi sáng",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "从家",
+          "pinyin": "cóng jiā",
+          "vietnamese": "Từ nhà",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我从家来学校。",
+          "pinyin": "wǒ cóng jiā lái xué xiào。",
+          "vietnamese": "Tôi từ nhà đến trường.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "他从早上工作。",
+          "pinyin": "tā cóng zǎo shàng gōng zuò。",
+          "vietnamese": "Anh ấy làm việc từ sáng.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我从学校回家。",
+          "pinyin": "wǒ cóng xué xiào huí jiā。",
+          "vietnamese": "Tôi từ trường về nhà.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "从这里走到医院要五分钟。",
+          "pinyin": "cóng zhè lǐ zǒu dào yī yuàn yào wǔ fēn zhōng。",
+          "vietnamese": "Từ đây đi bộ đến bệnh viện mất năm phút.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他从早上九点工作到下午五点。",
+          "pinyin": "tā cóng zǎo shàng jiǔ diǎn gōng zuò dào xià wǔ wǔ diǎn。",
+          "vietnamese": "Anh ấy làm việc từ chín giờ sáng đến năm giờ chiều.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "从"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "verb-dao",
+      "headword": "到",
+      "headwordTrad": "到",
+      "pinyin": "dào",
+      "pinyinNumeric": "dao4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "verb",
+      "meaningVi": "Động từ/giới từ: đến, tới (nơi chốn hoặc mốc thời gian); sau động từ chỉ kết quả đạt được",
+      "meaningViShort": "Đến, tới",
+      "hanViet": "đáo",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "到家",
+          "pinyin": "dào jiā",
+          "vietnamese": "Đến nhà",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "到学校",
+          "pinyin": "dào xué xiào",
+          "vietnamese": "Đến trường",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "看到",
+          "pinyin": "kàn dào",
+          "vietnamese": "Nhìn thấy",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我到家了。",
+          "pinyin": "wǒ dào jiā le。",
+          "vietnamese": "Tôi đến nhà rồi.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你几点到学校？",
+          "pinyin": "nǐ jǐ diǎn dào xué xiào？",
+          "vietnamese": "Mấy giờ bạn đến trường?",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "他八点到公司。",
+          "pinyin": "tā bā diǎn dào gōng sī。",
+          "vietnamese": "Tám giờ anh ấy đến công ty.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我找到了我的手机。",
+          "pinyin": "wǒ zhǎo dào le wǒ de shǒu jī。",
+          "vietnamese": "Tôi đã tìm thấy điện thoại của mình.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我从家走到学校，要二十分钟。",
+          "pinyin": "wǒ cóng jiā zǒu dào xué xiào， yào èr shí fēn zhōng。",
+          "vietnamese": "Tôi đi bộ từ nhà đến trường mất hai mươi phút.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "到"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "conjunction-danshi",
+      "headword": "但是",
+      "headwordTrad": "但是",
+      "pinyin": "dàn shì",
+      "pinyinNumeric": "dan4 shi4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "conjunction",
+      "meaningVi": "Liên từ chỉ sự đối lập: nhưng, tuy nhiên",
+      "meaningViShort": "Nhưng",
+      "hanViet": "đãn thị",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "但是我不想",
+          "pinyin": "dàn shì wǒ bù xiǎng",
+          "vietnamese": "Nhưng tôi không muốn",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "很好，但是很贵",
+          "pinyin": "hěn hǎo， dàn shì hěn guì",
+          "vietnamese": "Rất tốt, nhưng đắt",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "我想去，但是",
+          "pinyin": "wǒ xiǎng qù， dàn shì",
+          "vietnamese": "Tôi muốn đi, nhưng",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我想去，但是没有时间。",
+          "pinyin": "wǒ xiǎng qù， dàn shì méi yǒu shí jiān。",
+          "vietnamese": "Tôi muốn đi nhưng không có thời gian.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这个很好看，但是太贵了。",
+          "pinyin": "zhè ge hěn hǎo kàn， dàn shì tài guì le。",
+          "vietnamese": "Cái này rất đẹp nhưng đắt quá.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我喜欢吃面条，但是不喜欢吃米饭。",
+          "pinyin": "wǒ xǐ huan chī miàn tiáo， dàn shì bù xǐ huan chī mǐ fàn。",
+          "vietnamese": "Tôi thích ăn mì nhưng không thích ăn cơm.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "汉字很难，但是我很喜欢学习。",
+          "pinyin": "hàn zì hěn nán， dàn shì wǒ hěn xǐ huan xué xí。",
+          "vietnamese": "Chữ Hán rất khó nhưng tôi rất thích học.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他想买新手机，但是现在没有钱。",
+          "pinyin": "tā xiǎng mǎi xīn shǒu jī， dàn shì xiàn zài méi yǒu qián。",
+          "vietnamese": "Anh ấy muốn mua điện thoại mới nhưng bây giờ không có tiền.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "但",
+        "是"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "conjunction-yinwei",
+      "headword": "因为",
+      "headwordTrad": "因為",
+      "pinyin": "yīn wèi",
+      "pinyinNumeric": "yin1 wei4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "conjunction",
+      "meaningVi": "Liên từ chỉ nguyên nhân: vì, bởi vì",
+      "meaningViShort": "Vì, bởi vì",
+      "hanViet": "nhân vị",
+      "falseFriendWarning": "Trong tiếng Trung 因为 thường đi cặp với 所以: 因为...所以...",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "因为我累",
+          "pinyin": "yīn wèi wǒ lèi",
+          "vietnamese": "Vì tôi mệt",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "因为下雨",
+          "pinyin": "yīn wèi xià yǔ",
+          "vietnamese": "Vì trời mưa",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "因为天气冷",
+          "pinyin": "yīn wèi tiān qì lěng",
+          "vietnamese": "Vì trời lạnh",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "因为下雨，我不去了。",
+          "pinyin": "yīn wèi xià yǔ， wǒ bú qù le。",
+          "vietnamese": "Vì trời mưa nên tôi không đi nữa.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "因为他生病了，所以没来。",
+          "pinyin": "yīn wèi tā shēng bìng le， suǒ yǐ méi lái。",
+          "vietnamese": "Vì anh ấy bị ốm nên không đến.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我今天不去学校，因为我累了。",
+          "pinyin": "wǒ jīn tiān bú qù xué xiào， yīn wèi wǒ lèi le。",
+          "vietnamese": "Hôm nay tôi không đến trường vì tôi mệt.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "因为这本书很难，所以我看不懂。",
+          "pinyin": "yīn wèi zhè běn shū hěn nán， suǒ yǐ wǒ kàn bù dǒng。",
+          "vietnamese": "Vì cuốn sách này khó nên tôi đọc không hiểu.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "因为明天有考试，所以我今天晚上要学习。",
+          "pinyin": "yīn wèi míng tiān yǒu kǎo shì， suǒ yǐ wǒ jīn tiān wǎn shàng yào xué xí。",
+          "vietnamese": "Vì ngày mai có kỳ thi nên tối nay tôi phải học.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "因",
+        "为"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "conjunction-suoyi",
+      "headword": "所以",
+      "headwordTrad": "所以",
+      "pinyin": "suǒ yǐ",
+      "pinyinNumeric": "suo3 yi3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "conjunction",
+      "meaningVi": "Liên từ chỉ kết quả: cho nên, vì vậy",
+      "meaningViShort": "Cho nên",
+      "hanViet": "sở dĩ",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "所以我不去",
+          "pinyin": "suǒ yǐ wǒ bú qù",
+          "vietnamese": "Cho nên tôi không đi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "所以很累",
+          "pinyin": "suǒ yǐ hěn lèi",
+          "vietnamese": "Cho nên rất mệt",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "所以不能",
+          "pinyin": "suǒ yǐ bù néng",
+          "vietnamese": "Vì vậy không thể",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "天气很冷，所以我不去。",
+          "pinyin": "tiān qì hěn lěng， suǒ yǐ wǒ bú qù。",
+          "vietnamese": "Trời rất lạnh nên tôi không đi.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "他很忙，所以没有时间。",
+          "pinyin": "tā hěn máng， suǒ yǐ méi yǒu shí jiān。",
+          "vietnamese": "Anh ấy rất bận nên không có thời gian.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我没有钱，所以不买新手机。",
+          "pinyin": "wǒ méi yǒu qián， suǒ yǐ bù mǎi xīn shǒu jī。",
+          "vietnamese": "Tôi không có tiền nên không mua điện thoại mới.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "今天下雨，所以我们在家看电视。",
+          "pinyin": "jīn tiān xià yǔ， suǒ yǐ wǒ men zài jiā kàn diàn shì。",
+          "vietnamese": "Hôm nay mưa nên chúng tôi ở nhà xem tivi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他每天都学习，所以汉语很好。",
+          "pinyin": "tā měi tiān dōu xué xí， suǒ yǐ hàn yǔ hěn hǎo。",
+          "vietnamese": "Ngày nào anh ấy cũng học nên tiếng Hán rất giỏi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "所",
+        "以"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "conjunction-ruguo",
+      "headword": "如果",
+      "headwordTrad": "如果",
+      "pinyin": "rú guǒ",
+      "pinyinNumeric": "ru2 guo3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "conjunction",
+      "meaningVi": "Liên từ giả thiết: nếu, giả sử; thường đi với 就 ở vế sau",
+      "meaningViShort": "Nếu",
+      "hanViet": "như quả",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "如果下雨",
+          "pinyin": "rú guǒ xià yǔ",
+          "vietnamese": "Nếu trời mưa",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "如果你有空",
+          "pinyin": "rú guǒ nǐ yǒu kōng",
+          "vietnamese": "Nếu bạn rảnh",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "如果你想",
+          "pinyin": "rú guǒ nǐ xiǎng",
+          "vietnamese": "Nếu bạn muốn",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "如果下雨，我就不去。",
+          "pinyin": "rú guǒ xià yǔ， wǒ jiù bú qù。",
+          "vietnamese": "Nếu trời mưa thì tôi không đi.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "如果你累了，就回家吧。",
+          "pinyin": "rú guǒ nǐ lèi le， jiù huí jiā ba。",
+          "vietnamese": "Nếu bạn mệt thì về nhà đi.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "如果明天天气好，我们就去学校。",
+          "pinyin": "rú guǒ míng tiān tiān qì hǎo， wǒ men jiù qù xué xiào。",
+          "vietnamese": "Nếu ngày mai thời tiết đẹp thì chúng ta đến trường.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "如果你有问题，可以问老师。",
+          "pinyin": "rú guǒ nǐ yǒu wèn tí， kě yǐ wèn lǎo shī。",
+          "vietnamese": "Nếu bạn có câu hỏi thì có thể hỏi thầy cô.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "如果我有很多钱，我就买一个大房间。",
+          "pinyin": "rú guǒ wǒ yǒu hěn duō qián， wǒ jiù mǎi yí gè dà fáng jiān。",
+          "vietnamese": "Nếu tôi có thật nhiều tiền, tôi sẽ mua một căn phòng lớn.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "如",
+        "果"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "adverb-feichang",
+      "headword": "非常",
+      "headwordTrad": "非常",
+      "pinyin": "fēi cháng",
+      "pinyinNumeric": "fei1 chang2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adverb",
+      "meaningVi": "Phó từ chỉ mức độ rất cao: vô cùng, hết sức; mạnh hơn 很",
+      "meaningViShort": "Vô cùng, rất",
+      "hanViet": "phi thường",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "非常好",
+          "pinyin": "fēi cháng hǎo",
+          "vietnamese": "Rất tốt",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "非常高兴",
+          "pinyin": "fēi cháng gāo xìng",
+          "vietnamese": "Vô cùng vui",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "非常忙",
+          "pinyin": "fēi cháng máng",
+          "vietnamese": "Cực kỳ bận",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "他非常高兴。",
+          "pinyin": "tā fēi cháng gāo xìng。",
+          "vietnamese": "Anh ấy vô cùng vui.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "今天非常冷。",
+          "pinyin": "jīn tiān fēi cháng lěng。",
+          "vietnamese": "Hôm nay lạnh vô cùng.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "这个问题非常难。",
+          "pinyin": "zhè ge wèn tí fēi cháng nán。",
+          "vietnamese": "Câu hỏi này cực kỳ khó.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我非常喜欢你的新书。",
+          "pinyin": "wǒ fēi cháng xǐ huan nǐ de xīn shū。",
+          "vietnamese": "Tôi rất thích cuốn sách mới của bạn.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他工作非常忙，所以很少在家。",
+          "pinyin": "tā gōng zuò fēi cháng máng， suǒ yǐ hěn shǎo zài jiā。",
+          "vietnamese": "Công việc của anh ấy cực kỳ bận nên ít khi ở nhà.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "非",
+        "常"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "adverb-yiqi",
+      "headword": "一起",
+      "headwordTrad": "一起",
+      "pinyin": "yī qǐ",
+      "pinyinNumeric": "yi1 qi3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adverb",
+      "meaningVi": "Phó từ: cùng nhau, cùng một lúc làm việc gì",
+      "meaningViShort": "Cùng nhau",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "一起去",
+          "pinyin": "yì qǐ qù",
+          "vietnamese": "Cùng đi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "一起吃饭",
+          "pinyin": "yì qǐ chī fàn",
+          "vietnamese": "Cùng ăn cơm",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "和朋友一起",
+          "pinyin": "hé péng yǒu yì qǐ",
+          "vietnamese": "Cùng với bạn",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我们一起走吧。",
+          "pinyin": "wǒ men yì qǐ zǒu ba。",
+          "vietnamese": "Chúng ta cùng đi nhé.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "你想和我一起去吗？",
+          "pinyin": "nǐ xiǎng hé wǒ yì qǐ qù ma？",
+          "vietnamese": "Bạn có muốn đi cùng tôi không?",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我和朋友一起学习。",
+          "pinyin": "wǒ hé péng yǒu yì qǐ xué xí。",
+          "vietnamese": "Tôi cùng bạn học bài.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我们一起去商店买水果，好吗？",
+          "pinyin": "wǒ men yì qǐ qù shāng diàn mǎi shuǐ guǒ， hǎo ma？",
+          "vietnamese": "Chúng ta cùng đi cửa hàng mua trái cây, được không?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他每天都和哥哥一起去学校。",
+          "pinyin": "tā měi tiān dōu hé gē ge yì qǐ qù xué xiào。",
+          "vietnamese": "Ngày nào cậu ấy cũng đi học cùng anh trai.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "Chữ 一 (một) + 起 (dậy): cùng đứng dậy, cùng làm.",
+      "components": [
+        "一",
+        "起"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "phrase-qingwen",
+      "headword": "请问",
+      "headwordTrad": "請問",
+      "pinyin": "qǐng wèn",
+      "pinyinNumeric": "qing3 wen4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "phrase",
+      "meaningVi": "Cách mở lời lịch sự khi hỏi người lạ: xin hỏi, cho tôi hỏi",
+      "meaningViShort": "Xin hỏi",
+      "hanViet": "thỉnh vấn",
+      "level": "HSK 1",
+      "topics": [
+        "greetings"
+      ],
+      "collocations": [
+        {
+          "hanzi": "请问你是谁",
+          "pinyin": "qǐng wèn nǐ shì shuí",
+          "vietnamese": "Xin hỏi bạn là ai",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "请问一下",
+          "pinyin": "qǐng wèn yí xià",
+          "vietnamese": "Cho hỏi một chút",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "请问，在哪里",
+          "pinyin": "qǐng wèn， zài nǎ lǐ",
+          "vietnamese": "Xin hỏi, ở đâu",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "请问，洗手间在哪里？",
+          "pinyin": "qǐng wèn， xǐ shǒu jiān zài nǎ lǐ？",
+          "vietnamese": "Xin hỏi, nhà vệ sinh ở đâu?",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "请问，你叫什么名字？",
+          "pinyin": "qǐng wèn， nǐ jiào shén me míng zì？",
+          "vietnamese": "Xin hỏi, bạn tên là gì?",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "请问，现在几点了？",
+          "pinyin": "qǐng wèn， xiàn zài jǐ diǎn le？",
+          "vietnamese": "Xin hỏi, bây giờ mấy giờ rồi?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "请问，这个字怎么读？",
+          "pinyin": "qǐng wèn， zhè ge zì zěn me dú？",
+          "vietnamese": "Xin hỏi, chữ này đọc thế nào?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "请问，去医院怎么走？",
+          "pinyin": "qǐng wèn， qù yī yuàn zěn me zǒu？",
+          "vietnamese": "Xin hỏi, đến bệnh viện đi thế nào?",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "请",
+        "问"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "adverb-yijing",
+      "headword": "已经",
+      "headwordTrad": "已經",
+      "pinyin": "yǐ jīng",
+      "pinyinNumeric": "yi3 jing1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adverb",
+      "meaningVi": "Phó từ: đã, rồi; nhấn mạnh việc đã xảy ra hoặc đã đạt đến mức nào đó, hay đi với 了",
+      "meaningViShort": "Đã, rồi",
+      "hanViet": "dĩ kinh",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "已经到了",
+          "pinyin": "yǐ jīng dào le",
+          "vietnamese": "Đã đến rồi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "已经吃了",
+          "pinyin": "yǐ jīng chī le",
+          "vietnamese": "Đã ăn rồi",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "已经很晚",
+          "pinyin": "yǐ jīng hěn wǎn",
+          "vietnamese": "Đã rất muộn",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我已经吃了。",
+          "pinyin": "wǒ yǐ jīng chī le。",
+          "vietnamese": "Tôi đã ăn rồi.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "他已经到家了。",
+          "pinyin": "tā yǐ jīng dào jiā le。",
+          "vietnamese": "Anh ấy đã về đến nhà rồi.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "现在已经很晚了。",
+          "pinyin": "xiàn zài yǐ jīng hěn wǎn le。",
+          "vietnamese": "Bây giờ đã rất muộn rồi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我已经做完作业了。",
+          "pinyin": "wǒ yǐ jīng zuò wán zuò yè le。",
+          "vietnamese": "Tôi đã làm xong bài tập rồi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他已经学了三年汉语，说得很好。",
+          "pinyin": "tā yǐ jīng xué le sān nián hàn yǔ， shuō dé hěn hǎo。",
+          "vietnamese": "Cậu ấy đã học tiếng Hán ba năm và nói rất tốt.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "已",
+        "经"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "measure-jian",
+      "headword": "件",
+      "headwordTrad": "件",
+      "pinyin": "jiàn",
+      "pinyinNumeric": "jian4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "measure",
+      "meaningVi": "Lượng từ cho việc, sự việc, quần áo (áo)",
+      "meaningViShort": "Cái, chiếc (áo, việc)",
+      "hanViet": "kiện",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "一件事",
+          "pinyin": "yí jiàn shì",
+          "vietnamese": "Một việc",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "两件衣服",
+          "pinyin": "liǎng jiàn yī fu",
+          "vietnamese": "Hai bộ quần áo",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这件事",
+          "pinyin": "zhè jiàn shì",
+          "vietnamese": "Việc này",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有一件事想问你。",
+          "pinyin": "wǒ yǒu yí jiàn shì xiǎng wèn nǐ。",
+          "vietnamese": "Tôi có một việc muốn hỏi bạn.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这件事很难。",
+          "pinyin": "zhè jiàn shì hěn nán。",
+          "vietnamese": "Việc này rất khó.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我想跟你说一件事。",
+          "pinyin": "wǒ xiǎng gēn nǐ shuō yí jiàn shì。",
+          "vietnamese": "Tôi muốn nói với bạn một chuyện.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这件事我已经知道了。",
+          "pinyin": "zhè jiàn shì wǒ yǐ jīng zhī dào le。",
+          "vietnamese": "Chuyện này tôi đã biết rồi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "今天有三件事要做：写作业、买菜和回家做饭。",
+          "pinyin": "jīn tiān yǒu sān jiàn shì yào zuò： xiě zuò yè、 mǎi cài hé huí jiā zuò fàn。",
+          "vietnamese": "Hôm nay có ba việc cần làm: làm bài tập, mua rau và về nhà nấu cơm.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "components": [
+        "件"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "measure-ben",
+      "headword": "本",
+      "headwordTrad": "本",
+      "pinyin": "běn",
+      "pinyinNumeric": "ben3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "measure",
+      "meaningVi": "Lượng từ cho sách, vở, tạp chí",
+      "meaningViShort": "Cuốn, quyển",
+      "hanViet": "bản",
+      "level": "HSK 1",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "一本书",
+          "pinyin": "yì běn shū",
+          "vietnamese": "Một cuốn sách",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "三本词典",
+          "pinyin": "sān běn cí diǎn",
+          "vietnamese": "Ba cuốn từ điển",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这本",
+          "pinyin": "zhè běn",
+          "vietnamese": "Cuốn này",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我有两本书。",
+          "pinyin": "wǒ yǒu liǎng běn shū。",
+          "vietnamese": "Tôi có hai cuốn sách.",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "这本词典很好用。",
+          "pinyin": "zhè běn cí diǎn hěn hǎo yòng。",
+          "vietnamese": "Cuốn từ điển này dùng rất tốt.",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我买了三本新书。",
+          "pinyin": "wǒ mǎi le sān běn xīn shū。",
+          "vietnamese": "Tôi đã mua ba cuốn sách mới.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "桌子上有一本词典。",
+          "pinyin": "zhuō zi shàng yǒu yì běn cí diǎn。",
+          "vietnamese": "Trên bàn có một cuốn từ điển.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "他想借一本中文书，但是学校没有。",
+          "pinyin": "tā xiǎng jiè yì běn zhōng wén shū， dàn shì xué xiào méi yǒu。",
+          "vietnamese": "Anh ấy muốn mượn một cuốn sách tiếng Trung nhưng trường không có.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "Chữ 本 vốn là gốc cây: sách là gốc của tri thức, nên đếm bằng 本.",
+      "components": [
+        "本"
+      ],
+      "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    }
+  ]
+}

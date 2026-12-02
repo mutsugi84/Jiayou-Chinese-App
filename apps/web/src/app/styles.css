@@ -88,3 +88,19 @@ textarea { font: inherit; color: var(--ink); background: var(--paper); border: 1
 .page-state { max-width: var(--reading); margin: clamp(1rem, 8vh, 5rem) auto; }
 .offline-notice { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .75rem; padding: .75rem var(--gap); border-bottom: 1px solid var(--border); background: var(--accent); color: var(--ink); }
 .offline-notice p { margin: 0; }
+
+.letter-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(3rem, 1fr)); gap: .5rem; padding: 0; }
+.letter-grid a { display: grid; place-items: center; min-height: var(--tap); font-size: 1.35rem; }
+.worksheet-row { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); max-width: 36rem; break-inside: avoid; }
+.worksheet-cell { border: 1px solid var(--control-border); display: grid; aspect-ratio: 1; place-items: center; font-size: clamp(1.1rem, 5vw, 2.5rem); }
+@media print {
+  body:has(.worksheet) { color: black; background: white; }
+  body:has(.worksheet) > :not(main), .print-controls { display: none !important; }
+  body:has(.worksheet) main { margin: 0; padding: 0; max-width: none; }
+  .worksheet { color: black; background: white; border: 0; padding: 0; }
+  .worksheet-cell { border-color: #555; }
+}
+
+.activity-calendar { display: grid; grid-template-columns: repeat(15, minmax(0, 1fr)); padding: 0; gap: .15rem; list-style: none; }
+.activity-calendar li { display: grid; place-items: center; min-height: 1.35rem; border: 1px solid var(--border); color: var(--muted); }
+.activity-calendar [data-studied='true'] { color: var(--success); border-color: var(--success); }

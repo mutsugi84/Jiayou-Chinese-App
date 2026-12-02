@@ -1,0 +1,1137 @@
+{
+  "version": 1,
+  "source": "jiayou",
+  "license": "Giữ toàn bộ bản quyền theo quyết định D8",
+  "status": "auto-checked",
+  "points": [
+    {
+      "id": "shi-a-shi-b",
+      "title": "Câu có 是: A là B",
+      "pattern": "A 是 B",
+      "function": "statement",
+      "level": "HSK 1",
+      "explanationVi": "是 (shì) nối hai danh từ, giống \"là\" trong tiếng Việt: A là B. Câu phủ định chỉ cần thêm 不 trước 是: A 不是 B. Khác tiếng Việt ở chỗ: 是 chỉ đứng trước danh từ, không đứng trước tính từ. Muốn nói \"tôi mệt\" thì không nói \"tôi là mệt\".",
+      "examples": [
+        { "hanzi": "我是学生。", "pinyin": "wǒ shì xué shēng", "vietnamese": "Tôi là học sinh." },
+        { "hanzi": "他是我的朋友。", "pinyin": "tā shì wǒ de péng yǒu", "vietnamese": "Anh ấy là bạn của tôi." },
+        { "hanzi": "这是我的书。", "pinyin": "zhè shì wǒ de shū", "vietnamese": "Đây là sách của tôi." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我是累。" },
+          "right": { "hanzi": "我很累。", "pinyin": "wǒ hěn lèi" },
+          "reasonVi": "Tính từ như 累 (mệt) không đi sau 是. Dùng 很 trước tính từ."
+        },
+        {
+          "wrong": { "hanzi": "我是去学校。" },
+          "right": { "hanzi": "我去学校。", "pinyin": "wǒ qù xué xiào" },
+          "reasonVi": "是 không đứng trước động từ thường để nói việc đang làm. Chỉ cần nói thẳng 我去学校."
+        }
+      ],
+      "limitsVi": "Ở mức HSK 1, chỉ dùng 是 để nối danh từ. Cấu trúc 是…的 và 是 để nhấn mạnh sẽ học ở các cấp sau.",
+      "contrast": { "withPointId": "hen-tinh-tu", "noteVi": "Danh từ dùng 是, tính từ dùng 很. Hai cách này không dùng thay cho nhau." },
+      "relatedSenseIds": ["yes", "i-me", "he-him"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu đúng cho nghĩa \"Cô ấy là giáo viên\".",
+          "choices": [
+            { "id": "a", "text": "她是老师。" },
+            { "id": "b", "text": "她老师。" },
+            { "id": "c", "text": "她是很老师。" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "Nối hai danh từ bằng 是: 她是老师. Không thêm 很 sau 是."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Bạn của tôi là giáo viên.",
+          "tokens": ["老师", "我的朋友", "是"],
+          "accepted": ["我的朋友是老师。"],
+          "explanationVi": "Chủ ngữ 我的朋友, rồi 是, rồi danh từ 老师."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Tôi mệt.\"",
+          "given": "我是累。",
+          "accepted": ["我很累。", "我累。"],
+          "explanationVi": "累 là tính từ nên không đi với 是. Dùng 我很累."
+        }
+      ]
+    },
+    {
+      "id": "bu-phu-dinh",
+      "title": "Phủ định bằng 不",
+      "pattern": "不 + động từ / tính từ",
+      "function": "negation",
+      "level": "HSK 1",
+      "explanationVi": "不 (bù) đặt ngay trước động từ hoặc tính từ để phủ định, tương tự \"không\" trong tiếng Việt. 不 dùng cho thói quen, ý muốn và trạng thái hiện tại. Khi đứng trước âm thanh 4, 不 đọc thành bú: 不是 (bú shì), 不去 (bú qù).",
+      "examples": [
+        { "hanzi": "我不喝茶。", "pinyin": "wǒ bù hē chá", "vietnamese": "Tôi không uống trà." },
+        { "hanzi": "他不是老师。", "pinyin": "tā bú shì lǎo shī", "vietnamese": "Anh ấy không phải là giáo viên." },
+        { "hanzi": "今天不冷。", "pinyin": "jīn tiān bù lěng", "vietnamese": "Hôm nay không lạnh." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我不有钱。" },
+          "right": { "hanzi": "我没有钱。", "pinyin": "wǒ méi yǒu qián" },
+          "reasonVi": "Phủ định của 有 luôn là 没有, không bao giờ là 不有."
+        },
+        {
+          "wrong": { "hanzi": "昨天我不去学校。" },
+          "right": { "hanzi": "昨天我没去学校。", "pinyin": "zuó tiān wǒ méi qù xué xiào" },
+          "reasonVi": "Việc đã xảy ra (hoặc không xảy ra) trong quá khứ dùng 没, không dùng 不."
+        }
+      ],
+      "limitsVi": "不 không dùng với 有. Với việc trong quá khứ, dùng 没 thay cho 不.",
+      "contrast": { "withPointId": "mei-phu-dinh", "noteVi": "不 phủ định ý muốn, thói quen, trạng thái. 没 phủ định việc đã xảy ra và phủ định 有." },
+      "relatedSenseIds": ["no", "drink", "cold"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu có nghĩa \"Tôi không ăn thịt\".",
+          "choices": [
+            { "id": "a", "text": "我不吃肉。" },
+            { "id": "b", "text": "我吃不肉。" },
+            { "id": "c", "text": "不我吃肉。" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "不 đứng ngay trước động từ 吃."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Anh ấy không đi học.",
+          "tokens": ["他", "不", "去", "学校"],
+          "accepted": ["他不去学校。"],
+          "explanationVi": "Chủ ngữ + 不 + động từ + nơi chốn."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Tôi không có sách.\"",
+          "given": "我不有书。",
+          "accepted": ["我没有书。"],
+          "explanationVi": "Phủ định của 有 là 没有."
+        }
+      ]
+    },
+    {
+      "id": "mei-phu-dinh",
+      "title": "Phủ định bằng 没 / 没有",
+      "pattern": "没有 + danh từ; 没 + động từ",
+      "function": "negation",
+      "level": "HSK 1",
+      "explanationVi": "没有 (méi yǒu) là cách phủ định của 有, nghĩa là \"không có\". Khi đứng trước động từ, 没 (có thể thêm 有) cho biết việc đó chưa xảy ra hoặc đã không xảy ra, gần với \"chưa\" hoặc \"đã không\" trong tiếng Việt. Khi 没 đi với động từ, thường bỏ 有 cho gọn.",
+      "examples": [
+        { "hanzi": "我没有钱。", "pinyin": "wǒ méi yǒu qián", "vietnamese": "Tôi không có tiền." },
+        { "hanzi": "他没来。", "pinyin": "tā méi lái", "vietnamese": "Anh ấy đã không đến." },
+        { "hanzi": "我今天没吃饭。", "pinyin": "wǒ jīn tiān méi chī fàn", "vietnamese": "Hôm nay tôi chưa ăn cơm." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我不有书。" },
+          "right": { "hanzi": "我没有书。", "pinyin": "wǒ méi yǒu shū" },
+          "reasonVi": "有 chỉ phủ định được bằng 没, không dùng 不."
+        },
+        {
+          "wrong": { "hanzi": "他没是老师。" },
+          "right": { "hanzi": "他不是老师。", "pinyin": "tā bú shì lǎo shī" },
+          "reasonVi": "是 chỉ phủ định bằng 不. 没 không đi với 是."
+        }
+      ],
+      "limitsVi": "没 không đi với 是 và không đi với tính từ chỉ trạng thái hiện tại. Với những trường hợp này dùng 不.",
+      "contrast": { "withPointId": "bu-phu-dinh", "noteVi": "没 nói về việc đã hoặc chưa xảy ra. 不 nói về ý muốn, thói quen hoặc trạng thái." },
+      "relatedSenseIds": ["not-have", "have"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu có nghĩa \"Tôi không có bạn bè\".",
+          "choices": [
+            { "id": "a", "text": "我不有朋友。" },
+            { "id": "b", "text": "我没有朋友。" },
+            { "id": "c", "text": "我没是朋友。" }
+          ],
+          "answerIds": ["b"],
+          "explanationVi": "Phủ định của 有 là 没有."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Hôm nay tôi chưa uống nước.",
+          "tokens": ["我", "今天", "没", "喝水"],
+          "accepted": ["我今天没喝水。", "今天我没喝水。"],
+          "explanationVi": "Từ chỉ thời gian đứng trước 没 và động từ. Có thể đặt trước hoặc sau chủ ngữ."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Anh ấy không phải là giáo viên.\"",
+          "given": "他没是老师。",
+          "accepted": ["他不是老师。"],
+          "explanationVi": "Phủ định của 是 là 不是."
+        }
+      ]
+    },
+    {
+      "id": "ma-cau-hoi",
+      "title": "Câu hỏi có/không với 吗",
+      "pattern": "Câu trần thuật + 吗？",
+      "function": "question",
+      "level": "HSK 1",
+      "explanationVi": "Thêm 吗 (ma) vào cuối câu trần thuật là thành câu hỏi có/không. Trật tự từ giữ nguyên, chỉ cần thêm 吗 ở cuối, giống như \"…không?\" hoặc \"…à?\" trong tiếng Việt. Người trả lời dùng lại động từ: 是 hoặc 不是, 有 hoặc 没有.",
+      "examples": [
+        { "hanzi": "你是学生吗？", "pinyin": "nǐ shì xué shēng ma", "vietnamese": "Bạn là học sinh phải không?" },
+        { "hanzi": "你喝茶吗？", "pinyin": "nǐ hē chá ma", "vietnamese": "Bạn có uống trà không?" },
+        { "hanzi": "他在家吗？", "pinyin": "tā zài jiā ma", "vietnamese": "Anh ấy có ở nhà không?" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "你吗喝茶？" },
+          "right": { "hanzi": "你喝茶吗？", "pinyin": "nǐ hē chá ma" },
+          "reasonVi": "吗 luôn đứng ở cuối câu, không đặt giữa câu."
+        },
+        {
+          "wrong": { "hanzi": "你是不是学生吗？" },
+          "right": { "hanzi": "你是学生吗？", "pinyin": "nǐ shì xué shēng ma" },
+          "reasonVi": "Đã dùng dạng 是不是 để hỏi thì không thêm 吗. Chỉ chọn một cách."
+        }
+      ],
+      "limitsVi": "吗 không dùng cùng từ nghi vấn như 什么, 谁, 哪里, 几.",
+      "relatedSenseIds": ["student", "drink", "tea"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu đúng nghĩa \"Bạn có đi học không?\".",
+          "choices": [
+            { "id": "a", "text": "你去学校吗？" },
+            { "id": "b", "text": "你吗去学校？" },
+            { "id": "c", "text": "吗你去学校？" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "吗 phải ở cuối câu."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu hỏi: Bạn có sách không?",
+          "tokens": ["你", "有", "书", "吗"],
+          "accepted": ["你有书吗？"],
+          "explanationVi": "Trật tự như câu trần thuật 你有书, thêm 吗 vào cuối."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Bạn là giáo viên phải không?\"",
+          "given": "你吗是老师？",
+          "accepted": ["你是老师吗？"],
+          "explanationVi": "Chuyển 吗 xuống cuối câu."
+        }
+      ]
+    },
+    {
+      "id": "ne-cau-hoi",
+      "title": "Hỏi lại bằng 呢",
+      "pattern": "Danh từ / đại từ + 呢？",
+      "function": "question",
+      "level": "HSK 1",
+      "explanationVi": "呢 (ne) dùng để hỏi lại khi đã có ngữ cảnh, giống \"còn bạn thì sao?\" trong tiếng Việt. Ví dụ sau khi ai đó hỏi bạn khỏe không, bạn trả lời rồi hỏi lại 你呢？. Khi đứng sau một danh từ chỉ đồ vật, 呢 còn có nghĩa \"… đâu rồi?\".",
+      "examples": [
+        { "hanzi": "我很好，你呢？", "pinyin": "wǒ hěn hǎo nǐ ne", "vietnamese": "Tôi khỏe, còn bạn thì sao?" },
+        { "hanzi": "我是学生，你呢？", "pinyin": "wǒ shì xué shēng nǐ ne", "vietnamese": "Tôi là học sinh, còn bạn?" },
+        { "hanzi": "我的书呢？", "pinyin": "wǒ de shū ne", "vietnamese": "Sách của tôi đâu rồi?" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "你喝茶呢？" },
+          "right": { "hanzi": "你喝茶吗？", "pinyin": "nǐ hē chá ma" },
+          "reasonVi": "Hỏi có/không dùng 吗. 呢 chỉ dùng để hỏi lại khi đã có ngữ cảnh."
+        }
+      ],
+      "limitsVi": "呢 không đứng một mình mở đầu cuộc nói chuyện. Cần có câu trước để hiểu bạn đang hỏi về điều gì.",
+      "contrast": { "withPointId": "ma-cau-hoi", "noteVi": "吗 hỏi có hay không. 呢 hỏi lại \"còn … thì sao\" hoặc hỏi \"ở đâu\"." },
+      "relatedSenseIds": ["you", "good"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Bạn nói \"Tôi là học sinh\", rồi muốn hỏi lại bạn của mình \"Còn bạn?\". Chọn câu đúng.",
+          "choices": [
+            { "id": "a", "text": "你呢？" },
+            { "id": "b", "text": "你吗？" },
+            { "id": "c", "text": "呢你？" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "Hỏi lại ngắn gọn dùng 你呢, với 呢 ở cuối."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu hỏi: Điện thoại của tôi đâu?",
+          "tokens": ["我的", "手机", "呢"],
+          "accepted": ["我的手机呢？"],
+          "explanationVi": "Danh từ + 呢 nghĩa là \"... đâu rồi?\"."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai để hỏi có/không: \"Bạn có uống trà không?\"",
+          "given": "你喝茶呢？",
+          "accepted": ["你喝茶吗？"],
+          "explanationVi": "Hỏi có/không dùng 吗."
+        }
+      ]
+    },
+    {
+      "id": "shenme-shei-na",
+      "title": "Hỏi thông tin: 什么, 谁, 哪里",
+      "pattern": "Từ nghi vấn đứng đúng chỗ của câu trả lời",
+      "function": "question",
+      "level": "HSK 1",
+      "explanationVi": "Với 什么 (gì), 谁 (ai), 哪里 (đâu), bạn chỉ cần đặt từ nghi vấn vào đúng vị trí của câu trả lời. Ví dụ \"Tôi ăn cơm\" là 我吃饭, nên \"Bạn ăn gì\" là 你吃什么. Trật tự từ không đảo như một số ngôn ngữ khác. Câu hỏi loại này không thêm 吗.",
+      "examples": [
+        { "hanzi": "你吃什么？", "pinyin": "nǐ chī shén me", "vietnamese": "Bạn ăn gì?" },
+        { "hanzi": "他是谁？", "pinyin": "tā shì shuí", "vietnamese": "Anh ấy là ai?" },
+        { "hanzi": "你在哪里？", "pinyin": "nǐ zài nǎ lǐ", "vietnamese": "Bạn đang ở đâu?" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "你吃什么吗？" },
+          "right": { "hanzi": "你吃什么？", "pinyin": "nǐ chī shén me" },
+          "reasonVi": "Câu đã có từ nghi vấn 什么 thì không thêm 吗."
+        },
+        {
+          "wrong": { "hanzi": "什么你吃？" },
+          "right": { "hanzi": "你吃什么？", "pinyin": "nǐ chī shén me" },
+          "reasonVi": "Từ nghi vấn đứng ở vị trí của câu trả lời, không đảo lên đầu câu."
+        }
+      ],
+      "limitsVi": "Hỏi \"ở đâu\" cũng có thể nói 哪儿, nhưng ở mức này chỉ cần nhớ 哪里.",
+      "relatedSenseIds": ["what", "who", "where", "which"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu đúng nghĩa \"Bạn uống gì?\".",
+          "choices": [
+            { "id": "a", "text": "你喝什么？" },
+            { "id": "b", "text": "你喝什么吗？" },
+            { "id": "c", "text": "什么你喝？" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "什么 đứng sau động từ, không cần 吗."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu hỏi: Sách của bạn ở đâu?",
+          "tokens": ["你的书", "哪里", "在"],
+          "accepted": ["你的书在哪里？"],
+          "explanationVi": "Chủ ngữ + 在 + 哪里."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Anh ấy là ai?\"",
+          "given": "他是谁吗？",
+          "accepted": ["他是谁？"],
+          "explanationVi": "Đã có 谁 nên không dùng 吗."
+        }
+      ]
+    },
+    {
+      "id": "ji-duoshao",
+      "title": "Hỏi số lượng: 几 và 多少",
+      "pattern": "几 + lượng từ; 多少 + (danh từ)",
+      "function": "question",
+      "level": "HSK 1",
+      "explanationVi": "几 (jǐ) dùng khi bạn đoán số lượng nhỏ, thường dưới mười, như tuổi trẻ em, giờ, ngày. 几 phải đi kèm lượng từ hoặc từ chỉ đơn vị: 几点, 几岁, 几个. 多少 (duō shǎo) dùng cho số lượng bất kỳ, và là cách hỏi giá tiền: 多少钱, không cần lượng từ.",
+      "examples": [
+        { "hanzi": "你几岁？", "pinyin": "nǐ jǐ suì", "vietnamese": "Bạn mấy tuổi?" },
+        { "hanzi": "这个多少钱？", "pinyin": "zhè ge duō shǎo qián", "vietnamese": "Cái này bao nhiêu tiền?" },
+        { "hanzi": "现在几点？", "pinyin": "xiàn zài jǐ diǎn", "vietnamese": "Bây giờ là mấy giờ?" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "你几岁吗？" },
+          "right": { "hanzi": "你几岁？", "pinyin": "nǐ jǐ suì" },
+          "reasonVi": "Câu đã có từ nghi vấn 几 nên không thêm 吗."
+        },
+        {
+          "wrong": { "hanzi": "这个几钱？" },
+          "right": { "hanzi": "这个多少钱？", "pinyin": "zhè ge duō shǎo qián" },
+          "reasonVi": "Hỏi giá tiền dùng 多少钱, không dùng 几钱."
+        }
+      ],
+      "limitsVi": "几 chỉ dùng khi số đoán là nhỏ. Hỏi số lượng lớn hoặc không rõ thì dùng 多少.",
+      "relatedSenseIds": ["how-many", "age", "clock"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu hỏi giá: \"Quyển sách này bao nhiêu tiền?\".",
+          "choices": [
+            { "id": "a", "text": "这本书几钱？" },
+            { "id": "b", "text": "这本书多少钱？" },
+            { "id": "c", "text": "这本书多少钱吗？" }
+          ],
+          "answerIds": ["b"],
+          "explanationVi": "Hỏi giá dùng 多少钱 và không thêm 吗."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu hỏi: Bạn có mấy người bạn?",
+          "tokens": ["你", "有", "几个", "朋友"],
+          "accepted": ["你有几个朋友？"],
+          "explanationVi": "几 đi cùng lượng từ 个, đứng trước danh từ."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Bây giờ là mấy giờ?\"",
+          "given": "现在点几？",
+          "accepted": ["现在几点？"],
+          "explanationVi": "几 đứng trước 点: 几点."
+        }
+      ]
+    },
+    {
+      "id": "zenme",
+      "title": "Hỏi cách thức: 怎么",
+      "pattern": "怎么 + động từ",
+      "function": "question",
+      "level": "HSK 1",
+      "explanationVi": "怎么 (zěn me) đứng trước động từ để hỏi \"làm thế nào\". Ví dụ 怎么读 là \"đọc thế nào\", 怎么去 là \"đi bằng cách nào\". Khác với tiếng Việt, \"như thế nào\" thường đi sau động từ, còn 怎么 luôn đứng trước động từ.",
+      "examples": [
+        { "hanzi": "这个字怎么读？", "pinyin": "zhè ge zì zěn me dú", "vietnamese": "Chữ này đọc như thế nào?" },
+        { "hanzi": "你怎么去学校？", "pinyin": "nǐ zěn me qù xué xiào", "vietnamese": "Bạn đến trường bằng cách nào?" },
+        { "hanzi": "这个怎么用？", "pinyin": "zhè ge zěn me yòng", "vietnamese": "Cái này dùng thế nào?" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "你去学校怎么？" },
+          "right": { "hanzi": "你怎么去学校？", "pinyin": "nǐ zěn me qù xué xiào" },
+          "reasonVi": "怎么 phải đứng trước động từ, không để ở cuối câu như \"thế nào\" trong tiếng Việt."
+        }
+      ],
+      "limitsVi": "怎么 hỏi cách thức. Hỏi lý do thì dùng 为什么 (vì sao).",
+      "relatedSenseIds": ["how", "why"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu hỏi: \"Chữ này viết thế nào?\".",
+          "choices": [
+            { "id": "a", "text": "这个字怎么写？" },
+            { "id": "b", "text": "这个字写怎么？" },
+            { "id": "c", "text": "怎么这个字写？" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "怎么 đứng ngay trước động từ 写."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu hỏi: Bạn về nhà bằng cách nào?",
+          "tokens": ["你", "怎么", "回家"],
+          "accepted": ["你怎么回家？"],
+          "explanationVi": "Chủ ngữ + 怎么 + động từ."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Cái này dùng thế nào?\"",
+          "given": "这个用怎么？",
+          "accepted": ["这个怎么用？"],
+          "explanationVi": "怎么 đứng trước 用."
+        }
+      ]
+    },
+    {
+      "id": "de-so-huu",
+      "title": "Sở hữu bằng 的",
+      "pattern": "Người sở hữu + 的 + vật",
+      "function": "possession",
+      "level": "HSK 1",
+      "explanationVi": "的 (de) nối người sở hữu với vật, như \"của\" trong tiếng Việt: 我的书 là \"sách của tôi\". Nhưng trật tự thì ngược với tiếng Việt: người sở hữu đứng trước, vật đứng sau. Tiếng Việt nói \"sách của tôi\", còn tiếng Trung nói \"tôi 的 sách\".",
+      "examples": [
+        { "hanzi": "这是我的书。", "pinyin": "zhè shì wǒ de shū", "vietnamese": "Đây là sách của tôi." },
+        { "hanzi": "他是我的老师。", "pinyin": "tā shì wǒ de lǎo shī", "vietnamese": "Ông ấy là thầy giáo của tôi." },
+        { "hanzi": "这是爸爸的车。", "pinyin": "zhè shì bà ba de chē", "vietnamese": "Đây là xe của bố." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "这是书我。" },
+          "right": { "hanzi": "这是我的书。", "pinyin": "zhè shì wǒ de shū" },
+          "reasonVi": "Người sở hữu đứng trước vật, ngược với \"sách của tôi\" trong tiếng Việt."
+        },
+        {
+          "wrong": { "hanzi": "朋友我很高兴。" },
+          "right": { "hanzi": "我的朋友很高兴。", "pinyin": "wǒ de péng yǒu hěn gāo xìng" },
+          "reasonVi": "Cụm \"bạn của tôi\" phải là 我的朋友, người sở hữu đứng trước."
+        }
+      ],
+      "limitsVi": "Với người thân và nơi chốn rất gần gũi, có thể bỏ 的: 我妈妈, 我家.",
+      "relatedSenseIds": ["i-me", "book", "friend"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn cách nói \"điện thoại của tôi\".",
+          "choices": [
+            { "id": "a", "text": "我的手机" },
+            { "id": "b", "text": "手机我" },
+            { "id": "c", "text": "手机的我" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "Người sở hữu + 的 + vật."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Đây là bút của anh ấy.",
+          "tokens": ["这", "是", "他的", "笔"],
+          "accepted": ["这是他的笔。"],
+          "explanationVi": "这 + 是 + người sở hữu 的 + vật."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Đây là xe của mẹ.\"",
+          "given": "这是车妈妈。",
+          "accepted": ["这是妈妈的车。"],
+          "explanationVi": "Người sở hữu 妈妈的 đứng trước 车."
+        }
+      ]
+    },
+    {
+      "id": "you-meiyou",
+      "title": "Có và không có: 有 / 没有",
+      "pattern": "A 有 B",
+      "function": "possession",
+      "level": "HSK 1",
+      "explanationVi": "有 (yǒu) nghĩa là \"có\", dùng để nói ai đó sở hữu thứ gì hoặc ở đâu đó có thứ gì. Trật tự giống tiếng Việt: chủ ngữ, 有, tân ngữ. Khi tân ngữ có số lượng, nhớ thêm lượng từ giữa số và danh từ: 一个朋友.",
+      "examples": [
+        { "hanzi": "我有一个朋友。", "pinyin": "wǒ yǒu yí gè péng yǒu", "vietnamese": "Tôi có một người bạn." },
+        { "hanzi": "你有书吗？", "pinyin": "nǐ yǒu shū ma", "vietnamese": "Bạn có sách không?" },
+        { "hanzi": "我家有四个人。", "pinyin": "wǒ jiā yǒu sì gè rén", "vietnamese": "Nhà tôi có bốn người." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我有三朋友。" },
+          "right": { "hanzi": "我有三个朋友。", "pinyin": "wǒ yǒu sān gè péng yǒu" },
+          "reasonVi": "Giữa số và danh từ cần có lượng từ như 个."
+        },
+        {
+          "wrong": { "hanzi": "我不有朋友。" },
+          "right": { "hanzi": "我没有朋友。", "pinyin": "wǒ méi yǒu péng yǒu" },
+          "reasonVi": "Phủ định của 有 là 没有."
+        }
+      ],
+      "limitsVi": "Hỏi có hay không có: 你有书吗 hoặc 你有没有书.",
+      "relatedSenseIds": ["have", "not-have"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu đúng nghĩa \"Tôi có hai quyển sách\".",
+          "choices": [
+            { "id": "a", "text": "我有两本书。" },
+            { "id": "b", "text": "我有两书。" },
+            { "id": "c", "text": "我不有两本书。" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "Giữa số 两 và danh từ 书 cần lượng từ 本."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Nhà tôi có năm người.",
+          "tokens": ["我家", "五", "个", "有", "人"],
+          "accepted": ["我家有五个人。"],
+          "explanationVi": "Chủ ngữ 我家 + 有 + số + lượng từ + danh từ."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Tôi có ba người bạn.\"",
+          "given": "我有三朋友。",
+          "accepted": ["我有三个朋友。"],
+          "explanationVi": "Thiếu lượng từ 个."
+        }
+      ]
+    },
+    {
+      "id": "zai-vi-tri",
+      "title": "Vị trí bằng 在",
+      "pattern": "A 在 + nơi chốn; 在 + nơi chốn + động từ",
+      "function": "location",
+      "level": "HSK 1",
+      "explanationVi": "在 (zài) nghĩa là \"ở\". Có hai cách dùng chính. Thứ nhất, 在 làm động từ: 我在家 (tôi ở nhà). Thứ hai, cụm 在 + nơi chốn đứng trước động từ chính để nói việc làm ở đâu: 我在家看书. Khác tiếng Việt: nơi chốn đứng trước động từ, không đứng cuối câu.",
+      "examples": [
+        { "hanzi": "我在家。", "pinyin": "wǒ zài jiā", "vietnamese": "Tôi ở nhà." },
+        { "hanzi": "书在桌子上。", "pinyin": "shū zài zhuō zi shàng", "vietnamese": "Sách ở trên bàn." },
+        { "hanzi": "爸爸在公司工作。", "pinyin": "bà ba zài gōng sī gōng zuò", "vietnamese": "Bố làm việc ở công ty." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我吃饭在家。" },
+          "right": { "hanzi": "我在家吃饭。", "pinyin": "wǒ zài jiā chī fàn" },
+          "reasonVi": "Nơi chốn phải đứng trước động từ. Tiếng Việt để cuối câu nhưng tiếng Trung thì không."
+        },
+        {
+          "wrong": { "hanzi": "他在是学校。" },
+          "right": { "hanzi": "他在学校。", "pinyin": "tā zài xué xiào" },
+          "reasonVi": "在 tự nó là động từ chỉ vị trí, không cần thêm 是."
+        }
+      ],
+      "limitsVi": "Phủ định của 在 là 不在: 他不在家.",
+      "relatedSenseIds": ["home", "school", "where"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu đúng nghĩa \"Tôi học ở trường\".",
+          "choices": [
+            { "id": "a", "text": "我在学校学习。" },
+            { "id": "b", "text": "我学习在学校。" },
+            { "id": "c", "text": "我在是学校学习。" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "在 + nơi chốn đứng trước động từ 学习."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Mẹ tôi ở nhà.",
+          "tokens": ["我妈妈", "在", "家"],
+          "accepted": ["我妈妈在家。"],
+          "explanationVi": "Chủ ngữ + 在 + nơi chốn."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Tôi ăn cơm ở nhà.\"",
+          "given": "我吃饭在家。",
+          "accepted": ["我在家吃饭。"],
+          "explanationVi": "Đưa cụm 在家 lên trước động từ."
+        }
+      ]
+    },
+    {
+      "id": "xiang-yao",
+      "title": "Muốn làm gì: 想 và 要",
+      "pattern": "想 / 要 + động từ",
+      "function": "desire",
+      "level": "HSK 1",
+      "explanationVi": "想 (xiǎng) là \"muốn, định\", mềm và lịch sự hơn. 要 (yào) là \"muốn, cần\", mạnh và dứt khoát hơn, còn có nghĩa \"sắp, phải\". Cả hai đứng ngay trước động từ chính: 我想喝水. Có thể đứng trước danh từ: 我要这个 (tôi lấy cái này).",
+      "examples": [
+        { "hanzi": "我想喝水。", "pinyin": "wǒ xiǎng hē shuǐ", "vietnamese": "Tôi muốn uống nước." },
+        { "hanzi": "我想学中文。", "pinyin": "wǒ xiǎng xué zhōng wén", "vietnamese": "Tôi muốn học tiếng Trung." },
+        { "hanzi": "我要这个。", "pinyin": "wǒ yào zhè ge", "vietnamese": "Tôi lấy cái này." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我喝想水。" },
+          "right": { "hanzi": "我想喝水。", "pinyin": "wǒ xiǎng hē shuǐ" },
+          "reasonVi": "想 phải đứng trước động từ chính."
+        },
+        {
+          "wrong": { "hanzi": "我想不去。" },
+          "right": { "hanzi": "我不想去。", "pinyin": "wǒ bù xiǎng qù" },
+          "reasonVi": "Phủ định đặt trước 想: 不想, không đặt sau."
+        }
+      ],
+      "limitsVi": "Phủ định của 要 khi nói \"không muốn\" thường là 不想. 不要 có nghĩa \"đừng\" hoặc \"không cần\".",
+      "relatedSenseIds": ["think", "want", "need"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu đúng nghĩa \"Tôi không muốn ăn\".",
+          "choices": [
+            { "id": "a", "text": "我不想吃。" },
+            { "id": "b", "text": "我想不吃。" },
+            { "id": "c", "text": "我吃不想。" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "不 đứng trước 想."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Tôi muốn đi học.",
+          "tokens": ["我", "想", "去", "学校"],
+          "accepted": ["我想去学校。"],
+          "explanationVi": "Chủ ngữ + 想 + động từ + nơi chốn."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Tôi muốn uống trà.\"",
+          "given": "我喝想茶。",
+          "accepted": ["我想喝茶。"],
+          "explanationVi": "想 đứng trước 喝."
+        }
+      ]
+    },
+    {
+      "id": "hui-neng-keyi",
+      "title": "Biết làm, có thể, được phép: 会, 能, 可以",
+      "pattern": "会 / 能 / 可以 + động từ",
+      "function": "ability",
+      "level": "HSK 1",
+      "explanationVi": "Cả ba từ đều đứng trước động từ. 会 (huì) là \"biết\" do đã học được, ví dụ biết nói tiếng Trung. 能 (néng) là \"có thể\" do điều kiện cho phép hoặc có khả năng. 可以 (kě yǐ) là \"được phép\", dùng để xin phép hoặc cho phép. Tiếng Việt chỉ có \"có thể\" và \"được\" nên cần chú ý chọn đúng.",
+      "examples": [
+        { "hanzi": "我会说中文。", "pinyin": "wǒ huì shuō zhōng wén", "vietnamese": "Tôi biết nói tiếng Trung." },
+        { "hanzi": "你能来吗？", "pinyin": "nǐ néng lái ma", "vietnamese": "Bạn có thể đến không?" },
+        { "hanzi": "这里可以坐吗？", "pinyin": "zhè lǐ kě yǐ zuò ma", "vietnamese": "Ở đây có thể ngồi không?" }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我会不说中文。" },
+          "right": { "hanzi": "我不会说中文。", "pinyin": "wǒ bú huì shuō zhōng wén" },
+          "reasonVi": "不 đứng trước 会, không đứng giữa 会 và động từ."
+        },
+        {
+          "wrong": { "hanzi": "我可以会说中文。" },
+          "right": { "hanzi": "我会说中文。", "pinyin": "wǒ huì shuō zhōng wén" },
+          "reasonVi": "Chỉ chọn một trong ba từ, không xếp chồng."
+        }
+      ],
+      "limitsVi": "Ở mức HSK 1, chỉ cần nắm: 会 là biết do đã học, 能 là có điều kiện, 可以 là được phép.",
+      "relatedSenseIds": ["speak-chinese", "speak"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu để xin phép: \"Tôi ngồi đây được không?\".",
+          "choices": [
+            { "id": "a", "text": "我可以坐这里吗？" },
+            { "id": "b", "text": "我会坐这里吗？" },
+            { "id": "c", "text": "我坐可以这里吗？" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "Xin phép dùng 可以 trước động từ."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Tôi không biết nói tiếng Trung.",
+          "tokens": ["我", "不", "会", "说", "中文"],
+          "accepted": ["我不会说中文。"],
+          "explanationVi": "不 đứng trước 会."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Tôi biết nói tiếng Trung.\"",
+          "given": "我可以会说中文。",
+          "accepted": ["我会说中文。"],
+          "explanationVi": "Chỉ dùng một trợ động từ."
+        }
+      ]
+    },
+    {
+      "id": "le-hoan-thanh",
+      "title": "了 báo hoàn thành hoặc thay đổi",
+      "pattern": "Động từ + 了; ... + 了",
+      "function": "time",
+      "level": "HSK 1",
+      "explanationVi": "了 (le) có hai cách dùng cơ bản. Một là đứng sau động từ để báo việc đã xong: 我吃了 (tôi ăn rồi). Hai là đứng cuối câu để báo sự thay đổi hoặc tình huống mới: 天冷了 (trời lạnh rồi). 了 không phải dấu hiệu quá khứ như \"đã\" trong tiếng Việt, mà là \"xong rồi\" hoặc \"thành ra thế rồi\".",
+      "examples": [
+        { "hanzi": "我吃了。", "pinyin": "wǒ chī le", "vietnamese": "Tôi ăn rồi." },
+        { "hanzi": "他买了一本书。", "pinyin": "tā mǎi le yì běn shū", "vietnamese": "Anh ấy đã mua một quyển sách." },
+        { "hanzi": "现在八点了。", "pinyin": "xiàn zài bā diǎn le", "vietnamese": "Bây giờ đã tám giờ rồi." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我不吃了饭。" },
+          "right": { "hanzi": "我没吃饭。", "pinyin": "wǒ méi chī fàn" },
+          "reasonVi": "Phủ định việc đã xảy ra dùng 没 và bỏ 了."
+        },
+        {
+          "wrong": { "hanzi": "明天我去学校了。" },
+          "right": { "hanzi": "明天我去学校。", "pinyin": "míng tiān wǒ qù xué xiào" },
+          "reasonVi": "了 không dùng cho việc ở tương lai như 明天 nếu không có ý khác."
+        }
+      ],
+      "limitsVi": "Đây chỉ là mức rất cơ bản của 了. Các cách dùng phức tạp hơn sẽ học ở cấp sau.",
+      "relatedSenseIds": ["eat", "buy", "clock"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu có nghĩa \"Tôi mua táo rồi\".",
+          "choices": [
+            { "id": "a", "text": "我买了苹果。" },
+            { "id": "b", "text": "我了买苹果。" },
+            { "id": "c", "text": "我买苹果了的。" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "了 đứng ngay sau động từ 买."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Bây giờ trời lạnh rồi.",
+          "tokens": ["现在", "冷", "了", "天"],
+          "accepted": ["现在天冷了。", "天现在冷了。"],
+          "explanationVi": "了 ở cuối câu báo sự thay đổi."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Hôm qua tôi chưa ăn cơm.\"",
+          "given": "昨天我不吃了饭。",
+          "accepted": ["昨天我没吃饭。"],
+          "explanationVi": "Phủ định việc trong quá khứ dùng 没, bỏ 了."
+        }
+      ]
+    },
+    {
+      "id": "hen-tinh-tu",
+      "title": "很 trước tính từ",
+      "pattern": "A 很 + tính từ",
+      "function": "statement",
+      "level": "HSK 1",
+      "explanationVi": "Khi dùng tính từ làm vị ngữ, tiếng Trung thường thêm 很 (hěn) trước tính từ: 我很忙. Ở đây 很 thường chỉ là từ đệm, nghĩa nhẹ như \"khá\" và không nhất thiết là \"rất\". Nếu bỏ 很, câu nghe như đang so sánh với một thứ khác. Đừng dùng 是 trước tính từ.",
+      "examples": [
+        { "hanzi": "我很忙。", "pinyin": "wǒ hěn máng", "vietnamese": "Tôi bận." },
+        { "hanzi": "她很漂亮。", "pinyin": "tā hěn piào liang", "vietnamese": "Cô ấy rất xinh." },
+        { "hanzi": "今天很冷。", "pinyin": "jīn tiān hěn lěng", "vietnamese": "Hôm nay lạnh." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "她漂亮。" },
+          "right": { "hanzi": "她很漂亮。", "pinyin": "tā hěn piào liang" },
+          "reasonVi": "Câu khẳng định với tính từ thường cần 很."
+        },
+        {
+          "wrong": { "hanzi": "她是很漂亮。" },
+          "right": { "hanzi": "她很漂亮。", "pinyin": "tā hěn piào liang" },
+          "reasonVi": "Không dùng 是 trước tính từ."
+        }
+      ],
+      "limitsVi": "Muốn nhấn mạnh mức \"quá\" thì dùng 太…了. Khi phủ định, bỏ 很: 我不忙.",
+      "contrast": { "noteVi": "很 là mức \"khá\" bình thường. 太…了 là \"quá, rất\" và thường mang cảm xúc mạnh: 太贵了." },
+      "relatedSenseIds": ["busy", "beautiful", "cold"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu tự nhiên nhất cho nghĩa \"Tôi mệt\".",
+          "choices": [
+            { "id": "a", "text": "我累。" },
+            { "id": "b", "text": "我是累。" },
+            { "id": "c", "text": "我很累。" }
+          ],
+          "answerIds": ["c"],
+          "explanationVi": "Tính từ làm vị ngữ thường đi với 很."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Nhà tôi rất lớn.",
+          "tokens": ["我家", "很", "大"],
+          "accepted": ["我家很大。"],
+          "explanationVi": "Chủ ngữ + 很 + tính từ."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Hôm nay tôi bận.\"",
+          "given": "今天我是很忙。",
+          "accepted": ["今天我很忙。", "我今天很忙。"],
+          "explanationVi": "Bỏ 是, giữ 很."
+        }
+      ]
+    },
+    {
+      "id": "dou-ye",
+      "title": "都 và 也",
+      "pattern": "Chủ ngữ + 都 / 也 + động từ",
+      "function": "word-order",
+      "level": "HSK 1",
+      "explanationVi": "都 (dōu) nghĩa là \"đều, tất cả\", 也 (yě) nghĩa là \"cũng\". Cả hai đứng sau chủ ngữ và trước động từ hoặc tính từ. Điểm cần nhớ khác tiếng Việt: \"cũng\" và \"đều\" không đứng sau 是. Nếu dùng cả hai thì 也 đứng trước 都: 我们也都是学生.",
+      "examples": [
+        { "hanzi": "我们都是学生。", "pinyin": "wǒ men dōu shì xué shēng", "vietnamese": "Chúng tôi đều là học sinh." },
+        { "hanzi": "我也是学生。", "pinyin": "wǒ yě shì xué shēng", "vietnamese": "Tôi cũng là học sinh." },
+        { "hanzi": "他们都不去。", "pinyin": "tā men dōu bú qù", "vietnamese": "Họ đều không đi." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我是也学生。" },
+          "right": { "hanzi": "我也是学生。", "pinyin": "wǒ yě shì xué shēng" },
+          "reasonVi": "也 đứng trước 是, không đứng sau."
+        },
+        {
+          "wrong": { "hanzi": "也我是学生。" },
+          "right": { "hanzi": "我也是学生。", "pinyin": "wǒ yě shì xué shēng" },
+          "reasonVi": "也 không đứng đầu câu. Nó đứng sau chủ ngữ."
+        }
+      ],
+      "limitsVi": "都 và 也 chỉ đứng trước động từ hoặc tính từ, không đứng trước chủ ngữ.",
+      "relatedSenseIds": ["we-us", "they", "yes"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu có nghĩa \"Chúng tôi đều đi học\".",
+          "choices": [
+            { "id": "a", "text": "我们都去学校。" },
+            { "id": "b", "text": "我们去都学校。" },
+            { "id": "c", "text": "都我们去学校。" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "都 đứng sau chủ ngữ, trước động từ."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Anh ấy cũng là giáo viên.",
+          "tokens": ["他", "也", "是", "老师"],
+          "accepted": ["他也是老师。"],
+          "explanationVi": "Chủ ngữ + 也 + 是 + danh từ."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Chúng tôi đều là bạn.\"",
+          "given": "我们是都朋友。",
+          "accepted": ["我们都是朋友。"],
+          "explanationVi": "都 đứng trước 是."
+        }
+      ]
+    },
+    {
+      "id": "luong-tu",
+      "title": "Lượng từ 个 và 本",
+      "pattern": "Số + lượng từ + danh từ",
+      "function": "quantity",
+      "level": "HSK 1",
+      "explanationVi": "Khi đếm hoặc dùng 这 / 那 trước danh từ, tiếng Trung cần có lượng từ ở giữa, giống \"một cái\", \"hai quyển\" trong tiếng Việt. 个 (gè) là lượng từ dùng phổ biến cho người và nhiều đồ vật. 本 (běn) dùng cho sách, vở. Khác tiếng Việt: lượng từ là bắt buộc, không được bỏ qua.",
+      "examples": [
+        { "hanzi": "我有一本书。", "pinyin": "wǒ yǒu yì běn shū", "vietnamese": "Tôi có một quyển sách." },
+        { "hanzi": "我买三个苹果。", "pinyin": "wǒ mǎi sān gè píng guǒ", "vietnamese": "Tôi mua ba quả táo." },
+        { "hanzi": "他有两个姐姐。", "pinyin": "tā yǒu liǎng gè jiě jie", "vietnamese": "Anh ấy có hai chị gái." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我有三书。" },
+          "right": { "hanzi": "我有三本书。", "pinyin": "wǒ yǒu sān běn shū" },
+          "reasonVi": "Giữa số và danh từ cần lượng từ 本."
+        },
+        {
+          "wrong": { "hanzi": "我买一苹果。" },
+          "right": { "hanzi": "我买一个苹果。", "pinyin": "wǒ mǎi yí gè píng guǒ" },
+          "reasonVi": "Thiếu lượng từ 个 giữa 一 và 苹果."
+        }
+      ],
+      "limitsVi": "Số 2 trước lượng từ dùng 两 (liǎng), không dùng 二. Mỗi danh từ có lượng từ riêng, ở mức này chỉ cần nhớ 个 và 本.",
+      "relatedSenseIds": ["book", "apple", "how-many"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu có nghĩa \"Tôi có hai quyển sách\".",
+          "choices": [
+            { "id": "a", "text": "我有两本书。" },
+            { "id": "b", "text": "我有二本书。" },
+            { "id": "c", "text": "我有两书。" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "Dùng 两 trước lượng từ và phải có 本."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Tôi mua một quả táo.",
+          "tokens": ["我", "买", "一", "个", "苹果"],
+          "accepted": ["我买一个苹果。"],
+          "explanationVi": "Số + lượng từ + danh từ."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Tôi có ba quyển sách.\"",
+          "given": "我有三书。",
+          "accepted": ["我有三本书。"],
+          "explanationVi": "Thêm lượng từ 本."
+        }
+      ]
+    },
+    {
+      "id": "dian-fen-gio",
+      "title": "Nói giờ bằng 点 và 分",
+      "pattern": "Số + 点 + số + 分",
+      "function": "time",
+      "level": "HSK 1",
+      "explanationVi": "Giờ là số + 点 (diǎn), phút là số + 分 (fēn). Nói 三点 là \"ba giờ\", 八点十分 là \"tám giờ mười phút\". Từ chỉ giờ giấc đứng trước động từ: 我六点起床, \"sáu giờ tôi dậy\". Điều này khác tiếng Việt nơi \"lúc sáu giờ\" thường đứng cuối câu.",
+      "examples": [
+        { "hanzi": "现在三点。", "pinyin": "xiàn zài sān diǎn", "vietnamese": "Bây giờ là ba giờ." },
+        { "hanzi": "现在八点十分。", "pinyin": "xiàn zài bā diǎn shí fēn", "vietnamese": "Bây giờ là tám giờ mười phút." },
+        { "hanzi": "我六点起床。", "pinyin": "wǒ liù diǎn qǐ chuáng", "vietnamese": "Tôi dậy lúc sáu giờ." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我起床六点。" },
+          "right": { "hanzi": "我六点起床。", "pinyin": "wǒ liù diǎn qǐ chuáng" },
+          "reasonVi": "Giờ đứng trước động từ, không để cuối câu."
+        },
+        {
+          "wrong": { "hanzi": "现在点三。" },
+          "right": { "hanzi": "现在三点。", "pinyin": "xiàn zài sān diǎn" },
+          "reasonVi": "Số đứng trước 点."
+        }
+      ],
+      "limitsVi": "Số 2 khi nói giờ là 两点 (liǎng diǎn), không dùng 二点.",
+      "relatedSenseIds": ["clock", "minute", "fen", "now"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu có nghĩa \"Tôi ăn cơm lúc sáu giờ\".",
+          "choices": [
+            { "id": "a", "text": "我六点吃饭。" },
+            { "id": "b", "text": "我吃饭六点。" },
+            { "id": "c", "text": "六我点吃饭。" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "Giờ đứng trước động từ."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Bây giờ là chín giờ.",
+          "tokens": ["现在", "九", "点"],
+          "accepted": ["现在九点。"],
+          "explanationVi": "Số + 点."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Tôi đi học lúc bảy giờ.\"",
+          "given": "我去学校七点。",
+          "accepted": ["我七点去学校。"],
+          "explanationVi": "Đưa giờ lên trước động từ."
+        }
+      ]
+    },
+    {
+      "id": "qing-dong-tu",
+      "title": "Mời và nhờ lịch sự với 请",
+      "pattern": "请 + động từ",
+      "function": "politeness",
+      "level": "HSK 1",
+      "explanationVi": "请 (qǐng) đặt trước động từ để mời hoặc nhờ lịch sự, giống \"xin mời\" trong tiếng Việt: 请坐 (xin mời ngồi), 请喝茶 (mời uống trà). Muốn nói \"xin đừng\" thì dùng 请不要 + động từ.",
+      "examples": [
+        { "hanzi": "请坐。", "pinyin": "qǐng zuò", "vietnamese": "Mời ngồi." },
+        { "hanzi": "请喝茶。", "pinyin": "qǐng hē chá", "vietnamese": "Mời uống trà." },
+        { "hanzi": "请等一下。", "pinyin": "qǐng děng yí xià", "vietnamese": "Xin đợi một chút." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "坐请。" },
+          "right": { "hanzi": "请坐。", "pinyin": "qǐng zuò" },
+          "reasonVi": "请 phải đứng trước động từ."
+        },
+        {
+          "wrong": { "hanzi": "请不坐。" },
+          "right": { "hanzi": "请不要坐。", "pinyin": "qǐng bú yào zuò" },
+          "reasonVi": "Để nói \"xin đừng\" dùng 请不要, không dùng 请不."
+        }
+      ],
+      "limitsVi": "请 cũng có thể thêm người được mời: 请你坐.",
+      "relatedSenseIds": ["hello", "thanks"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu có nghĩa \"Mời uống trà\".",
+          "choices": [
+            { "id": "a", "text": "请喝茶。" },
+            { "id": "b", "text": "喝请茶。" },
+            { "id": "c", "text": "茶请喝。" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "请 đứng trước 喝."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Xin chờ một chút.",
+          "tokens": ["请", "等", "一下"],
+          "accepted": ["请等一下。"],
+          "explanationVi": "请 + động từ + 一下."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Xin đừng ngồi.\"",
+          "given": "请不坐。",
+          "accepted": ["请不要坐。"],
+          "explanationVi": "请不要 + động từ."
+        }
+      ]
+    },
+    {
+      "id": "trat-tu-tu",
+      "title": "Trật tự câu cơ bản",
+      "pattern": "Chủ ngữ + thời gian + nơi chốn + động từ + tân ngữ",
+      "function": "word-order",
+      "level": "HSK 1",
+      "explanationVi": "Câu tiếng Trung đi theo trật tự chủ ngữ, động từ, tân ngữ, giống tiếng Việt. Nhưng từ chỉ thời gian và nơi chốn đứng trước động từ, không đứng cuối câu như tiếng Việt. Có thể đặt thời gian trước hoặc sau chủ ngữ: 我明天去学校, 明天我去学校.",
+      "examples": [
+        { "hanzi": "我吃苹果。", "pinyin": "wǒ chī píng guǒ", "vietnamese": "Tôi ăn táo." },
+        { "hanzi": "我明天去学校。", "pinyin": "wǒ míng tiān qù xué xiào", "vietnamese": "Ngày mai tôi đi học." },
+        { "hanzi": "他在家看书。", "pinyin": "tā zài jiā kàn shū", "vietnamese": "Anh ấy đọc sách ở nhà." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我去学校明天。" },
+          "right": { "hanzi": "我明天去学校。", "pinyin": "wǒ míng tiān qù xué xiào" },
+          "reasonVi": "Thời gian phải đứng trước động từ."
+        },
+        {
+          "wrong": { "hanzi": "我看书在家。" },
+          "right": { "hanzi": "我在家看书。", "pinyin": "wǒ zài jiā kàn shū" },
+          "reasonVi": "Nơi chốn phải đứng trước động từ."
+        }
+      ],
+      "limitsVi": "Từ chỉ thời gian đứng trước nơi chốn: 我明天在家.",
+      "relatedSenseIds": ["tomorrow", "today", "home"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu có nghĩa \"Hôm nay tôi học tiếng Trung\".",
+          "choices": [
+            { "id": "a", "text": "我今天学中文。" },
+            { "id": "b", "text": "我学中文今天。" },
+            { "id": "c", "text": "学我今天中文。" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "Thời gian đứng trước động từ."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Ngày mai tôi đi học.",
+          "tokens": ["我", "明天", "去", "学校"],
+          "accepted": ["我明天去学校。", "明天我去学校。"],
+          "explanationVi": "Thời gian đứng trước hoặc sau chủ ngữ, nhưng luôn trước động từ."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Tôi đọc sách ở nhà.\"",
+          "given": "我看书在家。",
+          "accepted": ["我在家看书。"],
+          "explanationVi": "Nơi chốn 在家 đứng trước động từ."
+        }
+      ]
+    },
+    {
+      "id": "he-gen",
+      "title": "Nối danh từ bằng 和 và 跟",
+      "pattern": "A 和 B; 跟 + người + động từ",
+      "function": "statement",
+      "level": "HSK 1",
+      "explanationVi": "和 (hé) nối hai danh từ như \"và\": 爸爸和妈妈. 跟 (gēn) vừa nối vừa chỉ người cùng làm việc, giống \"với\": 我跟老师说中文 (tôi nói tiếng Trung với thầy giáo). 和 chỉ nối danh từ, không nối hai động từ hoặc hai câu. Cụm 跟 + người đứng trước động từ chính.",
+      "examples": [
+        { "hanzi": "我和你是朋友。", "pinyin": "wǒ hé nǐ shì péng yǒu", "vietnamese": "Tôi và bạn là bạn." },
+        { "hanzi": "我跟老师说中文。", "pinyin": "wǒ gēn lǎo shī shuō zhōng wén", "vietnamese": "Tôi nói tiếng Trung với thầy giáo." },
+        { "hanzi": "爸爸和妈妈都在家。", "pinyin": "bà ba hé mā ma dōu zài jiā", "vietnamese": "Bố và mẹ đều ở nhà." }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": { "hanzi": "我说中文跟老师。" },
+          "right": { "hanzi": "我跟老师说中文。", "pinyin": "wǒ gēn lǎo shī shuō zhōng wén" },
+          "reasonVi": "Cụm 跟 + người phải đứng trước động từ, không để cuối câu."
+        },
+        {
+          "wrong": { "hanzi": "我去学校和学中文。" },
+          "right": { "hanzi": "我去学校，也学中文。", "pinyin": "wǒ qù xué xiào yě xué zhōng wén" },
+          "reasonVi": "和 không nối hai động từ. Dùng 也 hoặc đặt hai câu cạnh nhau."
+        }
+      ],
+      "limitsVi": "Khi dùng 和 nối chủ ngữ, thường thêm 都 để nói \"đều\": 我们和他们都去.",
+      "relatedSenseIds": ["friend", "teacher"],
+      "practice": [
+        {
+          "id": "p1", "kind": "choose",
+          "prompt": "Chọn câu có nghĩa \"Tôi và bạn đều là học sinh\".",
+          "choices": [
+            { "id": "a", "text": "我和你都是学生。" },
+            { "id": "b", "text": "我都和你是学生。" },
+            { "id": "c", "text": "我和你是都学生。" }
+          ],
+          "answerIds": ["a"],
+          "explanationVi": "和 nối hai danh từ, rồi 都 đứng trước 是."
+        },
+        {
+          "id": "p2", "kind": "reorder",
+          "prompt": "Sắp xếp thành câu: Tôi đi học với bạn.",
+          "tokens": ["我", "跟", "朋友", "去", "学校"],
+          "accepted": ["我跟朋友去学校。"],
+          "explanationVi": "跟 + người đứng trước động từ."
+        },
+        {
+          "id": "p3", "kind": "fix",
+          "prompt": "Sửa câu sai: \"Tôi nói tiếng Trung với thầy.\"",
+          "given": "我说中文跟老师。",
+          "accepted": ["我跟老师说中文。"],
+          "explanationVi": "Đưa 跟老师 lên trước động từ."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,995 @@
+{
+  "version": 1,
+  "radicals": [
+    {
+      "id": "ren",
+      "glyph": "亻",
+      "variants": [
+        "人"
+      ],
+      "pinyin": "rén",
+      "nameVi": "bộ nhân đứng",
+      "hanVietName": "nhân",
+      "meaningVi": "người",
+      "strokeCount": 2,
+      "mnemonicVi": "Hình một người đứng nghiêng, luôn đứng bên trái chữ: 他, 你, 们 đều nói về người.",
+      "exampleChars": [
+        {
+          "char": "他",
+          "pinyin": "tā",
+          "meaningVi": "anh ấy"
+        },
+        {
+          "char": "你",
+          "pinyin": "nǐ",
+          "meaningVi": "bạn"
+        },
+        {
+          "char": "们",
+          "pinyin": "men",
+          "meaningVi": "(hậu tố chỉ số nhiều)"
+        },
+        {
+          "char": "做",
+          "pinyin": "zuò",
+          "meaningVi": "làm"
+        }
+      ]
+    },
+    {
+      "id": "shui",
+      "glyph": "氵",
+      "variants": [
+        "水"
+      ],
+      "pinyin": "shuǐ",
+      "nameVi": "bộ ba chấm thủy",
+      "hanVietName": "thủy",
+      "meaningVi": "nước, chất lỏng",
+      "strokeCount": 3,
+      "mnemonicVi": "Ba giọt nước chảy bên trái chữ. Gặp 氵 thì đoán trước chữ liên quan đến nước hoặc chất lỏng.",
+      "exampleChars": [
+        {
+          "char": "汉",
+          "pinyin": "hàn",
+          "meaningVi": "Hán"
+        },
+        {
+          "char": "洗",
+          "pinyin": "xǐ",
+          "meaningVi": "rửa"
+        },
+        {
+          "char": "汽",
+          "pinyin": "qì",
+          "meaningVi": "hơi nước"
+        },
+        {
+          "char": "没",
+          "pinyin": "méi",
+          "meaningVi": "không có"
+        }
+      ]
+    },
+    {
+      "id": "shou",
+      "glyph": "扌",
+      "variants": [
+        "手"
+      ],
+      "pinyin": "shǒu",
+      "nameVi": "bộ tay đứng",
+      "hanVietName": "thủ",
+      "meaningVi": "tay, động tác của tay",
+      "strokeCount": 3,
+      "mnemonicVi": "Bàn tay thu gọn khi đứng bên trái. 找 (tìm) và 拼 (ghép) đều cần dùng tay.",
+      "exampleChars": [
+        {
+          "char": "找",
+          "pinyin": "zhǎo",
+          "meaningVi": "tìm"
+        },
+        {
+          "char": "拼",
+          "pinyin": "pīn",
+          "meaningVi": "ghép"
+        }
+      ]
+    },
+    {
+      "id": "kou",
+      "glyph": "口",
+      "variants": [],
+      "pinyin": "kǒu",
+      "nameVi": "bộ khẩu",
+      "hanVietName": "khẩu",
+      "meaningVi": "miệng",
+      "strokeCount": 3,
+      "mnemonicVi": "Một ô vuông giống cái miệng há. Ăn, uống, nghe, hỏi thường có 口.",
+      "exampleChars": [
+        {
+          "char": "吃",
+          "pinyin": "chī",
+          "meaningVi": "ăn"
+        },
+        {
+          "char": "喝",
+          "pinyin": "hē",
+          "meaningVi": "uống"
+        },
+        {
+          "char": "听",
+          "pinyin": "tīng",
+          "meaningVi": "nghe"
+        },
+        {
+          "char": "哪",
+          "pinyin": "nǎ",
+          "meaningVi": "nào"
+        }
+      ]
+    },
+    {
+      "id": "xin",
+      "glyph": "心",
+      "variants": [
+        "忄"
+      ],
+      "pinyin": "xīn",
+      "nameVi": "bộ tâm",
+      "hanVietName": "tâm",
+      "meaningVi": "tim, tâm trí, cảm xúc",
+      "strokeCount": 4,
+      "mnemonicVi": "Quả tim. Đứng bên trái chữ thì viết gọn thành 忄 (3 nét): 想, 忙, 懂 đều là chuyện trong lòng, trong đầu.",
+      "exampleChars": [
+        {
+          "char": "想",
+          "pinyin": "xiǎng",
+          "meaningVi": "nghĩ, muốn"
+        },
+        {
+          "char": "忙",
+          "pinyin": "máng",
+          "meaningVi": "bận"
+        },
+        {
+          "char": "懂",
+          "pinyin": "dǒng",
+          "meaningVi": "hiểu"
+        },
+        {
+          "char": "怎",
+          "pinyin": "zěn",
+          "meaningVi": "sao, thế nào"
+        }
+      ],
+      "noteVi": "Dạng 忄 là 3 nét; bộ 心 nguyên dạng là 4 nét."
+    },
+    {
+      "id": "cao",
+      "glyph": "艹",
+      "variants": [],
+      "pinyin": "cǎo",
+      "nameVi": "bộ thảo đầu",
+      "hanVietName": "thảo",
+      "meaningVi": "cỏ, cây cối",
+      "strokeCount": 3,
+      "mnemonicVi": "Hai mầm cỏ mọc trên đầu chữ. Rau, trà, trái cây thường có 艹.",
+      "exampleChars": [
+        {
+          "char": "菜",
+          "pinyin": "cài",
+          "meaningVi": "rau, món ăn"
+        },
+        {
+          "char": "茶",
+          "pinyin": "chá",
+          "meaningVi": "trà"
+        },
+        {
+          "char": "苹",
+          "pinyin": "píng",
+          "meaningVi": "(trong 苹果) táo"
+        },
+        {
+          "char": "蕉",
+          "pinyin": "jiāo",
+          "meaningVi": "(trong 香蕉) chuối"
+        }
+      ]
+    },
+    {
+      "id": "yan",
+      "glyph": "讠",
+      "variants": [
+        "言"
+      ],
+      "pinyin": "yán",
+      "nameVi": "bộ ngôn đứng",
+      "hanVietName": "ngôn",
+      "meaningVi": "lời nói, ngôn ngữ",
+      "strokeCount": 2,
+      "mnemonicVi": "Dạng viết gọn của 言 (lời nói), đứng bên trái: 说, 读, 语, 词 đều là chuyện nói và chữ.",
+      "exampleChars": [
+        {
+          "char": "说",
+          "pinyin": "shuō",
+          "meaningVi": "nói"
+        },
+        {
+          "char": "读",
+          "pinyin": "dú",
+          "meaningVi": "đọc"
+        },
+        {
+          "char": "谢",
+          "pinyin": "xiè",
+          "meaningVi": "cảm tạ"
+        },
+        {
+          "char": "词",
+          "pinyin": "cí",
+          "meaningVi": "từ"
+        },
+        {
+          "char": "课",
+          "pinyin": "kè",
+          "meaningVi": "bài học"
+        },
+        {
+          "char": "语",
+          "pinyin": "yǔ",
+          "meaningVi": "ngôn ngữ"
+        }
+      ]
+    },
+    {
+      "id": "mu-wood",
+      "glyph": "木",
+      "variants": [],
+      "pinyin": "mù",
+      "nameVi": "bộ mộc",
+      "hanVietName": "mộc",
+      "meaningVi": "cây, gỗ",
+      "strokeCount": 4,
+      "mnemonicVi": "Hình một cái cây có thân, cành và rễ. Bàn ghế (桌, 椅) làm bằng gỗ nên mang 木.",
+      "exampleChars": [
+        {
+          "char": "桌",
+          "pinyin": "zhuō",
+          "meaningVi": "cái bàn"
+        },
+        {
+          "char": "椅",
+          "pinyin": "yǐ",
+          "meaningVi": "cái ghế"
+        },
+        {
+          "char": "机",
+          "pinyin": "jī",
+          "meaningVi": "máy"
+        },
+        {
+          "char": "校",
+          "pinyin": "xiào",
+          "meaningVi": "trường"
+        }
+      ]
+    },
+    {
+      "id": "ri",
+      "glyph": "日",
+      "variants": [],
+      "pinyin": "rì",
+      "nameVi": "bộ nhật",
+      "hanVietName": "nhật",
+      "meaningVi": "mặt trời, ngày",
+      "strokeCount": 4,
+      "mnemonicVi": "Hình mặt trời (ô vuông có vạch giữa). Chữ chỉ thời gian như 早, 晚, 时, 昨 hay có 日.",
+      "exampleChars": [
+        {
+          "char": "早",
+          "pinyin": "zǎo",
+          "meaningVi": "sớm"
+        },
+        {
+          "char": "晚",
+          "pinyin": "wǎn",
+          "meaningVi": "tối, muộn"
+        },
+        {
+          "char": "时",
+          "pinyin": "shí",
+          "meaningVi": "giờ, lúc"
+        },
+        {
+          "char": "昨",
+          "pinyin": "zuó",
+          "meaningVi": "hôm qua"
+        }
+      ]
+    },
+    {
+      "id": "yue",
+      "glyph": "月",
+      "variants": [],
+      "pinyin": "yuè",
+      "nameVi": "bộ nguyệt",
+      "hanVietName": "nguyệt",
+      "meaningVi": "mặt trăng, tháng",
+      "strokeCount": 4,
+      "mnemonicVi": "Hình trăng khuyết. Ghép 日 với 月 được 明 (sáng). Ở bên trái chữ như 胖, 脑, nó thường là dạng 'thịt' chỉ cơ thể.",
+      "exampleChars": [
+        {
+          "char": "明",
+          "pinyin": "míng",
+          "meaningVi": "sáng, ngày mai"
+        },
+        {
+          "char": "朋",
+          "pinyin": "péng",
+          "meaningVi": "bạn"
+        },
+        {
+          "char": "胖",
+          "pinyin": "pàng",
+          "meaningVi": "béo"
+        },
+        {
+          "char": "脑",
+          "pinyin": "nǎo",
+          "meaningVi": "não"
+        }
+      ],
+      "noteVi": "Trong 胖, 脑 bộ này thường tượng trưng cho cơ thể; trong 明 nó là mặt trăng."
+    },
+    {
+      "id": "nv",
+      "glyph": "女",
+      "variants": [],
+      "pinyin": "nǚ",
+      "nameVi": "bộ nữ",
+      "hanVietName": "nữ",
+      "meaningVi": "phụ nữ, nữ giới",
+      "strokeCount": 3,
+      "mnemonicVi": "Hình người phụ nữ ngồi. Mẹ, chị, em gái, cô ấy (妈, 姐, 妹, 她) đều mang 女.",
+      "exampleChars": [
+        {
+          "char": "妈",
+          "pinyin": "mā",
+          "meaningVi": "mẹ"
+        },
+        {
+          "char": "姐",
+          "pinyin": "jiě",
+          "meaningVi": "chị"
+        },
+        {
+          "char": "妹",
+          "pinyin": "mèi",
+          "meaningVi": "em gái"
+        },
+        {
+          "char": "她",
+          "pinyin": "tā",
+          "meaningVi": "cô ấy"
+        },
+        {
+          "char": "好",
+          "pinyin": "hǎo",
+          "meaningVi": "tốt"
+        }
+      ]
+    },
+    {
+      "id": "zi",
+      "glyph": "子",
+      "variants": [],
+      "pinyin": "zǐ",
+      "nameVi": "bộ tử",
+      "hanVietName": "tử",
+      "meaningVi": "con, đứa trẻ",
+      "strokeCount": 3,
+      "mnemonicVi": "Hình đứa bé dang tay. Con nít (孩), việc học (学) và chữ (字) cùng có 子.",
+      "exampleChars": [
+        {
+          "char": "孩",
+          "pinyin": "hái",
+          "meaningVi": "trẻ con"
+        },
+        {
+          "char": "学",
+          "pinyin": "xué",
+          "meaningVi": "học"
+        },
+        {
+          "char": "字",
+          "pinyin": "zì",
+          "meaningVi": "chữ"
+        }
+      ]
+    },
+    {
+      "id": "mian",
+      "glyph": "宀",
+      "variants": [],
+      "pinyin": "mián",
+      "nameVi": "bộ miên (mái nhà)",
+      "hanVietName": "miên",
+      "meaningVi": "mái nhà, nhà cửa",
+      "strokeCount": 3,
+      "mnemonicVi": "Một mái nhà có hai bên dốc xuống. Chữ có 宀 thường liên quan đến nhà, nơi ở như 家, 室, 客.",
+      "exampleChars": [
+        {
+          "char": "家",
+          "pinyin": "jiā",
+          "meaningVi": "nhà"
+        },
+        {
+          "char": "室",
+          "pinyin": "shì",
+          "meaningVi": "phòng"
+        },
+        {
+          "char": "客",
+          "pinyin": "kè",
+          "meaningVi": "khách"
+        },
+        {
+          "char": "容",
+          "pinyin": "róng",
+          "meaningVi": "dung nạp"
+        }
+      ]
+    },
+    {
+      "id": "chuo",
+      "glyph": "辶",
+      "variants": [],
+      "pinyin": "chuò",
+      "nameVi": "bộ sước (đi)",
+      "hanVietName": "sước",
+      "meaningVi": "đi lại, đường đi",
+      "strokeCount": 3,
+      "mnemonicVi": "Nét uốn như bước chân trên đường. Chữ chỉ đi qua, thông suốt (过, 通, 道) hay có 辶.",
+      "exampleChars": [
+        {
+          "char": "这",
+          "pinyin": "zhè",
+          "meaningVi": "này"
+        },
+        {
+          "char": "过",
+          "pinyin": "guò",
+          "meaningVi": "qua"
+        },
+        {
+          "char": "通",
+          "pinyin": "tōng",
+          "meaningVi": "thông"
+        },
+        {
+          "char": "道",
+          "pinyin": "dào",
+          "meaningVi": "đường"
+        }
+      ]
+    },
+    {
+      "id": "huo",
+      "glyph": "火",
+      "variants": [
+        "灬"
+      ],
+      "pinyin": "huǒ",
+      "nameVi": "bộ hỏa",
+      "hanVietName": "hỏa",
+      "meaningVi": "lửa",
+      "strokeCount": 4,
+      "mnemonicVi": "Ngọn lửa bùng lên. Khi nằm dưới chữ thì thành 4 chấm 灬 như trong 热 (nóng) và 点.",
+      "exampleChars": [
+        {
+          "char": "火",
+          "pinyin": "huǒ",
+          "meaningVi": "lửa"
+        },
+        {
+          "char": "热",
+          "pinyin": "rè",
+          "meaningVi": "nóng"
+        },
+        {
+          "char": "点",
+          "pinyin": "diǎn",
+          "meaningVi": "chấm, giờ"
+        }
+      ],
+      "noteVi": "Dạng 灬 chỉ gồm 4 nét chấm."
+    },
+    {
+      "id": "tu",
+      "glyph": "土",
+      "variants": [],
+      "pinyin": "tǔ",
+      "nameVi": "bộ thổ",
+      "hanVietName": "thổ",
+      "meaningVi": "đất",
+      "strokeCount": 3,
+      "mnemonicVi": "Hình đống đất nhô lên. Mẹo: trong 坐, hai người ngồi xuống trên nền đất.",
+      "exampleChars": [
+        {
+          "char": "坐",
+          "pinyin": "zuò",
+          "meaningVi": "ngồi"
+        },
+        {
+          "char": "坏",
+          "pinyin": "huài",
+          "meaningVi": "hỏng, xấu"
+        }
+      ]
+    },
+    {
+      "id": "jin",
+      "glyph": "钅",
+      "variants": [
+        "金"
+      ],
+      "pinyin": "jīn",
+      "nameVi": "bộ kim",
+      "hanVietName": "kim",
+      "meaningVi": "kim loại, vàng",
+      "strokeCount": 5,
+      "mnemonicVi": "Dạng viết gọn của 金 (kim loại) bên trái chữ. Tiền xu (钱), chuông và đồng hồ (钟) đều là đồ kim loại.",
+      "exampleChars": [
+        {
+          "char": "钱",
+          "pinyin": "qián",
+          "meaningVi": "tiền"
+        },
+        {
+          "char": "钟",
+          "pinyin": "zhōng",
+          "meaningVi": "chuông, đồng hồ"
+        },
+        {
+          "char": "错",
+          "pinyin": "cuò",
+          "meaningVi": "sai"
+        }
+      ]
+    },
+    {
+      "id": "he",
+      "glyph": "禾",
+      "variants": [],
+      "pinyin": "hé",
+      "nameVi": "bộ hòa",
+      "hanVietName": "hòa",
+      "meaningVi": "cây lúa, ngũ cốc",
+      "strokeCount": 5,
+      "mnemonicVi": "Cây lúa với bông nặng cúi xuống. Chữ có 禾 thường gắn với lúa gạo, mùa màng.",
+      "exampleChars": [
+        {
+          "char": "秒",
+          "pinyin": "miǎo",
+          "meaningVi": "giây"
+        },
+        {
+          "char": "和",
+          "pinyin": "hé",
+          "meaningVi": "và, hòa"
+        }
+      ],
+      "noteVi": "Trong 秒 và 和, nghĩa hiện nay không còn gắn với lúa; coi 禾 chủ yếu là một thành phần để nhận mặt chữ."
+    },
+    {
+      "id": "zhu",
+      "glyph": "竹",
+      "variants": [
+        "⺮"
+      ],
+      "pinyin": "zhú",
+      "nameVi": "bộ trúc",
+      "hanVietName": "trúc",
+      "meaningVi": "tre, trúc",
+      "strokeCount": 6,
+      "mnemonicVi": "Hai cành tre rũ lá; đứng đầu chữ thì viết thành ⺮. Thời xưa người ta viết lên thẻ tre, nên 简 và 笔 mang bộ này.",
+      "exampleChars": [
+        {
+          "char": "笔",
+          "pinyin": "bǐ",
+          "meaningVi": "bút"
+        },
+        {
+          "char": "等",
+          "pinyin": "děng",
+          "meaningVi": "đợi"
+        },
+        {
+          "char": "简",
+          "pinyin": "jiǎn",
+          "meaningVi": "giản"
+        },
+        {
+          "char": "答",
+          "pinyin": "dá",
+          "meaningVi": "đáp"
+        }
+      ]
+    },
+    {
+      "id": "men",
+      "glyph": "门",
+      "variants": [],
+      "pinyin": "mén",
+      "nameVi": "bộ môn",
+      "hanVietName": "môn",
+      "meaningVi": "cửa, cổng",
+      "strokeCount": 3,
+      "mnemonicVi": "Hình hai cánh cửa mở ra hai bên: 门 chính là cửa. Hỏi (问) hay khoảng giữa (间) đều gắn với 门.",
+      "exampleChars": [
+        {
+          "char": "门",
+          "pinyin": "mén",
+          "meaningVi": "cửa"
+        },
+        {
+          "char": "问",
+          "pinyin": "wèn",
+          "meaningVi": "hỏi"
+        },
+        {
+          "char": "间",
+          "pinyin": "jiān",
+          "meaningVi": "khoảng, gian"
+        }
+      ]
+    },
+    {
+      "id": "mu-eye",
+      "glyph": "目",
+      "variants": [],
+      "pinyin": "mù",
+      "nameVi": "bộ mục",
+      "hanVietName": "mục",
+      "meaningVi": "mắt",
+      "strokeCount": 5,
+      "mnemonicVi": "Con mắt dựng đứng: khung ngoài là mi, hai nét ngang là tròng. 看 (nhìn) và 睡 (ngủ) liên quan đến mắt.",
+      "exampleChars": [
+        {
+          "char": "看",
+          "pinyin": "kàn",
+          "meaningVi": "nhìn, xem"
+        },
+        {
+          "char": "睡",
+          "pinyin": "shuì",
+          "meaningVi": "ngủ"
+        }
+      ]
+    },
+    {
+      "id": "yu",
+      "glyph": "雨",
+      "variants": [],
+      "pinyin": "yǔ",
+      "nameVi": "bộ vũ",
+      "hanVietName": "vũ",
+      "meaningVi": "mưa",
+      "strokeCount": 8,
+      "mnemonicVi": "Mái trời phía trên và các giọt nước rơi xuống bên dưới. Mưa (雨) và tuyết (雪) đều có 雨.",
+      "exampleChars": [
+        {
+          "char": "雨",
+          "pinyin": "yǔ",
+          "meaningVi": "mưa"
+        },
+        {
+          "char": "雪",
+          "pinyin": "xuě",
+          "meaningVi": "tuyết"
+        }
+      ]
+    },
+    {
+      "id": "dao",
+      "glyph": "刀",
+      "variants": [
+        "刂"
+      ],
+      "pinyin": "dāo",
+      "nameVi": "bộ đao",
+      "hanVietName": "đao",
+      "meaningVi": "con dao, cắt",
+      "strokeCount": 2,
+      "mnemonicVi": "Hình lưỡi dao. Đứng bên phải chữ thì viết thành 刂 như 前. Mẹo: 分 là dùng dao chia vật thành hai phần.",
+      "exampleChars": [
+        {
+          "char": "分",
+          "pinyin": "fēn",
+          "meaningVi": "phút, phần"
+        },
+        {
+          "char": "前",
+          "pinyin": "qián",
+          "meaningVi": "trước"
+        }
+      ]
+    },
+    {
+      "id": "pu",
+      "glyph": "攵",
+      "variants": [],
+      "pinyin": "pū",
+      "nameVi": "bộ phộc",
+      "hanVietName": "phộc",
+      "meaningVi": "tay cầm gậy, hành động",
+      "strokeCount": 4,
+      "mnemonicVi": "Một bàn tay cầm que. Mẹo: thầy cô cầm que chỉ bảng khi dạy (教) và dạy đếm (数).",
+      "exampleChars": [
+        {
+          "char": "教",
+          "pinyin": "jiāo",
+          "meaningVi": "dạy"
+        },
+        {
+          "char": "数",
+          "pinyin": "shù",
+          "meaningVi": "số"
+        }
+      ]
+    },
+    {
+      "id": "si",
+      "glyph": "纟",
+      "variants": [],
+      "pinyin": "sī",
+      "nameVi": "bộ mịch (sợi tơ)",
+      "hanVietName": "mịch",
+      "meaningVi": "sợi tơ, chỉ",
+      "strokeCount": 3,
+      "mnemonicVi": "Dạng viết gọn của 糸, như sợi chỉ xoắn lại. 红 là màu của sợi nhuộm, 结 là thắt nút.",
+      "exampleChars": [
+        {
+          "char": "红",
+          "pinyin": "hóng",
+          "meaningVi": "đỏ"
+        },
+        {
+          "char": "结",
+          "pinyin": "jié",
+          "meaningVi": "kết, nối"
+        }
+      ]
+    },
+    {
+      "id": "fu",
+      "glyph": "阝",
+      "variants": [],
+      "pinyin": "fù",
+      "nameVi": "bộ phụ (bên trái) và ấp (bên phải)",
+      "hanVietName": "phụ / ấp",
+      "meaningVi": "đồi núi (bên trái), thành ấp (bên phải)",
+      "strokeCount": 3,
+      "mnemonicVi": "Cùng một hình 阝 nhưng hai nguồn gốc khác nhau. Mẹo: bên trái là ngọn đồi (院), bên phải là thành ấp (那).",
+      "exampleChars": [
+        {
+          "char": "院",
+          "pinyin": "yuàn",
+          "meaningVi": "viện"
+        },
+        {
+          "char": "那",
+          "pinyin": "nà",
+          "meaningVi": "kia"
+        }
+      ],
+      "noteVi": "Hai bộ khác nhau nhưng viết giống nhau; phân biệt bằng vị trí trái hay phải."
+    },
+    {
+      "id": "yan-guang",
+      "glyph": "广",
+      "variants": [],
+      "pinyin": "yǎn",
+      "nameVi": "bộ nghiễm",
+      "hanVietName": "nghiễm",
+      "meaningVi": "mái nhà một bên, nhà rộng",
+      "strokeCount": 3,
+      "mnemonicVi": "Mái nhà có một bên tựa vào tường. Cửa hàng (店) và giường (床) đều ở trong nhà.",
+      "exampleChars": [
+        {
+          "char": "店",
+          "pinyin": "diàn",
+          "meaningVi": "cửa hàng"
+        },
+        {
+          "char": "床",
+          "pinyin": "chuáng",
+          "meaningVi": "giường"
+        }
+      ]
+    },
+    {
+      "id": "bing",
+      "glyph": "冫",
+      "variants": [],
+      "pinyin": "bīng",
+      "nameVi": "bộ băng (hai chấm thủy)",
+      "hanVietName": "băng",
+      "meaningVi": "băng giá, lạnh",
+      "strokeCount": 2,
+      "mnemonicVi": "Hai chấm như hai mảnh băng. Hai chữ 冷 và 凉 đều chỉ cái lạnh.",
+      "exampleChars": [
+        {
+          "char": "冷",
+          "pinyin": "lěng",
+          "meaningVi": "lạnh"
+        },
+        {
+          "char": "凉",
+          "pinyin": "liáng",
+          "meaningVi": "mát"
+        }
+      ]
+    },
+    {
+      "id": "shi",
+      "glyph": "饣",
+      "variants": [
+        "食"
+      ],
+      "pinyin": "shí",
+      "nameVi": "bộ thực",
+      "hanVietName": "thực",
+      "meaningVi": "ăn, thức ăn",
+      "strokeCount": 3,
+      "mnemonicVi": "Dạng viết gọn của 食 (ăn) bên trái chữ. Cơm (饭) là thứ ăn hằng ngày.",
+      "exampleChars": [
+        {
+          "char": "饭",
+          "pinyin": "fàn",
+          "meaningVi": "cơm"
+        }
+      ],
+      "noteVi": "Trong tập từ HSK 1 hiện có chỉ một chữ ví dụ."
+    },
+    {
+      "id": "jian",
+      "glyph": "见",
+      "variants": [],
+      "pinyin": "jiàn",
+      "nameVi": "bộ kiến",
+      "hanVietName": "kiến",
+      "meaningVi": "nhìn thấy",
+      "strokeCount": 4,
+      "mnemonicVi": "Con mắt đặt trên đôi chân: đi ra và nhìn thấy. 见 và 视 đều là nhìn, 现 là hiện ra.",
+      "exampleChars": [
+        {
+          "char": "见",
+          "pinyin": "jiàn",
+          "meaningVi": "thấy"
+        },
+        {
+          "char": "现",
+          "pinyin": "xiàn",
+          "meaningVi": "hiện"
+        },
+        {
+          "char": "视",
+          "pinyin": "shì",
+          "meaningVi": "nhìn"
+        }
+      ]
+    },
+    {
+      "id": "zou",
+      "glyph": "走",
+      "variants": [],
+      "pinyin": "zǒu",
+      "nameVi": "bộ tẩu",
+      "hanVietName": "tẩu",
+      "meaningVi": "đi, chạy",
+      "strokeCount": 7,
+      "mnemonicVi": "Người đang bước đi nhanh. Chữ 起 (dậy) cũng mang bộ này vì cần cử động.",
+      "exampleChars": [
+        {
+          "char": "走",
+          "pinyin": "zǒu",
+          "meaningVi": "đi bộ"
+        },
+        {
+          "char": "起",
+          "pinyin": "qǐ",
+          "meaningVi": "dậy"
+        }
+      ]
+    },
+    {
+      "id": "zu",
+      "glyph": "足",
+      "variants": [
+        "⻊"
+      ],
+      "pinyin": "zú",
+      "nameVi": "bộ túc",
+      "hanVietName": "túc",
+      "meaningVi": "chân, bàn chân",
+      "strokeCount": 7,
+      "mnemonicVi": "Bàn chân cùng bắp chân; đứng bên trái chữ thì viết gọn thành ⻊. Chạy (跑) dùng đến chân.",
+      "exampleChars": [
+        {
+          "char": "跑",
+          "pinyin": "pǎo",
+          "meaningVi": "chạy"
+        }
+      ],
+      "noteVi": "Trong tập từ HSK 1 hiện có chỉ một chữ ví dụ."
+    },
+    {
+      "id": "ma",
+      "glyph": "马",
+      "variants": [],
+      "pinyin": "mǎ",
+      "nameVi": "bộ mã",
+      "hanVietName": "mã",
+      "meaningVi": "con ngựa",
+      "strokeCount": 3,
+      "mnemonicVi": "Hình con ngựa đã giản hóa. Trong 妈, 马 chủ yếu gợi âm mā, còn 女 cho biết đây là mẹ.",
+      "exampleChars": [
+        {
+          "char": "妈",
+          "pinyin": "mā",
+          "meaningVi": "mẹ"
+        }
+      ],
+      "noteVi": "Trong tập từ HSK 1 hiện chỉ có 妈; 马 ở đây phần lớn là gốc âm."
+    }
+  ],
+  "families": [
+    {
+      "id": "men-sound",
+      "phonetic": "门",
+      "phoneticPinyin": "mén",
+      "members": [
+        {
+          "char": "们",
+          "pinyin": "men",
+          "semanticRadical": "亻",
+          "meaningVi": "(hậu tố chỉ số nhiều của người)",
+          "noteVi": "亻 cho biết chữ nói về người; 门 gợi âm gần giống mén."
+        },
+        {
+          "char": "问",
+          "pinyin": "wèn",
+          "semanticRadical": "口",
+          "meaningVi": "hỏi",
+          "noteVi": "口 chỉ việc dùng miệng; 门 gợi âm tương đối (mén và wèn khác thanh và phụ âm đầu)."
+        }
+      ],
+      "explanationVi": "门 vừa là chữ 'cửa' vừa là phần gợi âm trong 们 và 问. Âm gợi chỉ gần đúng, không trùng khớp hoàn toàn."
+    },
+    {
+      "id": "zha-sound",
+      "phonetic": "乍",
+      "phoneticPinyin": "zhà",
+      "members": [
+        {
+          "char": "作",
+          "pinyin": "zuò",
+          "semanticRadical": "亻",
+          "meaningVi": "làm, tác",
+          "noteVi": "亻 chỉ hành động của con người; 乍 gợi âm gần zuò."
+        },
+        {
+          "char": "昨",
+          "pinyin": "zuó",
+          "semanticRadical": "日",
+          "meaningVi": "hôm qua",
+          "noteVi": "日 chỉ thời gian, ngày; 乍 gợi âm gần zuó."
+        }
+      ],
+      "explanationVi": "乍 là phần gợi âm chung của 作 và 昨. Cả hai đọc gần giống nhau (zuò, zuó), chỉ khác thanh điệu; còn 乍 bản thân đọc là zhà."
+    }
+  ]
+}

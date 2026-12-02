@@ -1,0 +1,2590 @@
+{
+  "version": 1,
+  "source": "jiayou",
+  "license": "Giữ toàn bộ bản quyền theo quyết định D8",
+  "status": "auto-checked",
+  "initials": [
+    {
+      "id": "b",
+      "symbol": "b",
+      "group": "môi",
+      "aspirated": false,
+      "descriptionVi": "Hai môi khép lại rồi mở ra nhanh. Hơi thoát ra nhẹ, gần như không có luồng hơi mạnh, dây thanh không rung.",
+      "vietnameseNoteVi": "Âm b của pinyin KHÔNG giống chữ b tiếng Việt: b tiếng Việt có dây thanh rung, còn b pinyin thì không rung. Về tai nghe, nó gần với âm p nhẹ (như trong \"pa-nô\") hơn.",
+      "examples": [
+        {
+          "hanzi": "爸爸",
+          "pinyin": "bà ba",
+          "meaningVi": "bố"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "meaningVi": "không"
+        },
+        {
+          "hanzi": "笔",
+          "pinyin": "bǐ",
+          "meaningVi": "cái bút"
+        }
+      ],
+      "diagram": {
+        "file": "aspiration.svg",
+        "altVi": "So sánh luồng hơi: p, t, k thổi hơi mạnh ra ngoài; b, d, g chỉ có hơi nhẹ."
+      }
+    },
+    {
+      "id": "p",
+      "symbol": "p",
+      "group": "môi",
+      "aspirated": true,
+      "descriptionVi": "Cách tạo âm như b (hai môi khép rồi mở) nhưng bật ra một luồng hơi mạnh. Đặt tờ giấy mỏng trước miệng, khi đọc p tờ giấy phải bay.",
+      "vietnameseNoteVi": "Tiếng Việt không có sẵn cặp bật hơi và không bật hơi như b/p của pinyin. p gần với âm \"ph\" nhưng không giống hệt: ph tiếng Việt là âm xát, còn p pinyin là âm bật có luồng hơi mạnh.",
+      "examples": [
+        {
+          "hanzi": "朋友",
+          "pinyin": "péng you",
+          "meaningVi": "bạn bè"
+        },
+        {
+          "hanzi": "票",
+          "pinyin": "piào",
+          "meaningVi": "vé"
+        },
+        {
+          "hanzi": "胖",
+          "pinyin": "pàng",
+          "meaningVi": "béo"
+        }
+      ]
+    },
+    {
+      "id": "m",
+      "symbol": "m",
+      "group": "môi",
+      "aspirated": null,
+      "descriptionVi": "Hai môi khép, hơi thoát qua mũi, dây thanh rung. Là âm mũi.",
+      "vietnameseNoteVi": "Gần giống m tiếng Việt, ít khi gây khó khăn.",
+      "examples": [
+        {
+          "hanzi": "妈妈",
+          "pinyin": "mā ma",
+          "meaningVi": "mẹ"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "meaningVi": "mua"
+        },
+        {
+          "hanzi": "门",
+          "pinyin": "mén",
+          "meaningVi": "cửa"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "symbol": "f",
+      "group": "môi",
+      "aspirated": null,
+      "descriptionVi": "Răng cửa trên chạm nhẹ môi dưới, hơi xát ra qua khe nhỏ, dây thanh không rung.",
+      "vietnameseNoteVi": "Gần với \"ph\" trong \"phở\", \"phải\". Chú ý đừng đọc thành h hoặc b.",
+      "examples": [
+        {
+          "hanzi": "饭",
+          "pinyin": "fàn",
+          "meaningVi": "cơm"
+        },
+        {
+          "hanzi": "分钟",
+          "pinyin": "fēn zhōng",
+          "meaningVi": "phút"
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēi jī",
+          "meaningVi": "máy bay"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "symbol": "d",
+      "group": "đầu lưỡi giữa",
+      "aspirated": false,
+      "descriptionVi": "Đầu lưỡi chạm lợi trên (phía sau răng cửa), rồi hạ nhanh xuống; hơi thoát nhẹ, dây thanh không rung.",
+      "vietnameseNoteVi": "Không phải chữ đ của tiếng Việt: đ có dây thanh rung, còn d pinyin thì không. Nghe gần với t nhẹ trong \"ta\" hơn, nhưng đừng thổi hơi mạnh.",
+      "examples": [
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "meaningVi": "to, lớn"
+        },
+        {
+          "hanzi": "弟弟",
+          "pinyin": "dì di",
+          "meaningVi": "em trai"
+        },
+        {
+          "hanzi": "懂",
+          "pinyin": "dǒng",
+          "meaningVi": "hiểu"
+        }
+      ],
+      "diagram": {
+        "file": "aspiration.svg",
+        "altVi": "So sánh luồng hơi: p, t, k thổi hơi mạnh ra ngoài; b, d, g chỉ có hơi nhẹ."
+      }
+    },
+    {
+      "id": "t",
+      "symbol": "t",
+      "group": "đầu lưỡi giữa",
+      "aspirated": true,
+      "descriptionVi": "Cách tạo âm như d nhưng bật ra một luồng hơi mạnh sau khi đầu lưỡi rời lợi.",
+      "vietnameseNoteVi": "Gần với \"th\" tiếng Việt, nhưng t pinyin là âm bật (nổ) có luồng hơi mạnh, còn th tiếng Việt thiên về hơi xát, nên không giống hệt.",
+      "examples": [
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "meaningVi": "anh ấy"
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "meaningVi": "nghe"
+        },
+        {
+          "hanzi": "天",
+          "pinyin": "tiān",
+          "meaningVi": "trời, ngày"
+        }
+      ]
+    },
+    {
+      "id": "n",
+      "symbol": "n",
+      "group": "đầu lưỡi giữa",
+      "aspirated": null,
+      "descriptionVi": "Đầu lưỡi chạm lợi trên, hơi thoát qua mũi, dây thanh rung.",
+      "vietnameseNoteVi": "Gần giống n tiếng Việt. Người học hay lẫn n và l (xem nhóm dễ lẫn n/l).",
+      "examples": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "meaningVi": "bạn"
+        },
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niú nǎi",
+          "meaningVi": "sữa bò"
+        },
+        {
+          "hanzi": "难",
+          "pinyin": "nán",
+          "meaningVi": "khó"
+        }
+      ]
+    },
+    {
+      "id": "l",
+      "symbol": "l",
+      "group": "đầu lưỡi giữa",
+      "aspirated": null,
+      "descriptionVi": "Đầu lưỡi chạm lợi trên, hơi thoát ra hai bên lưỡi, dây thanh rung.",
+      "vietnameseNoteVi": "Gần giống l tiếng Việt.",
+      "examples": [
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎo shī",
+          "meaningVi": "giáo viên"
+        },
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "meaningVi": "lạnh"
+        },
+        {
+          "hanzi": "来",
+          "pinyin": "lái",
+          "meaningVi": "đến"
+        }
+      ]
+    },
+    {
+      "id": "g",
+      "symbol": "g",
+      "group": "gốc lưỡi",
+      "aspirated": false,
+      "descriptionVi": "Gốc lưỡi chạm vào ngạc mềm (phần mềm phía sau vòm miệng), rồi hạ xuống; hơi thoát nhẹ, dây thanh không rung.",
+      "vietnameseNoteVi": "Không giống g tiếng Việt (g tiếng Việt là âm xát có rung). Nghe gần với c/k nhẹ trong \"ca\", \"cô\" hơn; đừng thổi hơi mạnh.",
+      "examples": [
+        {
+          "hanzi": "哥哥",
+          "pinyin": "gē ge",
+          "meaningVi": "anh trai"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "meaningVi": "cao"
+        },
+        {
+          "hanzi": "关",
+          "pinyin": "guān",
+          "meaningVi": "đóng"
+        }
+      ],
+      "diagram": {
+        "file": "aspiration.svg",
+        "altVi": "So sánh luồng hơi: p, t, k thổi hơi mạnh ra ngoài; b, d, g chỉ có hơi nhẹ."
+      }
+    },
+    {
+      "id": "k",
+      "symbol": "k",
+      "group": "gốc lưỡi",
+      "aspirated": true,
+      "descriptionVi": "Cách tạo âm như g nhưng bật ra một luồng hơi mạnh.",
+      "vietnameseNoteVi": "Mạnh hơn c/k tiếng Việt. Không đọc thành kh tiếng Việt, vì kh là âm xát còn k pinyin là âm bật.",
+      "examples": [
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaningVi": "nhìn"
+        },
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "meaningVi": "mở"
+        },
+        {
+          "hanzi": "课",
+          "pinyin": "kè",
+          "meaningVi": "bài học"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "symbol": "h",
+      "group": "gốc lưỡi",
+      "aspirated": null,
+      "descriptionVi": "Gốc lưỡi nâng gần ngạc mềm, hơi cọ xát qua khe hẹp ở phía sau miệng, dây thanh không rung.",
+      "vietnameseNoteVi": "Nghe gần với \"kh\" trong \"không\" hơn là h tiếng Việt, nhưng cọ xát nhẹ hơn. Điều này khó diễn tả bằng chữ, nên cần nghe mẫu thật khi có audio.",
+      "examples": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaningVi": "tốt"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "meaningVi": "uống"
+        },
+        {
+          "hanzi": "红",
+          "pinyin": "hóng",
+          "meaningVi": "đỏ"
+        }
+      ]
+    },
+    {
+      "id": "j",
+      "symbol": "j",
+      "group": "mặt lưỡi",
+      "aspirated": false,
+      "descriptionVi": "Mặt lưỡi (phần giữa lưỡi) áp lên ngạc cứng, đầu lưỡi hạ thấp gần răng dưới, môi dẹt. Mở nhẹ ra, hơi thoát nhẹ, dây thanh không rung. Chỉ đứng trước i hoặc ü.",
+      "vietnameseNoteVi": "Nghe gần với \"chi\" nhẹ của tiếng Việt, nhưng mặt lưỡi áp rộng hơn và đầu lưỡi không chạm lợi, nên không giống hệt.",
+      "examples": [
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "meaningVi": "nhà"
+        },
+        {
+          "hanzi": "姐姐",
+          "pinyin": "jiě jie",
+          "meaningVi": "chị gái"
+        },
+        {
+          "hanzi": "角",
+          "pinyin": "jiǎo",
+          "meaningVi": "hào (tiền)"
+        }
+      ]
+    },
+    {
+      "id": "q",
+      "symbol": "q",
+      "group": "mặt lưỡi",
+      "aspirated": true,
+      "descriptionVi": "Cách tạo âm như j nhưng bật ra một luồng hơi mạnh. Chỉ đứng trước i hoặc ü.",
+      "vietnameseNoteVi": "Tiếng Việt không có âm tương đương. Đừng đọc thành \"ch\" hay \"kh\": mặt lưỡi áp ngạc cứng, môi dẹt.",
+      "examples": [
+        {
+          "hanzi": "钱",
+          "pinyin": "qián",
+          "meaningVi": "tiền"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "meaningVi": "đi"
+        },
+        {
+          "hanzi": "起床",
+          "pinyin": "qǐ chuáng",
+          "meaningVi": "thức dậy"
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "symbol": "x",
+      "group": "mặt lưỡi",
+      "aspirated": null,
+      "descriptionVi": "Mặt lưỡi nâng gần ngạc cứng, hơi cọ xát qua khe hẹp, đầu lưỡi hạ gần răng dưới, môi dẹt. Chỉ đứng trước i hoặc ü.",
+      "vietnameseNoteVi": "Gần với x tiếng Việt nhưng mặt lưỡi nâng cao hơn, âm \"mỏng\" và sáng hơn; không giống hệt x tiếng Việt.",
+      "examples": [
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xiè xie",
+          "meaningVi": "cảm ơn"
+        },
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "meaningVi": "nhỏ"
+        },
+        {
+          "hanzi": "学生",
+          "pinyin": "xué sheng",
+          "meaningVi": "học sinh"
+        }
+      ]
+    },
+    {
+      "id": "zh",
+      "symbol": "zh",
+      "group": "đầu lưỡi sau (cong lưỡi)",
+      "aspirated": false,
+      "descriptionVi": "Đầu lưỡi cong lên, chạm vào vòm miệng phía sau lợi trên, rồi mở ra nhẹ; hơi thoát nhẹ, dây thanh không rung.",
+      "vietnameseNoteVi": "Gần với \"tr\" trong một số giọng tiếng Việt, nhưng không giống hệt. Đừng đọc thành \"ch\" hay \"d\" của tiếng Việt: điểm chính là đầu lưỡi cong.",
+      "examples": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè",
+          "meaningVi": "này"
+        },
+        {
+          "hanzi": "纸",
+          "pinyin": "zhǐ",
+          "meaningVi": "giấy"
+        },
+        {
+          "hanzi": "桌子",
+          "pinyin": "zhuō zi",
+          "meaningVi": "cái bàn"
+        }
+      ],
+      "diagram": {
+        "file": "tongue-retroflex.svg",
+        "altVi": "Hình cắt ngang miệng: đầu lưỡi cong lên, chạm vòm miệng phía sau lợi trên."
+      }
+    },
+    {
+      "id": "ch",
+      "symbol": "ch",
+      "group": "đầu lưỡi sau (cong lưỡi)",
+      "aspirated": true,
+      "descriptionVi": "Cách tạo âm như zh (đầu lưỡi cong) nhưng bật ra một luồng hơi mạnh.",
+      "vietnameseNoteVi": "Gần với \"ch\" tiếng Việt giọng miền Nam (đầu lưỡi cong) nhưng thổi hơi mạnh hơn. Không giống hệt ch giọng miền Bắc, vốn là âm mặt lưỡi.",
+      "examples": [
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaningVi": "ăn"
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "meaningVi": "trà"
+        },
+        {
+          "hanzi": "车",
+          "pinyin": "chē",
+          "meaningVi": "xe"
+        }
+      ],
+      "diagram": {
+        "file": "tongue-retroflex.svg",
+        "altVi": "Hình cắt ngang miệng: đầu lưỡi cong lên, chạm vòm miệng phía sau lợi trên."
+      }
+    },
+    {
+      "id": "sh",
+      "symbol": "sh",
+      "group": "đầu lưỡi sau (cong lưỡi)",
+      "aspirated": null,
+      "descriptionVi": "Đầu lưỡi cong lên gần vòm miệng, hơi cọ xát qua khe hẹp, dây thanh không rung.",
+      "vietnameseNoteVi": "Gần với \"s\" giọng miền Nam (đọc cong lưỡi), nhưng không giống hệt. Đừng đọc thành x hoặc s lưỡi phẳng.",
+      "examples": [
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "meaningVi": "sách"
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "meaningVi": "nước"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "meaningVi": "là"
+        }
+      ],
+      "diagram": {
+        "file": "tongue-retroflex.svg",
+        "altVi": "Hình cắt ngang miệng: đầu lưỡi cong lên, chạm vòm miệng phía sau lợi trên."
+      }
+    },
+    {
+      "id": "r",
+      "symbol": "r",
+      "group": "đầu lưỡi sau (cong lưỡi)",
+      "aspirated": null,
+      "descriptionVi": "Tư thế đầu lưỡi cong như sh nhưng có dây thanh rung: cọ xát nhẹ, rung cổ họng.",
+      "vietnameseNoteVi": "Tiếng Việt không có âm tương đương. Đừng đọc thành \"r\" rung lưỡi, \"d\" hoặc \"gi\" của tiếng Việt. Âm này khá khó, nên nghe mẫu thật khi có audio.",
+      "examples": [
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "meaningVi": "người"
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "meaningVi": "nóng"
+        },
+        {
+          "hanzi": "肉",
+          "pinyin": "ròu",
+          "meaningVi": "thịt"
+        }
+      ],
+      "diagram": {
+        "file": "tongue-retroflex.svg",
+        "altVi": "Hình cắt ngang miệng: đầu lưỡi cong lên, chạm vòm miệng phía sau lợi trên."
+      }
+    },
+    {
+      "id": "z",
+      "symbol": "z",
+      "group": "đầu lưỡi trước",
+      "aspirated": false,
+      "descriptionVi": "Đầu lưỡi phẳng đặt sau răng cửa trên, rồi mở ra nhẹ để hơi xát qua khe nhỏ; không bật hơi mạnh, dây thanh không rung. Âm bắt đầu như t rồi chuyển sang s.",
+      "vietnameseNoteVi": "Tiếng Việt không có âm tương đương trọn vẹn (gần với \"ts\" ngắn, nhẹ). Đừng đọc thành \"d\" hay \"gi\".",
+      "examples": [
+        {
+          "hanzi": "字",
+          "pinyin": "zì",
+          "meaningVi": "chữ"
+        },
+        {
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "meaningVi": "làm"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zài jiàn",
+          "meaningVi": "tạm biệt"
+        }
+      ],
+      "diagram": {
+        "file": "tongue-flat.svg",
+        "altVi": "Hình cắt ngang miệng: đầu lưỡi phẳng, chạm phía sau răng cửa trên."
+      }
+    },
+    {
+      "id": "c",
+      "symbol": "c",
+      "group": "đầu lưỡi trước",
+      "aspirated": true,
+      "descriptionVi": "Cách tạo âm như z nhưng bật ra một luồng hơi mạnh.",
+      "vietnameseNoteVi": "Tiếng Việt không có âm tương đương. Đừng đọc thành \"x\" hoặc \"c\" thường của tiếng Việt.",
+      "examples": [
+        {
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "meaningVi": "món ăn, rau"
+        },
+        {
+          "hanzi": "错",
+          "pinyin": "cuò",
+          "meaningVi": "sai"
+        },
+        {
+          "hanzi": "词",
+          "pinyin": "cí",
+          "meaningVi": "từ"
+        }
+      ],
+      "diagram": {
+        "file": "tongue-flat.svg",
+        "altVi": "Hình cắt ngang miệng: đầu lưỡi phẳng, chạm phía sau răng cửa trên."
+      }
+    },
+    {
+      "id": "s",
+      "symbol": "s",
+      "group": "đầu lưỡi trước",
+      "aspirated": null,
+      "descriptionVi": "Đầu lưỡi phẳng đặt gần sau răng cửa trên, hơi cọ xát qua khe hẹp, dây thanh không rung.",
+      "vietnameseNoteVi": "Gần với x/s lưỡi phẳng của tiếng Việt khi nói \"xa\", \"sa\". Đừng nhầm với sh (cong lưỡi).",
+      "examples": [
+        {
+          "hanzi": "司机",
+          "pinyin": "sī jī",
+          "meaningVi": "tài xế"
+        },
+        {
+          "hanzi": "岁",
+          "pinyin": "suì",
+          "meaningVi": "tuổi"
+        },
+        {
+          "hanzi": "意思",
+          "pinyin": "yì si",
+          "meaningVi": "ý nghĩa"
+        }
+      ],
+      "diagram": {
+        "file": "tongue-flat.svg",
+        "altVi": "Hình cắt ngang miệng: đầu lưỡi phẳng, chạm phía sau răng cửa trên."
+      }
+    }
+  ],
+  "spellingNotes": [
+    {
+      "id": "y",
+      "symbol": "y",
+      "textVi": "y đứng đầu âm tiết chỉ là cách viết của i hoặc ü khi không có thanh mẫu: yi = i, ya = ia, ye = ie, you = iou, yong = iong; yu, yue, yuan, yun = ü, üe, üan, ün. Không phải một thanh mẫu riêng."
+    },
+    {
+      "id": "w",
+      "symbol": "w",
+      "textVi": "w đứng đầu âm tiết chỉ là cách viết của u khi không có thanh mẫu: wu = u, wa = ua, wo = uo, wai = uai, wei = uei, wan = uan, wen = uen, wang = uang, weng = ueng. Không phải một thanh mẫu riêng."
+    }
+  ],
+  "finals": [
+    {
+      "id": "a",
+      "symbol": "a",
+      "kind": "đơn",
+      "descriptionVi": "Miệng mở rộng, lưỡi thấp và hơi ra trước, môi không tròn.",
+      "vietnameseNoteVi": "Gần giống a tiếng Việt.",
+      "examples": [
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "meaningVi": "to, lớn"
+        },
+        {
+          "hanzi": "爸爸",
+          "pinyin": "bà ba",
+          "meaningVi": "bố"
+        },
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "meaningVi": "anh ấy"
+        }
+      ]
+    },
+    {
+      "id": "o",
+      "symbol": "o",
+      "kind": "đơn",
+      "descriptionVi": "Môi tròn vừa, lưỡi nâng ở phía sau, miệng mở vừa. Trong pinyin chỉ đi với b, p, m, f.",
+      "vietnameseNoteVi": "Nghe gần với \"ô\" tiếng Việt hơn \"o\" (o tiếng Việt mở rộng hơn); không giống hệt vì thực tế bo, po, mo, fo thường có thêm âm trượt nhẹ giống u ở đầu.",
+      "commonErrorVi": "Đọc quá mở như \"o\" tiếng Việt, hoặc đọc o giống e.",
+      "examples": []
+    },
+    {
+      "id": "e",
+      "symbol": "e",
+      "kind": "đơn",
+      "descriptionVi": "Miệng mở vừa, lưỡi nâng ở phía sau, môi dẹt (không tròn). Trong ie, üe, ei, en, chữ e đọc khác (gần ê).",
+      "vietnameseNoteVi": "Tiếng Việt không có âm tương đương. Gần với \"ơ\" nhưng lưỡi lùi sâu hơn và môi dẹt; có thể thử đọc \"ô\" rồi kéo dẹt môi. Không giống hệt ơ.",
+      "commonErrorVi": "Đọc thành \"ê\" hoặc \"ơ\" quá nhẹ; nhầm e với o.",
+      "examples": [
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "meaningVi": "uống"
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "meaningVi": "nóng"
+        },
+        {
+          "hanzi": "课",
+          "pinyin": "kè",
+          "meaningVi": "bài học"
+        }
+      ]
+    },
+    {
+      "id": "i",
+      "symbol": "i",
+      "kind": "đơn",
+      "descriptionVi": "Môi dẹt, lưỡi nâng cao ở phía trước.",
+      "vietnameseNoteVi": "Gần giống i tiếng Việt.",
+      "commonErrorVi": "Chú ý: sau zh, ch, sh, r, z, c, s, chữ i đọc rất khác (xem hai mục -i đặc biệt).",
+      "examples": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "meaningVi": "bạn"
+        },
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐ fàn",
+          "meaningVi": "cơm"
+        },
+        {
+          "hanzi": "笔",
+          "pinyin": "bǐ",
+          "meaningVi": "cái bút"
+        }
+      ]
+    },
+    {
+      "id": "u",
+      "symbol": "u",
+      "kind": "đơn",
+      "descriptionVi": "Môi tròn nhỏ và đưa ra trước, lưỡi nâng cao ở phía sau.",
+      "vietnameseNoteVi": "Gần giống u tiếng Việt.",
+      "examples": [
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "meaningVi": "sách"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "meaningVi": "không"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "meaningVi": "đọc"
+        }
+      ]
+    },
+    {
+      "id": "ü",
+      "symbol": "ü",
+      "kind": "ü",
+      "descriptionVi": "Giữ lưỡi ở vị trí như đọc i (cao, ở phía trước) nhưng làm tròn môi như đọc u. Giữ nguyên hình miệng, không trượt.",
+      "vietnameseNoteVi": "Tiếng Việt không có âm tương đương. Gần với \"uy\" nhưng \"uy\" là hai âm trượt, còn ü là một âm giữ nguyên, nên không giống hệt.",
+      "commonErrorVi": "Đọc thành u (môi tròn nhưng lưỡi lùi), hoặc đọc thành i (lưỡi đúng nhưng môi dẹt), hoặc trượt thành \"uy\". Sau j, q, x, y viết u nhưng vẫn đọc ü.",
+      "examples": [
+        {
+          "hanzi": "女人",
+          "pinyin": "nǚ rén",
+          "meaningVi": "phụ nữ"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "meaningVi": "đi"
+        },
+        {
+          "hanzi": "下雨",
+          "pinyin": "xià yǔ",
+          "meaningVi": "trời mưa"
+        }
+      ],
+      "diagram": {
+        "file": "lips-round.svg",
+        "altVi": "Hình môi: môi dẹt khi đọc i, môi tròn nhỏ khi đọc ü và u."
+      }
+    },
+    {
+      "id": "ai",
+      "symbol": "ai",
+      "kind": "kép",
+      "descriptionVi": "Bắt đầu bằng a mở rộng rồi trượt nhanh lên i; a dài hơn i.",
+      "vietnameseNoteVi": "Gần với \"ai\" tiếng Việt.",
+      "examples": [
+        {
+          "hanzi": "来",
+          "pinyin": "lái",
+          "meaningVi": "đến"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "meaningVi": "mua"
+        },
+        {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaningVi": "yêu"
+        }
+      ]
+    },
+    {
+      "id": "ei",
+      "symbol": "ei",
+      "kind": "kép",
+      "descriptionVi": "Bắt đầu bằng e kiểu \"ê\" rồi trượt lên i.",
+      "vietnameseNoteVi": "Gần với \"ây\" tiếng Việt nhưng bắt đầu từ ê, không giống hệt.",
+      "examples": [
+        {
+          "hanzi": "没有",
+          "pinyin": "méi yǒu",
+          "meaningVi": "không có"
+        },
+        {
+          "hanzi": "妹妹",
+          "pinyin": "mèi mei",
+          "meaningVi": "em gái"
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēi jī",
+          "meaningVi": "máy bay"
+        }
+      ]
+    },
+    {
+      "id": "ao",
+      "symbol": "ao",
+      "kind": "kép",
+      "descriptionVi": "Bắt đầu bằng a mở rộng rồi trượt về hướng u/ô, môi tròn dần.",
+      "vietnameseNoteVi": "Gần với \"ao\" tiếng Việt.",
+      "examples": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaningVi": "tốt"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "meaningVi": "cao"
+        },
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎo shī",
+          "meaningVi": "giáo viên"
+        }
+      ]
+    },
+    {
+      "id": "ou",
+      "symbol": "ou",
+      "kind": "kép",
+      "descriptionVi": "Bắt đầu bằng ô rồi trượt lên u, môi tròn.",
+      "vietnameseNoteVi": "Gần với \"âu\" tiếng Việt nhưng bắt đầu từ ô, không giống hệt.",
+      "commonErrorVi": "Nhầm ou với uo (xem nhóm dễ lẫn uo/ou).",
+      "examples": [
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "meaningVi": "có"
+        },
+        {
+          "hanzi": "肉",
+          "pinyin": "ròu",
+          "meaningVi": "thịt"
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "symbol": "ia",
+      "kind": "kép",
+      "descriptionVi": "Trượt nhanh từ i sang a; a là âm chính.",
+      "vietnameseNoteVi": "Gần với \"ia\" trong \"kia\", \"chia\".",
+      "examples": [
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "meaningVi": "nhà"
+        },
+        {
+          "hanzi": "下午",
+          "pinyin": "xià wǔ",
+          "meaningVi": "buổi chiều"
+        }
+      ]
+    },
+    {
+      "id": "ie",
+      "symbol": "ie",
+      "kind": "kép",
+      "descriptionVi": "Trượt từ i sang ê (e ở đây đọc gần ê).",
+      "vietnameseNoteVi": "Gần với \"iê\" trong \"tiên\", nhưng không có âm cuối.",
+      "commonErrorVi": "Đọc e thành \"ơ\".",
+      "examples": [
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xiè xie",
+          "meaningVi": "cảm ơn"
+        },
+        {
+          "hanzi": "姐姐",
+          "pinyin": "jiě jie",
+          "meaningVi": "chị gái"
+        }
+      ]
+    },
+    {
+      "id": "iao",
+      "symbol": "iao",
+      "kind": "kép",
+      "descriptionVi": "Trượt từ i sang a rồi hướng về o.",
+      "vietnameseNoteVi": "Gần với \"iêu\"/\"eo\", nhưng a là âm chính nên giống \"iao\" hơn.",
+      "examples": [
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "meaningVi": "nhỏ"
+        },
+        {
+          "hanzi": "票",
+          "pinyin": "piào",
+          "meaningVi": "vé"
+        },
+        {
+          "hanzi": "角",
+          "pinyin": "jiǎo",
+          "meaningVi": "hào (tiền)"
+        }
+      ]
+    },
+    {
+      "id": "iu",
+      "symbol": "iu",
+      "kind": "kép",
+      "descriptionVi": "Viết tắt của iou: trượt từ i sang ô rồi u; âm giữa nhẹ.",
+      "vietnameseNoteVi": "Gần với \"iêu\" nhẹ, nhưng thực chất là i + ô + u.",
+      "commonErrorVi": "Chữ viết ngắn (liu, jiu) nên hay đọc thành \"iu\" ngắn, mất âm giữa.",
+      "examples": [
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niú nǎi",
+          "meaningVi": "sữa bò"
+        },
+        {
+          "hanzi": "啤酒",
+          "pinyin": "pí jiǔ",
+          "meaningVi": "bia"
+        }
+      ]
+    },
+    {
+      "id": "ua",
+      "symbol": "ua",
+      "kind": "kép",
+      "descriptionVi": "Trượt nhanh từ u sang a.",
+      "vietnameseNoteVi": "Gần với \"oa\" tiếng Việt.",
+      "examples": [
+        {
+          "hanzi": "笔画",
+          "pinyin": "bǐ huà",
+          "meaningVi": "nét chữ"
+        }
+      ]
+    },
+    {
+      "id": "uo",
+      "symbol": "uo",
+      "kind": "kép",
+      "descriptionVi": "Trượt từ u sang ô.",
+      "vietnameseNoteVi": "Gần với \"uô\" tiếng Việt nhưng không có âm cuối.",
+      "commonErrorVi": "Nhầm uo với ou (xem nhóm dễ lẫn uo/ou). Sau b, p, m, f viết o nhưng đọc có u ngắn ở đầu.",
+      "examples": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "meaningVi": "tôi"
+        },
+        {
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "meaningVi": "làm"
+        },
+        {
+          "hanzi": "错",
+          "pinyin": "cuò",
+          "meaningVi": "sai"
+        }
+      ]
+    },
+    {
+      "id": "uai",
+      "symbol": "uai",
+      "kind": "kép",
+      "descriptionVi": "Trượt từ u sang a rồi i; a là âm chính.",
+      "vietnameseNoteVi": "Gần với \"oai\" tiếng Việt.",
+      "examples": [
+        {
+          "hanzi": "凉快",
+          "pinyin": "liáng kuai",
+          "meaningVi": "mát mẻ"
+        },
+        {
+          "hanzi": "坏",
+          "pinyin": "huài",
+          "meaningVi": "xấu, hỏng"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "symbol": "ui",
+      "kind": "kép",
+      "descriptionVi": "Viết tắt của uei: trượt từ u sang ê rồi i; âm giữa nhẹ.",
+      "vietnameseNoteVi": "Gần với \"uây\" tiếng Việt hoặc \"uy\" nhanh, nhưng không giống hệt.",
+      "commonErrorVi": "Chữ viết ngắn (dui, shui) nên hay đọc thành \"ui\" mất âm giữa.",
+      "examples": [
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "meaningVi": "nước"
+        },
+        {
+          "hanzi": "岁",
+          "pinyin": "suì",
+          "meaningVi": "tuổi"
+        },
+        {
+          "hanzi": "对",
+          "pinyin": "duì",
+          "meaningVi": "đúng"
+        }
+      ]
+    },
+    {
+      "id": "üe",
+      "symbol": "üe",
+      "kind": "kép",
+      "descriptionVi": "Trượt từ ü sang ê, môi tròn rồi dẹt.",
+      "vietnameseNoteVi": "Gần với \"uê\" nhưng bắt đầu bằng ü, không giống hệt.",
+      "commonErrorVi": "Đọc thành \"uê\" hoặc \"yê\" thay vì ü + ê.",
+      "examples": [
+        {
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "meaningVi": "tháng"
+        },
+        {
+          "hanzi": "学生",
+          "pinyin": "xué sheng",
+          "meaningVi": "học sinh"
+        },
+        {
+          "hanzi": "下雪",
+          "pinyin": "xià xuě",
+          "meaningVi": "tuyết rơi"
+        }
+      ],
+      "diagram": {
+        "file": "lips-round.svg",
+        "altVi": "Hình môi: môi dẹt khi đọc i, môi tròn nhỏ khi đọc ü và u."
+      }
+    },
+    {
+      "id": "an",
+      "symbol": "an",
+      "kind": "mũi",
+      "descriptionVi": "Bắt đầu bằng a rồi đầu lưỡi chạm lợi trên để kết thúc bằng n.",
+      "vietnameseNoteVi": "Gần với \"an\" tiếng Việt; chú ý kết thúc bằng đầu lưỡi chạm lợi, không khép môi.",
+      "commonErrorVi": "Nhầm an và ang (xem nhóm dễ lẫn -n/-ng).",
+      "examples": [
+        {
+          "hanzi": "饭",
+          "pinyin": "fàn",
+          "meaningVi": "cơm"
+        },
+        {
+          "hanzi": "难",
+          "pinyin": "nán",
+          "meaningVi": "khó"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaningVi": "nhìn"
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "symbol": "en",
+      "kind": "mũi",
+      "descriptionVi": "Bắt đầu bằng e nhẹ (như ơ) rồi đầu lưỡi chạm lợi trên, kết thúc bằng n.",
+      "vietnameseNoteVi": "Gần với \"ơn\" hoặc \"ân\" tiếng Việt, không giống hệt.",
+      "commonErrorVi": "Nhầm en và eng.",
+      "examples": [
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒ men",
+          "meaningVi": "chúng tôi"
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "meaningVi": "người"
+        },
+        {
+          "hanzi": "门",
+          "pinyin": "mén",
+          "meaningVi": "cửa"
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "symbol": "in",
+      "kind": "mũi",
+      "descriptionVi": "i rồi đầu lưỡi chạm lợi trên, kết thúc bằng n.",
+      "vietnameseNoteVi": "Gần với \"in\" tiếng Việt.",
+      "commonErrorVi": "Nhầm in và ing.",
+      "examples": [
+        {
+          "hanzi": "拼音",
+          "pinyin": "pīn yīn",
+          "meaningVi": "pinyin"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "meaningVi": "mới"
+        }
+      ]
+    },
+    {
+      "id": "un",
+      "symbol": "un",
+      "kind": "mũi",
+      "descriptionVi": "Viết tắt của uen: u trượt sang e nhẹ rồi n. Sau j, q, x và y thì viết u nhưng là ün.",
+      "vietnameseNoteVi": "Gần với \"uân\" tiếng Việt, không giống hệt.",
+      "commonErrorVi": "Đọc thành \"un\" mất âm giữa.",
+      "examples": [
+        {
+          "hanzi": "问题",
+          "pinyin": "wèn tí",
+          "meaningVi": "câu hỏi"
+        }
+      ]
+    },
+    {
+      "id": "ün",
+      "symbol": "ün",
+      "kind": "mũi",
+      "descriptionVi": "ü rồi đầu lưỡi chạm lợi trên, kết thúc bằng n; giữ môi tròn đầu rồi dẹt dần.",
+      "vietnameseNoteVi": "Tiếng Việt không có âm tương đương.",
+      "commonErrorVi": "Đọc thành \"un\" hoặc \"uyn\".",
+      "examples": [
+        {
+          "hanzi": "云",
+          "pinyin": "yún",
+          "meaningVi": "mây"
+        }
+      ],
+      "diagram": {
+        "file": "lips-round.svg",
+        "altVi": "Hình môi: môi dẹt khi đọc i, môi tròn nhỏ khi đọc ü và u."
+      }
+    },
+    {
+      "id": "ang",
+      "symbol": "ang",
+      "kind": "mũi",
+      "descriptionVi": "Bắt đầu bằng a rộng, gốc lưỡi đưa lên chạm ngạc mềm để kết thúc bằng ng. Môi không đóng.",
+      "vietnameseNoteVi": "Gần với \"ang\" tiếng Việt.",
+      "commonErrorVi": "Đọc thành an (kết thúc bằng đầu lưỡi) hoặc ép chặt môi.",
+      "examples": [
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "meaningVi": "bận"
+        },
+        {
+          "hanzi": "胖",
+          "pinyin": "pàng",
+          "meaningVi": "béo"
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "fáng jiān",
+          "meaningVi": "căn phòng"
+        }
+      ]
+    },
+    {
+      "id": "eng",
+      "symbol": "eng",
+      "kind": "mũi",
+      "descriptionVi": "e nhẹ (như ơ) rồi gốc lưỡi chạm ngạc mềm, kết thúc bằng ng.",
+      "vietnameseNoteVi": "Gần với \"ơng\" tiếng Việt, không giống hệt.",
+      "commonErrorVi": "Nhầm eng và en.",
+      "examples": [
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "meaningVi": "lạnh"
+        },
+        {
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "meaningVi": "gió"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péng you",
+          "meaningVi": "bạn bè"
+        }
+      ]
+    },
+    {
+      "id": "ing",
+      "symbol": "ing",
+      "kind": "mũi",
+      "descriptionVi": "i rồi gốc lưỡi chạm ngạc mềm, kết thúc bằng ng.",
+      "vietnameseNoteVi": "Gần với \"inh\" tiếng Việt, nhưng cần giữ gốc lưỡi chạm ngạc mềm rõ ràng, nên không giống hệt.",
+      "commonErrorVi": "Nhầm ing và in.",
+      "examples": [
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "meaningVi": "nghe"
+        },
+        {
+          "hanzi": "姓",
+          "pinyin": "xìng",
+          "meaningVi": "họ"
+        },
+        {
+          "hanzi": "英文",
+          "pinyin": "yīng wén",
+          "meaningVi": "tiếng Anh"
+        }
+      ]
+    },
+    {
+      "id": "ong",
+      "symbol": "ong",
+      "kind": "mũi",
+      "descriptionVi": "u/ô rồi gốc lưỡi chạm ngạc mềm, kết thúc bằng ng. Môi tròn nhưng KHÔNG khép lại ở cuối.",
+      "vietnameseNoteVi": "Gần với \"ông\"/\"ung\" tiếng Việt, nhưng tiếng Việt khi kết thúc \"ông, ung\" có thêm động tác khép môi; ong pinyin thì không khép môi, nên không giống hệt.",
+      "commonErrorVi": "Khép môi ở cuối như \"ông/ung\" tiếng Việt, hoặc đọc thành on.",
+      "examples": [
+        {
+          "hanzi": "红",
+          "pinyin": "hóng",
+          "meaningVi": "đỏ"
+        },
+        {
+          "hanzi": "中午",
+          "pinyin": "zhōng wǔ",
+          "meaningVi": "buổi trưa"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōng zuò",
+          "meaningVi": "làm việc"
+        }
+      ]
+    },
+    {
+      "id": "ian",
+      "symbol": "ian",
+      "kind": "mũi",
+      "descriptionVi": "Trượt từ i sang ê (a ở đây đọc như ê), rồi kết thúc bằng n.",
+      "vietnameseNoteVi": "Gần với \"iên\" tiếng Việt hơn \"ian\".",
+      "commonErrorVi": "Đọc thành \"ian\" với a rộng.",
+      "examples": [
+        {
+          "hanzi": "天",
+          "pinyin": "tiān",
+          "meaningVi": "trời, ngày"
+        },
+        {
+          "hanzi": "面包",
+          "pinyin": "miàn bāo",
+          "meaningVi": "bánh mì"
+        },
+        {
+          "hanzi": "电脑",
+          "pinyin": "diàn nǎo",
+          "meaningVi": "máy tính"
+        }
+      ]
+    },
+    {
+      "id": "uan",
+      "symbol": "uan",
+      "kind": "mũi",
+      "descriptionVi": "u rồi a, kết thúc bằng n.",
+      "vietnameseNoteVi": "Gần với \"oan\" tiếng Việt.",
+      "examples": [
+        {
+          "hanzi": "关",
+          "pinyin": "guān",
+          "meaningVi": "đóng"
+        },
+        {
+          "hanzi": "短",
+          "pinyin": "duǎn",
+          "meaningVi": "ngắn"
+        }
+      ]
+    },
+    {
+      "id": "üan",
+      "symbol": "üan",
+      "kind": "mũi",
+      "descriptionVi": "ü rồi ê (a đọc như ê), kết thúc bằng n.",
+      "vietnameseNoteVi": "Tiếng Việt không có âm tương đương.",
+      "commonErrorVi": "Đọc thành \"uyên\" quá rõ hoặc thành uan.",
+      "examples": [
+        {
+          "hanzi": "元",
+          "pinyin": "yuán",
+          "meaningVi": "đồng (đơn vị tiền)"
+        }
+      ],
+      "diagram": {
+        "file": "lips-round.svg",
+        "altVi": "Hình môi: môi dẹt khi đọc i, môi tròn nhỏ khi đọc ü và u."
+      }
+    },
+    {
+      "id": "iang",
+      "symbol": "iang",
+      "kind": "mũi",
+      "descriptionVi": "i rồi a rộng, gốc lưỡi chạm ngạc mềm để kết thúc bằng ng.",
+      "vietnameseNoteVi": "Gần với \"iang\" trong \"giang\", \"tiang\".",
+      "commonErrorVi": "Nhầm iang và ian.",
+      "examples": [
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "meaningVi": "muốn, nghĩ"
+        },
+        {
+          "hanzi": "香蕉",
+          "pinyin": "xiāng jiāo",
+          "meaningVi": "chuối"
+        },
+        {
+          "hanzi": "凉快",
+          "pinyin": "liáng kuai",
+          "meaningVi": "mát mẻ"
+        }
+      ]
+    },
+    {
+      "id": "uang",
+      "symbol": "uang",
+      "kind": "mũi",
+      "descriptionVi": "u rồi a rộng, gốc lưỡi chạm ngạc mềm để kết thúc bằng ng.",
+      "vietnameseNoteVi": "Gần với \"oang\" tiếng Việt.",
+      "commonErrorVi": "Nhầm uang và uan.",
+      "examples": [
+        {
+          "hanzi": "窗户",
+          "pinyin": "chuāng hu",
+          "meaningVi": "cửa sổ"
+        },
+        {
+          "hanzi": "床",
+          "pinyin": "chuáng",
+          "meaningVi": "giường"
+        }
+      ]
+    },
+    {
+      "id": "iong",
+      "symbol": "iong",
+      "kind": "mũi",
+      "descriptionVi": "ü rồi ong: môi tròn từ đầu đến cuối; kết thúc bằng ng không khép môi.",
+      "vietnameseNoteVi": "Tiếng Việt không có âm tương đương gần.",
+      "commonErrorVi": "Đọc thành \"ion\" hoặc khép môi ở cuối.",
+      "examples": [
+        {
+          "hanzi": "用",
+          "pinyin": "yòng",
+          "meaningVi": "dùng"
+        }
+      ]
+    },
+    {
+      "id": "er",
+      "symbol": "er",
+      "kind": "er",
+      "descriptionVi": "Lưỡi ở vị trí như e rồi cuộn đầu lưỡi lên cong về phía sau vòm miệng ngay trong lúc đọc, không rời thành hai âm.",
+      "vietnameseNoteVi": "Tiếng Việt không có âm tương đương. Đừng đọc thành \"e-r\" hai âm hoặc \"ơ\" thẳng.",
+      "commonErrorVi": "Đọc tách thành e + r hoặc đọc \"ơ\" không cong lưỡi.",
+      "examples": [
+        {
+          "hanzi": "儿子",
+          "pinyin": "ér zi",
+          "meaningVi": "con trai"
+        },
+        {
+          "hanzi": "女儿",
+          "pinyin": "nǚ ér",
+          "meaningVi": "con gái"
+        }
+      ],
+      "diagram": {
+        "file": "tongue-retroflex.svg",
+        "altVi": "Hình cắt ngang miệng: đầu lưỡi cong lên, chạm vòm miệng phía sau lợi trên."
+      }
+    },
+    {
+      "id": "-i (z c s)",
+      "symbol": "-i (z c s)",
+      "kind": "i đặc biệt",
+      "descriptionVi": "Sau z, c, s, chữ i không phải âm i thật: lưỡi giữ nguyên vị trí của z, c, s, môi dẹt, kéo dài âm xát thành âm \"ư\" ngắn.",
+      "vietnameseNoteVi": "Tiếng Việt không có âm tương đương. Đừng đọc thành \"i\" như trong \"mi\".",
+      "commonErrorVi": "Đọc thành i thông thường (zi thành \"di\").",
+      "examples": [
+        {
+          "hanzi": "字",
+          "pinyin": "zì",
+          "meaningVi": "chữ"
+        },
+        {
+          "hanzi": "词",
+          "pinyin": "cí",
+          "meaningVi": "từ"
+        },
+        {
+          "hanzi": "司机",
+          "pinyin": "sī jī",
+          "meaningVi": "tài xế"
+        }
+      ],
+      "diagram": {
+        "file": "tongue-flat.svg",
+        "altVi": "Hình cắt ngang miệng: đầu lưỡi phẳng, chạm phía sau răng cửa trên."
+      }
+    },
+    {
+      "id": "-i (zh ch sh r)",
+      "symbol": "-i (zh ch sh r)",
+      "kind": "i đặc biệt",
+      "descriptionVi": "Sau zh, ch, sh, r, chữ i không phải âm i thật: lưỡi giữ nguyên vị trí cong lưỡi, môi dẹt, kéo dài thành âm \"ư\" ngắn.",
+      "vietnameseNoteVi": "Tiếng Việt không có âm tương đương. Đừng đọc thành \"i\" như trong \"mi\".",
+      "commonErrorVi": "Đọc thành i thông thường (shi thành \"xi\").",
+      "examples": [
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "meaningVi": "là"
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaningVi": "ăn"
+        },
+        {
+          "hanzi": "纸",
+          "pinyin": "zhǐ",
+          "meaningVi": "giấy"
+        },
+        {
+          "hanzi": "日",
+          "pinyin": "rì",
+          "meaningVi": "ngày"
+        }
+      ],
+      "diagram": {
+        "file": "tongue-retroflex.svg",
+        "altVi": "Hình cắt ngang miệng: đầu lưỡi cong lên, chạm vòm miệng phía sau lợi trên."
+      }
+    }
+  ],
+  "tones": [
+    {
+      "id": "tone-1",
+      "number": 1,
+      "name": "Thanh 1 (ngang cao)",
+      "pitchContourVi": "Cao và phẳng, giữ nguyên độ cao từ đầu đến cuối, cao hơn thanh ngang của tiếng Việt.",
+      "contour": [
+        5,
+        5
+      ],
+      "tipsVi": "Bắt đầu ở độ cao thoải mái rồi nâng lên một chút, giữ đều, không để rơi giọng ở cuối.",
+      "vietnameseNoteVi": "Thanh ngang tiếng Việt ở mức trung bình nên dễ bị đọc thấp; thanh 1 phải cao hơn và giữ đều, không giống hệt thanh ngang.",
+      "examples": [
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "meaningVi": "anh ấy"
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "meaningVi": "sách"
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "meaningVi": "nhà"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "meaningVi": "cao"
+        }
+      ]
+    },
+    {
+      "id": "tone-2",
+      "number": 2,
+      "name": "Thanh 2 (lên)",
+      "pitchContourVi": "Đi lên từ mức giữa lên cao, giống như hỏi lại \"hả?\".",
+      "contour": [
+        3,
+        5
+      ],
+      "tipsVi": "Bắt đầu ở mức giữa, đẩy lên đều đến cao. Đừng bắt đầu quá thấp.",
+      "vietnameseNoteVi": "Gần với dấu sắc của tiếng Việt về hướng đi lên, nhưng thanh 2 mềm hơn, bắt đầu từ mức giữa; không giống hệt.",
+      "examples": [
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "meaningVi": "người"
+        },
+        {
+          "hanzi": "来",
+          "pinyin": "lái",
+          "meaningVi": "đến"
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "meaningVi": "trà"
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "meaningVi": "học"
+        }
+      ]
+    },
+    {
+      "id": "tone-3",
+      "number": 3,
+      "name": "Thanh 3 (xuống rồi lên)",
+      "pitchContourVi": "Hạ xuống thấp rồi nhích lên. Khi đọc một mình hoặc cuối câu thì nghe đủ cả xuống và lên; trước âm tiết khác thường chỉ giữ phần thấp.",
+      "contour": [
+        2,
+        1,
+        4
+      ],
+      "tipsVi": "Hạ giọng xuống thấp nhất, giữ ngắn, rồi nâng lên. Khi nói nhanh, chỉ cần đọc phần thấp.",
+      "vietnameseNoteVi": "Tiếng Việt không có thanh tương đương hoàn toàn. Thanh hỏi cũng xuống rồi lên nhưng khác về độ thấp và độ dài, nên không giống hệt; thanh 3 thấp hơn và gọn hơn.",
+      "examples": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaningVi": "tốt"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "meaningVi": "tôi"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "meaningVi": "mua"
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "meaningVi": "nước"
+        }
+      ]
+    },
+    {
+      "id": "tone-4",
+      "number": 4,
+      "name": "Thanh 4 (xuống)",
+      "pitchContourVi": "Rơi nhanh từ cao xuống thấp, dứt khoát.",
+      "contour": [
+        5,
+        1
+      ],
+      "tipsVi": "Bắt đầu ở mức cao, hạ nhanh và gọn xuống thấp như ra lệnh \"đi!\".",
+      "vietnameseNoteVi": "Thanh huyền tiếng Việt thấp và hạ chậm hơn nhiều; thanh 4 bắt đầu cao và rơi gọn. Đừng đọc thanh 4 như huyền, không giống hệt.",
+      "examples": [
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "meaningVi": "to, lớn"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "meaningVi": "là"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "meaningVi": "đi"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaningVi": "nhìn"
+        }
+      ]
+    },
+    {
+      "id": "tone-5",
+      "number": 5,
+      "name": "Thanh nhẹ",
+      "pitchContourVi": "Ngắn và nhẹ, không có đường cao độ riêng; độ cao phụ thuộc âm tiết đứng trước (thấp sau thanh 1, 2, 4 và cao hơn một chút sau thanh 3).",
+      "contour": [
+        3,
+        3
+      ],
+      "tipsVi": "Đọc nhanh, gọn và yếu hơn âm tiết đứng trước; không nhấn.",
+      "vietnameseNoteVi": "Tiếng Việt không có thanh tương đương; đừng đọc thành một thanh ngang đầy đủ.",
+      "examples": [
+        {
+          "hanzi": "妈妈",
+          "pinyin": "mā ma",
+          "meaningVi": "mẹ"
+        },
+        {
+          "hanzi": "爸爸",
+          "pinyin": "bà ba",
+          "meaningVi": "bố"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péng you",
+          "meaningVi": "bạn bè"
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒ men",
+          "meaningVi": "chúng tôi"
+        }
+      ]
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "j-q-x",
+      "label": "j / q / x",
+      "items": [
+        {
+          "pinyin": "jiā",
+          "hanzi": "家",
+          "meaningVi": "nhà"
+        },
+        {
+          "pinyin": "qián",
+          "hanzi": "钱",
+          "meaningVi": "tiền"
+        },
+        {
+          "pinyin": "xiǎo",
+          "hanzi": "小",
+          "meaningVi": "nhỏ"
+        }
+      ],
+      "tipVi": "Cả ba đều đặt mặt lưỡi lên ngạc cứng, môi dẹt, chỉ đi với i hoặc ü. j là dừng nhẹ không bật hơi, q là dừng bật hơi mạnh, x chỉ cọ xát. Đặt tờ giấy trước miệng: q làm giấy bay, j thì không."
+    },
+    {
+      "id": "zh-ch-sh",
+      "label": "zh / ch / sh",
+      "items": [
+        {
+          "pinyin": "zhǐ",
+          "hanzi": "纸",
+          "meaningVi": "giấy"
+        },
+        {
+          "pinyin": "chī",
+          "hanzi": "吃",
+          "meaningVi": "ăn"
+        },
+        {
+          "pinyin": "shì",
+          "hanzi": "是",
+          "meaningVi": "là"
+        }
+      ],
+      "tipVi": "Cả ba đều cong lưỡi. zh dừng nhẹ, ch dừng và thổi hơi mạnh, sh chỉ cọ xát. Cảm nhận đầu lưỡi cong lên chạm vòm miệng phía sau lợi."
+    },
+    {
+      "id": "z-c-s",
+      "label": "z / c / s",
+      "items": [
+        {
+          "pinyin": "zì",
+          "hanzi": "字",
+          "meaningVi": "chữ"
+        },
+        {
+          "pinyin": "cí",
+          "hanzi": "词",
+          "meaningVi": "từ"
+        },
+        {
+          "pinyin": "sī",
+          "hanzi": "司",
+          "meaningVi": "công ty (trong 公司)"
+        }
+      ],
+      "tipVi": "Cả ba đều lưỡi phẳng sau răng cửa. z dừng nhẹ, c dừng và thổi mạnh, s chỉ cọ xát. Đầu lưỡi gần răng dưới, không cong."
+    },
+    {
+      "id": "zh-z",
+      "label": "zh và z (cong lưỡi và lưỡi phẳng)",
+      "items": [
+        {
+          "pinyin": "zhǐ",
+          "hanzi": "纸",
+          "meaningVi": "giấy"
+        },
+        {
+          "pinyin": "zǐ",
+          "hanzi": "子",
+          "meaningVi": "con (trong 孩子)"
+        }
+      ],
+      "tipVi": "Cong lưỡi hay không: zh cong lên chạm sau lợi, z phẳng sau răng. Soi gương: đầu lưỡi z thấy ở răng, đầu lưỡi zh cong lên cao."
+    },
+    {
+      "id": "sh-s",
+      "label": "sh và s",
+      "items": [
+        {
+          "pinyin": "shì",
+          "hanzi": "是",
+          "meaningVi": "là"
+        },
+        {
+          "pinyin": "sī",
+          "hanzi": "司",
+          "meaningVi": "công ty (trong 公司)"
+        }
+      ],
+      "tipVi": "Khi đọc sh đầu lưỡi cong lên, khoang miệng hơi \"tròn\" hơn; s lưỡi phẳng, âm \"mỏng\" hơn."
+    },
+    {
+      "id": "n-l",
+      "label": "n và l",
+      "items": [
+        {
+          "pinyin": "nǐ",
+          "hanzi": "你",
+          "meaningVi": "bạn"
+        },
+        {
+          "pinyin": "lǐ",
+          "hanzi": "里",
+          "meaningVi": "bên trong (trong 哪里)"
+        }
+      ],
+      "tipVi": "n: hơi thoát qua mũi (bịt mũi sẽ thấy tắc). l: hơi thoát hai bên lưỡi (bịt mũi vẫn đọc được). Thử bịt mũi khi đọc để kiểm tra."
+    },
+    {
+      "id": "r-l",
+      "label": "r và l",
+      "items": [
+        {
+          "pinyin": "rè",
+          "hanzi": "热",
+          "meaningVi": "nóng"
+        },
+        {
+          "pinyin": "lè"
+        }
+      ],
+      "tipVi": "r cong lưỡi và đầu lưỡi không chạm lợi; l đầu lưỡi chạm lợi. Nếu đầu lưỡi chạm lợi thì đó là l."
+    },
+    {
+      "id": "b-p",
+      "label": "b và p",
+      "items": [
+        {
+          "pinyin": "bǐ",
+          "hanzi": "笔",
+          "meaningVi": "cái bút"
+        },
+        {
+          "pinyin": "pí",
+          "hanzi": "啤",
+          "meaningVi": "bia (trong 啤酒)"
+        }
+      ],
+      "tipVi": "Cùng vị trí hai môi, p bật hơi mạnh còn b chỉ nhẹ. Đặt tờ giấy trước miệng: p làm giấy bay, b thì giấy gần như đứng yên."
+    },
+    {
+      "id": "d-t",
+      "label": "d và t",
+      "items": [
+        {
+          "pinyin": "dì",
+          "hanzi": "弟",
+          "meaningVi": "em trai (trong 弟弟)"
+        },
+        {
+          "pinyin": "tí",
+          "hanzi": "题",
+          "meaningVi": "đề (trong 问题)"
+        }
+      ],
+      "tipVi": "Cùng vị trí đầu lưỡi chạm lợi. t bật hơi mạnh, d bật nhẹ. Thử đặt tờ giấy trước miệng."
+    },
+    {
+      "id": "g-k",
+      "label": "g và k",
+      "items": [
+        {
+          "pinyin": "gē",
+          "hanzi": "哥",
+          "meaningVi": "anh (trong 哥哥)"
+        },
+        {
+          "pinyin": "kè",
+          "hanzi": "课",
+          "meaningVi": "bài học"
+        }
+      ],
+      "tipVi": "Cùng vị trí gốc lưỡi chạm ngạc mềm. k bật hơi mạnh, g bật nhẹ."
+    },
+    {
+      "id": "an-ang",
+      "label": "-n và -ng (an / ang)",
+      "items": [
+        {
+          "pinyin": "nán",
+          "hanzi": "难",
+          "meaningVi": "khó"
+        },
+        {
+          "pinyin": "máng",
+          "hanzi": "忙",
+          "meaningVi": "bận"
+        }
+      ],
+      "tipVi": "-n kết thúc bằng đầu lưỡi chạm lợi trên. -ng kết thúc bằng gốc lưỡi nâng lên ngạc mềm, đầu lưỡi không chạm gì cả. Cả hai đều không khép môi."
+    },
+    {
+      "id": "en-eng",
+      "label": "-n và -ng (en / eng)",
+      "items": [
+        {
+          "pinyin": "mén",
+          "hanzi": "门",
+          "meaningVi": "cửa"
+        },
+        {
+          "pinyin": "fēng",
+          "hanzi": "风",
+          "meaningVi": "gió"
+        }
+      ],
+      "tipVi": "Cùng cách phân biệt: -n lưỡi chạm lợi, -ng gốc lưỡi lên ngạc mềm, đầu lưỡi không chạm gì."
+    },
+    {
+      "id": "in-ing",
+      "label": "-n và -ng (in / ing)",
+      "items": [
+        {
+          "pinyin": "xīn",
+          "hanzi": "新",
+          "meaningVi": "mới"
+        },
+        {
+          "pinyin": "xìng",
+          "hanzi": "姓",
+          "meaningVi": "họ"
+        }
+      ],
+      "tipVi": "in kết thúc bằng đầu lưỡi chạm lợi; ing kết thúc bằng gốc lưỡi lên ngạc mềm. Với ing, âm nghe vang hơn và kéo dài hơn."
+    },
+    {
+      "id": "u-umlaut",
+      "label": "u và ü",
+      "items": [
+        {
+          "pinyin": "nǚ",
+          "hanzi": "女",
+          "meaningVi": "nữ"
+        },
+        {
+          "pinyin": "nù"
+        }
+      ],
+      "tipVi": "Hình môi giống nhau (tròn) nhưng lưỡi khác: u lưỡi lùi sau, ü lưỡi ở trước như đọc i. Thử đọc i rồi giữ nguyên lưỡi, chỉ làm tròn môi: được ü."
+    },
+    {
+      "id": "i-retroflex",
+      "label": "i sau zh, ch, sh, r và i thường",
+      "items": [
+        {
+          "pinyin": "shì",
+          "hanzi": "是",
+          "meaningVi": "là"
+        },
+        {
+          "pinyin": "nǐ",
+          "hanzi": "你",
+          "meaningVi": "bạn"
+        }
+      ],
+      "tipVi": "i trong shi, chi, zhi, ri không phải i của ni, mi. Lưỡi giữ nguyên vị trí của phụ âm, môi dẹt, không nâng thêm lưỡi. Đừng đọc \"shi\" thành \"xi\"."
+    },
+    {
+      "id": "e-o",
+      "label": "e và o",
+      "items": [
+        {
+          "pinyin": "hē",
+          "hanzi": "喝",
+          "meaningVi": "uống"
+        },
+        {
+          "pinyin": "bō"
+        }
+      ],
+      "tipVi": "e môi dẹt, lưỡi lùi sau; o môi tròn. Soi gương: đọc o thấy môi tròn rõ, đọc e môi không tròn."
+    },
+    {
+      "id": "uo-ou",
+      "label": "uo và ou",
+      "items": [
+        {
+          "pinyin": "wǒ",
+          "hanzi": "我",
+          "meaningVi": "tôi"
+        },
+        {
+          "pinyin": "yǒu",
+          "hanzi": "有",
+          "meaningVi": "có"
+        }
+      ],
+      "tipVi": "uo bắt đầu bằng u (môi tròn nhỏ) rồi mở nhẹ sang ô; ou bắt đầu bằng ô rồi khép về u. Thứ tự các âm khác nhau, đừng đọc ngược."
+    },
+    {
+      "id": "ie-ei",
+      "label": "ie và ei",
+      "items": [
+        {
+          "pinyin": "jiě",
+          "hanzi": "姐",
+          "meaningVi": "chị"
+        },
+        {
+          "pinyin": "mèi",
+          "hanzi": "妹",
+          "meaningVi": "em gái"
+        }
+      ],
+      "tipVi": "ie bắt đầu bằng i rồi trượt sang ê; ei bắt đầu bằng ê rồi trượt lên i. Thứ tự các âm khác nhau."
+    },
+    {
+      "id": "tone-2-3",
+      "label": "thanh 2 và thanh 3",
+      "items": [
+        {
+          "pinyin": "xué",
+          "hanzi": "学",
+          "meaningVi": "học"
+        },
+        {
+          "pinyin": "xuě",
+          "hanzi": "雪",
+          "meaningVi": "tuyết (trong 下雪)"
+        }
+      ],
+      "tipVi": "Thanh 2 đi lên liên tục; thanh 3 phải xuống thấp trước khi lên (hoặc chỉ giữ thấp). Nếu giọng có đoạn xuống thì là thanh 3."
+    },
+    {
+      "id": "tone-3-4",
+      "label": "thanh 3 và thanh 4",
+      "items": [
+        {
+          "pinyin": "mǎi",
+          "hanzi": "买",
+          "meaningVi": "mua"
+        },
+        {
+          "pinyin": "mài",
+          "hanzi": "卖",
+          "meaningVi": "bán"
+        },
+        {
+          "pinyin": "shuǐ",
+          "hanzi": "水",
+          "meaningVi": "nước"
+        },
+        {
+          "pinyin": "shuì",
+          "hanzi": "睡",
+          "meaningVi": "ngủ (trong 睡觉)"
+        }
+      ],
+      "tipVi": "Thanh 4 bắt đầu ở mức cao và rơi nhanh. Thanh 3 bắt đầu ở mức giữa thấp, hạ xuống thấp rồi (có thể) lên. Hai thanh dễ lẫn, nhất là mǎi (mua) và mài (bán)."
+    }
+  ],
+  "tonePairs": [
+    {
+      "id": "1-1",
+      "tones": [
+        1,
+        1
+      ],
+      "example": {
+        "hanzi": "今天",
+        "pinyin": "jīn tiān",
+        "meaningVi": "hôm nay"
+      }
+    },
+    {
+      "id": "1-2",
+      "tones": [
+        1,
+        2
+      ],
+      "example": {
+        "hanzi": "中文",
+        "pinyin": "zhōng wén",
+        "meaningVi": "tiếng Trung"
+      }
+    },
+    {
+      "id": "1-3",
+      "tones": [
+        1,
+        3
+      ],
+      "example": {
+        "hanzi": "中午",
+        "pinyin": "zhōng wǔ",
+        "meaningVi": "buổi trưa"
+      }
+    },
+    {
+      "id": "1-4",
+      "tones": [
+        1,
+        4
+      ],
+      "example": {
+        "hanzi": "工作",
+        "pinyin": "gōng zuò",
+        "meaningVi": "làm việc"
+      }
+    },
+    {
+      "id": "2-1",
+      "tones": [
+        2,
+        1
+      ],
+      "example": {
+        "hanzi": "明天",
+        "pinyin": "míng tiān",
+        "meaningVi": "ngày mai"
+      }
+    },
+    {
+      "id": "2-2",
+      "tones": [
+        2,
+        2
+      ],
+      "example": {
+        "hanzi": "学习",
+        "pinyin": "xué xí",
+        "meaningVi": "học tập"
+      }
+    },
+    {
+      "id": "2-3",
+      "tones": [
+        2,
+        3
+      ],
+      "example": {
+        "hanzi": "啤酒",
+        "pinyin": "pí jiǔ",
+        "meaningVi": "bia"
+      }
+    },
+    {
+      "id": "2-4",
+      "tones": [
+        2,
+        4
+      ],
+      "example": {
+        "hanzi": "学校",
+        "pinyin": "xué xiào",
+        "meaningVi": "trường học"
+      }
+    },
+    {
+      "id": "3-1",
+      "tones": [
+        3,
+        1
+      ],
+      "example": {
+        "hanzi": "老师",
+        "pinyin": "lǎo shī",
+        "meaningVi": "giáo viên"
+      }
+    },
+    {
+      "id": "3-2",
+      "tones": [
+        3,
+        2
+      ],
+      "example": {
+        "hanzi": "以前",
+        "pinyin": "yǐ qián",
+        "meaningVi": "trước đây"
+      }
+    },
+    {
+      "id": "3-3",
+      "tones": [
+        3,
+        3
+      ],
+      "example": {
+        "hanzi": "你好",
+        "pinyin": "ní hǎo",
+        "meaningVi": "xin chào"
+      },
+      "noteVi": "Hai thanh 3 đứng liền: âm tiết đầu đọc như thanh 2 (viết nǐ hǎo nhưng đọc ní hǎo)."
+    },
+    {
+      "id": "3-4",
+      "tones": [
+        3,
+        4
+      ],
+      "example": {
+        "hanzi": "以后",
+        "pinyin": "yǐ hòu",
+        "meaningVi": "sau này"
+      }
+    },
+    {
+      "id": "4-1",
+      "tones": [
+        4,
+        1
+      ],
+      "example": {
+        "hanzi": "汽车",
+        "pinyin": "qì chē",
+        "meaningVi": "ô tô"
+      }
+    },
+    {
+      "id": "4-2",
+      "tones": [
+        4,
+        2
+      ],
+      "example": {
+        "hanzi": "问题",
+        "pinyin": "wèn tí",
+        "meaningVi": "câu hỏi"
+      }
+    },
+    {
+      "id": "4-3",
+      "tones": [
+        4,
+        3
+      ],
+      "example": {
+        "hanzi": "电脑",
+        "pinyin": "diàn nǎo",
+        "meaningVi": "máy tính"
+      }
+    },
+    {
+      "id": "4-4",
+      "tones": [
+        4,
+        4
+      ],
+      "example": {
+        "hanzi": "再见",
+        "pinyin": "zài jiàn",
+        "meaningVi": "tạm biệt"
+      }
+    },
+    {
+      "id": "1-5",
+      "tones": [
+        1,
+        5
+      ],
+      "example": {
+        "hanzi": "他们",
+        "pinyin": "tā men",
+        "meaningVi": "họ"
+      }
+    },
+    {
+      "id": "2-5",
+      "tones": [
+        2,
+        5
+      ],
+      "example": {
+        "hanzi": "朋友",
+        "pinyin": "péng you",
+        "meaningVi": "bạn bè"
+      }
+    },
+    {
+      "id": "3-5",
+      "tones": [
+        3,
+        5
+      ],
+      "example": {
+        "hanzi": "我们",
+        "pinyin": "wǒ men",
+        "meaningVi": "chúng tôi"
+      }
+    },
+    {
+      "id": "4-5",
+      "tones": [
+        4,
+        5
+      ],
+      "example": {
+        "hanzi": "爸爸",
+        "pinyin": "bà ba",
+        "meaningVi": "bố"
+      }
+    }
+  ],
+  "sandhiNotes": [
+    {
+      "id": "third-third",
+      "ruleVi": "Hai thanh 3 đứng liền nhau: âm tiết thứ nhất đọc như thanh 2. Chữ viết vẫn là thanh 3 (nǐ hǎo), nhưng đọc là ní hǎo.",
+      "examples": [
+        {
+          "hanzi": "你好",
+          "pinyin": "ní hǎo",
+          "meaningVi": "xin chào"
+        }
+      ]
+    },
+    {
+      "id": "bu",
+      "ruleVi": "不 vốn là thanh 4 (bù). Đứng trước âm tiết thanh 4 thì đổi thành thanh 2 (bú). Đứng trước thanh 1, 2, 3 vẫn giữ bù.",
+      "examples": [
+        {
+          "hanzi": "不是",
+          "pinyin": "bú shì",
+          "meaningVi": "không phải"
+        },
+        {
+          "hanzi": "不对",
+          "pinyin": "bú duì",
+          "meaningVi": "không đúng"
+        },
+        {
+          "hanzi": "不好",
+          "pinyin": "bù hǎo",
+          "meaningVi": "không tốt"
+        },
+        {
+          "hanzi": "不来",
+          "pinyin": "bù lái",
+          "meaningVi": "không đến"
+        },
+        {
+          "hanzi": "不吃",
+          "pinyin": "bù chī",
+          "meaningVi": "không ăn"
+        }
+      ]
+    },
+    {
+      "id": "yi",
+      "ruleVi": "一 vốn là thanh 1 (yī); đứng riêng, đọc số, hoặc ở cuối cụm vẫn đọc yī. Trước thanh 4 đọc thanh 2 (yí). Trước thanh 1, 2, 3 đọc thanh 4 (yì).",
+      "examples": [
+        {
+          "hanzi": "一个",
+          "pinyin": "yí gè",
+          "meaningVi": "một cái"
+        },
+        {
+          "hanzi": "一样",
+          "pinyin": "yí yàng",
+          "meaningVi": "giống nhau"
+        },
+        {
+          "hanzi": "一天",
+          "pinyin": "yì tiān",
+          "meaningVi": "một ngày"
+        },
+        {
+          "hanzi": "一年",
+          "pinyin": "yì nián",
+          "meaningVi": "một năm"
+        },
+        {
+          "hanzi": "一点",
+          "pinyin": "yì diǎn",
+          "meaningVi": "một chút"
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "id": "d1",
+      "kind": "minimal-pair",
+      "hanzi": "买",
+      "prompt": "Chọn pinyin đúng cho chữ 买 (nghĩa: mua).",
+      "choices": [
+        {
+          "id": "a",
+          "label": "mǎi"
+        },
+        {
+          "id": "b",
+          "label": "mài"
+        },
+        {
+          "id": "c",
+          "label": "méi"
+        },
+        {
+          "id": "d",
+          "label": "mēi"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "买 (mua) đọc thanh 3 là mǎi; 卖 (bán) là mài thanh 4. Hai từ này hay bị lẫn."
+    },
+    {
+      "id": "d2",
+      "kind": "minimal-pair",
+      "hanzi": "睡",
+      "prompt": "Chọn pinyin đúng cho chữ 睡 trong 睡觉 (ngủ).",
+      "choices": [
+        {
+          "id": "a",
+          "label": "shuǐ"
+        },
+        {
+          "id": "b",
+          "label": "shuì"
+        },
+        {
+          "id": "c",
+          "label": "suì"
+        },
+        {
+          "id": "d",
+          "label": "shuō"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "睡 đọc thanh 4 là shuì; 水 (nước) là shuǐ thanh 3. Nhận ra sh (cong lưỡi) khác s."
+    },
+    {
+      "id": "d3",
+      "kind": "minimal-pair",
+      "hanzi": "是",
+      "prompt": "Chọn pinyin đúng cho chữ 是 (nghĩa: là).",
+      "choices": [
+        {
+          "id": "a",
+          "label": "shí"
+        },
+        {
+          "id": "b",
+          "label": "shì"
+        },
+        {
+          "id": "c",
+          "label": "sì"
+        },
+        {
+          "id": "d",
+          "label": "sī"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "是 đọc thanh 4 là shì; 时 trong 时间 là shí thanh 2. Chú ý phụ âm sh cong lưỡi, không phải s."
+    },
+    {
+      "id": "d4",
+      "kind": "minimal-pair",
+      "hanzi": "去",
+      "prompt": "Chọn pinyin đúng cho chữ 去 (nghĩa: đi).",
+      "choices": [
+        {
+          "id": "a",
+          "label": "qù"
+        },
+        {
+          "id": "b",
+          "label": "xù"
+        },
+        {
+          "id": "c",
+          "label": "kù"
+        },
+        {
+          "id": "d",
+          "label": "cù"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "去 dùng phụ âm q (bật hơi, mặt lưỡi) với vận mẫu ü viết thành u. Đừng đọc thành k hay x."
+    },
+    {
+      "id": "d5",
+      "kind": "minimal-pair",
+      "hanzi": "吃",
+      "prompt": "Chọn pinyin đúng cho chữ 吃 (nghĩa: ăn).",
+      "choices": [
+        {
+          "id": "a",
+          "label": "chī"
+        },
+        {
+          "id": "b",
+          "label": "cī"
+        },
+        {
+          "id": "c",
+          "label": "shī"
+        },
+        {
+          "id": "d",
+          "label": "zhī"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "吃 là ch (cong lưỡi, bật hơi) với thanh 1. zhī là không bật hơi, shī là chỉ cọ xát, cī là lưỡi phẳng."
+    },
+    {
+      "id": "d6",
+      "kind": "minimal-pair",
+      "hanzi": "冷",
+      "prompt": "Chọn pinyin đúng cho chữ 冷 (nghĩa: lạnh).",
+      "choices": [
+        {
+          "id": "a",
+          "label": "lěn"
+        },
+        {
+          "id": "b",
+          "label": "lěng"
+        },
+        {
+          "id": "c",
+          "label": "lǎng"
+        },
+        {
+          "id": "d",
+          "label": "léng"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "冷 kết thúc bằng -ng (gốc lưỡi lên ngạc mềm), thanh 3. Đừng đọc thành lěn (kết thúc -n)."
+    },
+    {
+      "id": "d7",
+      "kind": "tone-pick",
+      "hanzi": "书",
+      "prompt": "Chọn pinyin đúng cho chữ 书 (nghĩa: sách).",
+      "choices": [
+        {
+          "id": "a",
+          "label": "shū"
+        },
+        {
+          "id": "b",
+          "label": "shú"
+        },
+        {
+          "id": "c",
+          "label": "shǔ"
+        },
+        {
+          "id": "d",
+          "label": "shù"
+        }
+      ],
+      "answerId": "a",
+      "explanationVi": "书 mang thanh 1: cao và phẳng."
+    },
+    {
+      "id": "d8",
+      "kind": "tone-pick",
+      "hanzi": "学",
+      "prompt": "Chọn pinyin đúng cho chữ 学 trong 学生 (học sinh).",
+      "choices": [
+        {
+          "id": "a",
+          "label": "xuē"
+        },
+        {
+          "id": "b",
+          "label": "xué"
+        },
+        {
+          "id": "c",
+          "label": "xuě"
+        },
+        {
+          "id": "d",
+          "label": "xuè"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "学 mang thanh 2: đi lên từ mức giữa lên cao."
+    },
+    {
+      "id": "d9",
+      "kind": "tone-pick",
+      "hanzi": "水",
+      "prompt": "Chọn pinyin đúng cho chữ 水 (nghĩa: nước).",
+      "choices": [
+        {
+          "id": "a",
+          "label": "shuī"
+        },
+        {
+          "id": "b",
+          "label": "shuí"
+        },
+        {
+          "id": "c",
+          "label": "shuǐ"
+        },
+        {
+          "id": "d",
+          "label": "shuì"
+        }
+      ],
+      "answerId": "c",
+      "explanationVi": "水 mang thanh 3: hạ xuống thấp rồi nhích lên."
+    },
+    {
+      "id": "d10",
+      "kind": "tone-pick",
+      "hanzi": "大",
+      "prompt": "Chọn pinyin đúng cho chữ 大 (nghĩa: to, lớn).",
+      "choices": [
+        {
+          "id": "a",
+          "label": "dā"
+        },
+        {
+          "id": "b",
+          "label": "dá"
+        },
+        {
+          "id": "c",
+          "label": "dǎ"
+        },
+        {
+          "id": "d",
+          "label": "dà"
+        }
+      ],
+      "answerId": "d",
+      "explanationVi": "大 mang thanh 4: rơi nhanh từ cao xuống thấp."
+    },
+    {
+      "id": "d11",
+      "kind": "tone-pick",
+      "hanzi": "不是",
+      "prompt": "Chọn pinyin đúng (có biến điệu) cho cụm 不是 (nghĩa: không phải).",
+      "choices": [
+        {
+          "id": "a",
+          "label": "bù shì"
+        },
+        {
+          "id": "b",
+          "label": "bú shì"
+        },
+        {
+          "id": "c",
+          "label": "bú shí"
+        },
+        {
+          "id": "d",
+          "label": "bù shí"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "不 đứng trước thanh 4 (shì) thì đổi sang thanh 2: bú shì."
+    },
+    {
+      "id": "d12",
+      "kind": "tone-pick",
+      "hanzi": "一个",
+      "prompt": "Chọn pinyin đúng (có biến điệu) cho cụm 一个 (nghĩa: một cái).",
+      "choices": [
+        {
+          "id": "a",
+          "label": "yī gè"
+        },
+        {
+          "id": "b",
+          "label": "yí gè"
+        },
+        {
+          "id": "c",
+          "label": "yì gè"
+        },
+        {
+          "id": "d",
+          "label": "yǐ gè"
+        }
+      ],
+      "answerId": "b",
+      "explanationVi": "一 đứng trước thanh 4 (gè) thì đọc thanh 2: yí gè."
+    }
+  ]
+}

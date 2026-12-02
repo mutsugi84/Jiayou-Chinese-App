@@ -26,7 +26,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <Link prefetch={false} href="/"><NavIcon name="home"/>Trang chủ</Link>
             <Link prefetch={false} href="/lesson?map=1"><NavIcon name="learn"/>Học</Link>
             <Link prefetch={false} href="/review"><NavIcon name="review"/>Ôn</Link>
-            <Link prefetch={false} href="/lookup"><NavIcon name="explore"/>Khám phá</Link>
+            <Link prefetch={false} href="/kham-pha"><NavIcon name="explore"/>Khám phá</Link>
             <Link prefetch={false} href="/tai-khoan"><NavIcon name="account"/>Tôi</Link>
           </NavShell>
           <Preferences />

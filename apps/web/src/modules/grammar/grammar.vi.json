@@ -1,0 +1,73 @@
+{
+  "list": {
+    "title": "Thư viện ngữ pháp HSK 1",
+    "intro": "Tra cứu mẫu câu theo chức năng: hỏi, phủ định, vị trí, muốn, khả năng... Mỗi điểm có giải thích, ví dụ, lỗi người Việt hay mắc và bài luyện.",
+    "searchLabel": "Tìm điểm ngữ pháp",
+    "searchPlaceholder": "Gõ tiêu đề, khuôn câu hoặc chữ Hán",
+    "count": "{n} điểm ngữ pháp",
+    "empty": "Chưa tìm thấy điểm nào khớp. Thử gõ ngắn hơn, ví dụ một từ tiếng Việt hoặc một chữ Hán.",
+    "clear": "Xóa tìm kiếm",
+    "open": "Xem chi tiết"
+  },
+  "functions": {
+    "statement": "Câu khẳng định và nối từ",
+    "negation": "Phủ định",
+    "question": "Đặt câu hỏi",
+    "possession": "Sở hữu và có",
+    "location": "Vị trí",
+    "desire": "Muốn",
+    "ability": "Khả năng và được phép",
+    "time": "Thời gian và hoàn thành",
+    "quantity": "Số lượng",
+    "comparison": "So sánh",
+    "politeness": "Lịch sự",
+    "word-order": "Trật tự từ"
+  },
+  "status": {
+    "experimental": "Thử nghiệm"
+  },
+  "detail": {
+    "back": "Tất cả điểm ngữ pháp",
+    "pattern": "Khuôn câu",
+    "explanation": "Giải thích",
+    "examples": "Ví dụ",
+    "showPinyin": "Hiện pinyin",
+    "mistakes": "Lỗi người Việt hay mắc",
+    "mistakesIntro": "Nhìn sang cách nói đúng nhé, ai học cũng từng gặp những chỗ này.",
+    "wrong": "Hay nói thế này",
+    "right": "Nên nói thế này",
+    "why": "Vì sao",
+    "limits": "Giới hạn khi dùng",
+    "contrast": "Đối chiếu",
+    "contrastLink": "Xem điểm: {title}",
+    "related": "Từ vựng liên quan",
+    "practice": "Luyện tập",
+    "practiceIntro": "Làm thử vài câu. Sai cũng không sao, bạn có thể thử lại hoặc xem đáp án.",
+    "notFound": "Không tìm thấy điểm ngữ pháp này."
+  },
+  "practice": {
+    "item": "Bài {n}",
+    "check": "Kiểm tra",
+    "retry": "Làm lại",
+    "reveal": "Xem đáp án",
+    "undo": "Gỡ mảnh cuối",
+    "chooseOne": "Chọn một đáp án.",
+    "chooseMany": "Có nhiều hơn một đáp án đúng, chọn tất cả.",
+    "reorderHint": "Bấm các mảnh theo thứ tự để ghép thành câu. Bấm lại mảnh đã chọn để gỡ ra.",
+    "reorderPool": "Các mảnh còn lại",
+    "reorderPlaced": "Câu của bạn",
+    "reorderEmpty": "Chưa chọn mảnh nào",
+    "fixLabel": "Gõ câu đã sửa",
+    "fixHint": "Bấm Kiểm tra để chấm. Dấu câu và khoảng trắng không ảnh hưởng.",
+    "correct": "Đúng rồi!",
+    "nearly": "Gần đúng rồi.",
+    "nearlyHint": "Thử nhìn lại trật tự từ hoặc từ còn thiếu rồi làm lại nhé.",
+    "answerIs": "Đáp án",
+    "answerIsMany": "Các đáp án chấp nhận được",
+    "explanation": "Giải thích",
+    "pickFirst": "Hãy chọn trước khi kiểm tra."
+  },
+  "report": {
+    "lessonId": "grammar"
+  }
+}

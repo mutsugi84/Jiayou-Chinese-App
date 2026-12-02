@@ -29,6 +29,24 @@ export function createReviewCard(now: Date): SrsResult<Card> {
   return { ok: true, value: createEmptyCard(now) };
 }
 
+/** Dự báo ngày ôn kế tiếp cho từng nút (Quên/Khó/Nhớ/Dễ) để hiển thị trên giao diện. Không đổi thẻ. */
+export function previewIntervals(card: Card, now: Date): SrsResult<Record<Grade, Date>> {
+  if (!validDate(now)) return failure("invalid_time");
+  if (!card || !validDate(card.due) || !Number.isFinite(card.stability) || !Number.isFinite(card.difficulty)) {
+    return failure("invalid_card");
+  }
+  const log = scheduler.repeat(card, now);
+  return {
+    ok: true,
+    value: {
+      [Rating.Again]: log[Rating.Again].card.due,
+      [Rating.Hard]: log[Rating.Hard].card.due,
+      [Rating.Good]: log[Rating.Good].card.due,
+      [Rating.Easy]: log[Rating.Easy].card.due,
+    } as Record<Grade, Date>,
+  };
+}
+
 export function reviewCard(card: Card, rating: Grade, now: Date): SrsResult<RecordLogItem> {
   if (!validDate(now)) return failure("invalid_time");
   if (!card || !validDate(card.due) || !Number.isFinite(card.stability) ||

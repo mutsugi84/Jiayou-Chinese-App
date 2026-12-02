@@ -14,5 +14,5 @@ export default async function Page({ params }: Props) {
   const { senseId } = await params;
   const sense = getSense(senseId);
   if (!sense) notFound();
-  return <WordCard senseId={senseId} allSenses={senses} />;
+  return <WordCard sense={sense} />;
 }

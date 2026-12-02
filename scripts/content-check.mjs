@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
+import { pinyin } from "pinyin-pro";
 import { readFile, readdir } from "node:fs/promises";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, join } from "node:path";
 import {
   checkPhase1Catalog, phase1CatalogSchema, phase1DictionarySchema,
@@ -79,11 +80,19 @@ async function checkPhase2() {
     }
   }
   
+  // Kiểm toàn bộ gói một lần để bắt câu trùng và khuôn câu lặp giữa các tệp.
+  const merged = { version: 2, sources: [], senses: [] };
+  const loaded = [];
   for (const file of files) {
     const vocab = await readJson(file, phase2VocabSchema, phase2Dir);
-    const issues = checkPhase2Vocab(vocab, allowedHan);
-    allIssues.push(...issues.map(i => `${file}: ${i}`));
-    
+    loaded.push([file, vocab]);
+    merged.sources.push(...vocab.sources);
+    merged.senses.push(...vocab.senses);
+  }
+  const pinyinOf = (text) => pinyin(text, { toneType: "symbol", type: "array", nonZh: "removed" });
+  allIssues.push(...checkPhase2Vocab({ ...merged, sources: [...new Map(merged.sources.map((item) => [item.id, item])).values()] }, allowedHan, pinyinOf).map((item) => `Phase 2: ${item}`));
+
+  for (const [file, vocab] of loaded) {
     for (const sense of vocab.senses) {
       if (sense.audio.normal.status === "available") {
         try {
@@ -105,6 +114,24 @@ async function checkPhase2() {
           allIssues.push(`${file}:${sense.senseId}: slow audio file unreadable (${error.code ?? "unknown"})`);
         }
       }
+    }
+  }
+  // Plug-in theo loại nội dung: packages/content-schema/src/phase2-check-<loại>.ts, export default hàm
+  // ({ root, allowedHan, senseIds, pinyinOf }) => string[]. Mỗi loại nội dung tự đăng ký, không sửa tệp này.
+  const schemaDir = join(__dirname, "..", "packages", "content-schema", "src");
+  const plugins = (await readdir(schemaDir)).filter((name) => /^phase2-check-[a-z0-9-]+\.ts$/.test(name)).sort();
+  const context = {
+    root: join(__dirname, ".."), allowedHan, pinyinOf,
+    senseIds: new Set(merged.senses.map((sense) => sense.senseId)),
+  };
+  for (const name of plugins) {
+    const label = name.replace(/^phase2-check-|\.ts$/g, "");
+    try {
+      const plugin = await import(pathToFileURL(join(schemaDir, name)).href);
+      const found = await plugin.default(context);
+      allIssues.push(...found.map((item) => `${label}: ${item}`));
+    } catch (error) {
+      allIssues.push(`${label}: plug-in kiểm tra lỗi (${error instanceof Error ? error.message : String(error)})`);
     }
   }
   return { issues: allIssues, label: "Phase 2" };

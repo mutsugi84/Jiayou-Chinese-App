@@ -22,3 +22,9 @@ Lịch sử các task P1-003…P1-030 nằm trong Git (`git log -- docs/handoff.
 ## Chưa xác nhận
 
 CI từ xa, thiết bị thật, âm thanh thật, review người thật, staging.
+
+## P2 · 02/12/2026 · feat/p2
+
+Tích hợp Bộ thẻ, Ôn từ vựng, bài đọc chạm tra, Ngữ pháp, Bộ thủ, Phát âm, luyện viết và gõ, phiếu PDF, điều hướng Khám phá và lịch học 90 ngày. Hạ tầng ôn và dữ liệu từ Claude được giữ lại. Migration thẻ cá nhân đã áp local và qua SQL RLS hai tài khoản. Xem [bằng chứng P2](evidence/p2/README.md).
+
+Gói từ chức năng số 6 nằm trong [thư mục nháp](../content/zh/phase2/drafts/) để sửa lỗi xác thực. Duyệt dữ liệu nét theo [ADR-005](adr/ADR-005-stroke-data.md) trước phát hành. Chưa có bản ghi giọng người hoặc triển khai P2 trên staging.
