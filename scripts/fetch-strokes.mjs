@@ -69,7 +69,6 @@ try {
   const license = entries.get("ARPHICPL.TXT");
   if (!license) throw new Error("Gói không có ARPHICPL.TXT; dừng vì không xác minh được giấy phép.");
 
-  await rm(outDir, { recursive: true, force: true });
   await mkdir(outDir, { recursive: true });
   const present = [];
   const missing = [];

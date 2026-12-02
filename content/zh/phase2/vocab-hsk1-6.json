@@ -201,9 +201,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "他今天没来学校，他生病了。",
-          "pinyin": "tā jīn tiān méi lái xué xiào， tā shēng bìng le。",
-          "vietnamese": "Hôm nay cậu ấy không đến trường, cậu ấy bị ốm rồi.",
+          "hanzi": "他今天去医院了。",
+          "pinyin": "tā jīn tiān qù yī yuàn le 。",
+          "vietnamese": "Hôm nay anh ấy đã đi bệnh viện.",
           "audio": {
             "status": "missing"
           },
@@ -979,9 +979,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这些书都很便宜。",
-          "pinyin": "zhè xiē shū dōu hěn pián yi。",
-          "vietnamese": "Những cuốn sách này đều rất rẻ.",
+          "hanzi": "书和笔都很便宜。",
+          "pinyin": "shū hé bǐ dōu hěn pián yi 。",
+          "vietnamese": "Sách và bút đều rất rẻ.",
           "audio": {
             "status": "missing"
           },
@@ -990,9 +990,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "爸爸妈妈每天都很忙。",
-          "pinyin": "bà ba mā ma měi tiān dōu hěn máng。",
-          "vietnamese": "Bố mẹ ngày nào cũng bận.",
+          "hanzi": "爸爸和妈妈今天都很忙。",
+          "pinyin": "bà ba hé mā ma jīn tiān dōu hěn máng 。",
+          "vietnamese": "Hôm nay cả bố lẫn mẹ đều bận.",
           "audio": {
             "status": "missing"
           },
@@ -1303,9 +1303,9 @@
       ],
       "examples": [
         {
-          "hanzi": "我现在不能说话。",
-          "pinyin": "wǒ xiàn zài bù néng shuō huà。",
-          "vietnamese": "Bây giờ tôi không nói chuyện được.",
+          "hanzi": "我现在不能走。",
+          "pinyin": "wǒ xiàn zài bù néng zǒu 。",
+          "vietnamese": "Bây giờ tôi chưa thể đi.",
           "audio": {
             "status": "missing"
           },
@@ -1425,9 +1425,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这里不可以说话。",
-          "pinyin": "zhè lǐ bù kě yǐ shuō huà。",
-          "vietnamese": "Ở đây không được nói chuyện.",
+          "hanzi": "这里不可以吃饭。",
+          "pinyin": "zhè lǐ bù kě yǐ chī fàn 。",
+          "vietnamese": "Ở đây không được ăn cơm.",
           "audio": {
             "status": "missing"
           },
@@ -1436,9 +1436,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "你可以明天来找我，也可以今天给我电话。",
-          "pinyin": "nǐ kě yǐ míng tiān lái zhǎo wǒ， yě kě yǐ jīn tiān gěi wǒ diàn huà。",
-          "vietnamese": "Bạn có thể ngày mai đến tìm tôi, hoặc hôm nay gọi điện cho tôi.",
+          "hanzi": "你可以今天来，也可以明天来。",
+          "pinyin": "nǐ kě yǐ jīn tiān lái ， yě kě yǐ míng tiān lái 。",
+          "vietnamese": "Bạn có thể đến hôm nay hoặc ngày mai.",
           "audio": {
             "status": "missing"
           },
@@ -1508,17 +1508,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "请进，请坐。",
-          "pinyin": "qǐng jìn， qǐng zuò。",
-          "vietnamese": "Mời vào, mời ngồi.",
+          "hanzi": "请来这里坐。",
+          "pinyin": "qǐng lái zhè lǐ zuò 。",
+          "vietnamese": "Mời bạn đến đây ngồi.",
           "audio": {
             "status": "missing"
           }
         },
         {
-          "hanzi": "请你说慢一点。",
-          "pinyin": "qǐng nǐ shuō màn yì diǎn。",
-          "vietnamese": "Xin bạn nói chậm một chút.",
+          "hanzi": "请你再说一下。",
+          "pinyin": "qǐng nǐ zài shuō yí xià 。",
+          "vietnamese": "Phiền bạn nói lại một chút.",
           "audio": {
             "status": "missing"
           }
@@ -1537,9 +1537,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "老师请我们看黑板。",
-          "pinyin": "lǎo shī qǐng wǒ men kàn hēi bǎn。",
-          "vietnamese": "Cô giáo mời chúng tôi nhìn lên bảng.",
+          "hanzi": "老师请我们看书。",
+          "pinyin": "lǎo shī qǐng wǒ men kàn shū 。",
+          "vietnamese": "Thầy cô mời chúng tôi xem sách.",
           "audio": {
             "status": "missing"
           },
@@ -1730,17 +1730,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "今天是零度。",
-          "pinyin": "jīn tiān shì líng dù。",
-          "vietnamese": "Hôm nay là không độ.",
+          "hanzi": "现在是零点。",
+          "pinyin": "xiàn zài shì líng diǎn 。",
+          "vietnamese": "Bây giờ là không giờ.",
           "audio": {
             "status": "missing"
           }
         },
         {
-          "hanzi": "他的电话是一三零。",
-          "pinyin": "tā de diàn huà shì yī sān líng。",
-          "vietnamese": "Số điện thoại của anh ấy là một ba không.",
+          "hanzi": "房间号是一零三。",
+          "pinyin": "fáng jiān hào shì yī líng sān 。",
+          "vietnamese": "Số phòng là 103.",
           "audio": {
             "status": "missing"
           }
@@ -1759,9 +1759,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "今天是零下三度，很冷。",
-          "pinyin": "jīn tiān shì líng xià sān dù， hěn lěng。",
-          "vietnamese": "Hôm nay âm ba độ, rất lạnh.",
+          "hanzi": "现在是零点，房间里很冷。",
+          "pinyin": "xiàn zài shì líng diǎn ， fáng jiān lǐ hěn lěng 。",
+          "vietnamese": "Đã không giờ, trong phòng rất lạnh.",
           "audio": {
             "status": "missing"
           },
@@ -1770,9 +1770,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "他的电话号码有一个零。",
-          "pinyin": "tā de diàn huà hào mǎ yǒu yí gè líng。",
-          "vietnamese": "Số điện thoại của anh ấy có một chữ số không.",
+          "hanzi": "我的房间号里有一个零。",
+          "pinyin": "wǒ de fáng jiān hào lǐ yǒu yí gè líng 。",
+          "vietnamese": "Số phòng của tôi có một chữ số không.",
           "audio": {
             "status": "missing"
           },
@@ -1850,9 +1850,9 @@
           }
         },
         {
-          "hanzi": "请给我一杯水。",
-          "pinyin": "qǐng gěi wǒ yì bēi shuǐ。",
-          "vietnamese": "Làm ơn cho tôi một cốc nước.",
+          "hanzi": "请给我一点水。",
+          "pinyin": "qǐng gěi wǒ yì diǎn shuǐ 。",
+          "vietnamese": "Xin cho tôi một ít nước.",
           "audio": {
             "status": "missing"
           }
@@ -1882,9 +1882,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "他每天早上七点起床，一个人去学校。",
-          "pinyin": "tā měi tiān zǎo shàng qī diǎn qǐ chuáng， yí gè rén qù xué xiào。",
-          "vietnamese": "Mỗi sáng bảy giờ cậu ấy dậy, một mình đến trường.",
+          "hanzi": "他今天七点起床，一个人去学校。",
+          "pinyin": "tā jīn tiān qī diǎn qǐ chuáng ， yí gè rén qù xué xiào 。",
+          "vietnamese": "Hôm nay anh ấy dậy lúc bảy giờ và đi học một mình.",
           "audio": {
             "status": "missing"
           },
@@ -1945,9 +1945,9 @@
           }
         },
         {
-          "hanzi": "第二",
-          "pinyin": "dì èr",
-          "vietnamese": "Thứ hai",
+          "hanzi": "二月",
+          "pinyin": "èr yuè",
+          "vietnamese": "Tháng hai",
           "audio": {
             "status": "missing"
           }
@@ -1973,9 +1973,9 @@
       ],
       "examples": [
         {
-          "hanzi": "二加二是四。",
-          "pinyin": "èr jiā èr shì sì。",
-          "vietnamese": "Hai cộng hai là bốn.",
+          "hanzi": "今天是二号。",
+          "pinyin": "jīn tiān shì èr hào 。",
+          "vietnamese": "Hôm nay là ngày hai.",
           "audio": {
             "status": "missing"
           },
@@ -1984,9 +1984,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "他的电话是三二一零。",
-          "pinyin": "tā de diàn huà shì sān èr yī líng。",
-          "vietnamese": "Điện thoại của anh ấy là ba hai một không.",
+          "hanzi": "他的房间号是三二一。",
+          "pinyin": "tā de fáng jiān hào shì sān èr yī 。",
+          "vietnamese": "Số phòng của anh ấy là 321.",
           "audio": {
             "status": "missing"
           },
@@ -2097,9 +2097,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "请给我两杯水。",
-          "pinyin": "qǐng gěi wǒ liǎng bēi shuǐ。",
-          "vietnamese": "Làm ơn cho tôi hai cốc nước.",
+          "hanzi": "请给我两个苹果。",
+          "pinyin": "qǐng gěi wǒ liǎng gè píng guǒ 。",
+          "vietnamese": "Xin cho tôi hai quả táo.",
           "audio": {
             "status": "missing"
           },
@@ -2299,9 +2299,9 @@
           }
         },
         {
-          "hanzi": "这本书四块钱。",
-          "pinyin": "zhè běn shū sì kuài qián。",
-          "vietnamese": "Cuốn sách này bốn đồng.",
+          "hanzi": "这是四本书。",
+          "pinyin": "zhè shì sì běn shū 。",
+          "vietnamese": "Đây là bốn cuốn sách.",
           "audio": {
             "status": "missing"
           }
@@ -2331,9 +2331,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "他每天下午四点回家。",
-          "pinyin": "tā měi tiān xià wǔ sì diǎn huí jiā。",
-          "vietnamese": "Mỗi chiều bốn giờ anh ấy về nhà.",
+          "hanzi": "他下午四点回家吃饭。",
+          "pinyin": "tā xià wǔ sì diǎn huí jiā chī fàn 。",
+          "vietnamese": "Anh ấy về nhà ăn cơm lúc bốn giờ chiều.",
           "audio": {
             "status": "missing"
           },
@@ -2442,9 +2442,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "他早上五点起床，然后去跑步。",
-          "pinyin": "tā zǎo shàng wǔ diǎn qǐ chuáng， rán hòu qù pǎo bù。",
-          "vietnamese": "Anh ấy dậy lúc năm giờ sáng, rồi đi chạy bộ.",
+          "hanzi": "他今天早上五点起床去工作。",
+          "pinyin": "tā jīn tiān zǎo shàng wǔ diǎn qǐ chuáng qù gōng zuò 。",
+          "vietnamese": "Hôm nay anh ấy dậy lúc năm giờ sáng để đi làm.",
           "audio": {
             "status": "missing"
           },
@@ -2531,9 +2531,9 @@
       ],
       "examples": [
         {
-          "hanzi": "这个房间有六把椅子。",
-          "pinyin": "zhè ge fáng jiān yǒu liù bǎ yǐ zi。",
-          "vietnamese": "Căn phòng này có sáu cái ghế.",
+          "hanzi": "这里有六个学生。",
+          "pinyin": "zhè lǐ yǒu liù gè xué shēng 。",
+          "vietnamese": "Ở đây có sáu học sinh.",
           "audio": {
             "status": "missing"
           },
@@ -2553,9 +2553,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我每天晚上六点吃饭。",
-          "pinyin": "wǒ měi tiān wǎn shàng liù diǎn chī fàn。",
-          "vietnamese": "Mỗi tối sáu giờ tôi ăn cơm.",
+          "hanzi": "我晚上六点和妈妈一起吃饭。",
+          "pinyin": "wǒ wǎn shàng liù diǎn hé mā ma yì qǐ chī fàn 。",
+          "vietnamese": "Tôi ăn cơm cùng mẹ lúc sáu giờ tối.",
           "audio": {
             "status": "missing"
           },
@@ -2775,9 +2775,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "他的电话是一三八零。",
-          "pinyin": "tā de diàn huà shì yī sān bā líng。",
-          "vietnamese": "Điện thoại của anh ấy là một ba tám không.",
+          "hanzi": "他晚上八点回家。",
+          "pinyin": "tā wǎn shàng bā diǎn huí jiā 。",
+          "vietnamese": "Anh ấy về nhà lúc tám giờ tối.",
           "audio": {
             "status": "missing"
           },
@@ -3069,9 +3069,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "这本书一百块。",
-          "pinyin": "zhè běn shū yì bǎi kuài。",
-          "vietnamese": "Cuốn sách này một trăm đồng.",
+          "hanzi": "一百本书",
+          "pinyin": "yì bǎi běn shū",
+          "vietnamese": "Một trăm cuốn sách",
           "audio": {
             "status": "missing"
           }
@@ -3087,9 +3087,9 @@
       ],
       "examples": [
         {
-          "hanzi": "这个手机两百块钱。",
-          "pinyin": "zhè ge shǒu jī liǎng bǎi kuài qián。",
-          "vietnamese": "Chiếc điện thoại này hai trăm đồng.",
+          "hanzi": "这本书有一百个字。",
+          "pinyin": "zhè běn shū yǒu yì bǎi gè zì 。",
+          "vietnamese": "Cuốn sách này có một trăm chữ.",
           "audio": {
             "status": "missing"
           },
@@ -3109,9 +3109,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "这个考试他得了九十分，我得了一百分。",
-          "pinyin": "zhè ge kǎo shì tā dé le jiǔ shí fēn， wǒ dé le yì bǎi fēn。",
-          "vietnamese": "Bài thi này anh ấy được chín mươi điểm, tôi được một trăm điểm.",
+          "hanzi": "学校有一百个学生，有十个老师。",
+          "pinyin": "xué xiào yǒu yì bǎi gè xué shēng ， yǒu shí gè lǎo shī 。",
+          "vietnamese": "Trường có một trăm học sinh và mười giáo viên.",
           "audio": {
             "status": "missing"
           },
@@ -3220,9 +3220,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我们班有十个学生，五个是男孩子。",
-          "pinyin": "wǒ men bān yǒu shí gè xué shēng， wǔ gè shì nán hái zi。",
-          "vietnamese": "Lớp chúng tôi có mười học sinh, năm bạn là con trai.",
+          "hanzi": "我们学校有十个老师，五个是新老师。",
+          "pinyin": "wǒ men xué xiào yǒu shí gè lǎo shī ， wǔ gè shì xīn lǎo shī 。",
+          "vietnamese": "Trường chúng tôi có mười giáo viên, năm người là giáo viên mới.",
           "audio": {
             "status": "missing"
           },
@@ -3301,9 +3301,9 @@
           }
         },
         {
-          "hanzi": "我住在二号房间。",
-          "pinyin": "wǒ zhù zài èr hào fáng jiān。",
-          "vietnamese": "Tôi ở phòng số hai.",
+          "hanzi": "我在二号房间。",
+          "pinyin": "wǒ zài èr hào fáng jiān 。",
+          "vietnamese": "Tôi đang ở phòng số hai.",
           "audio": {
             "status": "missing"
           }
@@ -3617,9 +3617,9 @@
           }
         },
         {
-          "hanzi": "这里很安静",
-          "pinyin": "zhè lǐ hěn ān jìng",
-          "vietnamese": "Ở đây rất yên tĩnh",
+          "hanzi": "这里很冷",
+          "pinyin": "zhè lǐ hěn lěng",
+          "vietnamese": "Ở đây rất lạnh",
           "audio": {
             "status": "missing"
           }
@@ -3728,9 +3728,9 @@
           }
         },
         {
-          "hanzi": "那里很远",
-          "pinyin": "nà lǐ hěn yuǎn",
-          "vietnamese": "Ở đó rất xa",
+          "hanzi": "那里很热",
+          "pinyin": "nà lǐ hěn rè",
+          "vietnamese": "Ở đó rất nóng",
           "audio": {
             "status": "missing"
           }
@@ -3991,9 +3991,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我们班他最高。",
-          "pinyin": "wǒ men bān tā zuì gāo。",
-          "vietnamese": "Trong lớp chúng tôi anh ấy cao nhất.",
+          "hanzi": "我的三个哥哥里，他最高。",
+          "pinyin": "wǒ de sān gè gē ge lǐ ， tā zuì gāo 。",
+          "vietnamese": "Trong ba anh trai của tôi, anh ấy cao nhất.",
           "audio": {
             "status": "missing"
           },
@@ -4002,9 +4002,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我最想去中国学习汉语，但是现在没有钱。",
-          "pinyin": "wǒ zuì xiǎng qù zhōng guó xué xí hàn yǔ， dàn shì xiàn zài méi yǒu qián。",
-          "vietnamese": "Tôi muốn nhất là đến Trung Quốc học tiếng Hán, nhưng bây giờ không có tiền.",
+          "hanzi": "我最想学汉语，因为我喜欢汉语。",
+          "pinyin": "wǒ zuì xiǎng xué hàn yǔ ， yīn wèi wǒ xǐ huan hàn yǔ 。",
+          "vietnamese": "Tôi muốn học tiếng Trung nhất vì tôi thích tiếng Trung.",
           "audio": {
             "status": "missing"
           },
@@ -4174,9 +4174,9 @@
           }
         },
         {
-          "hanzi": "真对不起",
-          "pinyin": "zhēn duì bù qǐ",
-          "vietnamese": "Thành thật xin lỗi",
+          "hanzi": "对不起了",
+          "pinyin": "duì bù qǐ le",
+          "vietnamese": "Tôi xin lỗi nhé",
           "audio": {
             "status": "missing"
           }
@@ -4213,9 +4213,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "对不起，我忘了带书。",
-          "pinyin": "duì bù qǐ， wǒ wàng le dài shū。",
-          "vietnamese": "Xin lỗi, tôi quên mang sách.",
+          "hanzi": "对不起，我今天来晚了。",
+          "pinyin": "duì bù qǐ ， wǒ jīn tiān lái wǎn le 。",
+          "vietnamese": "Xin lỗi, hôm nay tôi đến muộn.",
           "audio": {
             "status": "missing"
           },
@@ -4287,9 +4287,9 @@
           }
         },
         {
-          "hanzi": "真的没关系",
-          "pinyin": "zhēn de méi guān xì",
-          "vietnamese": "Thật sự không sao",
+          "hanzi": "那没关系",
+          "pinyin": "nà méi guān xì",
+          "vietnamese": "Thế thì không sao",
           "audio": {
             "status": "missing"
           }
@@ -4297,17 +4297,17 @@
       ],
       "chunks": [
         {
-          "hanzi": "没关系，我也刚来。",
-          "pinyin": "méi guān xì， wǒ yě gāng lái。",
-          "vietnamese": "Không sao, tôi cũng vừa mới đến.",
+          "hanzi": "没关系，我还在这里。",
+          "pinyin": "méi guān xì ， wǒ hái zài zhè lǐ 。",
+          "vietnamese": "Không sao, tôi vẫn đang ở đây.",
           "audio": {
             "status": "missing"
           }
         },
         {
-          "hanzi": "没关系，我们再试一次。",
-          "pinyin": "méi guān xì， wǒ men zài shì yí cì。",
-          "vietnamese": "Không sao, chúng ta thử lại lần nữa.",
+          "hanzi": "没关系，我们再来。",
+          "pinyin": "méi guān xì ， wǒ men zài lái 。",
+          "vietnamese": "Không sao, chúng ta làm lại.",
           "audio": {
             "status": "missing"
           }
@@ -4326,9 +4326,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "没关系，你下次早点来吧。",
-          "pinyin": "méi guān xì， nǐ xià cì zǎo diǎn lái ba。",
-          "vietnamese": "Không sao, lần sau bạn đến sớm một chút nhé.",
+          "hanzi": "没关系，你明天早点来吧。",
+          "pinyin": "méi guān xì ， nǐ míng tiān zǎo diǎn lái ba 。",
+          "vietnamese": "Không sao, ngày mai bạn đến sớm nhé.",
           "audio": {
             "status": "missing"
           },
@@ -4392,9 +4392,9 @@
           }
         },
         {
-          "hanzi": "欢迎光临",
-          "pinyin": "huān yíng guāng lín",
-          "vietnamese": "Kính chào quý khách",
+          "hanzi": "欢迎你来",
+          "pinyin": "huān yíng nǐ lái",
+          "vietnamese": "Chào mừng bạn đến",
           "audio": {
             "status": "missing"
           }
@@ -4450,9 +4450,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "欢迎新同学，请你说一下自己的名字。",
-          "pinyin": "huān yíng xīn tóng xué， qǐng nǐ shuō yí xià zì jǐ de míng zì。",
-          "vietnamese": "Chào mừng bạn học mới, mời bạn nói tên của mình một chút.",
+          "hanzi": "欢迎新学生，请说一下你的名字。",
+          "pinyin": "huān yíng xīn xué shēng ， qǐng shuō yí xià nǐ de míng zì 。",
+          "vietnamese": "Chào mừng học sinh mới, mời bạn nói tên mình.",
           "audio": {
             "status": "missing"
           },
@@ -4497,9 +4497,9 @@
       ],
       "collocations": [
         {
-          "hanzi": "再说一次",
-          "pinyin": "zài shuō yí cì",
-          "vietnamese": "Nói lại một lần nữa",
+          "hanzi": "再说一下",
+          "pinyin": "zài shuō yí xià",
+          "vietnamese": "Nói lại một chút",
           "audio": {
             "status": "missing"
           }
@@ -4523,9 +4523,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "请你再说一次。",
-          "pinyin": "qǐng nǐ zài shuō yí cì。",
-          "vietnamese": "Xin bạn nói lại một lần nữa.",
+          "hanzi": "请你再说一下，好吗？",
+          "pinyin": "qǐng nǐ zài shuō yí xià ， hǎo ma ？",
+          "vietnamese": "Bạn nói lại một chút được không?",
           "audio": {
             "status": "missing"
           }
@@ -4541,9 +4541,9 @@
       ],
       "examples": [
         {
-          "hanzi": "请再给我一杯茶。",
-          "pinyin": "qǐng zài gěi wǒ yì bēi chá。",
-          "vietnamese": "Làm ơn cho tôi thêm một tách trà nữa.",
+          "hanzi": "请再给我一点茶。",
+          "pinyin": "qǐng zài gěi wǒ yì diǎn chá 。",
+          "vietnamese": "Xin cho tôi thêm một ít trà.",
           "audio": {
             "status": "missing"
           },
@@ -4552,9 +4552,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我想再看一次这本书。",
-          "pinyin": "wǒ xiǎng zài kàn yí cì zhè běn shū。",
-          "vietnamese": "Tôi muốn xem lại cuốn sách này một lần nữa.",
+          "hanzi": "我还想再看这本书。",
+          "pinyin": "wǒ hái xiǎng zài kàn zhè běn shū 。",
+          "vietnamese": "Tôi vẫn muốn đọc lại cuốn sách này.",
           "audio": {
             "status": "missing"
           },
@@ -4720,9 +4720,9 @@
       ],
       "collocations": [
         {
-          "hanzi": "马上就来",
-          "pinyin": "mǎ shàng jiù lái",
-          "vietnamese": "Đến ngay",
+          "hanzi": "现在就来",
+          "pinyin": "xiàn zài jiù lái",
+          "vietnamese": "Đến ngay bây giờ",
           "audio": {
             "status": "missing"
           }
@@ -4786,9 +4786,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "你等一下，我马上就来。",
-          "pinyin": "nǐ děng yí xià， wǒ mǎ shàng jiù lái。",
-          "vietnamese": "Bạn chờ chút, tôi sẽ đến ngay.",
+          "hanzi": "你等一下，我现在就来。",
+          "pinyin": "nǐ děng yí xià ， wǒ xiàn zài jiù lái 。",
+          "vietnamese": "Bạn chờ một chút, tôi đến ngay.",
           "audio": {
             "status": "missing"
           },
@@ -4846,9 +4846,9 @@
           }
         },
         {
-          "hanzi": "怎么样",
-          "pinyin": "zěn me yàng",
-          "vietnamese": "Thế nào",
+          "hanzi": "你的工作怎么样",
+          "pinyin": "nǐ de gōng zuò zěn me yàng",
+          "vietnamese": "Công việc của bạn thế nào",
           "audio": {
             "status": "missing"
           }
@@ -4986,9 +4986,9 @@
       ],
       "examples": [
         {
-          "hanzi": "我想跟你说一件事。",
-          "pinyin": "wǒ xiǎng gēn nǐ shuō yí jiàn shì。",
-          "vietnamese": "Tôi muốn nói với bạn một việc.",
+          "hanzi": "我想跟你说一下。",
+          "pinyin": "wǒ xiǎng gēn nǐ shuō yí xià 。",
+          "vietnamese": "Tôi muốn nói với bạn một chút.",
           "audio": {
             "status": "missing"
           },
@@ -5008,9 +5008,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我每天跟妈妈在家做饭。",
-          "pinyin": "wǒ měi tiān gēn mā ma zài jiā zuò fàn。",
-          "vietnamese": "Hằng ngày tôi cùng mẹ nấu cơm ở nhà.",
+          "hanzi": "我今天跟妈妈在家做饭。",
+          "pinyin": "wǒ jīn tiān gēn mā ma zài jiā zuò fàn 。",
+          "vietnamese": "Hôm nay tôi nấu cơm ở nhà cùng mẹ.",
           "audio": {
             "status": "missing"
           },
@@ -5069,9 +5069,9 @@
           }
         },
         {
-          "hanzi": "给妈妈电话",
-          "pinyin": "gěi mā ma diàn huà",
-          "vietnamese": "Gọi điện cho mẹ",
+          "hanzi": "给妈妈买水",
+          "pinyin": "gěi mā ma mǎi shuǐ",
+          "vietnamese": "Mua nước cho mẹ",
           "audio": {
             "status": "missing"
           }
@@ -5079,9 +5079,9 @@
       ],
       "chunks": [
         {
-          "hanzi": "请给我一杯水。",
-          "pinyin": "qǐng gěi wǒ yì bēi shuǐ。",
-          "vietnamese": "Làm ơn cho tôi một cốc nước.",
+          "hanzi": "请给我一点水。",
+          "pinyin": "qǐng gěi wǒ yì diǎn shuǐ 。",
+          "vietnamese": "Xin cho tôi một ít nước.",
           "audio": {
             "status": "missing"
           }
@@ -5119,9 +5119,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "你明天给我电话，好吗？",
-          "pinyin": "nǐ míng tiān gěi wǒ diàn huà， hǎo ma？",
-          "vietnamese": "Ngày mai bạn gọi điện cho tôi nhé, được không?",
+          "hanzi": "你明天给我买本书，好吗？",
+          "pinyin": "nǐ míng tiān gěi wǒ mǎi běn shū ， hǎo ma ？",
+          "vietnamese": "Ngày mai bạn mua giúp tôi một cuốn sách nhé?",
           "audio": {
             "status": "missing"
           },
@@ -5533,9 +5533,9 @@
           }
         },
         {
-          "hanzi": "因为他生病了，所以没来。",
-          "pinyin": "yīn wèi tā shēng bìng le， suǒ yǐ méi lái。",
-          "vietnamese": "Vì anh ấy bị ốm nên không đến.",
+          "hanzi": "因为他今天很忙，所以没来。",
+          "pinyin": "yīn wèi tā jīn tiān hěn máng ， suǒ yǐ méi lái 。",
+          "vietnamese": "Vì hôm nay anh ấy bận nên không đến.",
           "audio": {
             "status": "missing"
           }
@@ -5677,9 +5677,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "他每天都学习，所以汉语很好。",
-          "pinyin": "tā měi tiān dōu xué xí， suǒ yǐ hàn yǔ hěn hǎo。",
-          "vietnamese": "Ngày nào anh ấy cũng học nên tiếng Hán rất giỏi.",
+          "hanzi": "他很喜欢学习，所以汉语很好。",
+          "pinyin": "tā hěn xǐ huan xué xí ， suǒ yǐ hàn yǔ hěn hǎo 。",
+          "vietnamese": "Anh ấy rất thích học nên tiếng Trung rất tốt.",
           "audio": {
             "status": "missing"
           },
@@ -5927,8 +5927,8 @@
       "senseId": "adverb-yiqi",
       "headword": "一起",
       "headwordTrad": "一起",
-      "pinyin": "yī qǐ",
-      "pinyinNumeric": "yi1 qi3",
+      "pinyin": "yì qǐ",
+      "pinyinNumeric": "yi4 qi3",
       "audio": {
         "normal": {
           "status": "missing"
@@ -6012,9 +6012,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "他每天都和哥哥一起去学校。",
-          "pinyin": "tā měi tiān dōu hé gē ge yì qǐ qù xué xiào。",
-          "vietnamese": "Ngày nào cậu ấy cũng đi học cùng anh trai.",
+          "hanzi": "他今天和哥哥一起去学校。",
+          "pinyin": "tā jīn tiān hé gē ge yì qǐ qù xué xiào 。",
+          "vietnamese": "Hôm nay anh ấy đi học cùng anh trai.",
           "audio": {
             "status": "missing"
           },
@@ -6093,9 +6093,9 @@
           }
         },
         {
-          "hanzi": "请问，你叫什么名字？",
-          "pinyin": "qǐng wèn， nǐ jiào shén me míng zì？",
-          "vietnamese": "Xin hỏi, bạn tên là gì?",
+          "hanzi": "请问，你的名字是什么？",
+          "pinyin": "qǐng wèn ， nǐ de míng zì shì shén me ？",
+          "vietnamese": "Xin hỏi, bạn tên gì?",
           "audio": {
             "status": "missing"
           }
@@ -6226,9 +6226,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "我已经做完作业了。",
-          "pinyin": "wǒ yǐ jīng zuò wán zuò yè le。",
-          "vietnamese": "Tôi đã làm xong bài tập rồi.",
+          "hanzi": "我已经写好作业了。",
+          "pinyin": "wǒ yǐ jīng xiě hǎo zuò yè le 。",
+          "vietnamese": "Tôi đã làm xong bài tập.",
           "audio": {
             "status": "missing"
           },
@@ -6237,9 +6237,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "他已经学了三年汉语，说得很好。",
-          "pinyin": "tā yǐ jīng xué le sān nián hàn yǔ， shuō dé hěn hǎo。",
-          "vietnamese": "Cậu ấy đã học tiếng Hán ba năm và nói rất tốt.",
+          "hanzi": "他已经学了三年汉语，会说很多。",
+          "pinyin": "tā yǐ jīng xué le sān nián hàn yǔ ， huì shuō hěn duō 。",
+          "vietnamese": "Anh ấy đã học tiếng Trung ba năm và nói được nhiều.",
           "audio": {
             "status": "missing"
           },
@@ -6291,9 +6291,9 @@
           }
         },
         {
-          "hanzi": "两件衣服",
-          "pinyin": "liǎng jiàn yī fu",
-          "vietnamese": "Hai bộ quần áo",
+          "hanzi": "两件小事",
+          "pinyin": "liǎng jiàn xiǎo shì",
+          "vietnamese": "Hai việc nhỏ",
           "audio": {
             "status": "missing"
           }
@@ -6310,7 +6310,7 @@
       "chunks": [
         {
           "hanzi": "我有一件事想问你。",
-          "pinyin": "wǒ yǒu yí jiàn shì xiǎng wèn nǐ。",
+          "pinyin": "wǒ yǒu yí jiàn shì xiǎng wèn nǐ 。",
           "vietnamese": "Tôi có một việc muốn hỏi bạn.",
           "audio": {
             "status": "missing"
@@ -6318,7 +6318,7 @@
         },
         {
           "hanzi": "这件事很难。",
-          "pinyin": "zhè jiàn shì hěn nán。",
+          "pinyin": "zhè jiàn shì hěn nán 。",
           "vietnamese": "Việc này rất khó.",
           "audio": {
             "status": "missing"
@@ -6327,9 +6327,9 @@
       ],
       "examples": [
         {
-          "hanzi": "我想跟你说一件事。",
-          "pinyin": "wǒ xiǎng gēn nǐ shuō yí jiàn shì。",
-          "vietnamese": "Tôi muốn nói với bạn một chuyện.",
+          "hanzi": "我有一件事要做。",
+          "pinyin": "wǒ yǒu yí jiàn shì yào zuò 。",
+          "vietnamese": "Tôi có một việc cần làm.",
           "audio": {
             "status": "missing"
           },
@@ -6339,8 +6339,8 @@
         },
         {
           "hanzi": "这件事我已经知道了。",
-          "pinyin": "zhè jiàn shì wǒ yǐ jīng zhī dào le。",
-          "vietnamese": "Chuyện này tôi đã biết rồi.",
+          "pinyin": "zhè jiàn shì wǒ yǐ jīng zhī dào le 。",
+          "vietnamese": "Tôi đã biết việc này rồi.",
           "audio": {
             "status": "missing"
           },
@@ -6349,9 +6349,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "今天有三件事要做：写作业、买菜和回家做饭。",
-          "pinyin": "jīn tiān yǒu sān jiàn shì yào zuò： xiě zuò yè、 mǎi cài hé huí jiā zuò fàn。",
-          "vietnamese": "Hôm nay có ba việc cần làm: làm bài tập, mua rau và về nhà nấu cơm.",
+          "hanzi": "今天有三件事要做：写作业、买菜和做饭。",
+          "pinyin": "jīn tiān yǒu sān jiàn shì yào zuò ： xiě zuò yè 、 mǎi cài hé zuò fàn 。",
+          "vietnamese": "Hôm nay có ba việc cần làm: làm bài tập, mua rau và nấu cơm.",
           "audio": {
             "status": "missing"
           },
@@ -6460,9 +6460,9 @@
           "license": "Giữ toàn bộ bản quyền"
         },
         {
-          "hanzi": "他想借一本中文书，但是学校没有。",
-          "pinyin": "tā xiǎng jiè yì běn zhōng wén shū， dàn shì xué xiào méi yǒu。",
-          "vietnamese": "Anh ấy muốn mượn một cuốn sách tiếng Trung nhưng trường không có.",
+          "hanzi": "他想买一本中文书，但是商店没有。",
+          "pinyin": "tā xiǎng mǎi yì běn zhōng wén shū ， dàn shì shāng diàn méi yǒu 。",
+          "vietnamese": "Anh ấy muốn mua một cuốn sách tiếng Trung nhưng cửa hàng không có.",
           "audio": {
             "status": "missing"
           },
@@ -6477,6 +6477,101 @@
         "本"
       ],
       "radicals": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "support-shi-matter",
+      "headword": "事",
+      "headwordTrad": "事",
+      "pinyin": "shì",
+      "pinyinNumeric": "shi4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Việc, sự việc. Từ bổ trợ để hiểu cách dùng lượng từ 件.",
+      "meaningViShort": "Việc",
+      "hanViet": "sự",
+      "level": "Từ bổ trợ",
+      "topics": [
+        "grammar-words"
+      ],
+      "collocations": [
+        {
+          "hanzi": "小事",
+          "vietnamese": "Việc nhỏ",
+          "pinyin": "xiǎo shì",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "好事",
+          "vietnamese": "Việc tốt",
+          "pinyin": "hǎo shì",
+          "audio": {
+            "status": "missing"
+          }
+        },
+        {
+          "hanzi": "有事",
+          "vietnamese": "Có việc",
+          "pinyin": "yǒu shì",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "你有事吗？",
+          "vietnamese": "Bạn có việc gì không?",
+          "pinyin": "nǐ yǒu shì ma ？",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "我今天有事。",
+          "vietnamese": "Hôm nay tôi có việc.",
+          "pinyin": "wǒ jīn tiān yǒu shì 。",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "那件事不太难。",
+          "vietnamese": "Việc đó không khó lắm.",
+          "pinyin": "nà jiàn shì bú tài nán 。",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "因为明天有事，我今天就来。",
+          "vietnamese": "Vì mai có việc nên hôm nay tôi đến.",
+          "pinyin": "yīn wèi míng tiān yǒu shì ， wǒ jīn tiān jiù lái 。",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
       "source": "jiayou",
       "license": "Giữ toàn bộ bản quyền",
       "status": "auto-checked",

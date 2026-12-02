@@ -59,6 +59,21 @@ test("stroke practice accepts a left-to-right horizontal stroke on the local lic
   await expect(page.getByRole("status")).toContainText("Đã vẽ đủ nét");
 });
 
+test("worksheet downloads numbered strokes and a separate answer page", async ({ page }) => {
+  test.setTimeout(60_000);
+  await page.goto("/thu-vien?chu=%E4%BA%BA");
+  const types = page.getByLabel("Loại phiếu");
+  await types.selectOption("strokes");
+  const data = page.waitForResponse((response) => response.url().includes("/api/strokes?char="));
+  const strokeSheet = page.waitForEvent("download");
+  await page.getByRole("button", { name: "Tải PDF" }).click();
+  expect((await (await data).json()).medians.length).toBeGreaterThan(0);
+  expect((await readFile(await (await strokeSheet).path(), "latin1"))).toContain("/Count 1");
+  await types.selectOption("quiz");
+  const quiz = page.waitForEvent("download");
+  await page.getByRole("button", { name: "Tải PDF" }).click();
+  expect((await readFile(await (await quiz).path(), "latin1"))).toContain("/Count 2");
+});
 test("P2 mobile routes render with no serious axe violations", async ({ page }) => {
   test.setTimeout(180_000);
   const routes = ["/kham-pha", "/bo-the", "/on-tap", "/doc", "/viet", "/viet/一", "/thu-vien", "/go-pinyin", "/tra-tu", "/bo-thu", "/ngu-phap", "/phat-am"];

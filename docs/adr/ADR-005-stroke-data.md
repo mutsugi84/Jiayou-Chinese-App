@@ -1,6 +1,6 @@
 # ADR-005: Dữ liệu thứ tự nét cho luyện viết
 
-- **Trạng thái:** Chấp nhận (chờ chủ dự án xác nhận lần cuối về pháp lý)
+- **Trạng thái:** Chấp nhận · chủ dự án duyệt phân phối theo Arphic ngày 02/12/2026
 - **Phạm vi:** P2-C1, `content/zh/strokes/`, `scripts/fetch-strokes.mjs`
 
 ## Bối cảnh
@@ -29,11 +29,11 @@ Kết luận: **phân phối lại dữ liệu nét trong repo và ứng dụng 
 4. Mã chấm nét và nội dung Jiayou là tác phẩm riêng, không dẫn xuất từ Font; chỉ đặt cạnh dữ liệu nên không bị kéo vào APL (mục 2, "mere aggregation"). Không nhúng dữ liệu nét vào tệp nội dung của Jiayou khác.
 5. Ứng dụng nên hiển thị ghi công (Make Me a Hanzi, Arphic) ở trang nguồn và quyền.
 
-Giới hạn xác minh: đây là đọc văn bản giấy phép, không phải tư vấn pháp lý. APL viết cho "Font"; dữ liệu nét là hình dẫn xuất từ phông, và việc README cho phép phân phối lại theo APL là căn cứ chính. Nên để chủ dự án hoặc người có chuyên môn pháp lý duyệt trước khi công bố rộng.
+Giới hạn xác minh: đây là đọc văn bản giấy phép, không phải tư vấn pháp lý. APL viết cho "Font"; dữ liệu nét là hình dẫn xuất từ phông, và việc README cho phép phân phối lại theo APL là căn cứ chính. Chủ dự án đã duyệt phân phối bộ dữ liệu kèm giấy phép, được tải về từ trang Nguồn.
 
 ## Hệ quả
 
-- 259 chữ, khoảng 632 KB JSON (chưa nén), tải theo từng chữ (`<mã-hex>.json`) để không tải toàn bộ.
+- 306 chữ, tải theo từng chữ (`<mã-hex>.json`) để không tải toàn bộ.
 - Dữ liệu cố định phiên bản 2.0.1; script `scripts/fetch-strokes.mjs` tạo lại được, ghi `integrity` của gói vào `index.json`. Kiểm tra bằng plug-in `phase2-check-strokes.ts`: mọi chữ HSK 1 phải ở `chars` hoặc `missing`.
 - Một số chữ có thể sai nét/thứ tự so với chuẩn dạy học; cần giáo viên duyệt trước khi gắn nhãn đã duyệt.
 

@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import type { NextConfig } from "next";
 
 const csp = [
@@ -17,6 +18,8 @@ const csp = [
 
 const config: NextConfig = {
   devIndicators: false,
+  outputFileTracingRoot: fileURLToPath(new URL("../../", import.meta.url)),
+  outputFileTracingIncludes: { "/api/strokes": ["../../content/zh/strokes/*.json", "../../content/zh/strokes/ARPHICPL.TXT"] },
   distDir: process.env.NODE_ENV === "development" && process.env.JIAYOU_G1_E2E === "1"
     ? ".jiayou-preview/g1-e2e"
     : process.env.NODE_ENV === "development" && process.env.JIAYOU_TEST_MAGIC_LINK === "1"

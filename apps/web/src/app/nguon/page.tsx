@@ -22,6 +22,10 @@ export default function SourcesPage() {
       <dt>{text.citation}</dt><dd>{source.citation}</dd>
       <dt>{text.license}</dt><dd>{source.license}</dd>
     </div>)}</dl>
+    <h2>Dữ liệu thứ tự nét</h2>
+    <p>Make Me a Hanzi và Arphic Technology. Jiayou chọn chữ và đóng gói lại dữ liệu theo Arphic Public License.</p>
+    <ul><li><a href="/downloads/jiayou-strokes.zip" download>Tải dữ liệu nét và giấy phép</a></li>
+    <li><a href="/api/strokes?char=license">Đọc giấy phép Arphic nguyên văn</a></li></ul>
     <h2>{text.ownContentHeading}</h2>
     <ul>{text.ownContent.map((line) => <li key={line}>{line}</li>)}</ul>
     <h2>{text.reportHeading}</h2>
