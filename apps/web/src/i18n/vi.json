@@ -401,5 +401,44 @@
     "recordings": "Bản ghi cục bộ (riêng tư)",
     "delete": "Xóa",
     "empty": "Chưa có bản ghi nào."
+  },
+  "retell": {
+    "title": "Kể lại 3 câu",
+    "experimental": "Thử nghiệm",
+    "intro": "Sau bài nghe/đọc: tự nói 3 câu về điều vừa xem → nghe lại → tự tick rubric.",
+    "spoken": "Đã nói",
+    "record": "Ghi âm",
+    "stop": "Dừng",
+    "play": "Nghe lại",
+    "rubric": "Tự đánh giá",
+    "done": "Hoàn thành",
+    "noMic": "Thiết bị chưa cho phép micro. Bạn vẫn có thể tự đọc và tick rubric.",
+    "source": "Nội dung tự soạn · Thử nghiệm"
+  },
+  "branch": {
+    "title": "Kịch bản nhánh",
+    "experimental": "Thử nghiệm",
+    "intro": "Mục tiêu + vai + lựa chọn có hệ quả. Không AI.",
+    "goal": "Mục tiêu",
+    "role": "Vai",
+    "choose": "Chọn",
+    "summary": "Đường đi",
+    "restart": "Chơi lại",
+    "source": "Nội dung tự soạn · Thử nghiệm"
+  },
+  "journal": {
+    "title": "Nhật ký nói",
+    "experimental": "Thử nghiệm",
+    "intro": "Ghi âm riêng tư, nghe lại theo tuần, so 1 tiêu chí. Xóa từng bản. Không upload ngầm.",
+    "record": "Ghi âm",
+    "stop": "Dừng",
+    "criterion": "Tiêu chí",
+    "note": "Ghi chú",
+    "save": "Lưu",
+    "delete": "Xóa",
+    "empty": "Chưa có bản ghi nào.",
+    "thisWeek": "Tuần này",
+    "noMic": "Thiết bị chưa cho phép micro.",
+    "source": "Bản ghi cục bộ · riêng tư"
   }
 }
