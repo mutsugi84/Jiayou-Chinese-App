@@ -1,0 +1,227 @@
+# HSK Registry — Verified Facts
+# Nguồn chuẩn: CTI/GF 0025-2021 "新版HSK考试大纲" (中外语言交流合作中心)
+# Bản tham chiếu local: legacy/rights-pending/data_hsk_2025/
+# Quy tắc: chỉ chuyển status=verified khi trích trực tiếp từ tài liệu gốc có trang/số trang;
+# còn lại status=needs_verification. Giao diện KHÔNG hiển thị số chưa verified.
+
+- id: hsk1-word-count
+  claim: "HSK 1 yêu cầu 500 từ (词汇 500)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 80–86 (bảng 'HSK 1 词汇表')"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "verified"
+  verifiedBy: "system"
+
+- id: hsk1-character-count
+  claim: "HSK 1 yêu cầu 300 chữ Hán (汉字 300)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 80–86 (bảng 'HSK 1 汉字表')"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "verified"
+  verifiedBy: "system"
+
+- id: hsk1-grammar-points
+  claim: "HSK 1 có 40 điểm ngữ pháp (语法 40)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 80–86 (bảng 'HSK 1 语法表')"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "verified"
+  verifiedBy: "system"
+
+- id: hsk2-word-count
+  claim: "HSK 2 yêu cầu 772 từ (词汇 772, tích lũy 1272)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 87–93"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "needs_verification"
+  verifiedBy: "system"
+
+- id: hsk2-character-count
+  claim: "HSK 2 yêu cầu 300 chữ Hán (汉字 300, tích lũy 600)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 87–93"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "needs_verification"
+  verifiedBy: "system"
+
+- id: hsk3-word-count
+  claim: "HSK 3 yêu cầu 973 từ (词汇 973, tích lũy 2245)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 94–101"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "needs_verification"
+  verifiedBy: "system"
+
+- id: hsk3-character-count
+  claim: "HSK 3 yêu cầu 300 chữ Hán (汉字 300, tích lũy 900)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 94–101"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "needs_verification"
+  verifiedBy: "system"
+
+- id: hsk4-word-count
+  claim: "HSK 4 yêu cầu 1000 từ (词汇 1000, tích lũy 3245)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 102–110"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "needs_verification"
+  verifiedBy: "system"
+
+- id: hsk4-character-count
+  claim: "HSK 4 yêu cầu 400 chữ Hán (汉字 400, tích lũy 1300)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 102–110"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "needs_verification"
+  verifiedBy: "system"
+
+- id: hsk5-word-count
+  claim: "HSK 5 yêu cầu 1071 từ (词汇 1071, tích lũy 4316)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 111–120"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "needs_verification"
+  verifiedBy: "system"
+
+- id: hsk5-character-count
+  claim: "HSK 5 yêu cầu 400 chữ Hán (汉字 400, tích lũy 1700)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 111–120"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "needs_verification"
+  verifiedBy: "system"
+
+- id: hsk6-word-count
+  claim: "HSK 6 yêu cầu 1140 từ (词汇 1140, tích lũy 5456)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 121–132"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "needs_verification"
+  verifiedBy: "system"
+
+- id: hsk6-character-count
+  claim: "HSK 6 yêu cầu 500 chữ Hán (汉字 500, tích lũy 2200)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 121–132"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "needs_verification"
+  verifiedBy: "system"
+
+- id: hsk7-9-word-count
+  claim: "HSK 7–9 yêu cầu 5636 từ (词汇 5636, tích lũy 11092)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 133–150"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "needs_verification"
+  verifiedBy: "system"
+
+- id: hsk7-9-character-count
+  claim: "HSK 7–9 yêu cầu 1100 chữ Hán (汉字 1100, tích lũy 3300)"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 133–150"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "needs_verification"
+  verifiedBy: "system"
+
+- id: hsk30-structure
+  claim: "HSK 3.0 có 3 cấp (Nhập môn/Trung cấp/Cao cấp) × 3 bậc = 9 bậc"
+  sourceUrl: "http://www.chinesetest.cn/godownload.do?filePath=/uploadfile/2021/0316/20210316151835543.pdf"
+  publisher: "中外语言交流合作中心 (CTI)"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "PDF trang 1–5 (cấu trúc 3 cấp 9 bậc)"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "reference-only; không phân phối tài liệu gốc"
+  status: "verified"
+  verifiedBy: "system"
+
+- id: hsk1-syllabus-pdf
+  claim: "Bản PDF syllabus HSK 1–6 có SHA-256 D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  sourceUrl: "file://legacy/rights-pending/data_hsk_2025/新版HSK考试大纲1219.pdf"
+  publisher: "Local reference copy"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "Full document"
+  checksum: "D8B6646599BC9A0C9616A4CB06D4B37461F8792F70A3171016D00FCD8EDA09AD"
+  rightsStatus: "local reference only; Git ignored"
+  status: "verified"
+  verifiedBy: "system"
+
+- id: hsk-vocab-hanzi-grammar-pdf
+  claim: "Bản PDF từ vựng/hán tự/ngữ pháp HSK 1–9 có SHA-256 4B06C2E9C677AD4CC5E562B01AE0CDDC399F1CA3118BBEC66CA3360A041D10F5"
+  sourceUrl: "file://legacy/rights-pending/data_hsk_2025/新版HSK考试大纲（词汇、汉字、语法）.pdf"
+  publisher: "Local reference copy"
+  documentVersion: "GF 0025-2021"
+  verifiedAt: "2026-12-01"
+  pageOrTable: "Full document"
+  checksum: "4B06C2E9C677AD4CC5E562B01AE0CDDC399F1CA3118BBEC66CA3360A041D10F5"
+  rightsStatus: "local reference only; Git ignored"
+  status: "verified"
+  verifiedBy: "system"
+
+# Mẫu số (denominator) cho báo cáo độ phủ HSK 1:
+# - Từ: 500 (verified)
+# - Chữ: 300 (verified)
+# - Ngữ pháp: 40 (verified)
+# Chỉ dùng các mẫu số này khi status=verified.

@@ -21,8 +21,8 @@ function load(path, dependencies = {}) {
 }
 
 const mascot = load("../packages/ui/mascot/index.tsx");
-const ui = load("../packages/ui/src/experience.tsx", { "../mascot/index": mascot });
-const { Button } = load("../packages/ui/src/button.tsx");
+const button = load("../packages/ui/src/button.tsx");
+const ui = load("../packages/ui/src/experience.tsx", { "../mascot/index": mascot, "./button": button });
 const markup = (component, props, children) => render(createElement(component, props, children));
 
 test("mascot covers eight states under the asset budget", () => {
@@ -47,7 +47,7 @@ test("exercise and map components expose the corresponding state", () => {
     assert.match(node, new RegExp('data-status="' + status + '"'));
     assert.equal(node.includes("disabled"), status === "locked");
   }
-  assert.match(markup(Button, { disabled: true }, "Tiếp"), /disabled/);
+  assert.match(markup(ui.Button, { disabled: true }, "Tiếp"), /disabled/);
   assert.match(markup(ui.QuestionCard, {}, "Câu hỏi"), /question-card/);
   assert.match(markup(ui.ProgressBar, { value: 2, max: 8, label: "Tiến độ" }), /value="2"/);
   assert.match(markup(ui.FeedbackSheet, { correct: false }, "Thử lại"), /data-state="oops"/);

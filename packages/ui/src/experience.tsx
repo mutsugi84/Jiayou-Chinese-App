@@ -1,6 +1,8 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 import { Mascot } from "../mascot/index";
+import { Button } from "./button";
 
+export { Button };
 export function Card({ children }: { children: ReactNode }) { return <section className="card ui-card">{children}</section>; }
 export function ProgressBar({ value, max, label }: { value: number; max: number; label: string }) {
   return <progress className="ui-progress" value={value} max={max} aria-label={label}/>;

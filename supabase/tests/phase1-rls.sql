@@ -28,6 +28,12 @@ insert into public.consents (user_id, consent_type, version)
 insert into public.study_events (user_id, event_id, pack_id, pack_revision, schema_version, choice_id, occurred_at)
   values (auth.uid(), 'eaa835fc-5855-4423-a377-bbefa84a115a', 'fixture', 1, 1, 'answer', now());
 
+-- Phase 2: user_decks and user_cards
+insert into public.user_decks (user_id, name, description, is_preset)
+  values (auth.uid(), 'Fixture Deck', 'Test deck', false);
+insert into public.user_cards (user_id, deck_id, sense_id, status)
+  values (auth.uid(), (select id from public.user_decks where user_id = auth.uid() and name = 'Fixture Deck'), 'test-sense', 'new');
+
 do $$
 declare
   relation text;
@@ -37,7 +43,7 @@ declare
   write_column text;
   cross_user_insert text;
 begin
-  foreach relation in array array['profiles', 'progress', 'review_cards', 'review_logs', 'reports', 'consents', 'study_events'] loop
+  foreach relation in array array['profiles', 'progress', 'review_cards', 'review_logs', 'reports', 'consents', 'study_events', 'user_decks', 'user_cards'] loop
     write_column := case when relation = 'profiles' then 'display_name' else 'user_id' end;
     perform set_config('request.jwt.claim.sub', owner_id::text, true);
     execute format('select count(*) from public.%I where user_id = $1', relation) into matches using owner_id;
@@ -70,7 +76,9 @@ begin
     'insert into public.review_logs (user_id, card_id, pack_id, pack_revision, rating, state_before, state_after) values ($1, ''foreign'', ''fixture'', 1, 3, 0, 1)',
     'insert into public.reports (user_id, pack_id, pack_revision, issue_type, description) values ($1, ''foreign'', 1, ''typo'', ''Fixture'')',
     'insert into public.consents (user_id, consent_type, version) values ($1, ''analytics'', ''foreign'')',
-    'insert into public.study_events (user_id, event_id, pack_id, pack_revision, schema_version, choice_id, occurred_at) values ($1, ''21e8a0a2-57e3-467b-866a-9348c19bc6aa'', ''foreign'', 1, 1, ''answer'', now())'
+    'insert into public.study_events (user_id, event_id, pack_id, pack_revision, schema_version, choice_id, occurred_at) values ($1, ''21e8a0a2-57e3-467b-866a-9348c19bc6aa'', ''foreign'', 1, 1, ''answer'', now())',
+    'insert into public.user_decks (user_id, name) values ($1, ''Foreign Deck'')',
+    'insert into public.user_cards (user_id, deck_id, sense_id) values ($1, (select id from public.user_decks where user_id = $1 and name = ''Foreign Deck''), ''foreign-sense'')'
   ] loop
     begin
       execute cross_user_insert using owner_id;
@@ -104,6 +112,7 @@ begin
     raise exception 'authenticated role can assign report moderation status';
   exception when insufficient_privilege then null;
   end;
+
 end $$;
 
 reset role;
@@ -113,7 +122,7 @@ declare
   relation text;
 begin
   foreach relation in array array[
-    'profiles', 'progress', 'review_cards', 'review_logs', 'reports', 'feature_flags', 'consents', 'study_events'
+    'profiles', 'progress', 'review_cards', 'review_logs', 'reports', 'feature_flags', 'consents', 'study_events', 'user_decks', 'user_cards'
   ] loop
     begin
       execute format('select 1 from public.%I limit 1', relation);

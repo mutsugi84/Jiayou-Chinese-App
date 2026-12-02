@@ -1,0 +1,4598 @@
+{
+  "version": 2,
+  "sources": [
+    {
+      "id": "jiayou",
+      "citation": "Jiayou Chinese, văn bản tự soạn cho Phase 2 HSK 1, 01/12/2026",
+      "license": "Giữ toàn bộ bản quyền theo quyết định D8"
+    }
+  ],
+  "senses": [
+    {
+      "senseId": "sell",
+      "headword": "卖",
+      "headwordTrad": "賣",
+      "pinyin": "mài",
+      "pinyinNumeric": "mai4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "verb",
+      "meaningVi": "Bán",
+      "meaningViShort": "Bán",
+      "hanViet": "mại",
+      "hanVietNote": "Hán-Việt: mại",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "money"
+      ],
+      "collocations": [
+        {
+          "hanzi": "卖",
+          "pinyin": "mài",
+          "vietnamese": "Bán",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我卖",
+          "pinyin": "wǒ mài",
+          "vietnamese": "Tôi bán",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "卖",
+          "pinyin": "mài",
+          "vietnamese": "Bán",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是卖。",
+          "pinyin": "zhè shì mài.",
+          "vietnamese": "Đây là bán.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学卖。",
+          "pinyin": "wǒ xiǎng xué mài.",
+          "vietnamese": "Tôi muốn học bán.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "mài = Bán",
+      "components": [
+        "卖"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "pay",
+      "headword": "付钱",
+      "headwordTrad": "付錢",
+      "pinyin": "fù qián",
+      "pinyinNumeric": "fu4 qian2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "verb",
+      "meaningVi": "Trả tiền",
+      "meaningViShort": "Trả ti…",
+      "hanViet": "phù tiền",
+      "hanVietNote": "Hán-Việt: phù tiền",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "money"
+      ],
+      "collocations": [
+        {
+          "hanzi": "付钱",
+          "pinyin": "fù qián",
+          "vietnamese": "Trả tiền",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我付钱",
+          "pinyin": "wǒ fù qián",
+          "vietnamese": "Tôi trả tiền",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "付钱",
+          "pinyin": "fù qián",
+          "vietnamese": "Trả tiền",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是付钱。",
+          "pinyin": "zhè shì fù qián.",
+          "vietnamese": "Đây là trả tiền.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学付钱。",
+          "pinyin": "wǒ xiǎng xué fù qián.",
+          "vietnamese": "Tôi muốn học trả tiền.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "fù = Trả tiền",
+      "components": [
+        "付",
+        "钱"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "eat",
+      "headword": "吃",
+      "headwordTrad": "吃",
+      "pinyin": "chī",
+      "pinyinNumeric": "chi1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "verb",
+      "meaningVi": "Ăn",
+      "meaningViShort": "Ăn",
+      "hanViet": "khí",
+      "hanVietNote": "Hán-Việt: khí",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "food"
+      ],
+      "collocations": [
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "vietnamese": "Ăn",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我吃",
+          "pinyin": "wǒ chī",
+          "vietnamese": "Tôi ăn",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "vietnamese": "Ăn",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是吃。",
+          "pinyin": "zhè shì chī.",
+          "vietnamese": "Đây là ăn.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学吃。",
+          "pinyin": "wǒ xiǎng xué chī.",
+          "vietnamese": "Tôi muốn học ăn.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "chī = Ăn",
+      "components": [
+        "吃"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "drink",
+      "headword": "喝",
+      "headwordTrad": "喝",
+      "pinyin": "hē",
+      "pinyinNumeric": "he1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "verb",
+      "meaningVi": "Uống",
+      "meaningViShort": "Uống",
+      "hanViet": "háp",
+      "hanVietNote": "Hán-Việt: háp",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "food"
+      ],
+      "collocations": [
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "vietnamese": "Uống",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我喝",
+          "pinyin": "wǒ hē",
+          "vietnamese": "Tôi uống",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "vietnamese": "Uống",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是喝。",
+          "pinyin": "zhè shì hē.",
+          "vietnamese": "Đây là uống.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学喝。",
+          "pinyin": "wǒ xiǎng xué hē.",
+          "vietnamese": "Tôi muốn học uống.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "hē = Uống",
+      "components": [
+        "喝"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "rice",
+      "headword": "米饭",
+      "headwordTrad": "米飯",
+      "pinyin": "mǐ fàn",
+      "pinyinNumeric": "mi3 fan4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Cơm",
+      "meaningViShort": "Cơm",
+      "hanViet": "mễ phạn",
+      "hanVietNote": "Hán-Việt: mễ phạn",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "food"
+      ],
+      "collocations": [
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐ fàn",
+          "vietnamese": "Cơm",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我米饭",
+          "pinyin": "wǒ mǐ fàn",
+          "vietnamese": "Tôi cơm",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐ fàn",
+          "vietnamese": "Cơm",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是米饭。",
+          "pinyin": "zhè shì mǐ fàn.",
+          "vietnamese": "Đây là cơm.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学米饭。",
+          "pinyin": "wǒ xiǎng xué mǐ fàn.",
+          "vietnamese": "Tôi muốn học cơm.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "mǐ = Cơm",
+      "components": [
+        "米",
+        "饭"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "碗"
+    },
+    {
+      "senseId": "noodle",
+      "headword": "面条",
+      "headwordTrad": "麵條",
+      "pinyin": "miàn tiáo",
+      "pinyinNumeric": "mian4 tiao2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Mì / Bún",
+      "meaningViShort": "Mì / B…",
+      "hanViet": "miên điều",
+      "hanVietNote": "Hán-Việt: miên điều",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "food"
+      ],
+      "collocations": [
+        {
+          "hanzi": "面条",
+          "pinyin": "miàn tiáo",
+          "vietnamese": "Mì / Bún",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我面条",
+          "pinyin": "wǒ miàn tiáo",
+          "vietnamese": "Tôi mì / bún",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "面条",
+          "pinyin": "miàn tiáo",
+          "vietnamese": "Mì / Bún",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是面条。",
+          "pinyin": "zhè shì miàn tiáo.",
+          "vietnamese": "Đây là mì / bún.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学面条。",
+          "pinyin": "wǒ xiǎng xué miàn tiáo.",
+          "vietnamese": "Tôi muốn học mì / bún.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "miàn = Mì / Bún",
+      "components": [
+        "面",
+        "条"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "碗"
+    },
+    {
+      "senseId": "bread",
+      "headword": "面包",
+      "headwordTrad": "麵包",
+      "pinyin": "miàn bāo",
+      "pinyinNumeric": "mian4 bao1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Bánh mì",
+      "meaningViShort": "Bánh m…",
+      "hanViet": "miên bao",
+      "hanVietNote": "Hán-Việt: miên bao",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "food"
+      ],
+      "collocations": [
+        {
+          "hanzi": "面包",
+          "pinyin": "miàn bāo",
+          "vietnamese": "Bánh mì",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我面包",
+          "pinyin": "wǒ miàn bāo",
+          "vietnamese": "Tôi bánh mì",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "面包",
+          "pinyin": "miàn bāo",
+          "vietnamese": "Bánh mì",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是面包。",
+          "pinyin": "zhè shì miàn bāo.",
+          "vietnamese": "Đây là bánh mì.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学面包。",
+          "pinyin": "wǒ xiǎng xué miàn bāo.",
+          "vietnamese": "Tôi muốn học bánh mì.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "miàn = Bánh mì",
+      "components": [
+        "面",
+        "包"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "个"
+    },
+    {
+      "senseId": "meat",
+      "headword": "肉",
+      "headwordTrad": "肉",
+      "pinyin": "ròu",
+      "pinyinNumeric": "rou4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Thịt",
+      "meaningViShort": "Thịt",
+      "hanViet": "nhục",
+      "hanVietNote": "Hán-Việt: nhục",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "food"
+      ],
+      "collocations": [
+        {
+          "hanzi": "肉",
+          "pinyin": "ròu",
+          "vietnamese": "Thịt",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我肉",
+          "pinyin": "wǒ ròu",
+          "vietnamese": "Tôi thịt",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "肉",
+          "pinyin": "ròu",
+          "vietnamese": "Thịt",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是肉。",
+          "pinyin": "zhè shì ròu.",
+          "vietnamese": "Đây là thịt.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学肉。",
+          "pinyin": "wǒ xiǎng xué ròu.",
+          "vietnamese": "Tôi muốn học thịt.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "ròu = Thịt",
+      "components": [
+        "肉"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "块"
+    },
+    {
+      "senseId": "vegetable",
+      "headword": "菜",
+      "headwordTrad": "菜",
+      "pinyin": "cài",
+      "pinyinNumeric": "cai4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Rau / Món ăn",
+      "meaningViShort": "Rau / …",
+      "hanViet": "thái",
+      "hanVietNote": "Hán-Việt: thái",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "food"
+      ],
+      "collocations": [
+        {
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "vietnamese": "Rau / Món ăn",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我菜",
+          "pinyin": "wǒ cài",
+          "vietnamese": "Tôi rau / món ăn",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "vietnamese": "Rau / Món ăn",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是菜。",
+          "pinyin": "zhè shì cài.",
+          "vietnamese": "Đây là rau / món ăn.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学菜。",
+          "pinyin": "wǒ xiǎng xué cài.",
+          "vietnamese": "Tôi muốn học rau / món ăn.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "cài = Rau / Món ăn",
+      "components": [
+        "菜"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "盘"
+    },
+    {
+      "senseId": "fruit",
+      "headword": "水果",
+      "headwordTrad": "水果",
+      "pinyin": "shuǐ guǒ",
+      "pinyinNumeric": "shui3 guo3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Trái cây",
+      "meaningViShort": "Trái c…",
+      "hanViet": "thủy quả",
+      "hanVietNote": "Hán-Việt: thủy quả",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "food"
+      ],
+      "collocations": [
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐ guǒ",
+          "vietnamese": "Trái cây",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我水果",
+          "pinyin": "wǒ shuǐ guǒ",
+          "vietnamese": "Tôi trái cây",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐ guǒ",
+          "vietnamese": "Trái cây",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是水果。",
+          "pinyin": "zhè shì shuǐ guǒ.",
+          "vietnamese": "Đây là trái cây.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学水果。",
+          "pinyin": "wǒ xiǎng xué shuǐ guǒ.",
+          "vietnamese": "Tôi muốn học trái cây.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "shuǐ = Trái cây",
+      "components": [
+        "水",
+        "果"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "个"
+    },
+    {
+      "senseId": "apple",
+      "headword": "苹果",
+      "headwordTrad": "蘋果",
+      "pinyin": "píng guǒ",
+      "pinyinNumeric": "ping2 guo3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Táo",
+      "meaningViShort": "Táo",
+      "hanViet": "bình quả",
+      "hanVietNote": "Hán-Việt: bình quả",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "food"
+      ],
+      "collocations": [
+        {
+          "hanzi": "苹果",
+          "pinyin": "píng guǒ",
+          "vietnamese": "Táo",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我苹果",
+          "pinyin": "wǒ píng guǒ",
+          "vietnamese": "Tôi táo",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "苹果",
+          "pinyin": "píng guǒ",
+          "vietnamese": "Táo",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是苹果。",
+          "pinyin": "zhè shì píng guǒ.",
+          "vietnamese": "Đây là táo.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学苹果。",
+          "pinyin": "wǒ xiǎng xué píng guǒ.",
+          "vietnamese": "Tôi muốn học táo.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "píng = Táo",
+      "components": [
+        "苹",
+        "果"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "个"
+    },
+    {
+      "senseId": "banana",
+      "headword": "香蕉",
+      "headwordTrad": "香蕉",
+      "pinyin": "xiāng jiāo",
+      "pinyinNumeric": "xiang1 jiao1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Chuối",
+      "meaningViShort": "Chuối",
+      "hanViet": "hương tiêu",
+      "hanVietNote": "Hán-Việt: hương tiêu",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "food"
+      ],
+      "collocations": [
+        {
+          "hanzi": "香蕉",
+          "pinyin": "xiāng jiāo",
+          "vietnamese": "Chuối",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我香蕉",
+          "pinyin": "wǒ xiāng jiāo",
+          "vietnamese": "Tôi chuối",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "香蕉",
+          "pinyin": "xiāng jiāo",
+          "vietnamese": "Chuối",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是香蕉。",
+          "pinyin": "zhè shì xiāng jiāo.",
+          "vietnamese": "Đây là chuối.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学香蕉。",
+          "pinyin": "wǒ xiǎng xué xiāng jiāo.",
+          "vietnamese": "Tôi muốn học chuối.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "xiāng = Chuối",
+      "components": [
+        "香",
+        "蕉"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "根"
+    },
+    {
+      "senseId": "water",
+      "headword": "水",
+      "headwordTrad": "水",
+      "pinyin": "shuǐ",
+      "pinyinNumeric": "shui3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Nước",
+      "meaningViShort": "Nước",
+      "hanViet": "thủy",
+      "hanVietNote": "Hán-Việt: thủy",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "drink"
+      ],
+      "collocations": [
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "vietnamese": "Nước",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我水",
+          "pinyin": "wǒ shuǐ",
+          "vietnamese": "Tôi nước",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "vietnamese": "Nước",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是水。",
+          "pinyin": "zhè shì shuǐ.",
+          "vietnamese": "Đây là nước.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学水。",
+          "pinyin": "wǒ xiǎng xué shuǐ.",
+          "vietnamese": "Tôi muốn học nước.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "shuǐ = Nước",
+      "components": [
+        "水"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "杯"
+    },
+    {
+      "senseId": "tea",
+      "headword": "茶",
+      "headwordTrad": "茶",
+      "pinyin": "chá",
+      "pinyinNumeric": "cha2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Trà",
+      "meaningViShort": "Trà",
+      "hanViet": "trà",
+      "hanVietNote": "Hán-Việt: trà",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "drink"
+      ],
+      "collocations": [
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "vietnamese": "Trà",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我茶",
+          "pinyin": "wǒ chá",
+          "vietnamese": "Tôi trà",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "vietnamese": "Trà",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是茶。",
+          "pinyin": "zhè shì chá.",
+          "vietnamese": "Đây là trà.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学茶。",
+          "pinyin": "wǒ xiǎng xué chá.",
+          "vietnamese": "Tôi muốn học trà.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "chá = Trà",
+      "components": [
+        "茶"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "杯"
+    },
+    {
+      "senseId": "coffee",
+      "headword": "咖啡",
+      "headwordTrad": "咖啡",
+      "pinyin": "kā fēi",
+      "pinyinNumeric": "ka1 fei1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Cà phê",
+      "meaningViShort": "Cà phê",
+      "hanViet": "ca phê",
+      "hanVietNote": "Hán-Việt: ca phê",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "drink"
+      ],
+      "collocations": [
+        {
+          "hanzi": "咖啡",
+          "pinyin": "kā fēi",
+          "vietnamese": "Cà phê",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我咖啡",
+          "pinyin": "wǒ kā fēi",
+          "vietnamese": "Tôi cà phê",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "咖啡",
+          "pinyin": "kā fēi",
+          "vietnamese": "Cà phê",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是咖啡。",
+          "pinyin": "zhè shì kā fēi.",
+          "vietnamese": "Đây là cà phê.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学咖啡。",
+          "pinyin": "wǒ xiǎng xué kā fēi.",
+          "vietnamese": "Tôi muốn học cà phê.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "kā = Cà phê",
+      "components": [
+        "咖",
+        "啡"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "杯"
+    },
+    {
+      "senseId": "milk",
+      "headword": "牛奶",
+      "headwordTrad": "牛奶",
+      "pinyin": "niú nǎi",
+      "pinyinNumeric": "niu2 nai3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Sữa",
+      "meaningViShort": "Sữa",
+      "hanViet": "ngưu nhứ",
+      "hanVietNote": "Hán-Việt: ngưu nhứ",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "drink"
+      ],
+      "collocations": [
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niú nǎi",
+          "vietnamese": "Sữa",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我牛奶",
+          "pinyin": "wǒ niú nǎi",
+          "vietnamese": "Tôi sữa",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niú nǎi",
+          "vietnamese": "Sữa",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是牛奶。",
+          "pinyin": "zhè shì niú nǎi.",
+          "vietnamese": "Đây là sữa.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学牛奶。",
+          "pinyin": "wǒ xiǎng xué niú nǎi.",
+          "vietnamese": "Tôi muốn học sữa.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "niú = Sữa",
+      "components": [
+        "牛",
+        "奶"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "瓶"
+    },
+    {
+      "senseId": "beer",
+      "headword": "啤酒",
+      "headwordTrad": "啤酒",
+      "pinyin": "pí jiǔ",
+      "pinyinNumeric": "pi2 jiu3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Bia",
+      "meaningViShort": "Bia",
+      "hanViet": "bê rượu",
+      "hanVietNote": "Hán-Việt: bê rượu",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "drink"
+      ],
+      "collocations": [
+        {
+          "hanzi": "啤酒",
+          "pinyin": "pí jiǔ",
+          "vietnamese": "Bia",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我啤酒",
+          "pinyin": "wǒ pí jiǔ",
+          "vietnamese": "Tôi bia",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "啤酒",
+          "pinyin": "pí jiǔ",
+          "vietnamese": "Bia",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是啤酒。",
+          "pinyin": "zhè shì pí jiǔ.",
+          "vietnamese": "Đây là bia.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学啤酒。",
+          "pinyin": "wǒ xiǎng xué pí jiǔ.",
+          "vietnamese": "Tôi muốn học bia.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "pí = Bia",
+      "components": [
+        "啤",
+        "酒"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "瓶"
+    },
+    {
+      "senseId": "wine",
+      "headword": "红酒",
+      "headwordTrad": "紅酒",
+      "pinyin": "hóng jiǔ",
+      "pinyinNumeric": "hong2 jiu3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Rượu vang",
+      "meaningViShort": "Rượu v…",
+      "hanViet": "hồng rượu",
+      "hanVietNote": "Hán-Việt: hồng rượu",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "drink"
+      ],
+      "collocations": [
+        {
+          "hanzi": "红酒",
+          "pinyin": "hóng jiǔ",
+          "vietnamese": "Rượu vang",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我红酒",
+          "pinyin": "wǒ hóng jiǔ",
+          "vietnamese": "Tôi rượu vang",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "红酒",
+          "pinyin": "hóng jiǔ",
+          "vietnamese": "Rượu vang",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是红酒。",
+          "pinyin": "zhè shì hóng jiǔ.",
+          "vietnamese": "Đây là rượu vang.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学红酒。",
+          "pinyin": "wǒ xiǎng xué hóng jiǔ.",
+          "vietnamese": "Tôi muốn học rượu vang.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "hóng = Rượu vang",
+      "components": [
+        "红",
+        "酒"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1,
+      "measureWord": "瓶"
+    },
+    {
+      "senseId": "hot",
+      "headword": "热",
+      "headwordTrad": "熱",
+      "pinyin": "rè",
+      "pinyinNumeric": "re4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Nóng",
+      "meaningViShort": "Nóng",
+      "hanViet": "nhiệt",
+      "hanVietNote": "Hán-Việt: nhiệt",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "weather"
+      ],
+      "collocations": [
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "vietnamese": "Nóng",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我热",
+          "pinyin": "wǒ rè",
+          "vietnamese": "Tôi nóng",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "vietnamese": "Nóng",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是热。",
+          "pinyin": "zhè shì rè.",
+          "vietnamese": "Đây là nóng.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学热。",
+          "pinyin": "wǒ xiǎng xué rè.",
+          "vietnamese": "Tôi muốn học nóng.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "rè = Nóng",
+      "components": [
+        "热"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "cold",
+      "headword": "冷",
+      "headwordTrad": "冷",
+      "pinyin": "lěng",
+      "pinyinNumeric": "leng3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Lạnh",
+      "meaningViShort": "Lạnh",
+      "hanViet": "lãnh",
+      "hanVietNote": "Hán-Việt: lãnh",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "weather"
+      ],
+      "collocations": [
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "vietnamese": "Lạnh",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我冷",
+          "pinyin": "wǒ lěng",
+          "vietnamese": "Tôi lạnh",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "vietnamese": "Lạnh",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是冷。",
+          "pinyin": "zhè shì lěng.",
+          "vietnamese": "Đây là lạnh.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学冷。",
+          "pinyin": "wǒ xiǎng xué lěng.",
+          "vietnamese": "Tôi muốn học lạnh.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "lěng = Lạnh",
+      "components": [
+        "冷"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "warm",
+      "headword": "暖和",
+      "headwordTrad": "暖和",
+      "pinyin": "nuǎn huo",
+      "pinyinNumeric": "nuan3 huo5",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Ấm áp",
+      "meaningViShort": "Ấm áp",
+      "hanViet": "noan hòa",
+      "hanVietNote": "Hán-Việt: noan hòa",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "weather"
+      ],
+      "collocations": [
+        {
+          "hanzi": "暖和",
+          "pinyin": "nuǎn huo",
+          "vietnamese": "Ấm áp",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我暖和",
+          "pinyin": "wǒ nuǎn huo",
+          "vietnamese": "Tôi ấm áp",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "暖和",
+          "pinyin": "nuǎn huo",
+          "vietnamese": "Ấm áp",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是暖和。",
+          "pinyin": "zhè shì nuǎn huo.",
+          "vietnamese": "Đây là ấm áp.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学暖和。",
+          "pinyin": "wǒ xiǎng xué nuǎn huo.",
+          "vietnamese": "Tôi muốn học ấm áp.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "nuǎn = Ấm áp",
+      "components": [
+        "暖",
+        "和"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "cool",
+      "headword": "凉快",
+      "headwordTrad": "涼快",
+      "pinyin": "liáng kuai",
+      "pinyinNumeric": "liang2 kuai4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Mát mẻ",
+      "meaningViShort": "Mát mẻ",
+      "hanViet": "lương khoái",
+      "hanVietNote": "Hán-Việt: lương khoái",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "weather"
+      ],
+      "collocations": [
+        {
+          "hanzi": "凉快",
+          "pinyin": "liáng kuai",
+          "vietnamese": "Mát mẻ",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我凉快",
+          "pinyin": "wǒ liáng kuai",
+          "vietnamese": "Tôi mát mẻ",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "凉快",
+          "pinyin": "liáng kuai",
+          "vietnamese": "Mát mẻ",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是凉快。",
+          "pinyin": "zhè shì liáng kuai.",
+          "vietnamese": "Đây là mát mẻ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学凉快。",
+          "pinyin": "wǒ xiǎng xué liáng kuai.",
+          "vietnamese": "Tôi muốn học mát mẻ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "liáng = Mát mẻ",
+      "components": [
+        "凉",
+        "快"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "rain",
+      "headword": "下雨",
+      "headwordTrad": "下雨",
+      "pinyin": "xià yǔ",
+      "pinyinNumeric": "xia4 yu3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "verb",
+      "meaningVi": "Mưa",
+      "meaningViShort": "Mưa",
+      "hanViet": "hạ vũ",
+      "hanVietNote": "Hán-Việt: hạ vũ",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "weather"
+      ],
+      "collocations": [
+        {
+          "hanzi": "下雨",
+          "pinyin": "xià yǔ",
+          "vietnamese": "Mưa",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我下雨",
+          "pinyin": "wǒ xià yǔ",
+          "vietnamese": "Tôi mưa",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "下雨",
+          "pinyin": "xià yǔ",
+          "vietnamese": "Mưa",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是下雨。",
+          "pinyin": "zhè shì xià yǔ.",
+          "vietnamese": "Đây là mưa.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学下雨。",
+          "pinyin": "wǒ xiǎng xué xià yǔ.",
+          "vietnamese": "Tôi muốn học mưa.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "xià = Mưa",
+      "components": [
+        "下",
+        "雨"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "snow",
+      "headword": "下雪",
+      "headwordTrad": "下雪",
+      "pinyin": "xià xuě",
+      "pinyinNumeric": "xia4 xue3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "verb",
+      "meaningVi": "Tuyết rơi",
+      "meaningViShort": "Tuyết …",
+      "hanViet": "hạ tuyết",
+      "hanVietNote": "Hán-Việt: hạ tuyết",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "weather"
+      ],
+      "collocations": [
+        {
+          "hanzi": "下雪",
+          "pinyin": "xià xuě",
+          "vietnamese": "Tuyết rơi",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我下雪",
+          "pinyin": "wǒ xià xuě",
+          "vietnamese": "Tôi tuyết rơi",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "下雪",
+          "pinyin": "xià xuě",
+          "vietnamese": "Tuyết rơi",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是下雪。",
+          "pinyin": "zhè shì xià xuě.",
+          "vietnamese": "Đây là tuyết rơi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学下雪。",
+          "pinyin": "wǒ xiǎng xué xià xuě.",
+          "vietnamese": "Tôi muốn học tuyết rơi.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "xià = Tuyết rơi",
+      "components": [
+        "下",
+        "雪"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "wind",
+      "headword": "风",
+      "headwordTrad": "風",
+      "pinyin": "fēng",
+      "pinyinNumeric": "feng1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Gió",
+      "meaningViShort": "Gió",
+      "hanViet": "phong",
+      "hanVietNote": "Hán-Việt: phong",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "weather"
+      ],
+      "collocations": [
+        {
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "vietnamese": "Gió",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我风",
+          "pinyin": "wǒ fēng",
+          "vietnamese": "Tôi gió",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "vietnamese": "Gió",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是风。",
+          "pinyin": "zhè shì fēng.",
+          "vietnamese": "Đây là gió.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学风。",
+          "pinyin": "wǒ xiǎng xué fēng.",
+          "vietnamese": "Tôi muốn học gió.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "fēng = Gió",
+      "components": [
+        "风"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "sun",
+      "headword": "太阳",
+      "headwordTrad": "太陽",
+      "pinyin": "tài yáng",
+      "pinyinNumeric": "tai4 yang2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Mặt trời",
+      "meaningViShort": "Mặt tr…",
+      "hanViet": "thái dương",
+      "hanVietNote": "Hán-Việt: thái dương",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "weather"
+      ],
+      "collocations": [
+        {
+          "hanzi": "太阳",
+          "pinyin": "tài yáng",
+          "vietnamese": "Mặt trời",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我太阳",
+          "pinyin": "wǒ tài yáng",
+          "vietnamese": "Tôi mặt trời",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "太阳",
+          "pinyin": "tài yáng",
+          "vietnamese": "Mặt trời",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是太阳。",
+          "pinyin": "zhè shì tài yáng.",
+          "vietnamese": "Đây là mặt trời.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学太阳。",
+          "pinyin": "wǒ xiǎng xué tài yáng.",
+          "vietnamese": "Tôi muốn học mặt trời.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "tài = Mặt trời",
+      "components": [
+        "太",
+        "阳"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "cloud",
+      "headword": "云",
+      "headwordTrad": "雲",
+      "pinyin": "yún",
+      "pinyinNumeric": "yun2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Mây",
+      "meaningViShort": "Mây",
+      "hanViet": "vân",
+      "hanVietNote": "Hán-Việt: vân",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "weather"
+      ],
+      "collocations": [
+        {
+          "hanzi": "云",
+          "pinyin": "yún",
+          "vietnamese": "Mây",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我云",
+          "pinyin": "wǒ yún",
+          "vietnamese": "Tôi mây",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "云",
+          "pinyin": "yún",
+          "vietnamese": "Mây",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是云。",
+          "pinyin": "zhè shì yún.",
+          "vietnamese": "Đây là mây.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学云。",
+          "pinyin": "wǒ xiǎng xué yún.",
+          "vietnamese": "Tôi muốn học mây.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "yún = Mây",
+      "components": [
+        "云"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "sky",
+      "headword": "天",
+      "headwordTrad": "天",
+      "pinyin": "tiān",
+      "pinyinNumeric": "tian1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Trời / Thiên",
+      "meaningViShort": "Trời /…",
+      "hanViet": "thiên",
+      "hanVietNote": "Hán-Việt: thiên",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "weather"
+      ],
+      "collocations": [
+        {
+          "hanzi": "天",
+          "pinyin": "tiān",
+          "vietnamese": "Trời / Thiên",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我天",
+          "pinyin": "wǒ tiān",
+          "vietnamese": "Tôi trời / thiên",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "天",
+          "pinyin": "tiān",
+          "vietnamese": "Trời / Thiên",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是天。",
+          "pinyin": "zhè shì tiān.",
+          "vietnamese": "Đây là trời / thiên.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学天。",
+          "pinyin": "wǒ xiǎng xué tiān.",
+          "vietnamese": "Tôi muốn học trời / thiên.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "tiān = Trời / Thiên",
+      "components": [
+        "天"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "weather",
+      "headword": "天气",
+      "headwordTrad": "天氣",
+      "pinyin": "tiān qì",
+      "pinyinNumeric": "tian1 qi4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "noun",
+      "meaningVi": "Thời tiết",
+      "meaningViShort": "Thời t…",
+      "hanViet": "thiên khơi",
+      "hanVietNote": "Hán-Việt: thiên khơi",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "weather"
+      ],
+      "collocations": [
+        {
+          "hanzi": "天气",
+          "pinyin": "tiān qì",
+          "vietnamese": "Thời tiết",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我天气",
+          "pinyin": "wǒ tiān qì",
+          "vietnamese": "Tôi thời tiết",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "天气",
+          "pinyin": "tiān qì",
+          "vietnamese": "Thời tiết",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是天气。",
+          "pinyin": "zhè shì tiān qì.",
+          "vietnamese": "Đây là thời tiết.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学天气。",
+          "pinyin": "wǒ xiǎng xué tiān qì.",
+          "vietnamese": "Tôi muốn học thời tiết.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "tiān = Thời tiết",
+      "components": [
+        "天",
+        "气"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "good",
+      "headword": "好",
+      "headwordTrad": "好",
+      "pinyin": "hǎo",
+      "pinyinNumeric": "hao3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Tốt / Khỏe / Dễ",
+      "meaningViShort": "Tốt / …",
+      "hanViet": "hảo",
+      "hanVietNote": "Hán-Việt: hảo",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "eval"
+      ],
+      "collocations": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "vietnamese": "Tốt / Khỏe / Dễ",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我好",
+          "pinyin": "wǒ hǎo",
+          "vietnamese": "Tôi tốt / khỏe / dễ",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "vietnamese": "Tốt / Khỏe / Dễ",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是好。",
+          "pinyin": "zhè shì hǎo.",
+          "vietnamese": "Đây là tốt / khỏe / dễ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学好。",
+          "pinyin": "wǒ xiǎng xué hǎo.",
+          "vietnamese": "Tôi muốn học tốt / khỏe / dễ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "hǎo = Tốt / Khỏe / Dễ",
+      "components": [
+        "好"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "bad",
+      "headword": "坏",
+      "headwordTrad": "壞",
+      "pinyin": "huài",
+      "pinyinNumeric": "huai4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Xấu / Hỏng",
+      "meaningViShort": "Xấu / …",
+      "hanViet": "hoại",
+      "hanVietNote": "Hán-Việt: hoại",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "eval"
+      ],
+      "collocations": [
+        {
+          "hanzi": "坏",
+          "pinyin": "huài",
+          "vietnamese": "Xấu / Hỏng",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我坏",
+          "pinyin": "wǒ huài",
+          "vietnamese": "Tôi xấu / hỏng",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "坏",
+          "pinyin": "huài",
+          "vietnamese": "Xấu / Hỏng",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是坏。",
+          "pinyin": "zhè shì huài.",
+          "vietnamese": "Đây là xấu / hỏng.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学坏。",
+          "pinyin": "wǒ xiǎng xué huài.",
+          "vietnamese": "Tôi muốn học xấu / hỏng.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "huài = Xấu / Hỏng",
+      "components": [
+        "坏"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "big",
+      "headword": "大",
+      "headwordTrad": "大",
+      "pinyin": "dà",
+      "pinyinNumeric": "da4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Lớn / To",
+      "meaningViShort": "Lớn / …",
+      "hanViet": "đại",
+      "hanVietNote": "Hán-Việt: đại",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "size"
+      ],
+      "collocations": [
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "vietnamese": "Lớn / To",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我大",
+          "pinyin": "wǒ dà",
+          "vietnamese": "Tôi lớn / to",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "vietnamese": "Lớn / To",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是大。",
+          "pinyin": "zhè shì dà.",
+          "vietnamese": "Đây là lớn / to.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学大。",
+          "pinyin": "wǒ xiǎng xué dà.",
+          "vietnamese": "Tôi muốn học lớn / to.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "dà = Lớn / To",
+      "components": [
+        "大"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "small",
+      "headword": "小",
+      "headwordTrad": "小",
+      "pinyin": "xiǎo",
+      "pinyinNumeric": "xiao3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Nhỏ / Bé",
+      "meaningViShort": "Nhỏ / …",
+      "hanViet": "tiểu",
+      "hanVietNote": "Hán-Việt: tiểu",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "size"
+      ],
+      "collocations": [
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "vietnamese": "Nhỏ / Bé",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我小",
+          "pinyin": "wǒ xiǎo",
+          "vietnamese": "Tôi nhỏ / bé",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "vietnamese": "Nhỏ / Bé",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是小。",
+          "pinyin": "zhè shì xiǎo.",
+          "vietnamese": "Đây là nhỏ / bé.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学小。",
+          "pinyin": "wǒ xiǎng xué xiǎo.",
+          "vietnamese": "Tôi muốn học nhỏ / bé.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "xiǎo = Nhỏ / Bé",
+      "components": [
+        "小"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "many",
+      "headword": "多",
+      "headwordTrad": "多",
+      "pinyin": "duō",
+      "pinyinNumeric": "duo1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Nhiều",
+      "meaningViShort": "Nhiều",
+      "hanViet": "đa",
+      "hanVietNote": "Hán-Việt: đa",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "quantity"
+      ],
+      "collocations": [
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "vietnamese": "Nhiều",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我多",
+          "pinyin": "wǒ duō",
+          "vietnamese": "Tôi nhiều",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "vietnamese": "Nhiều",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是多。",
+          "pinyin": "zhè shì duō.",
+          "vietnamese": "Đây là nhiều.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学多。",
+          "pinyin": "wǒ xiǎng xué duō.",
+          "vietnamese": "Tôi muốn học nhiều.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "duō = Nhiều",
+      "components": [
+        "多"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "few",
+      "headword": "少",
+      "headwordTrad": "少",
+      "pinyin": "shǎo",
+      "pinyinNumeric": "shao3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Ít",
+      "meaningViShort": "Ít",
+      "hanViet": "thiểu",
+      "hanVietNote": "Hán-Việt: thiểu",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "quantity"
+      ],
+      "collocations": [
+        {
+          "hanzi": "少",
+          "pinyin": "shǎo",
+          "vietnamese": "Ít",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我少",
+          "pinyin": "wǒ shǎo",
+          "vietnamese": "Tôi ít",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "少",
+          "pinyin": "shǎo",
+          "vietnamese": "Ít",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是少。",
+          "pinyin": "zhè shì shǎo.",
+          "vietnamese": "Đây là ít.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学少。",
+          "pinyin": "wǒ xiǎng xué shǎo.",
+          "vietnamese": "Tôi muốn học ít.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "shǎo = Ít",
+      "components": [
+        "少"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "long",
+      "headword": "长",
+      "headwordTrad": "長",
+      "pinyin": "cháng",
+      "pinyinNumeric": "chang2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Dài / Lâu",
+      "meaningViShort": "Dài / …",
+      "hanViet": "trường",
+      "hanVietNote": "Hán-Việt: trường",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "size"
+      ],
+      "collocations": [
+        {
+          "hanzi": "长",
+          "pinyin": "cháng",
+          "vietnamese": "Dài / Lâu",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我长",
+          "pinyin": "wǒ cháng",
+          "vietnamese": "Tôi dài / lâu",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "长",
+          "pinyin": "cháng",
+          "vietnamese": "Dài / Lâu",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是长。",
+          "pinyin": "zhè shì cháng.",
+          "vietnamese": "Đây là dài / lâu.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学长。",
+          "pinyin": "wǒ xiǎng xué cháng.",
+          "vietnamese": "Tôi muốn học dài / lâu.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "cháng = Dài / Lâu",
+      "components": [
+        "长"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "short",
+      "headword": "短",
+      "headwordTrad": "短",
+      "pinyin": "duǎn",
+      "pinyinNumeric": "duan3",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Ngắn / Rút",
+      "meaningViShort": "Ngắn /…",
+      "hanViet": "đoạn",
+      "hanVietNote": "Hán-Việt: đoạn",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "size"
+      ],
+      "collocations": [
+        {
+          "hanzi": "短",
+          "pinyin": "duǎn",
+          "vietnamese": "Ngắn / Rút",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我短",
+          "pinyin": "wǒ duǎn",
+          "vietnamese": "Tôi ngắn / rút",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "短",
+          "pinyin": "duǎn",
+          "vietnamese": "Ngắn / Rút",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是短。",
+          "pinyin": "zhè shì duǎn.",
+          "vietnamese": "Đây là ngắn / rút.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学短。",
+          "pinyin": "wǒ xiǎng xué duǎn.",
+          "vietnamese": "Tôi muốn học ngắn / rút.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "duǎn = Ngắn / Rút",
+      "components": [
+        "短"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "high",
+      "headword": "高",
+      "headwordTrad": "高",
+      "pinyin": "gāo",
+      "pinyinNumeric": "gao1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Cao",
+      "meaningViShort": "Cao",
+      "hanViet": "cao",
+      "hanVietNote": "Hán-Việt: cao",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "size"
+      ],
+      "collocations": [
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "vietnamese": "Cao",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我高",
+          "pinyin": "wǒ gāo",
+          "vietnamese": "Tôi cao",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "vietnamese": "Cao",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是高。",
+          "pinyin": "zhè shì gāo.",
+          "vietnamese": "Đây là cao.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学高。",
+          "pinyin": "wǒ xiǎng xué gāo.",
+          "vietnamese": "Tôi muốn học cao.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "gāo = Cao",
+      "components": [
+        "高"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "low",
+      "headword": "低",
+      "headwordTrad": "低",
+      "pinyin": "dī",
+      "pinyinNumeric": "di1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Thấp",
+      "meaningViShort": "Thấp",
+      "hanViet": "đê",
+      "hanVietNote": "Hán-Việt: đê",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "size"
+      ],
+      "collocations": [
+        {
+          "hanzi": "低",
+          "pinyin": "dī",
+          "vietnamese": "Thấp",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我低",
+          "pinyin": "wǒ dī",
+          "vietnamese": "Tôi thấp",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "低",
+          "pinyin": "dī",
+          "vietnamese": "Thấp",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是低。",
+          "pinyin": "zhè shì dī.",
+          "vietnamese": "Đây là thấp.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学低。",
+          "pinyin": "wǒ xiǎng xué dī.",
+          "vietnamese": "Tôi muốn học thấp.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "dī = Thấp",
+      "components": [
+        "低"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "fat",
+      "headword": "胖",
+      "headwordTrad": "胖",
+      "pinyin": "pàng",
+      "pinyinNumeric": "pang4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Béo / Mập",
+      "meaningViShort": "Béo / …",
+      "hanViet": "bán",
+      "hanVietNote": "Hán-Việt: bán",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "size"
+      ],
+      "collocations": [
+        {
+          "hanzi": "胖",
+          "pinyin": "pàng",
+          "vietnamese": "Béo / Mập",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我胖",
+          "pinyin": "wǒ pàng",
+          "vietnamese": "Tôi béo / mập",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "胖",
+          "pinyin": "pàng",
+          "vietnamese": "Béo / Mập",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是胖。",
+          "pinyin": "zhè shì pàng.",
+          "vietnamese": "Đây là béo / mập.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学胖。",
+          "pinyin": "wǒ xiǎng xué pàng.",
+          "vietnamese": "Tôi muốn học béo / mập.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "pàng = Béo / Mập",
+      "components": [
+        "胖"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "thin",
+      "headword": "瘦",
+      "headwordTrad": "瘦",
+      "pinyin": "shòu",
+      "pinyinNumeric": "shou4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Gầy",
+      "meaningViShort": "Gầy",
+      "hanViet": "sưu",
+      "hanVietNote": "Hán-Việt: sưu",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "size"
+      ],
+      "collocations": [
+        {
+          "hanzi": "瘦",
+          "pinyin": "shòu",
+          "vietnamese": "Gầy",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我瘦",
+          "pinyin": "wǒ shòu",
+          "vietnamese": "Tôi gầy",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "瘦",
+          "pinyin": "shòu",
+          "vietnamese": "Gầy",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是瘦。",
+          "pinyin": "zhè shì shòu.",
+          "vietnamese": "Đây là gầy.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学瘦。",
+          "pinyin": "wǒ xiǎng xué shòu.",
+          "vietnamese": "Tôi muốn học gầy.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "shòu = Gầy",
+      "components": [
+        "瘦"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "new",
+      "headword": "新",
+      "headwordTrad": "新",
+      "pinyin": "xīn",
+      "pinyinNumeric": "xin1",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Mới",
+      "meaningViShort": "Mới",
+      "hanViet": "tân",
+      "hanVietNote": "Hán-Việt: tân",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "eval"
+      ],
+      "collocations": [
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "vietnamese": "Mới",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我新",
+          "pinyin": "wǒ xīn",
+          "vietnamese": "Tôi mới",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "vietnamese": "Mới",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是新。",
+          "pinyin": "zhè shì xīn.",
+          "vietnamese": "Đây là mới.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学新。",
+          "pinyin": "wǒ xiǎng xué xīn.",
+          "vietnamese": "Tôi muốn học mới.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "xīn = Mới",
+      "components": [
+        "新"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "old",
+      "headword": "旧",
+      "headwordTrad": "舊",
+      "pinyin": "jiù",
+      "pinyinNumeric": "jiu4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Cũ",
+      "meaningViShort": "Cũ",
+      "hanViet": "cựu",
+      "hanVietNote": "Hán-Việt: cựu",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "eval"
+      ],
+      "collocations": [
+        {
+          "hanzi": "旧",
+          "pinyin": "jiù",
+          "vietnamese": "Cũ",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我旧",
+          "pinyin": "wǒ jiù",
+          "vietnamese": "Tôi cũ",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "旧",
+          "pinyin": "jiù",
+          "vietnamese": "Cũ",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是旧。",
+          "pinyin": "zhè shì jiù.",
+          "vietnamese": "Đây là cũ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学旧。",
+          "pinyin": "wǒ xiǎng xué jiù.",
+          "vietnamese": "Tôi muốn học cũ.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "jiù = Cũ",
+      "components": [
+        "旧"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "beautiful",
+      "headword": "漂亮",
+      "headwordTrad": "漂亮",
+      "pinyin": "piào liang",
+      "pinyinNumeric": "piao4 liang4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Đẹp",
+      "meaningViShort": "Đẹp",
+      "hanViet": "phiếu lượng",
+      "hanVietNote": "Hán-Việt: phiếu lượng",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "eval"
+      ],
+      "collocations": [
+        {
+          "hanzi": "漂亮",
+          "pinyin": "piào liang",
+          "vietnamese": "Đẹp",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我漂亮",
+          "pinyin": "wǒ piào liang",
+          "vietnamese": "Tôi đẹp",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "漂亮",
+          "pinyin": "piào liang",
+          "vietnamese": "Đẹp",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是漂亮。",
+          "pinyin": "zhè shì piào liang.",
+          "vietnamese": "Đây là đẹp.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学漂亮。",
+          "pinyin": "wǒ xiǎng xué piào liang.",
+          "vietnamese": "Tôi muốn học đẹp.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "piào = Đẹp",
+      "components": [
+        "漂",
+        "亮"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "ugly",
+      "headword": "难看",
+      "headwordTrad": "難看",
+      "pinyin": "nán kàn",
+      "pinyinNumeric": "nan2 kan4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Xấu",
+      "meaningViShort": "Xấu",
+      "hanViet": "nan khan",
+      "hanVietNote": "Hán-Việt: nan khan",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "eval"
+      ],
+      "collocations": [
+        {
+          "hanzi": "难看",
+          "pinyin": "nán kàn",
+          "vietnamese": "Xấu",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我难看",
+          "pinyin": "wǒ nán kàn",
+          "vietnamese": "Tôi xấu",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "难看",
+          "pinyin": "nán kàn",
+          "vietnamese": "Xấu",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是难看。",
+          "pinyin": "zhè shì nán kàn.",
+          "vietnamese": "Đây là xấu.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学难看。",
+          "pinyin": "wǒ xiǎng xué nán kàn.",
+          "vietnamese": "Tôi muốn học xấu.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "nán = Xấu",
+      "components": [
+        "难",
+        "看"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "happy",
+      "headword": "高兴",
+      "headwordTrad": "高興",
+      "pinyin": "gāo xìng",
+      "pinyinNumeric": "gao1 xing4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Vui",
+      "meaningViShort": "Vui",
+      "hanViet": "cao hứng",
+      "hanVietNote": "Hán-Việt: cao hứng",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "emotion"
+      ],
+      "collocations": [
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāo xìng",
+          "vietnamese": "Vui",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我高兴",
+          "pinyin": "wǒ gāo xìng",
+          "vietnamese": "Tôi vui",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāo xìng",
+          "vietnamese": "Vui",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是高兴。",
+          "pinyin": "zhè shì gāo xìng.",
+          "vietnamese": "Đây là vui.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学高兴。",
+          "pinyin": "wǒ xiǎng xué gāo xìng.",
+          "vietnamese": "Tôi muốn học vui.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "gāo = Vui",
+      "components": [
+        "高",
+        "兴"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "sad",
+      "headword": "难过",
+      "headwordTrad": "難過",
+      "pinyin": "nán guò",
+      "pinyinNumeric": "nan2 guo4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Buồn",
+      "meaningViShort": "Buồn",
+      "hanViet": "nan quá",
+      "hanVietNote": "Hán-Việt: nan quá",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "emotion"
+      ],
+      "collocations": [
+        {
+          "hanzi": "难过",
+          "pinyin": "nán guò",
+          "vietnamese": "Buồn",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我难过",
+          "pinyin": "wǒ nán guò",
+          "vietnamese": "Tôi buồn",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "难过",
+          "pinyin": "nán guò",
+          "vietnamese": "Buồn",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是难过。",
+          "pinyin": "zhè shì nán guò.",
+          "vietnamese": "Đây là buồn.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学难过。",
+          "pinyin": "wǒ xiǎng xué nán guò.",
+          "vietnamese": "Tôi muốn học buồn.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "nán = Buồn",
+      "components": [
+        "难",
+        "过"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "angry",
+      "headword": "生气",
+      "headwordTrad": "生氣",
+      "pinyin": "shēng qì",
+      "pinyinNumeric": "sheng1 qi4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Giận",
+      "meaningViShort": "Giận",
+      "hanViet": "sinh khí",
+      "hanVietNote": "Hán-Việt: sinh khí",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "emotion"
+      ],
+      "collocations": [
+        {
+          "hanzi": "生气",
+          "pinyin": "shēng qì",
+          "vietnamese": "Giận",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我生气",
+          "pinyin": "wǒ shēng qì",
+          "vietnamese": "Tôi giận",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "生气",
+          "pinyin": "shēng qì",
+          "vietnamese": "Giận",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是生气。",
+          "pinyin": "zhè shì shēng qì.",
+          "vietnamese": "Đây là giận.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学生气。",
+          "pinyin": "wǒ xiǎng xué shēng qì.",
+          "vietnamese": "Tôi muốn học giận.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "shēng = Giận",
+      "components": [
+        "生",
+        "气"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "tired",
+      "headword": "累",
+      "headwordTrad": "累",
+      "pinyin": "lèi",
+      "pinyinNumeric": "lei4",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Mệt",
+      "meaningViShort": "Mệt",
+      "hanViet": "lũy",
+      "hanVietNote": "Hán-Việt: lũy",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "health"
+      ],
+      "collocations": [
+        {
+          "hanzi": "累",
+          "pinyin": "lèi",
+          "vietnamese": "Mệt",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我累",
+          "pinyin": "wǒ lèi",
+          "vietnamese": "Tôi mệt",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "累",
+          "pinyin": "lèi",
+          "vietnamese": "Mệt",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是累。",
+          "pinyin": "zhè shì lèi.",
+          "vietnamese": "Đây là mệt.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学累。",
+          "pinyin": "wǒ xiǎng xué lèi.",
+          "vietnamese": "Tôi muốn học mệt.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "lèi = Mệt",
+      "components": [
+        "累"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    },
+    {
+      "senseId": "busy",
+      "headword": "忙",
+      "headwordTrad": "忙",
+      "pinyin": "máng",
+      "pinyinNumeric": "mang2",
+      "audio": {
+        "normal": {
+          "status": "missing"
+        },
+        "slow": {
+          "status": "missing"
+        }
+      },
+      "posTag": "adj",
+      "meaningVi": "Bận",
+      "meaningViShort": "Bận",
+      "hanViet": "mang",
+      "hanVietNote": "Hán-Việt: mang",
+      "register": "colloquial",
+      "level": "HSK 1",
+      "topics": [
+        "eval"
+      ],
+      "collocations": [
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "vietnamese": "Bận",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "chunks": [
+        {
+          "hanzi": "我忙",
+          "pinyin": "wǒ máng",
+          "vietnamese": "Tôi bận",
+          "audio": {
+            "status": "missing"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "vietnamese": "Bận",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 1,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "这是忙。",
+          "pinyin": "zhè shì máng.",
+          "vietnamese": "Đây là bận.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 2,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        },
+        {
+          "hanzi": "我想学忙。",
+          "pinyin": "wǒ xiǎng xué máng.",
+          "vietnamese": "Tôi muốn học bận.",
+          "audio": {
+            "status": "missing"
+          },
+          "difficulty": 3,
+          "source": "jiayou",
+          "license": "Giữ toàn bộ bản quyền"
+        }
+      ],
+      "images": [],
+      "mnemonicVi": "máng = Bận",
+      "components": [
+        "忙"
+      ],
+      "radicals": [],
+      "relatedWords": [],
+      "source": "jiayou",
+      "license": "Giữ toàn bộ bản quyền",
+      "status": "auto-checked",
+      "version": 1
+    }
+  ]
+}
